@@ -65,7 +65,7 @@ Dědeček [Jiří Češka](/osoba/jiri-ceska-1928/) a babička [Marta](/osoba/ma
 Rodina tvrdila, že spolu příbuzní nebyli – matriky ale ukázaly, že měli společné předky. Rozhodl zápis
 ze 3. listopadu 1838. Toho dne se ve Svučicích v domku čp. 40 narodil [Jan Češka](/osoba/jan-ceska-1838/),
 Martin pradědeček. Jeho rodiče [Josef Češka](/osoba/josef-ceska/) a [Anna Sedláčková](/osoba/anna-sedlackova/)
-z Černívska jsou titíž, kterým se narodil i [Václav Češka](/osoba/vaclav-ceska/), dědeček Jiřího. Jiřího dědeček
+z Černívska jsou titíž, kterým se narodil i [Václav Češka](/osoba/vaclav-ceska-1828/), dědeček Jiřího. Jiřího dědeček
 a Martin pradědeček tedy byli bratři. Jiřího tatínek Josef a Martin dědeček Václav byli bratranci a Jiří
 s Martiným tatínkem bratranci z druhého kolene. Josef s Annou jsou proto v rodokmenu dvakrát – jednou za
 dědečka, jednou za babičku. Jan měl ještě v roce 1889 domovské právo v rodném čp. 40. Na svatbě jeho syna
@@ -76,6 +76,17 @@ Cestou se vyjasnila i malá záhada. Když se v roce 1865 v Uzeničkách u Blatn
 ale říká, že jeho maminka Anna byla dcerou [Doroty Sedláčkové](/osoba/dorota-sedlackova/) z Černívska – farář
 tedy jen zaměnil matku s babičkou. Václavova maminka [Marie Maňásková](/osoba/marie-manaskova/) byla dcera ševce
 [Matěje Maňáska](/osoba/matej-manasek/) z Uzeniček čp. 19.
+
+## „Dcera z levého lože“
+Proč u [Anny Sedláčkové](/osoba/anna-sedlackova/) žádný zápis neuvádí otce? Odpověď dal křest její dcery
+Marie na jaře 1826 ve Svučicích čp. 40. Farář tam o Anně napsal, že je „dcera z levého lože Doroty rozené
+Sedláčkovy z Hošovic“ – tak se tehdy říkalo dítěti narozenému mimo manželství. Její maminka
+[Dorota Sedláčková](/osoba/dorota-sedlackova/) žila ještě v roce 1828 jako domkářka v Hošovicích, sousední vsi
+Černívska, a zemřela před jarem 1831. Křest syna [Václava](/osoba/vaclav-ceska-1828/) z 21. září 1828 ukázal i to,
+kdy zemřeli Josefovi rodiče: babička Anna ze Svučic už tehdy nežila, dědeček [Martin](/osoba/martin-ceska/) ano –
+zemřel až během dalších dvou let. Josef a Anna měli nejméně šest dětí: Josefa (* asi 1822), Marii (1826),
+Václava (1828), Annu (1831), Jana (1838) a Tomáše. Dcera Anna se podle pozdějšího přípisku u svého křtu
+dožila 87 let.
 
 ## Dvě rodiny Češků ze sousedních vsí
 Babička [Marta](/osoba/marta-ceskova-1933/) se narodila jako Češková ve Svučicích a vdala se za
@@ -142,13 +153,14 @@ generace byly podruzi – lidé bez vlastního domu a pole, kteří bydleli v po
 František začínal jako čeledín, v roce 1900 se ve 23 letech oženil s Marií Kadlecovou a pak byl v Olešníku
 dělníkem. Plnoletost tehdy začínala až ve 24 letech, a tak k svatbě potřeboval povolení okresního soudu v Hluboké.
 
-## Prapraděda Václav: dvě manželky a syn skoro v padesáti
-Prapradědeček [Václav Češka](/osoba/vaclav-ceska/), domkář ve Slavkovicích čp. 12, měl za sebou dlouhý první
-život, než se narodil pradědeček [Josef](/osoba/josef-ceska-1888/). Už v roce 1857 byl ženatý s Barborou
+## Prapraděda Václav: dvě manželky a syn skoro v šedesáti
+Prapradědeček [Václav Češka](/osoba/vaclav-ceska-1828/), domkář ve Slavkovicích čp. 12, měl za sebou dlouhý první
+život, než se narodil pradědeček [Josef](/osoba/josef-ceska-1888/). Narodil se 21. září 1828 ve Svučicích
+čp. 40. Už v roce 1857 byl ženatý s Barborou
 Tuháčkovou, dcerou sedláka z nedalekých Uzeniček. Jejich první syn Václav se narodil v září 1857 a nedožil se ani
 roku, syn František zemřel v roce 1869. Barbora sama zemřela 24. března 1870 ve 43 letech na souchotiny
 (tuberkulózu) – farář k ní podle zápisu přišel „pozdě“. Václav se pak oženil podruhé, s Marií Heverovou ze Svučic,
-a v dubnu 1888 se jim narodil Josef. Václavovi tehdy bylo nejméně kolem padesáti a Josefův nevlastní bratr Václav
+a v dubnu 1888 se jim narodil Josef. Václavovi tehdy bylo 59 let a Josefův nevlastní bratr Václav
 ml. z prvního manželství se o půl roku později, v listopadu 1888, sám ženil. Kde a kdy se Václav s Marií vzali,
 zatím nevíme – v Pohoří to není.
 

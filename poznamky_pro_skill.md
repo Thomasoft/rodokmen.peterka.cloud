@@ -192,3 +192,10 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - **Předek v rodokmenu dvakrát (implex, 3. 12. 2026):** `SAME = {112: 48, 113: 49}` funguje bez zakládání osob 112/113;
   u kanonických osob jsem do poznámky napsal, pod jakým dalším číslem se objevují. Návrh: v `data.md` doporučit
   zapsat to i do faktu/poznámky, ať to čtenář webu vidí i bez stromu, a v `kontrola.py` hlásit, když alias v `P` existuje.
+- **Rejstřík „fol. N“ vs. snímek u dvoustránkových knih (3. 12. 2026, Pohoří N kn. 6):** číslo folia je vpravo dole
+  na pravé straně (recto), zápis ale začíná na rubu (verso) téhož listu – tedy na *dalším* snímku. Rejstřík
+  „fol. 107“ = levá strana snímku 111, ne snímek 110, kde je „107“ vidět. V popisu svazku jsem si zapsal ověřený
+  vzorec (fol. N = sn. N + 4). Návrh do `matriky.md`: u knih s číslováním folií zkontrolovat obě sousední dvoustrany,
+  než se zápis prohlásí za „nenalezený“.
+- **„Dcera z levého lože“ (1826):** starší český výraz pro nemanželské dítě; vysvětlil, proč otec matky chybí ve všech
+  zápisech. Návrh do `matriky.md` → slovníček: „z levého lože / levoboček“ = nemanželský.
