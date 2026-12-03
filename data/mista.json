@@ -219,5 +219,12 @@
   "lat": 49.5208,
   "lon": 13.9584,
   "osm": "Drahenice, okres Příbram, Středočeský kraj, 262 85, Česko"
+ },
+ "Minice": {
+  "re": "Minic",
+  "dotaz": "Minice, Jihočeský kraj, Česko",
+  "lat": 49.4821,
+  "lon": 14.0035,
+  "osm": "Minice, okres Písek, Jihočeský kraj, Česko"
  }
 }

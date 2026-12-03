@@ -100,7 +100,12 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 111 osob, 112 zápisů, 27 svazků, deník ř. 1–77;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 113 osob, 113 zápisů, 28 svazků, deník ř. 1–78;
+  - **Hotovo 3. 12. (deník ř. 78) – křest Tomáše Balíka (č. 60) 7. 12. 1824 Svučice čp. 24** (Pohoří N kn. 6,
+    1808–1832, id 6551, snímek ≈ folio + 3; rejstřík narozených B v indexu kn. 17 sn. 3): matka Kateřina Šimonová
+    je dcera † **Matěje Šimona, sedláka ze Svučic**, a † **Marie Zajíčkové z Minic** → **č. 242, 243** (8. gen.).
+    Další krok tady: sňatek Tomáše Balíka st. × Kateřiny Šimonové (asi 1815–1824, Pohoří O kn. 10 přes rejstřík
+    oddaných B v indexu kn. 17) – dá rodiče Tomáše st. (č. 240, 241).
   - **Hotovo 3. 12. (deník ř. 77) – úmrtí Tomáše Balíka (č. 60):** rejstřík zemřelých B (index kn. 17 sn. 38–39,
     1859–1901) ho nemá → Z kn. 14A čtena s dokladem 7/1901 – 10/1907 (sn. 47–71): **Tomáš Balík, chalupnický
     výminkář, † 6. 10. 1907 Svučice čp. 24, 82 let 10 měs., sešlost věkem** (sn. 71; na okraji křest 7/12 24 ?).

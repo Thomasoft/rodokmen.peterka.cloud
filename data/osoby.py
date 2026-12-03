@@ -693,18 +693,19 @@ P = {
                   "„Marie“. Dcera domkáře Jana Štěpána ze Svučic; při sňatku 1837 24 let (tužková poznámka v knize: "
                   "nar. 24. 11. 1811 – čteno nejistě)."),
     60: dict(n="Tomáš Balík", y="1824 – 1907", st="doc",
-             f=["* 7. 12. 1824 (?) Svučice čp. 24 (podle přípisku a věku v zápisu o úmrtí)",
+             f=["* 7. 12. 1824 Svučice čp. 24",
                 "× 7. 2. 1853 Pohoří, Marie Zajíčková; ženichovi 27 let",
                 "chalupník ve Svučicích čp. 24", "postavení: střední – chalupník ve Svučicích čp. 24",
                 "chalupnický výminkář ve Svučicích čp. 24 (1907)",
                 "† 6. 10. 1907 Svučice, 82 let, příčina: sešlost věkem",
                 "význam: celý život na rodné chalupě ve Svučicích čp. 24; s manželkou Marií spolu 54 let"],
              r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
-                "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896"],
+                "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896", "pohori_krest_tomas_balik_1824"],
              note="Děd Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Sňatek 7. 2. 1853 v Pohoří, chalupu "
                   "čp. 24 převzal po otci Tomášovi. Zemřel 6. 10. 1907 jako výminkář na chalupě čp. 24, kde se podle "
-                  "zápisu i narodil (Z kn. 14A, sn. 71); věk 82 let 10 měsíců a přípisek „7/12 24“ dávají narození "
-                  "7. 12. 1824 (poslední číslice je v hřbetu knihy; ke sňatku 1853 uvedeno 27 let – o rok méně). "
+                  "zápisu i narodil (Z kn. 14A, sn. 71). Křest 7. 12. 1824 Svučice čp. 24 (N kn. 6, sn. 90) s přípiskem "
+                  "„† 6/10 1907“ – sedí s věkem 82 let 10 měsíců (ke sňatku 1853 uvedeno 27 let, o rok méně). Kmotrem "
+                  "byl Jan Zajíček, sedlák z Mišovic – nejspíš děd jeho pozdější ženy Marie (č. 244). "
                   "Jeho sestra Kateřina se 1854 vdala za Josefa Češku, bratra prapraděda Václava (č. 24)."),
     61: dict(n="Marie Zajíčková", y="1833 – 1920", st="doc",
              f=["* 17. 2. 1833 Mišovice čp. 12 (pokřtěna 25. 2. v Pohoří)", "bytem ve Svučicích čp. 29 (1853)",
@@ -751,16 +752,28 @@ P = {
               note="Matka Marie Štěpánové (č. 51). Sňatek 1837 (kurent) čteme „Jozefy (?) roz. Kubákowy (?) z Bezdědic "
                    "(?)“, křest vnučky 1852 „Josefy roz. Kubátové z Vohar-ně (?)“ – příjmení i obec zůstávají nejisté."),
     120: dict(n="Tomáš Balík", y="† 1853/1854", st="doc",
-              f=["chalupník ve Svučicích čp. 24 (1853)", "postavení: střední – chalupník ve Svučicích čp. 24",
+              f=["chalupník ve Svučicích čp. 24 (1824, 1853)", "postavení: střední – chalupník ve Svučicích čp. 24",
                  "† mezi 7. 2. 1853 a 31. 1. 1854"],
-              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854"],
-              note="Otec Tomáše Balíka (č. 60). Při synově sňatku 7. 2. 1853 žil (bez křížku), při sňatku dcery "
-                   "Kateřiny 31. 1. 1854 už ne. Chalupa Svučice čp. 24 zůstala Balíkům do 20. století."),
+              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824"],
+              note="Otec Tomáše Balíka (č. 60). Chalupník ve Svučicích čp. 24 už při synově křtu 1824. Při synově "
+                   "sňatku 7. 2. 1853 žil (bez křížku), při sňatku dcery Kateřiny 31. 1. 1854 už ne. Chalupa "
+                   "Svučice čp. 24 zůstala Balíkům do 20. století."),
     121: dict(n="Kateřina Šimonová", y="† před 1853", st="doc",
-              f=["ze Svučic", "† před 7. 2. 1853"],
-              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854"],
-              note="Matka Tomáše Balíka (č. 60) a Kateřiny Balíkové; příjmení „Šimonová“ shodně ve dvou zápisech "
-                   "1853 a 1854."),
+              f=["ze Svučic", "dcera † Matěje Šimona, sedláka ze Svučic, a † Marie Zajíčkové z Minic",
+                 "† před 7. 2. 1853"],
+              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824"],
+              note="Matka Tomáše Balíka (č. 60) a Kateřiny Balíkové; příjmení „Šimonová“ shodně ve třech zápisech "
+                   "(křest syna 1824, sňatky dětí 1853 a 1854). Sedlácká dcera ze Svučic – vdala se na chalupu."),
+    242: dict(n="Matěj Šimon", y="† před 1824", st="doc",
+              f=["sedlák ve Svučicích", "postavení: zámožný – sedlák ve Svučicích", "† před 7. 12. 1824"],
+              r=["pohori_krest_tomas_balik_1824"],
+              note="Otec Kateřiny Šimonové (č. 121) podle křtu vnuka Tomáše 7. 12. 1824 („po † Matěji Šimonovi, "
+                   "sedláku ze Swudic“). Číslo domu zápis neuvádí."),
+    243: dict(n="Marie Zajíčková", y="† před 1824", st="doc",
+              f=["z Minic", "† před 7. 12. 1824"],
+              r=["pohori_krest_tomas_balik_1824"],
+              note="Matka Kateřiny Šimonové (č. 121) podle křtu vnuka Tomáše 1824 („† Marye Zajíčkowy z Minic“). "
+                   "Se Zajíčky z Mišovic (č. 122, 244) zatím žádná doložená souvislost."),
     122: dict(n="František Zajíček", y="1797 (?) – 1841", st="doc",
               f=["sedlák v Mišovicích čp. 12 (1833–1841)", "postavení: zámožný – sedlák, statek Mišovice čp. 12",
                  "syn Jana Zajíčka, sedláka z Mišovic",
