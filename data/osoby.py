@@ -490,7 +490,7 @@ P = {
                   "Úmrtí v 60. letech a bydliště Sochovice jen podle rodiny."),
     14: dict(n="Jan Češka", y="1903–1975", st="doc",
              f=["* 30. 4. 1903 Svučice čp. 33", "× 7. 8. 1928 Pohoří, Růžena Balíková", "bydlel ve Svučicích",
-                "† 1975 Mirovice"], r=["pohori_snatek_jan_ceska_ruzena_balikova_1928"],
+                "† 1975 Mirovice"], r=["pohori_snatek_jan_ceska_ruzena_balikova_1928", "pohori_krest_ruzena_balikova_1901"],
              note="Narození a rodiče podle zápisu sňatku 1928 (vlastní křest je v knize narozených 1902–1939 na MÚ "
                   "Mirovice). Úmrtí 1975 v Mirovicích podle rodinného zápisu Jany Peterkové."),
     15: dict(n="Růžena Balíková", y="1901–1970", st="doc",
@@ -696,7 +696,7 @@ P = {
              f=["× 7. 2. 1853 Pohoří, Marie Zajíčková; ženichovi 27 let",
                 "chalupník ve Svučicích čp. 24", "postavení: střední – chalupník ve Svučicích čp. 24"],
              r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
-                "pohori_snatek_josef_ceska_katerina_balikova_1854"],
+                "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_umrti_marie_balikova_1920"],
              note="Děd Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Sňatek 7. 2. 1853 v Pohoří (27 let → "
                   "* asi 1826), chalupu čp. 24 převzal po otci Tomášovi. Jeho sestra Kateřina se 1854 vdala za Josefa "
                   "Češku, bratra prapraděda Václava (č. 24)."),
@@ -777,12 +777,12 @@ P = {
                    "ale v kurentu nejistě – Škvárová; otec byl sedlák ve Svučicích."),
     244: dict(n="Jan Zajíček", y="† 1833–1837", st="doc",
               f=["sedlák v Mišovicích", "postavení: zámožný – sedlák v Mišovicích", "† mezi 2/1833 a 1/1837"],
-              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837"],
+              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837", "pohori_krest_terezie_zajickova_1839", "pohori_krest_frantisek_zajicek_1842"],
               note="Otec Františka Zajíčka (č. 122) podle křtů vnoučat: v únoru 1833 bez křížku, v lednu 1837 už "
                    "„† Jan Zajíček, sedlák z Myšowic“."),
     245: dict(n="Marie Hrůzová (?)", y="† 1833–1837", st="doc",
               f=["† mezi 2/1833 a 1/1837"],
-              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837"],
+              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837", "pohori_krest_terezie_zajickova_1839", "pohori_krest_frantisek_zajicek_1842"],
               note="Matka Františka Zajíčka (č. 122) podle křtů vnoučat 1833 a 1837; rodné příjmení i obec („z L…ů“ ?) "
                    "čteme v kurentu nejistě."),
     246: dict(n="Jan Škvára (?)", y="† před 1833", st="doc",
