@@ -239,32 +239,36 @@ const hasAlias = (n) => !!n.a || !!n.p?.some(hasAlias);   // je ve stromu někte
     // panel nad stromem: kdo jsou společní předci a jak k nim vedou obě větve (shora od předků dolů ke společnému potomkovi)
     const panel = el.querySelector<HTMLElement>('.atree-twins');
     if (panel && groups.length) {
-      const gen = (n: number) => `${n} ${n === 1 ? 'generace' : n < 5 ? 'generace' : 'generací'}`;
-      const word = (n: number, x?: string) => (n === 1 ? (x === 'F' ? 'matka' : 'otec')
-        : `${'pra'.repeat(Math.max(0, n - 2))}${x === 'F' ? 'babička' : 'dědeček'}`);
-      const item = (n: N) => `<a href="${esc(n.h)}" data-go="${esc(n.s)}">${esc(n.n)}</a>${n.y ? ` <span class="muted">${esc(n.y)}</span>` : ''}`;
-            panel.innerHTML = groups.map((g, gi) => {
+      // obrázek shora dolů jako klasický rodokmen: pár společných předků, pod ním jejich dvě děti (sourozenci),
+      // od každého řada potomků dolů; obě řady končí manželským párem, jehož dítě je společný potomek, a pod ním
+      // zbytek cesty ke kořeni stromu. Kratší řada se protáhne čarou, aby manželé stáli vedle sebe.
+      const first = (n: N) => esc((n.n ?? '').split(' ')[0]);
+      const box = (n: N, label = '') => `<a class="twd-p" href="${esc(n.h)}" data-go="${esc(n.s)}">` +
+        `${label ? `<span class="twd-r">${esc(label)}</span>` : ''}<b>${esc(n.n)}</b>${n.y ? `<small>${esc(n.y)}</small>` : ''}</a>`;
+      panel.innerHTML = groups.map((g, gi) => {
         const t = g[0];
-        const lm = t.lm, la = t.la;
-        const a0 = lm[0], b0 = la[0];
-        const sib = a0.x === 'F' && b0.x === 'F' ? 'byly sestry' : a0.x === 'M' && b0.x === 'M' ? 'byli bratři' : 'byli sourozenci';
-        const child = (x?: string) => (x === 'F' ? 'dcera' : 'syn');
-        const rows = Array.from({ length: Math.max(lm.length, la.length) }, (_, i) =>
-          `<div class="tw-c${lm[i] ? '' : ' e'}">${lm[i] ? (i === 0 ? `<span class="tw-l">${child(lm[i].x)}</span>` : '') + item(lm[i]) : ''}</div>` +
-          `<div class="tw-m">${i === 0 ? sib : ''}</div>` +
-          `<div class="tw-c${la[i] ? '' : ' e'}">${la[i] ? (i === 0 ? `<span class="tw-l">${child(la[i].x)}</span>` : '') + item(la[i]) : ''}</div>`).join('');
-        // pod každou větví: co jsou společní předci pro posledního v řadě („Jiří Češka: jeho pradědeček a prababička“)
-        const foot = (l: N[]) => { const z = l[l.length - 1];
-          return `<div class="tw-f">${esc(z.n)}: ${z.x === 'F' ? 'její' : 'jeho'} ${g.map((u) => word(l.length, u.m.x)).join(' a ')} <span class="muted">(o ${gen(l.length)} výš)</span></div>`; };
+        const lm = t.lm, la = t.la, L = Math.max(lm.length, la.length);
+        const a0 = lm[0], b0 = la[0], am = lm[lm.length - 1], bm = la[la.length - 1];
+        const sib = a0.x === 'F' && b0.x === 'F' ? 'sestry' : a0.x === 'M' && b0.x === 'M' ? 'bratři' : 'sourozenci';
+        const was = a0.x === 'F' && b0.x === 'F' ? 'byly' : 'byli';
+        // řada do mřížky: první osoba v 1. řádku (sourozenci vedle sebe), poslední v posledním (manželé vedle sebe)
+        const col = (l: N[]) => Array.from({ length: L }, (_, r) => r === L - 1 ? l[l.length - 1] : r < l.length - 1 ? l[r] : null);
+        const cl = col(lm), cr = col(la);
+        const cells = Array.from({ length: L }, (_, r) =>
+          `<div class="twd-c">${cl[r] ? box(cl[r]!, r === L - 1 ? cl[r]!.r ?? '' : '') : ''}</div>` +
+          `<div class="twd-c">${cr[r] ? box(cr[r]!, r === L - 1 ? cr[r]!.r ?? '' : '') : ''}</div>`).join('');
+        const tail: N[] = []; for (let u: N | undefined = t.meet.up; u; u = u.up) tail.push(u);   // cesta od společného potomka ke kořeni
         return `<div class="tw-g">
           <p class="tw-h"><span class="tw-b">2×</span> <strong>Společní předci:</strong> ${g.map((u) => esc(u.m.n)).join(' a ')} – vedou k ${g.length > 1 ? 'nim' : g[0].m.x === 'F' ? 'ní' : 'němu'} dvě větve stromu.
             <button type="button" data-g="${gi}">Ukázat ve stromu</button></p>
-          <details><summary>Jak to je – obě větve po generacích</summary>
-            <div class="tw-chart">
-              <div class="tw-top">${g.map((u) => item(u.m)).join(' a ')}</div>
-              ${rows}
-              ${foot(lm)}<div></div>${foot(la)}
-              <div class="tw-bot">↘ obě větve se sbíhají u: ${item(t.meet)} ↙</div>
+          <details><summary>Jak to je? Ukázat obrázek</summary>
+            <div class="twd">
+              <div class="twd-top">${g.map((u) => box(u.m)).join('<span class="twd-x">⚭</span>')}</div>
+              <div class="twd-fork"><span>${sib}</span></div>
+              <div class="twd-grid">${cells}</div>
+              <div class="twd-join"><span>⚭ svatba</span></div>
+              <div class="twd-down">${box(t.meet, t.meet.r ?? '')}${tail.map((u) => `<i></i>${box(u, u.d === 0 ? '' : u.r ?? '')}`).join('')}</div>
+              <p class="twd-note"><b>${first(a0)} a ${first(b0)} ${was} ${sib}.</b> Proto ${esc(am.r ?? '')} ${first(am)} a ${esc(bm.r ?? '')} ${first(bm)} byli vzdálení příbuzní – oba pocházeli ze stejné rodiny. Čára dolů vždy vede od rodiče k dítěti.</p>
             </div>
           </details></div>`;
       }).join('');
