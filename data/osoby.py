@@ -692,14 +692,20 @@ P = {
              note="Babička Josefa Češky (č. 12) z matčiny strany; v křtu 1888 jméno nad řádkem opraveno z „Anny“ na "
                   "„Marie“. Dcera domkáře Jana Štěpána ze Svučic; při sňatku 1837 24 let (tužková poznámka v knize: "
                   "nar. 24. 11. 1811 – čteno nejistě)."),
-    60: dict(n="Tomáš Balík", y="* asi 1826", st="doc",
-             f=["× 7. 2. 1853 Pohoří, Marie Zajíčková; ženichovi 27 let",
-                "chalupník ve Svučicích čp. 24", "postavení: střední – chalupník ve Svučicích čp. 24"],
+    60: dict(n="Tomáš Balík", y="1824 – 1907", st="doc",
+             f=["* 7. 12. 1824 (?) Svučice čp. 24 (podle přípisku a věku v zápisu o úmrtí)",
+                "× 7. 2. 1853 Pohoří, Marie Zajíčková; ženichovi 27 let",
+                "chalupník ve Svučicích čp. 24", "postavení: střední – chalupník ve Svučicích čp. 24",
+                "chalupnický výminkář ve Svučicích čp. 24 (1907)",
+                "† 6. 10. 1907 Svučice, 82 let, příčina: sešlost věkem",
+                "význam: celý život na rodné chalupě ve Svučicích čp. 24; s manželkou Marií spolu 54 let"],
              r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
-                "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_umrti_marie_balikova_1920"],
-             note="Děd Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Sňatek 7. 2. 1853 v Pohoří (27 let → "
-                  "* asi 1826), chalupu čp. 24 převzal po otci Tomášovi. Jeho sestra Kateřina se 1854 vdala za Josefa "
-                  "Češku, bratra prapraděda Václava (č. 24)."),
+                "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896"],
+             note="Děd Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Sňatek 7. 2. 1853 v Pohoří, chalupu "
+                  "čp. 24 převzal po otci Tomášovi. Zemřel 6. 10. 1907 jako výminkář na chalupě čp. 24, kde se podle "
+                  "zápisu i narodil (Z kn. 14A, sn. 71); věk 82 let 10 měsíců a přípisek „7/12 24“ dávají narození "
+                  "7. 12. 1824 (poslední číslice je v hřbetu knihy; ke sňatku 1853 uvedeno 27 let – o rok méně). "
+                  "Jeho sestra Kateřina se 1854 vdala za Josefa Češku, bratra prapraděda Václava (č. 24)."),
     61: dict(n="Marie Zajíčková", y="1833 – 1920", st="doc",
              f=["* 17. 2. 1833 Mišovice čp. 12 (pokřtěna 25. 2. v Pohoří)", "bytem ve Svučicích čp. 29 (1853)",
                 "× 7. 2. 1853 Pohoří, Tomáš Balík; nevěstě 19 let",
@@ -707,13 +713,13 @@ P = {
                 "† 26. 1. 1920 Svučice, 86 let, příčina: marasmus (sešlost věkem)",
                 "význam: dožila se 86 let, z toho 67 let na chalupě ve Svučicích čp. 24"],
              r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
-                "pohori_krest_marie_zajickova_1833", "pohori_umrti_marie_balikova_1920"],
+                "pohori_krest_marie_zajickova_1833", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896"],
              note="Babička Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Dcera sedláka Františka Zajíčka "
                   "z Mišovic čp. 12; při sňatku 1853 jí bylo 19 a oba rodiče už nežili. Křest 1833 našel rejstřík "
                   "narozených (index kn. 17, sn. 34: „Zajíčkowa Marye, pag. 8“). Zemřela 26. 1. 1920 jako vdova "
                   "a výminkářka na chalupě ve Svučicích čp. 24, pohřbena 29. 1. v Pohoří (Z kn. 14A, sn. 118) – "
-                  "potvrzuje přípisek „† 26/1 1920“ u křtu. Manžel Tomáš (č. 60) zemřel před ní (rok zatím "
-                  "neznámý, Pohoří Z 1859–1919)."),
+                  "potvrzuje přípisek „† 26/1 1920“ u křtu. Manžel Tomáš (č. 60) zemřel 6. 10. 1907 – vdovou "
+                  "byla dvanáct let."),
     62: dict(n="Jan Varhaník", y="", st="doc",
              f=["chalupník v Rakovicích čp. 7", "postavení: střední – chalupník v Rakovicích čp. 7"], r=["pohori_krest_ruzena_balikova_1901"],
              note="Děd Růženy Balíkové (č. 15) z matčiny strany; křest 1901."),
@@ -1069,6 +1075,12 @@ SIDE = [
          t="Nejmladší bratr prapraprababičky Marie Zajíčkové – narodil se 27. 1. 1842, šest týdnů po smrti otce, "
            "sedláka Františka, a dostal jméno po něm. Zemřel 4. 3. 1843, ve 13 měsících.",
          r=["pohori_krest_frantisek_zajicek_1842", "pohori_umrti_frantisek_zajicek_1843"]),
+    dict(k=30, n="Jan Balík (1856–1896)",
+         t="Bratr prapradědečka Petra Balíka – syn Tomáše Balíka a Marie rozené Zajíčkové, narozený asi v květnu "
+           "1856 na chalupě ve Svučicích čp. 24. Zůstal svobodný a zemřel tamtéž 31. 8. 1896 ve 40 letech; podle "
+           "zápisu si vzal život ve stavu nepříčetnosti (úřední šetření okresního soudu v Březnici). Pohřben 3. 9. "
+           "1896 v Pohoří.",
+         r=["pohori_umrti_jan_balik_1896"]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte

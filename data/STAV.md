@@ -100,7 +100,16 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 111 osob, 110 zápisů, 27 svazků, deník ř. 1–76;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 111 osob, 112 zápisů, 27 svazků, deník ř. 1–77;
+  - **Hotovo 3. 12. (deník ř. 77) – úmrtí Tomáše Balíka (č. 60):** rejstřík zemřelých B (index kn. 17 sn. 38–39,
+    1859–1901) ho nemá → Z kn. 14A čtena s dokladem 7/1901 – 10/1907 (sn. 47–71): **Tomáš Balík, chalupnický
+    výminkář, † 6. 10. 1907 Svučice čp. 24, 82 let 10 měs., sešlost věkem** (sn. 71; na okraji křest 7/12 24 ?).
+    Syn **Jan Balík † 31. 8. 1896** (40 let, svobodný, sebevražda – sn. 26) → SIDE (k=30); citlivé, ale 130 let staré.
+  - **Další krok (matčina strana):** křest Tomáše Balíka 7. 12. 1824 Svučice čp. 24 (Pohoří N 1808–1831, rejstřík
+    narozených B Pars I v indexu kn. 17) → rodiče č. 120 × 121 Kateřina Šimonová a jejich rodiče (8. gen.); úmrtí
+    vdovy Marie Zajíčkové (č. 123) mezi 1847 a 2/1853 (rejstřík Z od 1847, kn. 13; mohla se znovu vdát – pak pod
+    jiným jménem, hledat Mišovice čp. 12); Hevera Josef pag. 317 (1869/70); sňatek č. 24 × Barbora Tuháčková
+    (Uzeničky); sňatek Petra Balíka × Anny Varhaníkové (před 1885, fara Rakovice?).
   - **Rodiče dědy Stanislava potvrdila rodina (3. 12. 2026):** táta Stanislav „na 99 %“ – Josef Peterka * 1899
     a Anna Viktorová * 1901 (č. 8, 9), pamatuje si jména i dům **Úsilné čp. 21**. Č. 8 a 9 změněny z „prob“ na
     „doc“ (jejich údaje jsou ze snímků; vazbu na č. 4 zatím dokládá jen rodina – rodný list dědy hledá táta, žádost
