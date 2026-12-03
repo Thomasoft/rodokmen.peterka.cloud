@@ -223,3 +223,13 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   přihlásil:** „Voluit inscribi proprio manu praesentibus testibus“ + jména svědků pod zápisem; v knize 1796 v kolonce
   dítěte „krom manželství“. Návrh do slovníčku `matriky.md`. (5) **Dlouhé ſ v kurentu** – „ſſewcowský“ (ševcovský)
   se snadno přečte jako „prawcowský / provaznický“, protože ſſ vypadá jako pp. Návrh do `matriky.md` → Čtení písma.
+- **Kolo 96 (Černívsko Z kn. 10, SOA Třeboň):** (1) **Písař se spletl o řádek** – v zápisu úmrtí 1864 je u matky
+  nemanželské matky „Marie roz. Zavadil ze Škvořetic“, která patří k sousednímu křtu v knize narozených (farář
+  zápisy úmrtí opisoval z knihy narozených); v křtu téhož dítěte je navíc v kolonce otce přeškrtnuté jméno otce
+  z dalšího řádku. Návrh do `matriky.md` → pasti: „když zápis úmrtí dítěte uvádí jiné prarodiče než křest, podívej
+  se na sousední řádky v knize narozených – písař mohl sklouznout o řádek“. (2) **Kniha zemřelých po obcích bez
+  rejstříku** se dá projít rychle podle sloupce „číslo domu“: hledaný dům (čp. 19) je vidět i v přehledu celé
+  dvoustrany, zvětšuje se jen kandidát. Do deníku pak mapu „snímek → roky“ (šetří příští hledání). Návrh do
+  `matriky.md` → Postup u knih bez rejstříku. (3) **Křížek u rodiče v zápisu může patřit jinému člověku stejného
+  jména ze stejného domu** (Barbora † 1833 podle sňatku syna, ale v knize zemřelých jen 96letá Barbora, vdova, † 1832;
+  manželka Barbora nenalezena) – křížek brát jako vodítko, ne doklad. Návrh do `metodika.md`.

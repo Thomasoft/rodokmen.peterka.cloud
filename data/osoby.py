@@ -601,16 +601,21 @@ P = {
                   "(O kn. 7, fol. 38, oddíl Uzeničky) – ženich tam byl „služebný v Uzeničkách čp. 6“ a zapsali mu "
                   "31 let místo 25. K sňatku dal povolení c. k. úřad v Březnici."),
     57: dict(n="Marie Maňásková", y="1837", st="doc",
-             f=["* 5. 10. 1837 Uzeničky čp. 19 (nejspíš – starší sestra Marie * 8. 1. 1836 asi zemřela; při sňatku 1864 zapsáno 27 let)", "z Uzeniček čp. 19",
+             f=["* 5. 10. 1837 Uzeničky čp. 19 (starší sestra Marie * 8. 1. 1836 zemřela 12. 1. 1836; při sňatku 1864 zapsáno 27 let)", "z Uzeniček čp. 19",
                 "× 1. 2. 1864 Černívsko, Jan Češka, služebný v Uzeničkách čp. 6",
-                "dcera Matěje Maňásky, obuvníka z Uzeniček čp. 19, a Kateřiny roz. Řynoha (?) (sňatek 1864; křest syna 1865 „Řyno…pa“)"],
-             r=["cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_marie_manaskova_1837"],
+                "dcera Matěje Maňásky, obuvníka z Uzeniček čp. 19, a Kateřiny roz. Řeznohové (křty 1837, 1862, 1863; 1864 čteno Řynoha (?), 1865 „Řyno…pa“)",
+                "děti před sňatkem (nemanželské, otec nezapsán): Anna (* 13. 7. 1862, † 19. 8. 1862) a Vojtěch (* 28. 12. 1863, † 19. 4. 1864), oba v Uzeničkách čp. 19"],
+             r=["cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_marie_manaskova_1837", "cernivsko_krest_anna_manaskova_1862", "cernivsko_umrti_anna_manaskova_1862", "cernivsko_krest_vojtech_manasek_1863", "cernivsko_umrti_vojtech_manasek_1864"],
              note="Matka Václava Češky (č. 28); podle jeho křtu 1865 a sňatku 1889. Její otec Matěj Maňásek byl "
                   "obuvníkem (ševcem) v Uzeničkách čp. 19; rodné příjmení matky Kateřiny se nedá spolehlivě přečíst. "
                   "Za kmotru synovi šla Anna Maňásková, žena krejčího (?) Vojtěcha Maňásky z Uzeniček čp. 2 – nejspíš příbuzná. "
                   "Křest: Matěj a Kateřina měli dvě dcery Marie – 8. 1. 1836 a 5. 10. 1837 (N kn. 3, fol. 36 a 64); "
-                  "stejné jméno dostávalo dítě obvykle až po smrti staršího sourozence, proto je č. 57 nejspíš ta "
-                  "mladší (1864 jí bylo 26, zapsáno 27). Úmrtí starší Marie jsme zatím nehledali (deník ř. 95)."),
+                  "starší Marie zemřela 12. 1. 1836 jako pětidenní (Z kn. 10, fol. 45), takže č. 57 je jistě ta "
+                  "mladší (1864 jí bylo 26, zapsáno 27; deník ř. 95–96). Před svatbou měla dvě děti, které obě zemřely "
+                  "jako kojenci na psotník: Annu (1862) a Vojtěcha, narozeného 28. 12. 1863 – jen pět týdnů před "
+                  "sňatkem s Janem Češkou. Otec není zapsán ani u jednoho; zda byl Vojtěchovým otcem Jan, matrika "
+                  "neříká. Ve Vojtěchově zápisu úmrtí 1864 je jako Mariina matka omylem uvedena „Marie roz. Zavadil "
+                  "ze Škvořetic“ – patří k sousednímu křtu v knize narozených."),
     58: dict(n="Josef Procházka", y="", st="doc",
              f=["domkář ve Svučicích čp. 33 (1889)", "postavení: chudší – domkář ve Svučicích čp. 33"], r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
              note="Otec Marie Procházkové (č. 29); podle jejího sňatku 1889. Z jeho domu čp. 33 pak byli Češkové "
@@ -1150,48 +1155,72 @@ P = {
               f=["domkář a mistr ševcovský v Uzeničkách čp. 19 (1836, 1837)", "obuvník v Uzeničkách čp. 19 (1864, 1865)",
                  "syn Josefa Maňáska, domkáře a ševcovského mistra z Uzeniček, a Barbory roz. Kylíčkové (?) z Myštic (?)",
                  "bratr Martin (* asi 1809, × 16. 7. 1833 Marie Prokopová)",
-                 "děti: Marie (* 8. 1. 1836, asi zemřela), Marie (* 5. 10. 1837, č. 57)",
-                 "žil ještě 1. 2. 1864 (sňatek dcery Marie, bez křížku)"], r=["cernivsko_krest_vaclav_ceska_1865", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837"],
+                 "děti: Marie (* 8. 1. 1836, † 12. 1. 1836), Marie (* 5. 10. 1837, č. 57), Josef († 30. 1. 1843 hned po narození)",
+                 "žil ještě 1. 2. 1864 (sňatek dcery Marie, bez křížku) a v dubnu 1864 (úmrtí vnuka Vojtěcha: „domkář z Uzeniček čp. 19“)",
+                 "v knize zemřelých Uzeniček do konce roku 1866 není (prošlo orientačně)"], r=["cernivsko_krest_vaclav_ceska_1865", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837", "cernivsko_umrti_marie_manaskova_1836", "cernivsko_umrti_josef_manasek_1843", "cernivsko_krest_anna_manaskova_1862", "cernivsko_umrti_anna_manaskova_1862", "cernivsko_krest_vojtech_manasek_1863", "cernivsko_umrti_vojtech_manasek_1864"],
               note="Otec Marie Maňáskové (č. 57) a pradědeček Václava Češky (č. 28); podle křtu vnuka 1865 a křtů "
                    "dcer 1836 a 1837 (N kn. 3 Černívsko, fol. 36 a 64), které jmenují i jeho rodiče a tchána s tchyní. "
                    "Švec jako jeho otec Josef; bratr Martin se 1833 ženil rovněž z čp. 19. Sňatek Matěje a Kateřiny "
                    "v oddílu Uzeničky knihy oddaných O kn. 7 v letech 1829–1836 není (prošlo orientačně, deník ř. 95). "
                    "V Uzeničkách čp. 2 žil tehdy krejčí (?) Vojtěch Maňásek, "
-                   "v Uzenicích čp. 18 František Maňásek – příbuzenství nezjištěno."),
-    115: dict(n="Kateřina Řeznohová (?)", y="", st="doc",
-              f=["z Uzeniček", "dcera Mikuláše Řeznohy (?), obecního sluhy v Uzeničkách, a Kateřiny roz. Tvaruž (?) z Uzeniček čp. 2 (křty dcer 1836, 1837)",
-                 "rodné příjmení: 1836 a 1837 „Řeznohá / Řeznohy“ (?), 1864 čteno Řynoha (?), 1865 „Řyno…pa“ (?)"], r=["cernivsko_krest_vaclav_ceska_1865", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837"],
+                   "v Uzenicích čp. 18 František Maňásek – příbuzenství nezjištěno. Kniha zemřelých Z kn. 10 (oddíl "
+                   "Uzeničky 1836–1866) zaznamenala v čp. 19 úmrtí jeho dcery Marie 1836, syna Josefa 1843, otce Josefa "
+                   "1847, nevlastní matky Anny 1862 a dvou nemanželských dětí dcery Marie (1862, 1864); jeho vlastní "
+                   "úmrtí ani úmrtí ženy Kateřiny tam není – zemřeli nejspíš po roce 1866 (deník ř. 96)."),
+    115: dict(n="Kateřina Řeznohová", y="", st="doc",
+              f=["z Uzeniček (1862: „z Uzeniček čp. 17“)", "dcera Mikuláše Řeznohy, obecního sluhy v Uzeničkách, a Kateřiny roz. Tvaruž (?) z Uzeniček čp. 2 (křty dcer 1836, 1837)",
+                 "rodné příjmení: 1836 a 1837 „Řeznohá / Řeznohy“ (?), 1843, 1862 a 1863 jasně „Řeznohová“, 1864 čteno Řynoha (?), 1865 „Řyno…pa“ (?)",
+                 "děti: Marie (* a † 1836), Marie (* 1837, č. 57), Josef († 30. 1. 1843 hned po narození)"], r=["cernivsko_krest_vaclav_ceska_1865", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837", "cernivsko_umrti_josef_manasek_1843", "cernivsko_krest_anna_manaskova_1862", "cernivsko_krest_vojtech_manasek_1863"],
               note="Matka Marie Maňáskové (č. 57); podle křtu vnuka Václava 1865 a křtů dcer Marie 1836 a 1837. "
-                   "Rodné příjmení je ve všech zápisech špatně čitelné – v křtech dcer nejspíš „Řeznohá“, otec "
-                   "„Mikuláš Řeznoha, obecní sluha z Uzeniček“ (1836 opraveno z „domkáře“); první písmeno může být "
-                   "i Ž. Její matka Kateřina byla rozená Tvaruž (?) z Uzeniček čp. 2."),
-    228: dict(n="Josef Maňásek", y="", st="doc",
-              f=["domkář a mistr ševcovský (obuvník) v Uzeničkách, panství Drahenice (1833, 1836, 1837)",
-                 "žil ještě 5. 10. 1837 (křest vnučky Marie, bez křížku)",
-                 "synové: Martin (* asi 1809, × 1833), Matěj (č. 114), nejspíš i Josef (otec dítěte pokřtěného 1838)"],
+                   "Rodné příjmení bylo v prvních zápisech špatně čitelné, čitelněji psané zápisy z let 1843, 1862 a "
+                   "1863 a úmrtí její matky 1839 („Kateřina Řeznohová, manželka sluhy … Řeznohy“) ho potvrzují: "
+                   "Řeznohová. Otec „Mikuláš Řeznoha, obecní sluha z Uzeniček“ (1836 opraveno z „domkáře“), matka "
+                   "Kateřina rozená Tvaruž (?) z Uzeniček čp. 2. Její úmrtí v knize zemřelých Uzeniček do roku 1866 "
+                   "není (prošlo orientačně)."),
+    228: dict(n="Josef Maňásek", y="asi 1771 – 1847", st="doc",
+              f=["* asi 1771 (při úmrtí 76 let)",
+                 "domkář a mistr ševcovský (obuvník) v Uzeničkách, panství Drahenice (1833, 1836, 1837)",
+                 "† 13. 6. 1847 Uzeničky čp. 19, domkář, 76 let, stářím",
+                 "2. manželka Anna roz. Karoch (?) z Drahenic († 11. 1. 1862 v čp. 19 jako jeho vdova, 75 let)",
+                 "děti: Kateřina (* asi 1804, † 1827), Martin (* asi 1809, × 1833), Matěj (č. 114), nejspíš i Josef (otec dítěte pokřtěného 1838, † 1839)"],
               r=["cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837",
-                 "cernivsko_snatek_martin_manasek_marie_prokopova_1833"],
+                 "cernivsko_snatek_martin_manasek_marie_prokopova_1833", "cernivsko_umrti_josef_manasek_1847", "cernivsko_umrti_anna_manaskova_vdova_1862", "cernivsko_umrti_katerina_manaskova_1827"],
               note="Otec Matěje Maňáska (č. 114); podle křtů vnuček Marie 1836 a 1837 a sňatku syna Martina 1833 "
                    "(„obuwnický mistr z Uzeniček“). Švec byl i syn Matěj. Při křtu Josefa Maňáska 9. 12. 1838 "
                    "v Uzeničkách čp. 21 je otcem Josef Maňásek, rovněž „syn Josefa Maňáska a Barbory“ – nejspíš "
-                   "další syn (čteno jen orientačně, N kn. 3 sn. 40)."),
+                   "další syn (čteno jen orientačně, N kn. 3 sn. 40); to dítě zemřelo v dubnu 1839 v čp. 21 "
+                   "(„Josef, syn Josefa Maňáska“, 5 měsíců, Z kn. 10 sn. 45). Josef starší zemřel 13. 6. 1847 "
+                   "v čp. 19 ve věku 76 let; jeho vdova Anna, rozená Karoch (?) z Drahenic, zemřela tamtéž 1862 "
+                   "v 75 letech – byla to jeho druhá žena, první žena Barbora (č. 229) zemřela před rokem 1833."),
     229: dict(n="Barbora Kylíčková (?)", y="", st="doc",
-              f=["z Myštic (?), panství Blatná", "† před 16. 7. 1833 (?) – sňatek syna Martina ji uvádí s křížkem, křty vnuček 1836 a 1837 bez něj"],
+              f=["z Myštic (?), panství Blatná", "† před 16. 7. 1833 (?) – sňatek syna Martina ji uvádí s křížkem, křty vnuček 1836 a 1837 bez něj",
+                 "dcera Kateřina (* asi 1804, † 1827)",
+                 "v knize zemřelých Uzeniček 1810–1866 není (prošlo orientačně podle čísel domů)"],
               r=["cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837",
                  "cernivsko_snatek_martin_manasek_marie_prokopova_1833"],
               note="Matka Matěje Maňáska (č. 114), žena Josefa Maňáska (č. 228). Rodné příjmení je ve třech zápisech "
                    "špatně čitelné (Kylíček / Kylíčková ?), obec „z Myštic“ (?) – Myštice u Bělčic patřily k panství "
-                   "Blatná, sedí to."),
-    230: dict(n="Mikuláš Řeznoha (?)", y="", st="doc",
+                   "Blatná, sedí to. Josef byl při smrti 1847 ženatý podruhé (vdova Anna roz. Karoch (?) † 1862), "
+                   "Barbora tedy zemřela dřív – v oddílu Uzeničky knihy zemřelých 1810–1866 ale její zápis není. "
+                   "V čp. 19 zemřela 11. 10. 1832 jiná Barbora Maňásková, 96letá vdova po ševci (nejspíš Josefova "
+                   "matka) – možná ji farář v roce 1833 s Barborou spletl a křížek v Martinově sňatku patří jí. "
+                   "Kde a kdy Barbora zemřela, zůstává otevřené (deník ř. 96)."),
+    230: dict(n="Mikuláš Řeznoha", y="", st="doc",
               f=["obecní sluha v Uzeničkách (1836, 1837; v roce 1836 opraveno z „domkáře“)",
-                 "postavení: chudší – obecní sluha"],
-              r=["cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837"],
+                 "postavení: chudší – obecní sluha",
+                 "16. 4. 1839 mu v Uzeničkách čp. 17 zemřela manželka Kateřina („manželka sluhy … Řeznohy“)",
+                 "v knize zemřelých Uzeniček 1836–1866 není (prošlo orientačně)"],
+              r=["cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837", "cernivsko_umrti_katerina_reznohova_1839"],
               note="Otec Kateřiny (č. 115); podle křtů vnuček Marie 1836 a 1837. Příjmení čteme nejistě "
-                   "(„Řeznoha“ / „Žeznoha“ ?, 1864 u dcery „Řynoha“ ?). Obecní sluha byl zaměstnanec obce "
-                   "(posel, hlídač) – obvykle bez vlastního hospodářství."),
-    231: dict(n="Kateřina Tvaruž (?)", y="", st="doc",
-              f=["z Uzeniček čp. 2"],
-              r=["cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837"],
+                   "(„Řeznoha“ / „Žeznoha“ ?, 1864 u dcery „Řynoha“ ?); zřetelněji psané zápisy 1839–1863 dávají "
+                   "Řeznoha. Obecní sluha byl zaměstnanec obce (posel, hlídač) – obvykle bez vlastního hospodářství. "
+                   "Stopy: 13. 8. 1852 zemřel v Uzeničkách čp. 1 podruh Vojtěch Řeznoha, 70 let (Z kn. 10, sn. 49), "
+                   "a v dubnu 1844 v čp. 6 Dorota Řeznohová (?), 70 let (sn. 48) – snad sourozenci nebo jiná rodina, "
+                   "příbuzenství nezjištěno."),
+    231: dict(n="Kateřina Tvaruž (?)", y="asi 1779 – 1839", st="doc",
+              f=["* asi 1779 (při úmrtí 60 let)", "z Uzeniček čp. 2",
+                 "† 16. 4. 1839 Uzeničky čp. 17, 60 let, chřadnutí („Kateřina Řeznohová, manželka sluhy … Řeznohy“)"],
+              r=["cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837", "cernivsko_umrti_katerina_reznohova_1839"],
               note="Matka Kateřiny (č. 115), žena Mikuláše Řeznohy (?) (č. 230); podle křtů vnuček Marie 1836 "
                    "a 1837 („Kateřiny rozené Twaruž (?) z Uzeniček No 2“). V čp. 2 žil v roce 1865 krejčí (?) "
                    "Vojtěch Maňásek."),
@@ -1510,9 +1539,33 @@ SIDE = [
          r=["cernivsko_snatek_jan_sedlacek_1824", "cernivsko_krest_jan_kilian_1796"]),
     dict(k=57, n="Marie Maňásková (* 1836)",
          t="Starší sestra prapraprababičky Marie Maňáskové – narodila se 8. 1. 1836 v Uzeničkách čp. 19 ševci "
-           "Matěji Maňáskovi a Kateřině. Když se rodičům 5. 10. 1837 narodila další dcera, dostala opět jméno "
-           "Marie – starší Marie tedy nejspíš mezitím zemřela (úmrtí jsme zatím nehledali).",
-         r=["cernivsko_krest_marie_manaskova_1836"]),
+           "Matěji Maňáskovi a Kateřině. Zemřela už 12. 1. 1836, pět dní stará, na psotník (křeče malých dětí). "
+           "Když se rodičům 5. 10. 1837 narodila další dcera, dostala opět jméno Marie.",
+         r=["cernivsko_krest_marie_manaskova_1836", "cernivsko_umrti_marie_manaskova_1836"]),
+    dict(k=57, n="Josef Maňásek († 1843)",
+         t="Mladší bratr prapraprababičky Marie Maňáskové – syn ševce Matěje Maňáska z Uzeniček čp. 19 a Kateřiny "
+           "Řeznohové. Zemřel hned po narození a 30. 1. 1843 byl pohřben (věk zapsán nulou).",
+         r=["cernivsko_umrti_josef_manasek_1843"]),
+    dict(k=28, n="Anna Maňásková (* 1862)", sourozenec="matka",
+         t="Nevlastní sestra prapradědečka Václava Češky – nemanželská dcera Marie Maňáskové, narozená 13. 7. 1862 "
+           "v Uzeničkách čp. 19 v domku dědečka Matěje Maňáska; otec není zapsán. Zemřela 19. 8. 1862, měsíc stará, "
+           "na psotník.",
+         r=["cernivsko_krest_anna_manaskova_1862", "cernivsko_umrti_anna_manaskova_1862"]),
+    dict(k=28, n="Vojtěch Maňásek (* 1863)", sourozenec="matka",
+         t="Nevlastní (nebo vlastní – otec není zapsán) bratr prapradědečka Václava Češky – nemanželský syn Marie "
+           "Maňáskové, narozený 28. 12. 1863 v Uzeničkách čp. 19, pět týdnů před sňatkem Marie s Janem Češkou. "
+           "Zemřel 19. 4. 1864, čtyři měsíce starý, na psotník.",
+         r=["cernivsko_krest_vojtech_manasek_1863", "cernivsko_umrti_vojtech_manasek_1864"]),
+    dict(k=114, n="Kateřina Maňásková (* asi 1804)",
+         t="Sestra Matěje Maňáska – dcera Josefa Maňáska, mistra ševcovského z Uzeniček čp. 19. Zemřela svobodná "
+           "15. 4. 1827 ve 23 letech, nejspíš na souchotiny (čteno nejistě).",
+         r=["cernivsko_umrti_katerina_manaskova_1827"]),
+    dict(k=228, n="Barbora Maňásková († 1832, 96 let)", sourozenec="ne",
+         t="Vdova po ševci … Prokopovi (?) Maňáskovi z Uzeniček čp. 19 – ze stejného domu a řemesla jako Josef "
+           "Maňásek, nejspíš jeho matka nebo jiná blízká příbuzná (zápis to neříká). Zemřela 11. 10. 1832 ve věku "
+           "96 let, narodila se tedy asi 1736. Pokud je to Josefova matka, byla by to nejstarší známá předkyně rodu "
+           "Maňásků – zatím jen stopa.",
+         r=["cernivsko_umrti_barbora_manaskova_1832"]),
     dict(k=114, n="Martin Maňásek (* asi 1809)",
          t="Bratr Matěje Maňáska – syn ševcovského mistra Josefa Maňáska z Uzeniček a Barbory Kylíčkové (?) "
            "z Myštic (?). 16. 7. 1833 se ve 24 letech oženil v Černívsku s dvacetiletou Marií, dcerou podruha "

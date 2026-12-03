@@ -1895,7 +1895,7 @@
   "druh": "N",
   "datum": "8. 1. 1836",
   "nazev": "Křest Marie Maňáskové (starší), Uzeničky čp. 19",
-  "shrnuti": "Narozena 8. 1. 1836 v Uzeničkách čp. 19, panství Drahenice (N kn. 3, fol. 36, první zápis); katolička, dívka, manželská. Otec Matěj Maňásek, domkář a mistr ševcovský v Uzeničkách, syn Josefa Maňáska, domkáře a mistra ševcovského z Uzeniček, a Barbory rozené Kylíčkové (?) z Myštic (?), panství Blatná. Matka Kateřina Řeznohová (?), dcera Mikuláše Řeznohy (?), obecního sluhy z Uzeniček (opraveno z „domkáře“), a Kateřiny rozené Tvaruž (?) z Uzeniček čp. 2. Kmotři Marie Šimonová (?) … a Josef Voříšek (?), sedlák z Uzeniček; křtil P. Jan Beránek, lokalista. Rodiče dostali 5. 10. 1837 další dceru, opět Marii – tato starší Marie tedy nejspíš mezitím zemřela (úmrtí jsme nehledali). Prarodiče z otcovy i matčiny strany jsou předky prapradědečka Václava Češky (č. 28).",
+  "shrnuti": "Narozena 8. 1. 1836 v Uzeničkách čp. 19, panství Drahenice (N kn. 3, fol. 36, první zápis); katolička, dívka, manželská. Otec Matěj Maňásek, domkář a mistr ševcovský v Uzeničkách, syn Josefa Maňáska, domkáře a mistra ševcovského z Uzeniček, a Barbory rozené Kylíčkové (?) z Myštic (?), panství Blatná. Matka Kateřina Řeznohová (?), dcera Mikuláše Řeznohy (?), obecního sluhy z Uzeniček (opraveno z „domkáře“), a Kateřiny rozené Tvaruž (?) z Uzeniček čp. 2. Kmotři Marie Šimonová (?) … a Josef Voříšek (?), sedlák z Uzeniček; křtil P. Jan Beránek, lokalista. Tato starší Marie zemřela už 12. 1. 1836 (Z kn. 10, fol. 45); rodiče dostali 5. 10. 1837 další dceru, opět Marii. Prarodiče z otcovy i matčiny strany jsou předky prapradědečka Václava Češky (č. 28).",
   "odkaz": "https://digi.ceskearchivy.cz/2612/18/1289/838/150/0",
   "klic": "cernivsko_krest_marie_manaskova_1836"
  },
@@ -1905,7 +1905,7 @@
   "druh": "N",
   "datum": "5. 10. 1837",
   "nazev": "Křest Marie Maňáskové (mladší), Uzeničky čp. 19",
-  "shrnuti": "Narozena a pokřtěna 5. 10. 1837 v Uzeničkách čp. 19, panství Drahenice (N kn. 3, fol. 64, první zápis); katolička, dívka, manželská. Otec Matěj Maňásek, švec z Uzeniček, syn Josefa Maňáska, ševce z Uzeniček, a Barbory rozené Kylíčkové (?) z Myštic (?), panství Blatná. Matka Kateřina Řeznohová (?), dcera Mikuláše Řeznohy (?), obecního sluhy z Uzeniček, a Kateřiny rozené Tvaruž (?) z Uzeniček čp. 2. Kmotři stejní jako u sestry 1836: Marie Šimonová (?) … a Josef Voříšek (?), sedlák z Uzeniček; křtil P. Jan Beránek, lokalista; bába Anna Janota (?), examinovaná, z Uzeniček. Nejspíš je to prapraprababička Marie Maňásková (č. 57), která se 1. 2. 1864 vdávala za Jana Češku (zapsáno 27 let, správně 26) – starší sestra stejného jména z 8. 1. 1836 asi zemřela.",
+  "shrnuti": "Narozena a pokřtěna 5. 10. 1837 v Uzeničkách čp. 19, panství Drahenice (N kn. 3, fol. 64, první zápis); katolička, dívka, manželská. Otec Matěj Maňásek, švec z Uzeniček, syn Josefa Maňáska, ševce z Uzeniček, a Barbory rozené Kylíčkové (?) z Myštic (?), panství Blatná. Matka Kateřina Řeznohová (?), dcera Mikuláše Řeznohy (?), obecního sluhy z Uzeniček, a Kateřiny rozené Tvaruž (?) z Uzeniček čp. 2. Kmotři stejní jako u sestry 1836: Marie Šimonová (?) … a Josef Voříšek (?), sedlák z Uzeniček; křtil P. Jan Beránek, lokalista; bába Anna Janota (?), examinovaná, z Uzeniček. Je to prapraprababička Marie Maňásková (č. 57), která se 1. 2. 1864 vdávala za Jana Češku (zapsáno 27 let, správně 26) – starší sestra stejného jména, narozená 8. 1. 1836, zemřela 12. 1. 1836 (Z kn. 10).",
   "odkaz": "https://digi.ceskearchivy.cz/2612/32/1289/795/150/0",
   "klic": "cernivsko_krest_marie_manaskova_1837"
  },
@@ -1918,5 +1918,115 @@
   "shrnuti": "Oddáni 16. 7. 1833 ve faře Černívsko (O kn. 7, oddíl Uzeničky, fol. 30, poslední zápis). Ženich Martin Maňásek z Uzeniček čp. 19, syn Josefa Maňáska, obuvnického mistra z Uzeniček, panství Drahenice, a † Barbory rozené Kylíčkové (?) z Myštic (?), panství Blatná; 24 let, katolík, svobodný; otec ženichovi sňatek povolil. Nevěsta Marie z Uzeniček čp. 5, dcera Josefa Prokopa, podruha z Uzeniček, a † Anny rozené Kozyrové (?) z Hošovic; 20 let, katolička, svobodná; sňatek povolil otec. Svědky a oddávajícího (augustinián, kooperátor ?) jsme podrobně nečetli. Martin je bratr Matěje Maňáska (č. 114) – stejní rodiče jako v křtech Matějových dcer 1836 a 1837; v roce 1836 bydlel s rodinou v Uzeničkách čp. 5 (křest dcery Marie 11. 4. 1836).",
   "odkaz": "https://digi.ceskearchivy.cz/2616/31/1250/2565/150/0",
   "klic": "cernivsko_snatek_martin_manasek_marie_prokopova_1833"
+ },
+ {
+  "svazek": "trebon_2619",
+  "snimek": 42,
+  "druh": "Z",
+  "datum": "12. 1. 1836",
+  "nazev": "Úmrtí Marie Maňáskové (starší), Uzeničky čp. 19",
+  "shrnuti": "Zemřela 12. 1. 1836 v Uzeničkách čp. 19, pohřbena 14. 1. (Z kn. 10, oddíl Uzeničky, fol. 45); Marie, dcera Matěje Maňáska, ševce; katolička, věk 5 dní, nemoc „psotník“ (křeče malých dětí). Je to starší sestra prapraprababičky Marie Maňáskové (č. 57), pokřtěná 8. 1. 1836 – prapraprababička je tedy jistě mladší Marie, narozená 5. 10. 1837.",
+  "odkaz": "https://digi.ceskearchivy.cz/2619/42/877/2330/110/0",
+  "klic": "cernivsko_umrti_marie_manaskova_1836"
+ },
+ {
+  "svazek": "trebon_2619",
+  "snimek": 44,
+  "druh": "Z",
+  "datum": "16. 4. 1839",
+  "nazev": "Úmrtí Kateřiny Řeznohové, Uzeničky čp. 17",
+  "shrnuti": "Zemřela 16. 4. 1839 v Uzeničkách čp. 17, pohřbena 18. 4. (Z kn. 10, oddíl Uzeničky, fol. 47, poslední zápis); Kateřina Řeznohová, manželka sluhy Mikuláše (?) Řeznohy; katolička, 60 let, nemoc „schřadnutí“ (chřadnutí); pohřbil P. Wenzel Chumann (?), lokalista v Černívsku. Podle věku se narodila asi 1779. Je to Kateřina rozená Tvaruž (?) (č. 231), matka Kateřiny provdané Maňáskové (č. 115) – v křtech vnuček 1836 a 1837 je její muž Mikuláš Řeznoha „obecní sluha z Uzeniček“, v roce 1862 je rodina Řeznohových zapsaná rovněž v čp. 17.",
+  "odkaz": "https://digi.ceskearchivy.cz/2619/44/1347/2562/90/0",
+  "klic": "cernivsko_umrti_katerina_reznohova_1839"
+ },
+ {
+  "svazek": "trebon_2619",
+  "snimek": 47,
+  "druh": "Z",
+  "datum": "30. 1. 1843",
+  "nazev": "Úmrtí Josefa Maňáska (novorozence), Uzeničky čp. 19",
+  "shrnuti": "Zemřel a pohřben 30. 1. 1843 v Uzeničkách čp. 19 (Z kn. 10, oddíl Uzeničky, fol. 50); Josef, syn Matěje Maňáska, domkáře a ševce z Uzeniček, a Kateřiny rozené Řeznohové; chlapec, věk zapsán „0“ (zemřel hned po narození), příčina čtena nejistě. Mladší bratr prapraprababičky Marie Maňáskové (č. 57).",
+  "odkaz": "https://digi.ceskearchivy.cz/2619/47/1235/1907/130/0",
+  "klic": "cernivsko_umrti_josef_manasek_1843"
+ },
+ {
+  "svazek": "trebon_2619",
+  "snimek": 49,
+  "druh": "Z",
+  "datum": "13. 6. 1847",
+  "nazev": "Úmrtí Josefa Maňáska, domkáře, Uzeničky čp. 19",
+  "shrnuti": "Zemřel 13. 6. 1847 v Uzeničkách čp. 19, pohřben 15. 6. (Z kn. 10, oddíl Uzeničky, fol. 52, třetí zápis); Maňásek Josef, domkář z Uzeniček čp. 19; katolík, 76 let, stářím. Podle věku se narodil asi 1771. Je to otec Matěje Maňáska (č. 114), ševcovský mistr Josef Maňásek (č. 228). V roce 1862 zemřela v čp. 19 jeho vdova Anna rozená Karoch (?) z Drahenic – druhá manželka.",
+  "odkaz": "https://digi.ceskearchivy.cz/2619/49/1552/522/100/0",
+  "klic": "cernivsko_umrti_josef_manasek_1847"
+ },
+ {
+  "svazek": "trebon_2619",
+  "snimek": 51,
+  "druh": "Z",
+  "datum": "11. 1. 1862",
+  "nazev": "Úmrtí Anny Maňáskové, vdovy po Josefovi, Uzeničky čp. 19",
+  "shrnuti": "Zemřela 11. 1. 1862 v Uzeničkách čp. 19, okres Březnice, pohřbena 13. 1. (Z kn. 10, oddíl Uzeničky, fol. 54); Anna, vdova po † Josefovi Maňáskovi, domkáři z Uzeniček čp. 19, rozená Karoch (?) z Drahenic; katolička, 75 let, „věkem sešlá“; pohřbil Jakub Wenzl, farář. Narodila se tedy asi 1787 – byla to druhá žena Josefa Maňáska (č. 228), nevlastní matka Matěje (č. 114); jeho matka Barbora zemřela už před rokem 1833.",
+  "odkaz": "https://digi.ceskearchivy.cz/2619/51/1552/1516/95/0",
+  "klic": "cernivsko_umrti_anna_manaskova_vdova_1862"
+ },
+ {
+  "svazek": "trebon_2612",
+  "snimek": 175,
+  "druh": "N",
+  "datum": "13. 7. 1862",
+  "nazev": "Křest Anny Maňáskové, Uzeničky čp. 19",
+  "shrnuti": "Narozena 13. 7. 1862 v Uzeničkách čp. 19, okres Březnice, pokřtěna 14. 7. (N kn. 3, pag. 352–353, zápis č. 29); Anna, katolička, dívka, nemanželská – otec není zapsán. Matka Marie Maňásková, dcera Matěje Maňáska, domkáře z Uzeniček čp. 19, a Kateřiny rozené Řeznohové z Uzeniček čp. 17 – tedy prapraprababička Marie (č. 57), tehdy svobodná. Kmotři Petr (?) … , sedlák z Uzeniček čp. 9, a Anna Mrňová (?), podruhyně z Uzeniček čp. 19; křtil Jakub Wenzl, farář; bába Dorota (?) Janota, examinovaná, z Uzeniček. Poznámka u jména: „zemřela 19. srpna 1862“.",
+  "odkaz": "https://digi.ceskearchivy.cz/2612/175/2078/2849/90/0",
+  "klic": "cernivsko_krest_anna_manaskova_1862"
+ },
+ {
+  "svazek": "trebon_2619",
+  "snimek": 51,
+  "druh": "Z",
+  "datum": "19. 8. 1862",
+  "nazev": "Úmrtí Anny Maňáskové (dítěte), Uzeničky čp. 19",
+  "shrnuti": "Zemřela 19. 8. 1862 v Uzeničkách čp. 19, okres Březnice, pohřbena 21. 8. (Z kn. 10, oddíl Uzeničky, fol. 54); Anna, nemanželská dcera Marie Maňáskové, dcery Matěje Maňáska, domkáře z Uzeniček čp. 19; katolička, 1 měsíc, psotník (ohledací list č. 24); pohřbil Jakub Wenzl, farář. Dcera prapraprababičky Marie (č. 57), narozená 13. 7. 1862.",
+  "odkaz": "https://digi.ceskearchivy.cz/2619/51/1485/2166/95/0",
+  "klic": "cernivsko_umrti_anna_manaskova_1862"
+ },
+ {
+  "svazek": "trebon_2612",
+  "snimek": 189,
+  "druh": "N",
+  "datum": "28. 12. 1863",
+  "nazev": "Křest Vojtěcha Maňáska, Uzeničky čp. 19",
+  "shrnuti": "Narozen 28. 12. 1863 v Uzeničkách čp. 19, okres Březnice, pokřtěn 29. 12. (N kn. 3, pag. 388–389, zápis č. 49); Vojtěch, katolík, chlapec, nemanželský – v kolonce otce je přeškrtnuté jméno „Ignác Kučera“ (?), které patří k následujícímu zápisu (písař se spletl o řádek), jinak otec zapsán není. Matka Marie, dcera Matěje Maňáska, domkáře z Uzeniček čp. 19, a Kateřiny rozené Řeznohové z Uzeniček – prapraprababička Marie (č. 57), která se o pět týdnů později, 1. 2. 1864, vdala za Jana Češku. Kmotři z Uzeniček (jména čteme jen částečně, mj. Marie Pekárková (?), služebná z čp. 1); křtil Jakub Wenzl; bába Alžběta Janota, examinovaná, z Uzeniček. Poznámka: „zemřel 19. dubna 1864“.",
+  "odkaz": "https://digi.ceskearchivy.cz/2612/189/1886/1590/95/0",
+  "klic": "cernivsko_krest_vojtech_manasek_1863"
+ },
+ {
+  "svazek": "trebon_2619",
+  "snimek": 52,
+  "druh": "Z",
+  "datum": "19. 4. 1864",
+  "nazev": "Úmrtí Vojtěcha Maňáska (dítěte), Uzeničky čp. 19",
+  "shrnuti": "Zemřel 19. 4. 1864 v Uzeničkách čp. 19, okres Březnice, pohřben 21. 4. (Z kn. 10, oddíl Uzeničky, fol. 55); Vojtěch, nemanželský syn Marie Maňáskové, dcery Matěje Maňáska, domkáře z Uzeniček čp. 19; katolík, 4 měsíce, psotník (ohledací list č. 13); pohřbil Jakub Wenzl, farář. Jako matka Marie je tu chybně zapsaná „Marie rozená Zavadil ze Škvořetic“ – ta patří k sousednímu zápisu v knize narozených (křest Barbory Kučerové 1864); křest Vojtěcha uvádí správně Kateřinu Řeznohovou. Syn prapraprababičky Marie (č. 57), narozený 28. 12. 1863.",
+  "odkaz": "https://digi.ceskearchivy.cz/2619/52/1393/1353/130/0",
+  "klic": "cernivsko_umrti_vojtech_manasek_1864"
+ },
+ {
+  "svazek": "trebon_2619",
+  "snimek": 37,
+  "druh": "Z",
+  "datum": "15. 4. 1827",
+  "nazev": "Úmrtí Kateřiny Maňáskové, Uzeničky čp. 19",
+  "shrnuti": "Zemřela 15. 4. 1827 v Uzeničkách čp. 19, pohřbena 17. 4. (Z kn. 10, oddíl Uzeničky, fol. 40, druhý zápis); Kateřina, dcera Josefa Maňáska, mistra ševcovského; katolička, 23 let, nemoc čtená nejistě (snad souchotiny). Narodila se tedy asi 1804 – starší sestra Matěje Maňáska (č. 114).",
+  "odkaz": "https://digi.ceskearchivy.cz/2619/37/1235/681/130/0",
+  "klic": "cernivsko_umrti_katerina_manaskova_1827"
+ },
+ {
+  "svazek": "trebon_2619",
+  "snimek": 40,
+  "druh": "Z",
+  "datum": "11. 10. 1832",
+  "nazev": "Úmrtí Barbory Maňáskové, vdovy, Uzeničky čp. 19",
+  "shrnuti": "Zemřela 11. 10. 1832 v Uzeničkách čp. 19, pohřbena 13. 10. (Z kn. 10, oddíl Uzeničky, fol. 43, poslední zápis); Barbora Maňásková, vdova po † … Prokopovi (?) Maňáskovi, ševci z Uzeniček; katolička, 96 let (* asi 1736). Stejný dům a řemeslo jako Josef Maňásek (č. 228) – nejspíš jeho matka nebo jiná příbuzná; zápis to výslovně neříká. Josefova žena Barbora (č. 229) to být nemůže: Josef v roce 1832 žil (zemřel 1847).",
+  "odkaz": "https://digi.ceskearchivy.cz/2619/40/1077/2678/140/0",
+  "klic": "cernivsko_umrti_barbora_manaskova_1832"
  }
 ]

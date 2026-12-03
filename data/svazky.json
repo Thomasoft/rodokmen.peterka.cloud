@@ -285,5 +285,12 @@
   "svazek": "Rejstřík Černívsko 1787–1840, kniha 12",
   "popis": "Abecední rejstřík ke knihám narozených fary Černívsko. Sloupce: jméno (Nomina baptizatorum) | folio | obec | den a rok narození. U každého písmene je nejdřív stará část (kniha 1, 1787–1807), za ní „In Matricis novis invenies“ (kniha 2, od 1808). C/Č sn. 3–4, P sn. 20, S/Š sn. 22–23 (sn. 23 zbytek staré části a nová část S). Zda dál následuje rejstřík oddaných a zemřelých, jsme neověřili. M (Maňásek a další) na sn. 15, pravá část levé strany: jméno, číslo, obec, den, rok 1835–1838 – čísla nesedí na folia knihy 2 ani 3 (Marie 8. 1. 1836 má „30“, v knize 3 je na fol. 36), hledej podle data v N kn. 3 (2612).",
   "url": "https://digi.ceskearchivy.cz/2621/1"
+ },
+ "trebon_2619": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Černívsko",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "Z Černívsko 1807–1866, kniha 10",
+  "popis": "Kniha zemřelých fary Černívsko, 133 snímků, rozdělená po obcích (začíná oddílem Uzenice). Oddíl Uzeničky (snímek → doba): sn. 30 = 1809–1810, 31 = 10/1810–5/1812, 32 = 1812–3/1816, 33 = 1816–2/1819, 34 = 3/1819–1822, 35 = 1822–1825, 36 = 8/1825–3/1827, 37 = fol. 40 (3/1827–4/1829), 38 = fol. 41 (6/1829–5/1830), 39 = fol. 42 (7/1830–10/1831), 40 = fol. 43 (1831–10/1832), 41 = fol. 44 (10/1832–10/1834), 42 = fol. 45 (1835–5/1836), 43 = fol. 46 (8/1836–9/1838), 44 = fol. 47 (1838–4/1839), 45 = fol. 48 (1839–3/1841), 46 = fol. 49 (4/1841–5/1842), 47 = fol. 50 (5/1842–2/1843), 48 = fol. 51 (3/1843–3/1847), 49 = fol. 52 (3/1847–8/1855, hustě psané), 50 = 9/1855–9/1860, 51 = fol. 54 (3/1861–1/1863), 52 = fol. 55 (11/1863–4/1865), 53 = fol. 56 (8/1865–12/1866, konec). Sloupce: den úmrtí a pohřbu | číslo domu | jméno a stav (od 1840 i rodiče) | katolík / nekatolík (do sloupce nekatolíků psáno pořadové číslo úmrtí ve farnosti v roce) | muž / žena | věk | nemoc | kněz | hřbitov.",
+  "url": "https://digi.ceskearchivy.cz/2619/1"
  }
 }

@@ -3,6 +3,27 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 96 – Maňáskovi z Uzeniček (maminčina strana, 7.–8. generace), kniha zemřelých Černívsko 1810–1866:**
+  - Prapraprababička **Marie Maňásková** (č. 57) je teď jistě ta narozená 5. 10. 1837 – její starší sestra Marie
+    zemřela 12. 1. 1836, pět dní po narození.
+  - **Josef Maňásek** (č. 228), švec z Uzeniček čp. 19, zemřel 13. 6. 1847 v 76 letech (* asi 1771); jeho druhá
+    žena Anna zemřela 1862. V témže domku zemřela 1832 **96letá Barbora Maňásková**, vdova po ševci – nejspíš
+    Josefova matka (zatím stopa).
+  - **Kateřina Řeznohová** (č. 231, rozená Tvaruž ?) zemřela 16. 4. 1839 v Uzeničkách čp. 17 v 60 letech
+    (* asi 1779); příjmení Řeznoha je teď ověřené (dřív jen „Řeznoha (?)“).
+  - **Nejzajímavější nález:** Marie měla ještě před svatbou dvě děti – **Annu (1862)** a **Vojtěcha (* 28. 12. 1863)**,
+    pět týdnů před sňatkem s Janem Češkou. Obě zemřely jako kojenci; otec zapsaný není. Nová zajímavost
+    „Pět týdnů před svatbou“.
+  - Další sourozenci: Josef (syn Matěje, † 1843 hned po narození), Kateřina (sestra Matěje, † 1827, 23 let).
+  - **Nenašlo se:** úmrtí Matěje, jeho ženy Kateřiny a Mikuláše Řeznohy do konce roku 1866 (zemřeli asi později –
+    další kniha zemřelých od 1867); úmrtí Barbory Kylíčkové (?), Matějovy matky, v Uzeničkách vůbec není.
+
+## Ráno pro Tomáše (co čeká na tvoje rozhodnutí)
+- Na webu jsou teď u prapraprababičky Marie Maňáskové (č. 57) její **dvě nemanželské děti z let 1862 a 1863**
+  (zemřely jako kojenci, otec nezapsán) a zajímavost „Pět týdnů před svatbou“. Je to 160 let staré a z veřejné
+  matriky, podobně jako „Dcera z levého lože“ – kdybys to tam ale nechtěl, stačí říct a skryju to.
+
 ## Pro koho
 - Výchozí osoba: Tomáš Peterka, * 12. 6. 1990 České Budějovice (rodokmen je jeho vlastní; žijící – na web jen jméno a rok).
 - Kdo s Claudem pracuje a jak chce komunikovat: Tomáš; česky, stručně, k věci. Je opatrný na data: nic neposílat
@@ -119,16 +140,17 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 138 osob, 192 zápisů, 41 svazků, deník ř. 1–95;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 v noci, 7. kolo):** 138 osob, 203 zápisů, 42 svazků, deník ř. 1–96;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
   - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
     `SAME = {112: 48, 113: 49}`; jejich synové Václav (č. 24) a Jan (č. 56) jsou předci dědy Jiřího i babičky Marty.
     Strom na webu dvojí výskyt zobrazuje (úprava AncestorTree.astro / global.css z jiné session – needitovat).
-  - **Další kolo:** Maňáskovi – úmrtí starší Marie (* 8. 1. 1836, † asi 1836–1837; Černívsko Z kn. 10
-    1807–1866, id zjistit, nejspíš po obcích) potvrdí, že č. 57 je Marie * 1837; sňatek Matěje Maňáska × Kateřiny
-    Řeznohové (?) v Uzeničkách 1829–1836 není (orientačně) – zkusit sn. 28 (1827–1829) a rejstřík kn. 12 (2621),
-    zda má i oddané; Sedláčkovi z Černívska – původ Doroty (č. 99; rozená Sedláčková, nejspíš z rodiny mlynářů
+  - **Další kolo:** Maňáskovi – **křty Matěje (č. 114), Martina (* asi 1809) a Kateřiny (* asi 1804)** v Černívsku
+    N kn. 2 (id 2611, Uzeničky od sn. 34–35, 1807–1839) a N kn. 1 (id 2610, Uzeničky – oddíl najít) – dají věk Matěje
+    a jméno matky Barbory; úmrtí Matěje, Kateřiny a Mikuláše Řeznohy po 1866 (Černívsko Z kn. 11?, id asi 2620 –
+    ověřit); sňatek Matěje × Kateřiny Řeznohové 1829–1836 není (orientačně) – zkusit O kn. 7 sn. 28 (1827–1829);
+    Sedláčkovi z Černívska – původ Doroty (č. 99; rozená Sedláčková, nejspíš z rodiny mlynářů
     v Černívsku čp. 1?) a otec Jana Kiliána 1796 („Josef …“, N kn. 1 sn. 130 – zkusit přečíst);
     Procházka × Šatavová (?) – Mirovice O kn. 12 neprošlé
     mezery fol. 1–12, ~50–55, 126–144, 154–159, 166–194, 196–209, nebo index kn. 23 S (sn. ~165–175) „Šatava“;
@@ -140,6 +162,13 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822 (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823
     (Blatná N kn. 11 str. 163); úmrtí Františka Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové
     (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 3. 12. v noci (deník ř. 96) – Maňáskovi a Řeznohovi v knize zemřelých Černívsko Z kn. 10 (id 2619,
+    oddíl Uzeničky 1810–1866, mapa snímků v popisu svazku):** starší Marie † 12. 1. 1836 → č. 57 = Marie * 1837
+    (jistě); **č. 228 Josef Maňásek † 13. 6. 1847, 76 let** (y „asi 1771 – 1847“), jeho vdova Anna roz. Karoch (?)
+    † 1862; **č. 231 Kateřina Tvaruž (?) † 16. 4. 1839 čp. 17, 60 let** (y „asi 1779 – 1839“); č. 115 a 230 bez „(?)“
+    – příjmení Řeznoha potvrzeno; Josef (syn Matěje) † 1843, Kateřina (sestra Matěje) † 1827, 96letá Barbora
+    Maňásková † 1832 (stopa, SIDE k=228); **Mariiny nemanželské děti Anna 1862 a Vojtěch 1863** (N kn. 3 sn. 175,
+    189; SIDE k=28, sourozenec „matka“). Zajímavost „Pět týdnů před svatbou“, doplněno „Dvě Marie…“.
   - **Hotovo 3. 12. (deník ř. 95) – Josef Češka ml., Anna a Jan Sedláčkovi, Maňáskovi:** **křest Josefa Češky ml.
     1. 4. 1821 Hošovice čp. 29** (Černívsko N kn. 2, id 2611, sn. 75 = fol. 73) – nemanželský syn Anny, otec voják
     Josef Češka se přihlásil „vlastní rukou před svědky“, legitimován sňatkem 1825 (ISSUE vyřešena; SIDE přejmenován

@@ -111,11 +111,23 @@ a rok před svatbou se stejně tak před svědky přihlásil ke svému synovi Ja
 ## Dvě Marie ze ševcovského domku
 V Uzeničkách čp. 19 bydleli ševci Maňáskovi – ševcovským mistrem byl [Matěj Maňásek](/osoba/matej-manasek/)
 i jeho otec Josef. 8. ledna 1836 se Matějovi a jeho ženě Kateřině narodila dcera Marie a 5. října 1837 další
-dcera – a dostala opět jméno Marie. Stejné jméno se obvykle dávalo, až když starší sourozenec zemřel, takže
-první Marie se nejspíš nedožila ani dvou let. Ta mladší je s největší pravděpodobností prapraprababička
+dcera – a dostala opět jméno Marie. Stejné jméno se obvykle dávalo, až když starší sourozenec zemřel – a kniha
+zemřelých to potvrdila: první Marie zemřela 12. ledna 1836, pouhých pět dní po narození, na „psotník“ (tak se
+říkalo křečím malých dětí). Ta mladší je prapraprababička
 [Marie Maňásková](/osoba/marie-manaskova-1837/), která se v roce 1864 vdala za Jana Češku. Křty obou dcer
 prozradily i prarodiče: babička Barbora pocházela z Myštic u Blatné a dědeček z matčiny strany, Mikuláš,
-byl v Uzeničkách obecním sluhou.
+byl v Uzeničkách obecním sluhou. Dědeček Josef Maňásek, rovněž švec, zemřel v čp. 19 roku 1847 v 76 letech.
+Ve stejném domku zemřela už v říjnu 1832 Barbora Maňásková, vdova po ševci, ve věku 96 let – nejspíš Josefova
+matka. Ševcovské řemeslo se tu tedy nejspíš dědilo po tři generace.
+
+## Pět týdnů před svatbou
+Prapraprababička [Marie Maňásková](/osoba/marie-manaskova-1837/) měla ještě před svatbou dvě děti. V červenci
+1862 se jí v rodném ševcovském domku v Uzeničkách čp. 19 narodila dcera Anna, která po měsíci zemřela na
+„psotník“. 28. prosince 1863 přišel na svět syn Vojtěch – a o pět týdnů později, 1. února 1864, se Marie
+v Černívsku vdala za služebného [Jana Češku](/osoba/jan-ceska-1838/). Otce dětí farář nezapsal, takže jestli
+jím byl už Jan, se z matrik nedozvíme. Malý Vojtěch zemřel v dubnu 1864, čtyři měsíce starý. Teprve třetí
+dítě, [Václav](/osoba/vaclav-ceska-1865/) narozený v dubnu 1865, se dožilo dospělosti – a od něj vede rod
+až k Tomášově mámě.
 
 ## Dvě rodiny Češků ze sousedních vsí
 Babička [Marta](/osoba/marta-ceskova-1933/) se narodila jako Češková ve Svučicích a vdala se za
