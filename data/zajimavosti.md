@@ -228,8 +228,9 @@ syna Augustina (1837), který brzy zemřel, a dceru Terezii (1839). Sedlák Fran
 ve 44 letech – kniha zemřelých uvádí nejspíš mrtvici. O šest týdnů později, 27. ledna 1842, se narodil syn a dostal
 jméno po otci; v křestní knize je před jménem otce už křížek. Malý František zemřel v březnu 1843, ve 13 měsících.
 Vdova zůstala na statku se dvěma dcerami. Marie se v devatenácti, v únoru 1853, provdala za chalupníka
-[Tomáše Balíka](/osoba/tomas-balik-1826/) do Svučic. Pozdější přípisek u jejího křtu uvádí datum úmrtí 26. ledna
-1920; kdyby se potvrdil, dožila se 86 let.
+[Tomáše Balíka](/osoba/tomas-balik-1826/) do Svučic čp. 24. Na téže chalupě pak prožila 67 let: zemřela tam
+26. ledna 1920 jako vdova a výminkářka, v 86 letech, „na sešlost věkem“. Narodila se ještě za císaře Františka I.
+a zemřela v Československé republice.
 
 ## Heverové přišli od Březnice
 Ve starém zápisu sňatku z roku 1837, psaném kurentem, jsme jméno otce prapradědečka

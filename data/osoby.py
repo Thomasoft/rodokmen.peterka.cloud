@@ -694,16 +694,20 @@ P = {
              note="Děd Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Sňatek 7. 2. 1853 v Pohoří (27 let → "
                   "* asi 1826), chalupu čp. 24 převzal po otci Tomášovi. Jeho sestra Kateřina se 1854 vdala za Josefa "
                   "Češku, bratra prapraděda Václava (č. 24)."),
-    61: dict(n="Marie Zajíčková", y="1833 – 1920 (?)", st="doc",
+    61: dict(n="Marie Zajíčková", y="1833 – 1920", st="doc",
              f=["* 17. 2. 1833 Mišovice čp. 12 (pokřtěna 25. 2. v Pohoří)", "bytem ve Svučicích čp. 29 (1853)",
                 "× 7. 2. 1853 Pohoří, Tomáš Balík; nevěstě 19 let",
-                "† 26. 1. 1920 (?) – podle pozdějšího přípisku u křtu, 86 let"],
+                "výminkářka ve Svučicích čp. 24, vdova (1920)",
+                "† 26. 1. 1920 Svučice, 86 let, příčina: marasmus (sešlost věkem)",
+                "význam: dožila se 86 let, z toho 67 let na chalupě ve Svučicích čp. 24"],
              r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
-                "pohori_krest_marie_zajickova_1833"],
+                "pohori_krest_marie_zajickova_1833", "pohori_umrti_marie_balikova_1920"],
              note="Babička Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Dcera sedláka Františka Zajíčka "
                   "z Mišovic čp. 12; při sňatku 1853 jí bylo 19 a oba rodiče už nežili. Křest 1833 našel rejstřík "
-                  "narozených (index kn. 17, sn. 34: „Zajíčkowa Marye, pag. 8“). U jména je pozdější přípisek "
-                  "„† 26/1 1920“ – úmrtí zatím neověřeno v knize zemřelých."),
+                  "narozených (index kn. 17, sn. 34: „Zajíčkowa Marye, pag. 8“). Zemřela 26. 1. 1920 jako vdova "
+                  "a výminkářka na chalupě ve Svučicích čp. 24, pohřbena 29. 1. v Pohoří (Z kn. 14A, sn. 118) – "
+                  "potvrzuje přípisek „† 26/1 1920“ u křtu. Manžel Tomáš (č. 60) zemřel před ní (rok zatím "
+                  "neznámý, Pohoří Z 1859–1919)."),
     62: dict(n="Jan Varhaník", y="", st="doc",
              f=["chalupník v Rakovicích čp. 7", "postavení: střední – chalupník v Rakovicích čp. 7"], r=["pohori_krest_ruzena_balikova_1901"],
              note="Děd Růženy Balíkové (č. 15) z matčiny strany; křest 1901."),

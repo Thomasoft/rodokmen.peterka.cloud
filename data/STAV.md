@@ -100,7 +100,13 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 111 osob, 109 zápisů, 26 svazků, deník ř. 1–75;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 111 osob, 110 zápisů, 27 svazků, deník ř. 1–76;
+  - **Hotovo 3. 12. (deník ř. 76) – Pohoří Z kn. 14A (1892–1944, id 11191, bez rejstříku, ~8 zápisů na snímek;
+    sn. 100 = 1916, 114 = 1919, 118 = přelom 1919/1920):** **Marie Balíková roz. Zajíčková (č. 61) † 26. 1. 1920
+    Svučice čp. 24, 86 let, marasmus** (sn. 118) – přípisek u křtu potvrzen.
+  - **Další krok (matčina strana):** úmrtí Tomáše Balíka (č. 60, chalupník Svučice 24; Z kn. 14 1859–1891 přes rejstřík
+    v indexu kn. 17, písmeno B, jinak 14A); úmrtí vdovy Marie Zajíčkové (č. 123) po 1847; Hevera Josef pag. 317
+    (1869/70); sňatek č. 24 × Barbora Tuháčková – fara Uzeniček.
   - **Hotovo 3. 12. (deník ř. 75) – Pohoří Z kn. 13 (1808–1859, id 6558, snímek n = pag. 2n−5 / 2n−4; rejstřík Z
     v indexu kn. 17 sn. 66):** **František Zajíček (č. 122) † 14. 12. 1841, 44 let, mrtvice (?)** (sn. 53, dům zapsán
     čp. 11); syn František † 4. 3. 1843 (sn. 55). Úmrtí vdovy Marie (č. 123) v rejstříku do 1847 není – hledat dál
