@@ -125,3 +125,13 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - **Podobná příjmení v jednom rejstříku (3. 12. 2026):** v Pohoří jsou vedle sebe Balík (Svučice) a Balák (Hvožďany);
   v kurentu se í/á liší jen čárkou a rejstřík je slévá. Dva ze šesti „Balíků“ v rejstříku oddaných byli Balákové.
   Návrh: v pasti „podobná jména“ doporučit ověřit u každého zápisu obec a dům, ne jen příjmení.
+- **Rodné příjmení předkyně podle křtů vnoučat (3. 12. 2026):** v kurentu 1822–1837 jsme čtyřikrát „potvrdili“
+  Škvárová/Švárová, ale křty vnoučat 1854–1871 (latinka, různí písaři) píšou jasně Štvánová a kmotry byli Štvánovi.
+  Jeden zápis má dokonce obě podoby („Barbora Švanová (Štvánová)“). Návrh do `matriky.md` → Čtení písma: u nejistého
+  rodného příjmení ženy projít i křty jejích vnoučat – mladší zápisy ho opakují v hlavičce matky a bývají čitelnější.
+- **Posun snímek ↔ folio se v Pohoří N kn. 7 mění několikrát (3. 12. 2026):** sn. = folio u 191–251 a 288–308,
+  o 1 méně u 264–271, o 1–2 víc u 323–330; navíc roletka „Snímek“ v prohlížeči ukazuje u některých stránek číslo
+  o jedno nižší než adresa URL. Spolehlivé je jen číslo folia vpravo nahoře na pravé straně – ověřit u každého skoku.
+- **Po zhuštění kontextu (3. 12. 2026):** detaily čtení se ze shrnutí ztratily, ale snímky obrazovky z prohlížeče
+  zůstaly v `tool-results/` session a šly znovu prohlédnout (i oříznout ImageMagickem) bez dalšího dotazu na archiv.
+  Návrh: přepis zápisu psát do `pracovni/` hned po přečtení, ne až při zápisu do dat.

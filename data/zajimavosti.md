@@ -269,3 +269,14 @@ Prapradědeček [Petr Balík](/osoba/petr-balik-1868/) ze Svučic si 7. února 1
 – že s dceřiným sňatkem souhlasí. Petr si o dva týdny dřív vyzvedl na faře v Pohoří křestní list a farář si to
 tužkou poznamenal přímo k jeho křtu z roku 1868. Novomanželé pak celý život hospodařili na Petrově rodné chalupě
 ve Svučicích čp. 24, kde se jim v roce 1901 narodila dcera [Růžena](/osoba/ruzena-balikova-1901/).
+
+## Osm dětí z chalupy čp. 24 a babiččino pravé jméno
+Praprapradědeček [Tomáš Balík](/osoba/tomas-balik-1824/) a [Marie, rozená Zajíčková](/osoba/marie-zajickova-1833/),
+měli mezi lety 1854 a 1871 osm dětí; prapradědeček [Petr](/osoba/petr-balik-1868/) byl sedmý. Dva synové zemřeli
+malí a Václav (* 1865) odešel za prací do Rakouska – farář si k jeho křtu poznamenal, že mu v roce 1892 poslal
+křestní list „do Hainburka“ (nejspíš Hainburg an der Donau v Dolních Rakousích), a později i to, že tam zemřel.
+Křty dětí rozluštily i rodné jméno Mariiny matky. Ve starých zápisech psaných kurentem jsme ho četli jako Škvárová
+nebo Švárová, čitelné zápisy z let 1854–1871 ale píšou jasně [Marie Štvánová](/osoba/marie-stvanova-1806/) ze
+Svučic čp. 10. Za kmotry chodili k Balíkům Štvánovi ze Svučic čp. 29, kde Marie bydlela, než se vdala, a sousedé
+Šandovi z jejích rodných Mišovic. U křtu Václava v roce 1858 farář zapsal kmotru jako „Barbora Švanová
+(Štvánová)“ – obě podoby jména tedy patří jedné rodině.

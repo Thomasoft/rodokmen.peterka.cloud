@@ -119,15 +119,28 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 4. kolo):** 119 osob, 154 zápisů, 30 svazků, deník ř. 1–86;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 5. kolo):** 119 osob, 168 zápisů, 30 svazků, deník ř. 1–87;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
+  - **Hotovo 3. 12. (deník ř. 87) – sourozenci Petra Balíka a babička Štvánová:** všech 8 dětí Tomáše Balíka × Marie
+    Zajíčkové (Pohoří N kn. 7, sn. 207–324; SIDE k=30): Anna 1854 († 1931), Jan 1856, Václav 1858 († 1858), Marie
+    1859 (× asi 10/1889), Barbora 1862, Václav 1865 (1892 do **Hainburgu**, † tam 1939 ?), Petr 1868, František
+    1871 († 1872). **Č. 123 přejmenována na Marie Štvánová** (křty 1854–1871 zřetelně; kmotři Jan Štván a Marie
+    Štvánová ze Svučic čp. 29; 1858 „Barbora Švanová (Štvánová)“), č. 246 = Jan Štván. Jan Balík (* 1815): děti
+    Barbora 1853 a Josef 1860 (Minice čp. 2). **Jan Češka * 2. 7. 1853**, nemanželský syn Kateřiny Balíkové
+    (* 1830), legitimován sňatkem s Josefem Češkou 1854. Češkové ze Slavkovic: Marie 1859 (nová), Václav 1862,
+    František 1867 – křty. Čimelice O kn. 15 (id 2989) W/V 1849–1879: **Varhaník × Bočková tam není.**
+    **Další krok tady:** sňatek Jana Varhaníka × Marie Bočkové ve faře **Mirotice** (Boudy k ní patří): index NOZ
+    kn. 22 (id 5602, W sn. 88–97, B sn. 4–12, kurent) → O kn. 15 (1857–1886, id 5595) nebo O kn. 14 (asi id 5594);
+    stopa k rodičům č. 127: **Jan Šimsa, sedlák ze Střížovic × Kateřina Antonová (?) z Blatné** (Pohoří N kn. 7
+    sn. 265, 1859 – dcera Anna Zemanová, kmotra „Marie Boček z Bud“) – ověřit křtem Marie Šimsové (fara Blatná /
+    Bělčice ?); sňatek Marie Balíkové 1889 (Pohoří O); původ Štvánů ze Svučic čp. 10/29 (Pohoří N kn. 5/6).
   - **Hotovo 3. 12. (deník ř. 86) – Petr Balík (č. 30) a Anna Varhaníková (č. 31):** Petr * 29. 6. 1868 Svučice
     čp. 24 (N kn. 7 sn. 311), × 7. 2. 1898 Čimelice (O kn. 15A, id 9622, sn. 122), † 21. 8. 1941 tamtéž, 73 let
     (Z kn. 14A, id 11191, sn. 181). Anna * 18. 4. 1877 Rakovice čp. 7 (Čimelice N kn. 11, id 2985, sn. 93). Nová
     7. generace: **Martin Varhaník** (č. 124) a **Marie Pragerová (?)** z Horních Nerestec (č. 125), **František
     Boček, sedlák v Boudách čp. 15** (č. 126) a **Marie Šimsová (?)** ze Střížovic (?) u Blatné (č. 127). Č. 63
-    potvrzena jako Marie Bočková z Boud; č. 123 spíš Švárová. **Další krok tady:** sňatek Jana Varhaníka × Marie
+    potvrzena jako Marie Bočková z Boud; č. 123 spíš Švárová (→ ř. 87: Štvánová). **Další krok tady (část hotová v ř. 87):** sňatek Jana Varhaníka × Marie
     Bočkové (asi 1860–1876) – Čimelice O kn. 15 (1849–1880, s indexem; id zjistit na stránce obce Rakovice/Čimelice)
     nebo Pohoří O kn. 10 před 1858; křest Jana Varhaníka a Marie Bočkové (Čimelice N kn. 9/10, Pohoří N kn. 6/7);
     Petrovi sourozenci (rejstřík B Pars II, folia 245–329, deník ř. 86); úmrtí Anny Varhaníkové po 1941 (mladší

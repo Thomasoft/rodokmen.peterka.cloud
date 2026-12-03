@@ -1145,8 +1145,8 @@
   "snimek": 21,
   "druh": "O",
   "datum": "15. 10. 1822",
-  "nazev": "Sňatek Františka Zajíčka a Marie Škvárové (?), Mišovice a Svučice",
-  "shrnuti": "Oddáni 15. 10. 1822 v Pohoří: František, syn Jana Zajíčka, sedláka, bytem Mišovice čp. 12, svobodný, 22 let, a Marie, dcera † Jana Škváry (?), sedláka, a … (křestní jméno matky nečtené) roz. L… (?) z Drahonic / Drahenic (?), bytem Svučice čp. 10, katolička, svobodná, 16 let. Svědci Matěj (?) Mráz (?), sedlák z Mišovic, a Jakub Holub (?).",
+  "nazev": "Sňatek Františka Zajíčka a Marie Štvánové, Mišovice a Svučice",
+  "shrnuti": "Oddáni 15. 10. 1822 v Pohoří: František, syn Jana Zajíčka, sedláka, bytem Mišovice čp. 12, svobodný, 22 let, a Marie, dcera † Jana Škváry (?) (podle pozdějších zápisů správně Štvána), sedláka, a … (křestní jméno matky nečtené) roz. L… (?) z Drahonic / Drahenic (?), bytem Svučice čp. 10, katolička, svobodná, 16 let. Svědci Matěj (?) Mráz (?), sedlák z Mišovic, a Jakub Holub (?).",
   "odkaz": "https://digi.ceskearchivy.cz/6555/21/2000/1530/50/0"
  },
  {
@@ -1526,7 +1526,7 @@
   "druh": "N",
   "datum": "29. 6. 1868",
   "nazev": "Křest Petra Balíka, Svučice čp. 24",
-  "shrnuti": "Narozen a pokřtěn 29. 6. 1868 ve Svučicích čp. 24: Petr, manželský syn Tomáše Balíka, chalupníka ze Svučic čp. 24 (okres Březnice, kraj Písek), syna Tomáše Balíka, chalupníka tamtéž, a Kateřiny roz. Sýkorové ze Svučic čp. 4 (napřed omylem napsáno „Marie“ a přeškrtnuto); matka Marie, dcera Františka Zajíčka, sedláka z Mišovic čp. 12 (okres Mirovice), a Marie roz. Švárové (?) ze Svučic čp. 10. Kmotři (kurent) Jan Š… (?), chalupník ze Svučic čp. 29, a Marie (?) Kandová (?), selka z … (?) čp. 19; bába Terezie Sádlo (?) z Minic; křtil děkan Josef Balzar. Tužkou u jména „† 21/8 1941“ a „22/I. 98 křest. list“ (křestní list vydaný ke sňatku). Pod zápisem záznam o kanonické vizitaci 30. 6. 1868. Rejstřík narozených B (index kn. 17, sn. 5): „Balík Petr 311“; v prohlížeči je snímek v roletce o jeden nižší (310).",
+  "shrnuti": "Narozen a pokřtěn 29. 6. 1868 ve Svučicích čp. 24: Petr, manželský syn Tomáše Balíka, chalupníka ze Svučic čp. 24 (okres Březnice, kraj Písek), syna Tomáše Balíka, chalupníka tamtéž, a Kateřiny roz. Sýkorové ze Svučic čp. 4 (napřed omylem napsáno „Marie“ a přeškrtnuto); matka Marie, dcera Františka Zajíčka, sedláka z Mišovic čp. 12 (okres Mirovice), a Marie roz. Štvánové ze Svučic čp. 10 (tady čteno nejdřív „Švárovy ?“). Kmotři (kurent) Jan Š… (?), chalupník ze Svučic čp. 29 – podle křtů sourozenců 1859–1871 Jan Štván, a Marie (?) Kandová (?), selka z … (?) čp. 19 – nejspíš Šandová z Mišovic čp. 19 jako u sourozenců; bába Terezie Sádlo (?) z Minic; křtil děkan Josef Balzar. Tužkou u jména „† 21/8 1941“ a „22/I. 98 křest. list“ (křestní list vydaný ke sňatku). Pod zápisem záznam o kanonické vizitaci 30. 6. 1868. Rejstřík narozených B (index kn. 17, sn. 5): „Balík Petr 311“; v prohlížeči je snímek v roletce o jeden nižší (310).",
   "odkaz": "https://digi.ceskearchivy.cz/6552/311/2500/1720/45/0"
  },
  {
@@ -1538,5 +1538,145 @@
   "nazev": "Úmrtí Petra Balíka, Svučice čp. 24",
   "shrnuti": "Petr Balík, rolník ze Svučic čp. 24 (okresní soud Březnice, okresní úřad Blatná), narozený tamtéž, manžel Anny roz. Varhaníkové z Rakovic čp. 7, zemřel 21. 8. 1941 ve Svučicích čp. 24 ve věku 73 let, 1 měsíce a 22 dnů; příčina arteriosclerosis, marasmus senilis (kornatění tepen, stařecká sešlost), ohledal MUDr. Jan Strnad, obvodní lékař z Březnice. Pohřben 23. 8. 1941 na farním hřbitově v Pohoří (koupený hrob do 21. 8. 1952, 2 hroby) farářem Aloisem Havlíčkem; zaopatřen nebyl, zemřel neočekávaně. Pořadové číslo 14 roku 1941.",
   "odkaz": "https://digi.ceskearchivy.cz/11191/181/2521/3033/33/0"
+ },
+ {
+  "klic": "pohori_krest_anna_balikova_1854",
+  "svazek": "trebon_6552",
+  "snimek": 207,
+  "druh": "N",
+  "datum": "10. 7. 1854",
+  "nazev": "Křest Anny Balíkové, Svučice čp. 24",
+  "shrnuti": "Narozena 9. (?), pokřtěna 10. 7. 1854 ve Svučicích čp. 24: Anna, dcera Tomáš Balík, chalupník ze Svučic čp. 24, syn † Tomáše Balíka, chalupníka tamtéž, a † Kateřiny roz. Sýkorové (Šikorové) ze Svučic, všech kraje plzeňského, panství březnického; matka Marie, dcera † Františka Zajíčka, sedláka z Mišovic (čp. 12), a † Marie roz. Štvánové ze Svučic. Kmotři Markéta (?) Šandová (?), selka z Mišovic, a Jan Štván, selský syn ze Svučic. Přípisek u jména „† 17/9 1931“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/207/1558/1767/100/0"
+ },
+ {
+  "klic": "pohori_krest_barbora_balikova_1853",
+  "svazek": "trebon_6552",
+  "snimek": 191,
+  "druh": "N",
+  "datum": "15. 2. 1853",
+  "nazev": "Křest Barbory Balíkové, Minice čp. 2",
+  "shrnuti": "Narozena a pokřtěna 15. 2. 1853 v Minicích čp. 2: Barbora, dcera Jana Balíka, domkáře z Minic čp. 2, syna Tomáše Balíka, chalupníka ze Svučic čp. 24, a † Kateřiny roz. Sýkorové (Šikorové) ze Svučic čp. 4; matka Josefa, dcera † Františka Klímy, domkáře z Minic čp. 2, a Josefy roz. Hodíkové (?) z … (?). Kmotři Marie Sýkorová (Šikorová), selka ze Svučic, a Tomáš Balík, chalupník ze Svučic. Přípisky u jména „Ke … (?) 18/5 89“ a „† 24/6 1921“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/191/1547/813/100/0"
+ },
+ {
+  "klic": "pohori_krest_barbora_balikova_1862",
+  "svazek": "trebon_6552",
+  "snimek": 283,
+  "druh": "N",
+  "datum": "27. 6. 1862",
+  "nazev": "Křest Barbory Balíkové, Svučice čp. 24",
+  "shrnuti": "Narozena 27. 6. 1862 ve Svučicích čp. 24: Barbora, dcera Tomáše Balíka, chalupníka ze Svučic čp. 24; matka Marie, dcera Františka Zajíčka, sedláka z Mišovic, a Marie roz. Štvánové ze Svučic čp. 10.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/283"
+ },
+ {
+  "klic": "pohori_krest_frantisek_balik_1871",
+  "svazek": "trebon_6552",
+  "snimek": 324,
+  "druh": "N",
+  "datum": "25. 4. 1871",
+  "nazev": "Křest Františka Balíka, Svučice čp. 24",
+  "shrnuti": "Narozen 25. 4. 1871 ve Svučicích čp. 24: František, syn Tomáše Balíka, chalupníka ze Svučic čp. 24; matka Marie, dcera Františka Zajíčka, sedláka z Mišovic čp. 12 (okres Mirovice), a Marie roz. Štvánové ze Svučic čp. 10. Kmotra Marie Štvánová, chalupnice ze Svučic čp. 29; křtil Josef Balzar, děkan. Přípisek u jména o úmrtí 7. (?) 2. 1872.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/324"
+ },
+ {
+  "klic": "pohori_krest_frantisek_ceska_1867",
+  "svazek": "trebon_6552",
+  "snimek": 308,
+  "druh": "N",
+  "datum": "14./15. 10. 1867",
+  "nazev": "Křest Františka Češky, Slavkovice",
+  "shrnuti": "Narozen 14. 10., pokřtěn 15. 10. 1867: František, syn Václava Češky a Barbory roz. Tuháčkové. Zemřel 2. 5. 1869 (kniha zemřelých Pohoří).",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/308"
+ },
+ {
+  "klic": "pohori_krest_jan_balik_1856",
+  "svazek": "trebon_6552",
+  "snimek": 225,
+  "druh": "N",
+  "datum": "15. 5. 1856",
+  "nazev": "Křest Jana Balíka, Svučice čp. 24",
+  "shrnuti": "Narozen a pokřtěn 15. 5. 1856 ve Svučicích čp. 24: Jan, syn Tomáš Balík, chalupník ze Svučic čp. 24, syn † Tomáše Balíka, chalupníka tamtéž, a † Kateřiny roz. Sýkorové (Šikorové) ze Svučic, okres Březnice, kraj Písek; matka Marie, dcera † Františka Zajíčka, sedláka z Mišovic, okres Mirovice, a † Marie roz. Štvánové ze Svučic, okres Březnice. Kmotři Jan Štván, selský syn ze Svučic, a Markéta (?) Šandová (?), selka z Mišovic; křtil Jan Štěpán; bába Marie … z Minic.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/225/1683/895/100/0"
+ },
+ {
+  "klic": "pohori_krest_jan_ceska_1853",
+  "svazek": "trebon_6552",
+  "snimek": 195,
+  "druh": "N",
+  "datum": "2./3. 7. 1853",
+  "nazev": "Křest Jana Češky (Balíka), Svučice čp. 24",
+  "shrnuti": "Narozen 2. 7., pokřtěn 3. 7. 1853 ve Svučicích čp. 24: Jan, nemanželský syn Kateřiny, dcery Tomáše Balíka, chalupníka ze Svučic, a † Kateřiny roz. Sýkorové (Šikorové) ze Svučic; zapsán nejdřív jako Jan Balík, příjmení pak změněno na Češka. O zápis jako otec požádal před svědky Josef Češka, voják (vozatajstvo ?), syn Josefa Češky, domkáře ze Svučic čp. 40, a Anny roz. Sedláčkové z Hošovic. Pod zápisem: dítě bylo následným sňatkem rodičů 31. 1. 1854 legitimováno. Kmotři Jan Š… (?), domkář, a Marie Balíková, chalupnice, oba ze Svučic. Přípisek u jména „† 23/1 1928“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/195/1547/676/100/0"
+ },
+ {
+  "klic": "pohori_krest_josef_balik_1860",
+  "svazek": "trebon_6552",
+  "snimek": 270,
+  "druh": "N",
+  "datum": "5. 2. 1860",
+  "nazev": "Křest Josefa Balíka, Minice čp. 2",
+  "shrnuti": "Narozen 5. 2. 1860 v Minicích čp. 2: Josef, syn Jana Balíka, domkáře z Minic čp. 2; matka Josefa, dcera Františka Klímy, domkáře z Minic čp. 2 (okres Mirovice, kraj Písek), a Josefy roz. Hodíkové (?) z Rástel (?). Kmotři Jan … (?) ze Svučic čp. 34 a jeho manželka (?); křtil Josef Balzar, farář; bába Marie Vaněčková z Minic.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/270"
+ },
+ {
+  "klic": "pohori_krest_maria_ceskova_1859",
+  "svazek": "trebon_6552",
+  "snimek": 266,
+  "druh": "N",
+  "datum": "4./5. 7. 1859",
+  "nazev": "Křest Marie Češkové, Slavkovice čp. 12",
+  "shrnuti": "Narozena 4. 7., pokřtěna 5. 7. 1859 ve Slavkovicích čp. 12: Marie, dcera Václava Češky, domkáře ve Slavkovicích čp. 12 (okres Mirovice), syna Josefa Češky, domkáře ze Svučic čp. 40, a Anny roz. Sedláčkové z Hošovic čp. 29; matka Barbora, dcera Františka Tuháčka, sedláka z Uzeniček čp. 7 (okres Březnice), a Barbory roz. Hladké (?) z Hošovic čp. 18. Kmotři Anna … (?), domkářka z Hošovic čp. 29 (?), a Václav Hladký (?) z Hošovic čp. 18; křtil Josef Balzar, farář; bába Marie Vaněčková z Minic.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/266"
+ },
+ {
+  "klic": "pohori_krest_marie_balikova_1859",
+  "svazek": "trebon_6552",
+  "snimek": 264,
+  "druh": "N",
+  "datum": "30. 4. 1859",
+  "nazev": "Křest Marie Balíkové, Svučice čp. 24",
+  "shrnuti": "Narozena 30. 4. 1859 ve Svučicích čp. 24: Marie, dcera Tomáše Balíka, chalupníka ze Svučic čp. 24; matka Marie, dcera † Františka Zajíčka, sedláka z Mišovic, a Marie roz. Štvánové ze Svučic. Kmotři Markéta (?) Šandová (?), selka z Mišovic, a Jan Štván, chalupník ze Svučic; křtil Jakub Wenzl, administrátor; bába Marie Vaněčková z Minic. Přípisek „K sňatku 7/10 1889“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/264"
+ },
+ {
+  "klic": "pohori_krest_vaclav_balik_1858",
+  "svazek": "trebon_6552",
+  "snimek": 251,
+  "druh": "N",
+  "datum": "12. 4. 1858",
+  "nazev": "Křest Václava Balíka, Svučice čp. 24",
+  "shrnuti": "Narozen 12. 4. 1858 ve Svučicích čp. 24: Václav, syn Tomáše Balíka, chalupníka ze Svučic (okres Březnice), syna † Tomáše Balíka, chalupníka ze Svučic; matka Marie, dcera † Františka Zajíčka, sedláka z Mišovic, okres Mirovice, a † Marie roz. Štvánové ze Svučic. Kmotři Tomáš Šanda (?), sedlák z Mišovic, a Barbora Švanová (Štvánová), selská dcera ze Svučic – písař tu zapsal obě podoby příjmení; křtil Jakub Wenzl, kooperátor; bába Marie Vaněčková z Minic. Přípisek u jména „† 11/6 1858“ (kniha zemřelých má 11. 7. 1858).",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/251/1735/2510/100/0"
+ },
+ {
+  "klic": "pohori_krest_vaclav_balik_1865",
+  "svazek": "trebon_6552",
+  "snimek": 299,
+  "druh": "N",
+  "datum": "28. 9. 1865",
+  "nazev": "Křest Václava Balíka, Svučice čp. 24",
+  "shrnuti": "Narozen 28. 9., pokřtěn 29. 9. 1865 ve Svučicích čp. 24: Václav, syn Tomáše Balíka, chalupníka ze Svučic čp. 24 (okres Březnice, kraj Písek), syna Tomáše Balíka, chalupníka tamtéž, a Kateřiny roz. Sýkorové ze Svučic čp. 4; matka Marie, dcera Františka Zajíčka, sedláka z Mišovic čp. 12 (okres Mirovice), a Marie roz. Štvánové ze Svučic čp. 10. Kmotři Václav Šanda (?), sedlák z Mišovic čp. 19, a Marie Štvánová, chalupnice ze Svučic čp. 29; křtil Josef Balzar, děkan; bába Terezie Sádlová z Minic. Přípisky u jména „Do Hainburka 22/10 92“ a „† tam 8/1 1939“ (?).",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/299/1365/1129/120/0"
+ },
+ {
+  "klic": "pohori_krest_vaclav_ceska_1862",
+  "svazek": "trebon_6552",
+  "snimek": 283,
+  "druh": "N",
+  "datum": "2./3. 8. 1862",
+  "nazev": "Křest Václava Češky, Slavkovice čp. 12",
+  "shrnuti": "Narozen 2. 8., pokřtěn 3. 8. 1862 ve Slavkovicích čp. 12: Václav, syn Václava Češky, domkáře ve Slavkovicích čp. 12, a Barbory roz. Tuháčkové. Přípisek u jména „† 25/1 1943“ (?).",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/283"
+ },
+ {
+  "klic": "pohori_krest_vojtech_zeman_1859",
+  "svazek": "trebon_6552",
+  "snimek": 265,
+  "druh": "N",
+  "datum": "1859",
+  "nazev": "Křest Vojtěcha Zemana, Vejšice čp. 15",
+  "shrnuti": "Křest Vojtěcha Zemana z Vejšic čp. 15 (1859): otec Tomáš Zeman, syn Josefa Zemana a Anny roz. Štvánové z Drahenic; matka Anna, dcera Jana Šimsy, sedláka ze Střížovic, a Kateřiny roz. Antonové (?) z Blatné. Kmotrou „Marie Boček, sedlka z Bud“ – nejspíš Marie Bočková (č. 127), selka z Boud čp. 15. Stopa: matka dítěte může být její sestra.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/265/3002/2132/100/0"
  }
 ]
