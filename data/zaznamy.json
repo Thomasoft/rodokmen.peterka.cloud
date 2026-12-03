@@ -1006,7 +1006,7 @@
   "druh": "O",
   "datum": "7. 2. 1853",
   "nazev": "Sňatek Tomáše Balíka a Marie Zajíčkové, Svučice čp. 24",
-  "shrnuti": "Oddáni 7. 2. 1853 v Pohoří: Tomáš Balík, chalupník ze Svučic čp. 24, 27 let, syn Tomáše Balíka, chalupníka ze Svučic čp. 24, a † Kateřiny roz. Šimonové ze Svučic; nevěsta Marie, dcera † Františka Zajíčka, sedláka z Mišovic čp. 12, a † Marie roz. Škvárové (?) ze Svučic čp. 10, 19 let, bytem ve Svučicích čp. 29.",
+  "shrnuti": "Oddáni 7. 2. 1853 v Pohoří: Tomáš Balík, chalupník ze Svučic čp. 24, 27 let, syn Tomáše Balíka, chalupníka ze Svučic čp. 24, a † Kateřiny roz. Sýkorové ze Svučic; nevěsta Marie, dcera † Františka Zajíčka, sedláka z Mišovic čp. 12, a † Marie roz. Škvárové (?) ze Svučic čp. 10, 19 let, bytem ve Svučicích čp. 29.",
   "odkaz": "https://digi.ceskearchivy.cz/6555/79/1150/1173/120/0"
  },
  {
@@ -1016,7 +1016,7 @@
   "druh": "O",
   "datum": "31. 1. 1854",
   "nazev": "Sňatek Josefa Češky a Kateřiny Balíkové, Svučice čp. 40",
-  "shrnuti": "Oddáni 31. 1. 1854 v Pohoří: Josef Češka ze Svučic čp. 40, voják (c. k. vozatajský sbor ?, „batterie“ ?), 32 let, syn Josefa Češky, domkáře ze Svučic čp. 40, a † Anny roz. Sedláčkové z Hošovic; nevěsta Kateřina, dcera † Tomáše Balíka, chalupníka ze Svučic čp. 24, a † Kateřiny roz. Šimonové ze Svučic, 31 let (opraveno z 24). Svolení vojenského velitelství ve Vídni 7. 12. 1853. Tužkou: „K prohlášení za mrtvého 18 6/12 89“.",
+  "shrnuti": "Oddáni 31. 1. 1854 v Pohoří: Josef Češka ze Svučic čp. 40, voják (c. k. vozatajský sbor ?, „batterie“ ?), 32 let, syn Josefa Češky, domkáře ze Svučic čp. 40, a † Anny roz. Sedláčkové z Hošovic; nevěsta Kateřina, dcera † Tomáše Balíka, chalupníka ze Svučic čp. 24, a † Kateřiny roz. Sýkorové ze Svučic, 31 let (opraveno z 24). Svolení vojenského velitelství ve Vídni 7. 12. 1853. Tužkou: „K prohlášení za mrtvého 18 6/12 89“.",
   "odkaz": "https://digi.ceskearchivy.cz/6555/80/1150/2002/120/0"
  },
  {
@@ -1126,7 +1126,17 @@
   "druh": "N",
   "datum": "7. 12. 1824",
   "nazev": "Křest Tomáše Balíka, Svučice čp. 24",
-  "shrnuti": "7. 12. 1824 ve Svučicích čp. 24 se narodil Tomáš, manželský syn Tomáše Balíka, chalupníka, a Kateřiny, dcery † Matěje Šimona, sedláka ze Svučic, a † Marie rozené Zajíčkové z Minic. Kmotři: Jan Zajíček, sedlák z Mišovic, a Marie …ová (?), chalupnice ze Svučic. U jména pozdější přípisek „† 6/10 1907“.",
+  "shrnuti": "7. 12. 1824 ve Svučicích čp. 24 se narodil Tomáš, manželský syn Tomáše Balíka, chalupníka, a Kateřiny, dcery † Matěje Sýkory, sedláka ze Svučic, a † Marie rozené Zajíčkové z Minic. Kmotři: Jan Zajíček, sedlák z Mišovic, a Marie …ová (?), chalupnice ze Svučic. U jména pozdější přípisek „† 6/10 1907“.",
   "odkaz": "https://digi.ceskearchivy.cz/6551/90/2400/1614/40/0"
+ },
+ {
+  "klic": "pohori_snatek_tomas_balik_katerina_sykorova_1812",
+  "svazek": "trebon_6555",
+  "snimek": 9,
+  "druh": "O",
+  "datum": "10. 5. 1812",
+  "nazev": "Sňatek Tomáše Balíka a Kateřiny Sýkorové, Svučice",
+  "shrnuti": "Oddáni 10. 5. 1812 v Pohoří: Tomáš Balík, chalupník ze Svučic čp. 4, katolík, svobodný, 21 let, a Kateřina Sýkorová, vlastní dcera Matěje Sýkory, sedláka ze Svučic, katolička, svobodná, 19 let. Svědci: Jakub Holub, … (?), a Jan Balík, chalupník ze Svučic (oba podepsáni křížky); oddával František Arnold (?), kaplan.",
+  "odkaz": "https://digi.ceskearchivy.cz/6555/9/1906/560/60/0"
  }
 ]
