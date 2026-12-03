@@ -75,7 +75,7 @@ Cestou se vyjasnila i malá záhada. Když se v roce 1865 v Uzeničkách u Blatn
 [Václav](/osoba/vaclav-ceska-1865/), farář zapsal jako Janovu matku „Dorotu Sedláčkovou“. Janův vlastní křest
 ale říká, že jeho maminka Anna byla dcerou [Doroty Sedláčkové](/osoba/dorota-sedlackova/) z Černívska – farář
 tedy jen zaměnil matku s babičkou. Václavova maminka [Marie Maňásková](/osoba/marie-manaskova-1837/) byla dcera ševce
-[Matěje Maňáska](/osoba/matej-manasek/) z Uzeniček čp. 19. Jan si ji vzal 1. února 1864 v Černívsku a týž farář
+[Matěje Maňáska](/osoba/matej-manasek-1801/) z Uzeniček čp. 19. Jan si ji vzal 1. února 1864 v Černívsku a týž farář
 tam Janovu matku zapsal také jako Dorotu. Jak obě větve Češků vedou ke stejnému páru, ukáže ve
 [stromu](/strom/) obrázek „Jak to je?“ u společných předků.
 
@@ -109,16 +109,25 @@ zopakovala: i Josef mladší sloužil u vojska, k sňatku v roce 1854 potřebova
 a rok před svatbou se stejně tak před svědky přihlásil ke svému synovi Janovi.
 
 ## Dvě Marie ze ševcovského domku
-V Uzeničkách čp. 19 bydleli ševci Maňáskovi – ševcovským mistrem byl [Matěj Maňásek](/osoba/matej-manasek/)
+V Uzeničkách čp. 19 bydleli ševci Maňáskovi – ševcovským mistrem byl [Matěj Maňásek](/osoba/matej-manasek-1801/)
 i jeho otec Josef. 8. ledna 1836 se Matějovi a jeho ženě Kateřině narodila dcera Marie a 5. října 1837 další
 dcera – a dostala opět jméno Marie. Stejné jméno se obvykle dávalo, až když starší sourozenec zemřel – a kniha
 zemřelých to potvrdila: první Marie zemřela 12. ledna 1836, pouhých pět dní po narození, na „psotník“ (tak se
 říkalo křečím malých dětí). Ta mladší je prapraprababička
 [Marie Maňásková](/osoba/marie-manaskova-1837/), která se v roce 1864 vdala za Jana Češku. Křty obou dcer
-prozradily i prarodiče: babička Barbora pocházela z Myštic u Blatné a dědeček z matčiny strany, Mikuláš,
+prozradily i prarodiče: babička Barbora pocházela z Myštic u Blatné a dědeček z matčiny strany, Vojtěch,
 byl v Uzeničkách obecním sluhou. Dědeček Josef Maňásek, rovněž švec, zemřel v čp. 19 roku 1847 v 76 letech.
 Ve stejném domku zemřela už v říjnu 1832 Barbora Maňásková, vdova po ševci, ve věku 96 let – nejspíš Josefova
 matka. Ševcovské řemeslo se tu tedy nejspíš dědilo po tři generace.
+
+Starší knihy narozených pak ukázaly, jak to v ševcovském domku vypadalo o generaci dřív. Matěj se narodil
+25. listopadu 1801 jako první z osmi dětí ševce Josefa a Barbory – po něm přišli Kateřina, Josef, Martin, Anna,
+Marie, Jan Nepomuk a nakonec v roce 1817 František. Babička Barbora byla dcera tkadlce Václava z Myštic a
+v zápisech se jmenuje Waylupková – dnes bychom psali Vejlupková (v pozdějších, hůř čitelných zápisech jsme ji
+nejdřív četli jako „Kylíčkovou“). A Matějova žena [Kateřina Řeznohová](/osoba/katerina-reznohova-1805/) přišla
+na svět v lednu 1805 v sousedním domku čp. 2 ještě před svatbou svých rodičů: farář ji zapsal jako nemanželskou,
+ale do kolonky otce připsal, že se k ní Vojtěch Řeznoha přihlásil. Do konce roku 1806 se rodiče vzali – bratr
+Tomáš už je v knize jako manželský syn. Kateřinin dědeček Josef Truš byl v Uzeničkách panským hajným.
 
 ## Pět týdnů před svatbou
 Prapraprababička [Marie Maňásková](/osoba/marie-manaskova-1837/) měla ještě před svatbou dvě děti. V červenci

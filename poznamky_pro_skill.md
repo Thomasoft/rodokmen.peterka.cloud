@@ -233,3 +233,15 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   `matriky.md` → Postup u knih bez rejstříku. (3) **Křížek u rodiče v zápisu může patřit jinému člověku stejného
   jména ze stejného domu** (Barbora † 1833 podle sňatku syna, ale v knize zemřelých jen 96letá Barbora, vdova, † 1832;
   manželka Barbora nenalezena) – křížek brát jako vodítko, ne doklad. Návrh do `metodika.md`.
+- **Kolo 97 (Černívsko N kn. 1–2, SOA Třeboň):** (1) **Nejistě čtené jméno ověř v dalších zápisech jiné ruky,
+  než na něm stavíš.** Ve křtech 1836/1837 jsme četli babičku „Kylíčková“, dědečka „Mikuláš“ a babičku „Tvaruž“
+  a založili podle toho tři předky; křty jejich dětí 1801–1819 (jiní písaři, jasnější písmo) daly Waylupková
+  (= Vejlupková), Vojtěch a Truš. Prakticky: u nového předka z jediného špatně čitelného zápisu hned zkusit
+  křty sourozenců / dětí v nejbližší knize a teprve pak psát jméno bez „(?)“; zápisy hledej podle čísla domu.
+  Návrh do `matriky.md` → Čtení písma („W/K, M/W a ž/š se v kurentu pletou; srovnej aspoň dva zápisy“).
+  (2) **Rejstřík s více částmi:** stará část písmene (kniha 1) může být na jiném snímku než nová (M: sn. 14 vs. 15)
+  – při „v rejstříku není“ projít i sousední snímky. (3) **Stejná kniha, jiný oddíl, jiné číslování snímků:** v N kn. 1
+  jsou snímky prohozené jen v oddílu Černívsko, v oddílu Uzeničky platí snímek = folio − 70 – mapu snímků psát do
+  popisu svazku po oddílech. (4) **Po zkrácení kontextu se ztratila podrobná čtení**, která byla jen v úvahách,
+  ne v souboru – musel jsem 6 snímků číst znovu. Návrh do skillu: přepis každého zápisu ukládat hned do
+  `pracovni/<kolo>_poznamky.md` (nebo rovnou do `prepisy` přes zapis.py), ne až na konci kola.
