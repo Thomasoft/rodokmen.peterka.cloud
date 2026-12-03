@@ -106,3 +106,10 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   snímek vždy ověřit mapu pag → snímek na jednom zápisu z rejstříku, než se uzavře „v rejstříku není“.
 - Malá nehoda: na jednořádkovou úpravu STAV.md jsem použil `sed -i` (zakázané pravidlem); výsledek v pořádku,
   ale správně má být nástroj Edit.
+- **Chybné čtení příjmení v kurentu se samo „potvrdilo“ (3. 12. 2026):** ve sňatcích 1853 a 1854 jsme přečetli
+  rodné příjmení matky „Šimonová“, pak jsme totéž „viděli“ i v křtu 1824 (čtení podle toho, co už bylo v datech).
+  Až nejstarší zápis (sňatek 1812, „Sykorowa … Matěge Sykory“) a ve sňatku 1854 slovo rozdělené na dva řádky
+  („Šýko-rowé“) ukázaly, že jde o **Sýkorovou** (vysoká smyčka = k, ne m). Návrh do `matriky.md` → Čtení písma:
+  shoda nejistého kurentového příjmení ve víc zápisech není důkaz, když druhé čtení vzniklo s prvním v hlavě;
+  příjmení ověřit na zápisu, kde je napsané nejzřetelněji (dělené slovo, latinka, jiný písař), a teprve pak
+  zakládat nové osoby s tím jménem.
