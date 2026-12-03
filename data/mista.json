@@ -226,5 +226,26 @@
   "lat": 49.4821,
   "lon": 14.0035,
   "osm": "Minice, okres Písek, Jihočeský kraj, Česko"
+ },
+ "Boudy": {
+  "re": "Boudy",
+  "dotaz": "Boudy, Česko",
+  "lat": 49.448,
+  "lon": 14.0355,
+  "osm": "Boudy, okres Písek, Jihočeský kraj, Česko"
+ },
+ "Horní Nerestce": {
+  "re": "Horní\\ Nerestce",
+  "dotaz": "Horní Nerestce, Česko",
+  "lat": 49.4937,
+  "lon": 14.0542,
+  "osm": "Horní Nerestce, Nerestce, okres Písek, Jihočeský kraj, Česko"
+ },
+ "Čimelice": {
+  "re": "Čimel",
+  "dotaz": "Čimelice, Česko",
+  "lat": 49.4726,
+  "lon": 14.0919,
+  "osm": "Čimelice, okres Písek, Jihočeský kraj, 398 04, Česko"
  }
 }

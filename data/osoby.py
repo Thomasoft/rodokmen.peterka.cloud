@@ -585,12 +585,28 @@ P = {
     59: dict(n="Marie Šatavová (?)", y="", st="doc",
              f=["selská dcera z Rástel čp. 10"], r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
              note="Matka Marie Procházkové (č. 29); v roce 1889 už nežila. Příjmení („rodem Šatava“) čteme nejistě."),
-    30: dict(n="Petr Balík", y="", st="doc",
-             f=["chalupník ve Svučicích čp. 24 (1901, 1928)", "postavení: střední – chalupník ve Svučicích čp. 24"], r=["pohori_snatek_jan_ceska_ruzena_balikova_1928", "pohori_krest_ruzena_balikova_1901"],
-             note="Otec Růženy Balíkové (č. 15); narodil se ve Svučicích čp. 24 (křest dcery 1901)."),
-    31: dict(n="Anna Varhaníková", y="", st="doc",
-             f=["z Rakovic čp. 7"], r=["pohori_snatek_jan_ceska_ruzena_balikova_1928", "pohori_krest_ruzena_balikova_1901"],
-             note="Matka Růženy Balíkové (č. 15); narodila se v Rakovicích čp. 7 (křest dcery 1901)."),
+    30: dict(n="Petr Balík", y="1868 – 1941", st="doc",
+             f=["* 29. 6. 1868 Svučice čp. 24", "× 7. 2. 1898 Čimelice, Anna Varhaníková; ženichovi 29 let",
+                "chalupník ve Svučicích čp. 24 (1898, 1901, 1928)", "rolník ve Svučicích čp. 24 (1941)",
+                "postavení: střední – chalupník ve Svučicích čp. 24",
+                "† 21. 8. 1941 Svučice čp. 24, 73 let",
+                "význam: celý život na rodné chalupě ve Svučicích čp. 24, kde byl chalupníkem už jeho otec Tomáš"],
+             r=["pohori_snatek_jan_ceska_ruzena_balikova_1928", "pohori_krest_ruzena_balikova_1901",
+                "pohori_krest_petr_balik_1868", "cimelice_snatek_petr_balik_anna_varhanikova_1898", "pohori_umrti_petr_balik_1941"],
+             note="Otec Růženy Balíkové (č. 15). Narodil se 29. 6. 1868 na chalupě ve Svučicích čp. 24 (Pohoří N kn. 7, "
+                  "sn. 311; rejstřík „Balík Petr 311“). 7. 2. 1898 se oženil v Čimelicích, farnosti nevěsty, s Annou "
+                  "Varhaníkovou z Rakovic čp. 7; svědkem mu byl Jan Sýkora, rolník ze Svučic čp. 4, odkud pocházela "
+                  "jeho babička Kateřina. Zemřel 21. 8. 1941 jako rolník na téže chalupě, 73 let (Pohoří Z kn. 14A, "
+                  "sn. 181); datum souhlasí s tužkovým přípiskem u jeho křtu."),
+    31: dict(n="Anna Varhaníková", y="* 1877", st="doc",
+             f=["* 18. 4. 1877 Rakovice čp. 7 (pokřtěna 19. 4. v Čimelicích)", "z Rakovic čp. 7",
+                "× 7. 2. 1898 Čimelice, Petr Balík; nevěstě 20 let"],
+             r=["pohori_snatek_jan_ceska_ruzena_balikova_1928", "pohori_krest_ruzena_balikova_1901",
+                "cimelice_krest_anna_varhanikova_1877", "cimelice_snatek_petr_balik_anna_varhanikova_1898",
+                "pohori_umrti_petr_balik_1941"],
+             note="Matka Růženy Balíkové (č. 15). Narodila se 18. 4. 1877 na chalupě v Rakovicích čp. 7, fara Čimelice "
+                  "(N kn. 11, sn. 93). Za Petra Balíka se vdávala ve 20 letech, ještě nezletilá – otec Jan k sňatku "
+                  "písemně svolil. V srpnu 1941 ovdověla; její úmrtí zatím nehledáno (Pohoří Z kn. 14A končí 1944)."),
     40: dict(n="Tomáš Bouda", y="", st="doc",
              f=["nájemník v Kníně čp. 23 (1877)", "sedník a domkář ve Velici čp. 39 (1905)", "postavení: chudší – nájemník, později domkář",
                 "v prosinci 1905 výměnkář ve Velici čp. 39"],
@@ -702,7 +718,7 @@ P = {
                 "† 6. 10. 1907 Svučice, 82 let, příčina: sešlost věkem",
                 "význam: celý život na rodné chalupě ve Svučicích čp. 24; s manželkou Marií spolu 54 let"],
              r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
-                "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896", "pohori_krest_tomas_balik_1824", "pohori_umrti_vaclav_balik_1858"],
+                "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896", "pohori_krest_tomas_balik_1824", "pohori_umrti_vaclav_balik_1858", "pohori_krest_petr_balik_1868", "cimelice_snatek_petr_balik_anna_varhanikova_1898"],
              note="Děd Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Sňatek 7. 2. 1853 v Pohoří, chalupu "
                   "čp. 24 převzal po otci Tomášovi. Zemřel 6. 10. 1907 jako výminkář na chalupě čp. 24, kde se podle "
                   "zápisu i narodil (Z kn. 14A, sn. 71). Křest 7. 12. 1824 Svučice čp. 24 (N kn. 6, sn. 90) s přípiskem "
@@ -716,7 +732,7 @@ P = {
                 "† 26. 1. 1920 Svučice, 86 let, příčina: marasmus (sešlost věkem)",
                 "význam: dožila se 86 let, z toho 67 let na chalupě ve Svučicích čp. 24"],
              r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
-                "pohori_krest_marie_zajickova_1833", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896", "pohori_umrti_vaclav_balik_1858"],
+                "pohori_krest_marie_zajickova_1833", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896", "pohori_umrti_vaclav_balik_1858", "pohori_krest_petr_balik_1868", "cimelice_snatek_petr_balik_anna_varhanikova_1898"],
              note="Babička Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Dcera sedláka Františka Zajíčka "
                   "z Mišovic čp. 12; při sňatku 1853 jí bylo 19 a oba rodiče už nežili. Křest 1833 našel rejstřík "
                   "narozených (index kn. 17, sn. 34: „Zajíčkowa Marye, pag. 8“). Zemřela 26. 1. 1920 jako vdova "
@@ -724,11 +740,20 @@ P = {
                   "potvrzuje přípisek „† 26/1 1920“ u křtu. Manžel Tomáš (č. 60) zemřel 6. 10. 1907 – vdovou "
                   "byla dvanáct let."),
     62: dict(n="Jan Varhaník", y="", st="doc",
-             f=["chalupník v Rakovicích čp. 7", "postavení: střední – chalupník v Rakovicích čp. 7"], r=["pohori_krest_ruzena_balikova_1901"],
-             note="Děd Růženy Balíkové (č. 15) z matčiny strany; křest 1901."),
-    63: dict(n="Marie Bočková (?)", y="", st="doc",
-             f=["z Boud (?) čp. 15"], r=["pohori_krest_ruzena_balikova_1901"],
-             note="Babička Růženy Balíkové (č. 15) z matčiny strany; křest 1901 – příjmení i obec čteny nejistě."),
+             f=["chalupník v Rakovicích čp. 7 (1877, 1898, 1901)", "postavení: střední – chalupník v Rakovicích čp. 7",
+                "syn † Martina Varhaníka, chalupníka z Rakovic čp. 7"],
+             r=["pohori_krest_ruzena_balikova_1901", "cimelice_krest_anna_varhanikova_1877",
+                "cimelice_snatek_petr_balik_anna_varhanikova_1898"],
+             note="Děd Růženy Balíkové (č. 15) z matčiny strany. Chalupu v Rakovicích čp. 7 (fara Čimelice) měl po otci "
+                  "Martinovi (křest dcery Anny 1877). V únoru 1898 ještě žil – podpisem svolil k sňatku nezletilé "
+                  "dcery. Jeho sňatek s Marií Bočkovou v Pohoří (farnost Boud) 1858–1875 podle rejstříku není "
+                  "(písmena B i V) – nejspíš v Čimelicích, nebo před rokem 1858."),
+    63: dict(n="Marie Bočková", y="", st="doc",
+             f=["z Boud čp. 15 (v zápisech „z Bud“)", "dcera Františka Bočka, sedláka z Boud čp. 15"],
+             r=["pohori_krest_ruzena_balikova_1901", "cimelice_krest_anna_varhanikova_1877",
+                "cimelice_snatek_petr_balik_anna_varhanikova_1898"],
+             note="Babička Růženy Balíkové (č. 15) z matčiny strany. Příjmení a dům potvrdily křest dcery Anny 1877 "
+                  "a její sňatek 1898 („Marie, rozená Bočkova z Bud č. 15“); Boudy u Mirovic patřily k faře Pohoří."),
     100: dict(n="Vojtěch Hevera", y="† před 1837", st="doc",
               f=["chalupník v Drahenicích čp. 4 (panství Březnice)", "postavení: střední – chalupník v Drahenicích",
                  "† před únorem 1837"],
@@ -759,7 +784,7 @@ P = {
                  "postavení: střední – chalupník ve Svučicích čp. 24",
                  "† 19. 1. 1854 Svučice čp. 24, 63 let, příčina: zápal plic"],
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812",
-                 "pohori_umrti_tomas_balik_1854", "pohori_umrti_katerina_balikova_1829", "pohori_krest_katerina_balikova_1830", "pohori_krest_matej_balik_1813", "pohori_krest_jan_balik_1814", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_umrti_martin_balik_1836", "pohori_umrti_frantiska_balikova_1837", "pohori_krest_martin_balik_1836", "pohori_snatek_jan_balik_josefa_klimova_1852"],
+                 "pohori_umrti_tomas_balik_1854", "pohori_umrti_katerina_balikova_1829", "pohori_krest_katerina_balikova_1830", "pohori_krest_matej_balik_1813", "pohori_krest_jan_balik_1814", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_umrti_martin_balik_1836", "pohori_umrti_frantiska_balikova_1837", "pohori_krest_martin_balik_1836", "pohori_snatek_jan_balik_josefa_klimova_1852", "pohori_krest_petr_balik_1868"],
               note="Otec Tomáše Balíka (č. 60). Oženil se 10. 5. 1812 v Pohoří, už jako chalupník ze Svučic (zapsán "
                    "dům čp. 4; svědkem Jan Balík, chalupník ze Svučic – příbuzný, nejspíš bratr; otec Jan zemřel už 14. 4. 1811). Chalupník ve "
                    "Svučicích čp. 24 při synově křtu 1824. Při sňatcích synů Jana 7. 9. 1852 a Tomáše 7. 2. 1853 žil (bez křížku); zemřel "
@@ -803,7 +828,7 @@ P = {
                  "chalupnice ve Svučicích čp. 24",
                  "† 7. 3. 1846 Svučice čp. 24, 52 let, příčina: úbytě (?)"],
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812",
-                 "pohori_umrti_katerina_balikova_1846", "pohori_umrti_katerina_balikova_1829", "pohori_krest_katerina_balikova_1830", "pohori_krest_matej_balik_1813", "pohori_krest_jan_balik_1814", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_umrti_martin_balik_1836", "pohori_umrti_frantiska_balikova_1837", "pohori_krest_martin_balik_1836", "pohori_snatek_jan_balik_josefa_klimova_1852"],
+                 "pohori_umrti_katerina_balikova_1846", "pohori_umrti_katerina_balikova_1829", "pohori_krest_katerina_balikova_1830", "pohori_krest_matej_balik_1813", "pohori_krest_jan_balik_1814", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_umrti_martin_balik_1836", "pohori_umrti_frantiska_balikova_1837", "pohori_krest_martin_balik_1836", "pohori_snatek_jan_balik_josefa_klimova_1852", "pohori_krest_petr_balik_1868"],
               note="Matka Tomáše Balíka (č. 60) a Kateřiny Balíkové. Příjmení ve čtyřech zápisech: vlastní sňatek "
                    "1812 „Kateřina Sykorowa, wlastní dcera Matěge Sykory, sedláka z Swudic“, křest syna 1824, sňatky "
                    "dětí 1853 a 1854 („Šýko-rowé“). Dřív jsme ho v kurentu mylně četli jako Šimonová (opraveno "
@@ -846,7 +871,7 @@ P = {
                  "pohori_krest_frantisek_zajicek_1842", "pohori_umrti_frantisek_zajicek_1841",
                  "pohori_umrti_frantisek_zajicek_1843", "pohori_snatek_frantisek_zajicek_marie_skvarova_1822",
                  "pohori_krest_terezie_zajickova_1824", "pohori_krest_jakub_zajicek_1826",
-                 "pohori_umrti_jan_zajicek_1834", "pohori_umrti_marie_zajickova_1834", "pohori_krest_josef_zajicek_1829"],
+                 "pohori_umrti_jan_zajicek_1834", "pohori_umrti_marie_zajickova_1834", "pohori_krest_josef_zajicek_1829", "pohori_krest_petr_balik_1868"],
               note="Otec Marie Zajíčkové (č. 61) – sedlák, tedy majitel celého statku Mišovice čp. 12. Křty dětí "
                    "jmenují jeho rodiče Jana Zajíčka a Marii roz. Hrůzovou (?); oba zemřeli roku 1834 (leden a "
                    "30. 3.), pak statek převzal František. Děti v Pohoří: Terezie 21. 2. 1824, Jakub 2. 5. 1826, "
@@ -861,12 +886,37 @@ P = {
                  "× 15. 10. 1822 Pohoří, František Zajíček; nevěstě 16 let", "† před 7. 2. 1853"],
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_krest_marie_zajickova_1833",
                  "pohori_krest_augustin_zajicek_1837", "pohori_snatek_frantisek_zajicek_marie_skvarova_1822",
-                 "pohori_krest_terezie_zajickova_1824", "pohori_krest_jakub_zajicek_1826", "pohori_krest_josef_zajicek_1829"],
+                 "pohori_krest_terezie_zajickova_1824", "pohori_krest_jakub_zajicek_1826", "pohori_krest_josef_zajicek_1829", "pohori_krest_petr_balik_1868"],
               note="Matka Marie Zajíčkové (č. 61). Rodné příjmení čteme v šesti zápisech (1822, 1824, 1826, 1833, 1837, "
                    "1853) shodně, ale v kurentu nejistě – Škvárová, v křtu 1826 spíš „Šwárowi“ (tedy možná Švárová); "
                    "otec byl sedlák ve Svučicích a při její svatbě 1822 už nežil. Vdávala se v 16 letech; děti: "
                    "Terezie 1824, Jakub 1826, Josef 1829, Marie 1833, Augustin 1837, Terezie 1839, František 1842. "
-                   "Úmrtí v rejstříku zemřelých Z 1847–1855 není."),
+                   "Úmrtí v rejstříku zemřelých Z 1847–1855 není. Křest vnuka Petra Balíka 1868 (čitelné latinkové "
+                   "písmo) ji jmenuje „Marie rozené Švárovy (?) z Svůdčic č. 10“ – mluví to spíš pro Švárovou."),
+    124: dict(n="Martin Varhaník", y="† před 1877", st="doc",
+              f=["chalupník v Rakovicích čp. 7", "postavení: střední – chalupník v Rakovicích čp. 7", "† před 18. 4. 1877"],
+              r=["cimelice_krest_anna_varhanikova_1877"],
+              note="Otec Jana Varhaníka (č. 62) podle křtu vnučky Anny 1877 (fara Čimelice), už zesnulý. Chalupa "
+                   "v Rakovicích čp. 7 zůstala v rodině – hospodařil na ní syn Jan (1877, 1898); jeho dcera Anna se "
+                   "odtud v roce 1898 provdala za Petra Balíka do Svučic."),
+    125: dict(n="Marie Pragerová (?)", y="† před 1877", st="doc",
+              f=["z Horních Nerestec čp. 7", "† před 18. 4. 1877"],
+              r=["cimelice_krest_anna_varhanikova_1877"],
+              note="Matka Jana Varhaníka (č. 62) podle křtu vnučky Anny 1877 („† Marie rodem Prager (?) z Horních "
+                   "Nerestec č. 7“), už zesnulá; příjmení čteno nejistě. Horní Nerestce sousedí s Dolními Nerestcemi, "
+                   "odkud byla Anna Krákorová (č. 13)."),
+    126: dict(n="František Boček", y="", st="doc",
+              f=["sedlák v Boudách čp. 15", "postavení: zámožný – sedlák, statek Boudy čp. 15"],
+              r=["cimelice_krest_anna_varhanikova_1877"],
+              note="Otec Marie Bočkové (č. 63) podle křtu vnučky Anny 1877 – v roce 1877 ještě žil (bez křížku). "
+                   "Kmotrem Anny byl „Franz B…k (?), gruntovník z Bud č. 15“, nejspíš on sám. V rejstříku oddaných "
+                   "Pohoří jsou dva jiné sňatky Františků Bočků (1859 s Barborou Vaňáčovou, 1871 s Marií Bidlovou) – "
+                   "vztah k němu nezjištěn."),
+    127: dict(n="Marie Šimsová (?)", y="", st="doc",
+              f=["ze Střížovic (?) čp. 3, okres Blatná"],
+              r=["cimelice_krest_anna_varhanikova_1877"],
+              note="Matka Marie Bočkové (č. 63) podle křtu vnučky Anny 1877 („Marie rodem Šimsa (?) ze Střížovic (?) "
+                   "č. 3, okres Blatná“); příjmení i obec čteny nejistě."),
     244: dict(n="Jan Zajíček", y="asi 1761 – 1834", st="doc",
               f=["sedlák v Mišovicích čp. 12", "postavení: zámožný – sedlák v Mišovicích",
                  "† 1/1834 Mišovice čp. 12, 73 let, příčina: stáří"],

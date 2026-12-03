@@ -42,6 +42,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   Když skript selže nebo kontrola na konci nevrátí 401, znovu naslepo nenasazovat – nahlásit Tomášovi. Citlivé
   údaje (hlášky `CITLIVÉ`) dál schvaluje Tomáš přes `web.json` → `citlive_schvaleno`; heslo neměnit. Před nasazením
   commit (viz Git výše).
+- **Rozhodnuto (Tomáš 3. 12. 2026: „Ano, ponechat“):** zmínka o sebevraždě Jana Balíka († 31. 8. 1896, SIDE k=30)
+  na webu **zůstává** ve stávající ohleduplné formě. Znovu se na to neptat; text nezostřovat ani nerozvádět.
 - `./nasadit_nuc.sh` si před sestavením stáhne z NUCu **`data/potomci.json`** (příznak „🔎 Hledat potomky“, který
   rodina zapíná na stránce osoby; na NUCu `/var/www/rodokmen.peterka.cloud/stav/potomci.json`, API `nuc/potomci.php`,
   v `nuc-nginx.conf` `location = /api/potomci`). Aktuální stav: `ssh nuc cat /var/www/rodokmen.peterka.cloud/stav/potomci.json`.
@@ -114,7 +116,20 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 4. kolo):** 115 osob, 150 zápisů, 28 svazků, deník ř. 1–85;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 4. kolo):** 119 osob, 154 zápisů, 30 svazků, deník ř. 1–86;
+  pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
+  Jelmo/Kateřina Nováková (k137).
+  - **Hotovo 3. 12. (deník ř. 86) – Petr Balík (č. 30) a Anna Varhaníková (č. 31):** Petr * 29. 6. 1868 Svučice
+    čp. 24 (N kn. 7 sn. 311), × 7. 2. 1898 Čimelice (O kn. 15A, id 9622, sn. 122), † 21. 8. 1941 tamtéž, 73 let
+    (Z kn. 14A, id 11191, sn. 181). Anna * 18. 4. 1877 Rakovice čp. 7 (Čimelice N kn. 11, id 2985, sn. 93). Nová
+    7. generace: **Martin Varhaník** (č. 124) a **Marie Pragerová (?)** z Horních Nerestec (č. 125), **František
+    Boček, sedlák v Boudách čp. 15** (č. 126) a **Marie Šimsová (?)** ze Střížovic (?) u Blatné (č. 127). Č. 63
+    potvrzena jako Marie Bočková z Boud; č. 123 spíš Švárová. **Další krok tady:** sňatek Jana Varhaníka × Marie
+    Bočkové (asi 1860–1876) – Čimelice O kn. 15 (1849–1880, s indexem; id zjistit na stránce obce Rakovice/Čimelice)
+    nebo Pohoří O kn. 10 před 1858; křest Jana Varhaníka a Marie Bočkové (Čimelice N kn. 9/10, Pohoří N kn. 6/7);
+    Petrovi sourozenci (rejstřík B Pars II, folia 245–329, deník ř. 86); úmrtí Anny Varhaníkové po 1941 (mladší
+    lhůty – matriční úřad). Pak ostatní linie 6. gen.: Krákorovi/Vojčkovi (Mirovice), Češka/Maňásková,
+    Procházka/Šatavová.
   - **Hotovo 3. 12. (deník ř. 85) – Balíkovi ze Svučic doplněni:** křest Martina 13. 11. 1836; **Matěj Sýkora
     (č. 242) † 30. 5. 1818 Svučice čp. 4**, sedlák, 70 let; Jan (syn č. 120) se narodil **24. 1. 1815** (ne 1814;
     klíč `pohori_krest_jan_balik_1814` zůstal), × 7. 9. 1852 Josefa Klímová z Minic čp. 2, syn František † 1856;

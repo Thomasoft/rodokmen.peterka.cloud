@@ -261,3 +261,11 @@ Ve starém zápisu sňatku z roku 1837, psaném kurentem, jsme jméno otce prapr
 z **Drahenic čp. 4** – vesnice u Březnice, tehdy v Plzeňském kraji a na březnickém panství. Martin se do Svučic
 přiženil a v roce 1852 bydlel v domku tchána, domkáře Jana Štěpána (čp. 44). Pro prababičku
 [Marii Heverovou](/osoba/marie-heverova/) to dává stopu: v Pohoří se nenarodila, mohla se narodit právě u Březnice.
+
+## Svatba s tátovým podpisem
+Prapradědeček [Petr Balík](/osoba/petr-balik-1868/) ze Svučic si 7. února 1898 vzal v Čimelicích dvacetiletou
+[Annu Varhaníkovou](/osoba/anna-varhanikova-1877/) z chalupy v Rakovicích čp. 7. Plnoletost tehdy začínala až ve
+24 letech, a tak se pod oddací zápis před oběma svědky podepsal i nevěstin otec [Jan Varhaník](/osoba/jan-varhanik/)
+– že s dceřiným sňatkem souhlasí. Petr si o dva týdny dřív vyzvedl na faře v Pohoří křestní list a farář si to
+tužkou poznamenal přímo k jeho křtu z roku 1868. Novomanželé pak celý život hospodařili na Petrově rodné chalupě
+ve Svučicích čp. 24, kde se jim v roce 1901 narodila dcera [Růžena](/osoba/ruzena-balikova-1901/).
