@@ -113,3 +113,5 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   shoda nejistého kurentového příjmení ve víc zápisech není důkaz, když druhé čtení vzniklo s prvním v hlavě;
   příjmení ověřit na zápisu, kde je napsané nejzřetelněji (dělené slovo, latinka, jiný písař), a teprve pak
   zakládat nové osoby s tím jménem.
+- **Rejstřík: posun folio → snímek se v knize mění (3. 12. 2026):** v Pohoří N kn. 6 platí na začátku snímek = folio + 3, od asi fol. 89 už folio + 4 (fol. 89 = sn. 93, 101 = 105, 102 = 106, 123 = 127, 136 = 140). Když na očekávaném snímku zápis není, zkusit sousední snímek dřív, než se uzavře „nenašel“; rok v rejstříku navíc může být špatně čtený („Ignác 1823“ byl ve skutečnosti 1826). Návrh do `matriky.md`: mapu folio → snímek ověřovat průběžně, ne jen na začátku knihy.
+- **Nefunkční odkazy v `zajimavosti.md` po změně roku narození:** adresa osoby (`/osoba/jmeno-rok/`) se odvozuje z roku v `y`; po upřesnění roku se starší odkazy v zajímavostech rozbijí. `kontrola.py` to nehlásí, ozve se až `npm run data` („POZOR: nefunkční odkaz“) – návrh: kontrolovat odkazy `/osoba/…` v markdownu už v `kontrola.py`.
