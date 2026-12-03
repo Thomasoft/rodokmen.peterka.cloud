@@ -100,7 +100,19 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 dopoledne, 2. kolo):** 107 osob, 102 zápisů, 25 svazků, deník ř. 1–70;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 poledne, 3. kolo):** 111 osob, 105 zápisů, 25 svazků, deník ř. 1–73;
+  - **Hotovo 3. 12. (deník ř. 71–73) – křty z Pohoří N kn. 7 (1832–1873, id 6552, snímek = pagina; rejstřík
+    narozených v indexu kn. 17: H sn. 10–12, Z sn. 34–35, W sn. 32):** **Marie Zajíčková (č. 61) * 17. 2. 1833
+    Mišovice čp. 12** (přípisek „† 26/1 1920“ – ověřit v Z), bratr Augustin 1837 → **8. generace: č. 244–247**
+    (Jan Zajíček, sedlák Mišovice × Marie Hrůzová ?; Jan Škvára ?, sedlák Svučice × Eleonora ? Lam…ová ? z Drahonic ?).
+    **Františka Heverová * 10. 8. 1852 Svučice čp. 44** (čitelná latinka) → **oprava č. 100: Vojtěch (ne Matěj)
+    Hevera, chalupník z Drahenic čp. 4 u Březnice**, č. 101 Anna Kudějová (?), č. 103 Josefa Kubátová (?).
+    Negativní: Václav Češka 1846 (fol. 58) je jiný muž (52 let, Uzenice); **Marie Heverová (č. 25) v rejstříku
+    narozených Pohoří 1836–1872 není** → Drahenice (SOA Praha, eBadatelna – přihlásit Tomáš) nebo vynechána.
+  - **Další krok:** další děti Zajíčků z Mišovic (rejstřík Z: Josef pag. 49, Terezie 60/68, František 86, Marie 101,
+    Matěj 110… – v Mišovicích víc rodin, ověřit čp. 12); úmrtí Marie Balíkové roz. Zajíčkové 26. 1. 1920 (Pohoří Z);
+    Hevera Josef pag. 317 (1869/70); sňatek č. 24 × Barbora Tuháčková – fara Uzeniček.
+- **Stav 3. 12. 2026 dopoledne (2. kolo):** 107 osob, 102 zápisů, 25 svazků, deník ř. 1–70;
   - **Hotovo 3. 12. (deník ř. 69–70) – matčina strana do šířky, 6. → 7. generace:** Pohoří O kn. 10 (1808–1858,
     id 6555, snímek = folio + 3; rejstřík v indexu kn. 17 id 6562: C/Č sn. 69, H sn. 74, P sn. 81): **Martin Hevera
     × Marie Štěpánová 9. 2. 1837** (sn. 45) → č. 100–103 (Matěj ? Hevera, Anna …, Jan Štěpán domkář Svučice, Josefa ?

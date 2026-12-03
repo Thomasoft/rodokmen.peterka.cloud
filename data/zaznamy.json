@@ -996,7 +996,7 @@
   "druh": "O",
   "datum": "9. 2. 1837",
   "nazev": "Sňatek Martina Hevery a Marie Štěpánové, Svučice",
-  "shrnuti": "Oddáni 9. 2. 1837 (měsíc psán zkratkou „dto“ pod 7. únorem) v Pohoří: Martin Hevera ze Svučic čp. 4 (?), 36 let, syn † Matěje (?) Hevery, domkáře (?) ve Svučicích, a † Anny roz. …ové (?); nevěsta Marie, dcera Jana Štěpána, domkáře ze Svučic, a Josefy (?) roz. Kubákové (?) z Bezdědic (?), 24 let, ze Svučic čp. 44 (?). Pozdější tužková poznámka u nevěsty „nar. 24/11 1811 (?)“.",
+  "shrnuti": "Oddáni 9. 2. 1837 (měsíc psán zkratkou „dto“ pod 7. únorem) v Pohoří: Martin Hevera ze Svučic čp. 4 (?), 36 let, syn † Matěje (?) Hevery (podle čitelného křtu vnučky 1852 správně † Vojtěcha Hevery, chalupníka z Drahenic čp. 4), a † Anny roz. …ové (?); nevěsta Marie, dcera Jana Štěpána, domkáře ze Svučic, a Josefy (?) roz. Kubákové (?) z Bezdědic (?), 24 let, ze Svučic čp. 44 (?). Pozdější tužková poznámka u nevěsty „nar. 24/11 1811 (?)“.",
   "odkaz": "https://digi.ceskearchivy.cz/6555/45/1150/964/110/0"
  },
  {
@@ -1018,5 +1018,35 @@
   "nazev": "Sňatek Josefa Češky a Kateřiny Balíkové, Svučice čp. 40",
   "shrnuti": "Oddáni 31. 1. 1854 v Pohoří: Josef Češka ze Svučic čp. 40, voják (c. k. vozatajský sbor ?, „batterie“ ?), 32 let, syn Josefa Češky, domkáře ze Svučic čp. 40, a † Anny roz. Sedláčkové z Hošovic; nevěsta Kateřina, dcera † Tomáše Balíka, chalupníka ze Svučic čp. 24, a † Kateřiny roz. Šimonové ze Svučic, 31 let (opraveno z 24). Svolení vojenského velitelství ve Vídni 7. 12. 1853. Tužkou: „K prohlášení za mrtvého 18 6/12 89“.",
   "odkaz": "https://digi.ceskearchivy.cz/6555/80/1150/2002/120/0"
+ },
+ {
+  "klic": "pohori_krest_marie_zajickova_1833",
+  "svazek": "trebon_6552",
+  "snimek": 8,
+  "druh": "N",
+  "datum": "17. 2. 1833",
+  "nazev": "Křest Marie Zajíčkové, Mišovice čp. 12",
+  "shrnuti": "Narozena 17. 2. 1833 (první, zúžený sloupec), pokřtěna 25. 2. 1833 v Pohoří: Marie, dcera Františka Zajíčka, sedláka v Mišovicích čp. 12, syna Jana Zajíčka, sedláka z Mišovic, a Marie roz. Hrůzové (?) z … (obec nečtena); matka Marie, dcera † Jana Škváry (?), sedláka ze Svučic, a Eleonory (?) roz. Lam…ové (?) z Drahonic (?). Kmotři Kateřina Výborná (?), selka ze Svučic, a Josef Kosa (?), chalupník (?). Pozdější přípisek u jména: „† 26/1 1920“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/8/1550/2612/120/0"
+ },
+ {
+  "klic": "pohori_krest_augustin_zajicek_1837",
+  "svazek": "trebon_6552",
+  "snimek": 40,
+  "druh": "N",
+  "datum": "28. 1. 1837",
+  "nazev": "Křest Augustina Zajíčka, Mišovice čp. 12",
+  "shrnuti": "28. 1. 1837 v Pohoří (datum ve sloupci zrození/křtu): Augustin, syn Františka Zajíčka, sedláka v Mišovicích čp. 12, syna † Jana Zajíčka, sedláka z Mišovic, a † Marie roz. Hrůzové (?); matka Marie, dcera † Jana Škváry (?), sedláka ze Svučic, a Eleonory (?) roz. Lam…ové (?) z Drahonic (?). Kmotři Jan Výborný (?), sedlák ze Svučic, a Marie Kosová (?), chalupnice. U jména křížek (zemřel, datum neuvedeno).",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/40/1550/1910/150/0"
+ },
+ {
+  "klic": "pohori_krest_frantiska_heverova_1852",
+  "svazek": "trebon_6552",
+  "snimek": 183,
+  "druh": "N",
+  "datum": "10. 8. 1852",
+  "nazev": "Křest Františky Heverové, Svučice čp. 44",
+  "shrnuti": "Narozena i pokřtěna 10. 8. 1852 v Pohoří: Františka, dcera Martina Hevery, domkáře ve Svučicích čp. 44, syna † Vojtěcha Hevery, chalupníka z Drahenic čp. 4 (kraj plzeňský, panství březnické), a † Anny roz. Kudějové (?) z Dožic (?); matka Marie, dcera † Jana Štěpána, domkáře ze Svučic čp. 44 (kraj plzeňský, panství březnické), a Josefy roz. Kubátové (?) z Vohar…ně (?). Křtil farář Jan Štěpán.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/183/1850/1594/110/0"
  }
 ]

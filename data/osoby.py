@@ -536,7 +536,9 @@ P = {
     25: dict(n="Marie Heverová", y="", st="doc",
              f=["ze Svučic čp. 23"], r=["mirovice_snatek_josef_ceska_anna_krakorova_1912", "pohori_krest_josef_ceska_1888"],
              note="Matka Josefa Češky; údaje z křtu syna 1888 a jeho sňatku 1912 (v matrikách „Svůdčice“; ve sňatku "
-                  "1912 nejdřív čteno „Srudláč“)."),
+                  "1912 nejdřív čteno „Srudláč“). Dcera Martina Hevery a Marie Štěpánové (sňatek 1837). V rejstříku "
+                  "narozených fary Pohoří 1836–1872 není (je tam jen sestra Františka 1852) – narodila se nejspíš "
+                  "jinde, snad v Drahenicích odkud byl otec (SOA Praha), nebo ji rejstřík vynechal."),
     26: dict(n="Václav Krákora", y="", st="doc",
              f=["dělník v Dolních Nerestcích čp. 24 (1892)", "domkář v Dolních Nerestcích čp. 21 (1912)", "postavení: chudší – dělník, později domkář"],
              r=["mirovice_krest_anna_krakorova_1892", "mirovice_snatek_josef_ceska_anna_krakorova_1912"],
@@ -664,15 +666,23 @@ P = {
              note="Babička Josefa Češky (č. 12) z otcovy strany. Hošovice potvrdil křest vnuka 1857 („z Hošovic "
                   "okresu blatenského“); sňatek syna Tomáše 1871 uvádí „z Černíška (?) č. 1“. V roce 1857 už nežila."),
     50: dict(n="Martin Hevera", y="* asi 1801", st="doc",
-             f=["ze Svučic čp. 4 (?) (1837)", "× 9. 2. 1837 Pohoří, Marie Štěpánová; ženichovi 36 let",
-                "domkář ve Svučicích čp. 23", "postavení: chudší – domkář ve Svučicích čp. 23"],
-             r=["pohori_krest_josef_ceska_1888", "pohori_snatek_martin_hevera_marie_stepanova_1837"],
+             f=["rodem z Drahenic u Březnice (syn chalupníka z čp. 4)",
+                "ze Svučic čp. 4 (?) (1837)", "× 9. 2. 1837 Pohoří, Marie Štěpánová; ženichovi 36 let",
+                "domkář ve Svučicích čp. 44 (1852)", "domkář ve Svučicích čp. 23 (1888)",
+                "postavení: chudší – domkář ve Svučicích čp. 23"],
+             r=["pohori_krest_josef_ceska_1888", "pohori_snatek_martin_hevera_marie_stepanova_1837",
+                "pohori_krest_frantiska_heverova_1852"],
              note="Děd Josefa Češky (č. 12) z matčiny strany; v křtu 1888 jméno nad řádkem opraveno z „Matěje“ na "
-                  "„Martina“. Sňatek 9. 2. 1837 v Pohoří (36 let → * asi 1801); otec Matěj (?) Hevera, matka Anna. "
-                  "V rejstříku oddaných je ještě Matěj Hevera 1844 (fol. 55, nečteno) – snad bratr."),
+                  "„Martina“. Sňatek 9. 2. 1837 v Pohoří (36 let → * asi 1801). Podle čitelného křtu dcery Františky "
+                  "1852 byl synem † Vojtěcha Hevery, chalupníka z Drahenic čp. 4, a † Anny roz. Kudějové (?); "
+                  "v roce 1852 bydlel v domku tchána Jana Štěpána, Svučice čp. 44. V rejstříku narozených Pohoří "
+                  "1836–1872 je z Heverů jen Františka 1852 (a Josef 1869/70, asi vnuk) – kde se narodily ostatní "
+                  "děti včetně prababičky Marie (č. 25), zatím nevíme. V rejstříku oddaných je ještě Matěj Hevera "
+                  "1844 (fol. 55, nečteno) – snad bratr."),
     51: dict(n="Marie Štěpánová", y="* asi 1812", st="doc",
-             f=["ze Svučic čp. 44 (?) (1837)", "× 9. 2. 1837 Pohoří, Martin Hevera; nevěstě 24 let", "ze Svučic čp. 42"],
-             r=["pohori_krest_josef_ceska_1888", "pohori_snatek_martin_hevera_marie_stepanova_1837"],
+             f=["ze Svučic čp. 44 (1837, 1852)", "× 9. 2. 1837 Pohoří, Martin Hevera; nevěstě 24 let", "ze Svučic čp. 42 (1888)"],
+             r=["pohori_krest_josef_ceska_1888", "pohori_snatek_martin_hevera_marie_stepanova_1837",
+                "pohori_krest_frantiska_heverova_1852"],
              note="Babička Josefa Češky (č. 12) z matčiny strany; v křtu 1888 jméno nad řádkem opraveno z „Anny“ na "
                   "„Marie“. Dcera domkáře Jana Štěpána ze Svučic; při sňatku 1837 24 let (tužková poznámka v knize: "
                   "nar. 24. 11. 1811 – čteno nejistě)."),
@@ -684,34 +694,46 @@ P = {
              note="Děd Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Sňatek 7. 2. 1853 v Pohoří (27 let → "
                   "* asi 1826), chalupu čp. 24 převzal po otci Tomášovi. Jeho sestra Kateřina se 1854 vdala za Josefa "
                   "Češku, bratra prapraděda Václava (č. 24)."),
-    61: dict(n="Marie Zajíčková", y="* asi 1834", st="doc",
-             f=["z Mišovic čp. 12", "bytem ve Svučicích čp. 29 (1853)", "× 7. 2. 1853 Pohoří, Tomáš Balík; nevěstě 19 let"],
-             r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853"],
+    61: dict(n="Marie Zajíčková", y="1833 – 1920 (?)", st="doc",
+             f=["* 17. 2. 1833 Mišovice čp. 12 (pokřtěna 25. 2. v Pohoří)", "bytem ve Svučicích čp. 29 (1853)",
+                "× 7. 2. 1853 Pohoří, Tomáš Balík; nevěstě 19 let",
+                "† 26. 1. 1920 (?) – podle pozdějšího přípisku u křtu, 86 let"],
+             r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
+                "pohori_krest_marie_zajickova_1833"],
              note="Babička Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Dcera sedláka Františka Zajíčka "
-                  "z Mišovic čp. 12; při sňatku 1853 jí bylo 19 a oba rodiče už nežili."),
+                  "z Mišovic čp. 12; při sňatku 1853 jí bylo 19 a oba rodiče už nežili. Křest 1833 našel rejstřík "
+                  "narozených (index kn. 17, sn. 34: „Zajíčkowa Marye, pag. 8“). U jména je pozdější přípisek "
+                  "„† 26/1 1920“ – úmrtí zatím neověřeno v knize zemřelých."),
     62: dict(n="Jan Varhaník", y="", st="doc",
              f=["chalupník v Rakovicích čp. 7", "postavení: střední – chalupník v Rakovicích čp. 7"], r=["pohori_krest_ruzena_balikova_1901"],
              note="Děd Růženy Balíkové (č. 15) z matčiny strany; křest 1901."),
     63: dict(n="Marie Bočková (?)", y="", st="doc",
              f=["z Boud (?) čp. 15"], r=["pohori_krest_ruzena_balikova_1901"],
              note="Babička Růženy Balíkové (č. 15) z matčiny strany; křest 1901 – příjmení i obec čteny nejistě."),
-    100: dict(n="Matěj (?) Hevera", y="† před 1837", st="doc",
-              f=["domkář (?) ve Svučicích", "† před únorem 1837"],
-              r=["pohori_snatek_martin_hevera_marie_stepanova_1837"],
-              note="Otec Martina Hevery (č. 50) podle jeho sňatku 1837 („syn po † Matějovi (?) Hewerowi“); křestní "
-                   "jméno i povolání čteme v kurentu nejistě."),
-    101: dict(n="Anna (příjmení nečteno)", y="† před 1837", st="doc",
-              f=["† před únorem 1837"], r=["pohori_snatek_martin_hevera_marie_stepanova_1837"],
-              note="Matka Martina Hevery (č. 50); rodné příjmení a obec ve sňatku 1837 nepřečteny („…owy z …“)."),
-    102: dict(n="Jan Štěpán", y="", st="doc",
-              f=["domkář ve Svučicích (1837)", "postavení: chudší – domkář ve Svučicích"],
-              r=["pohori_snatek_martin_hevera_marie_stepanova_1837"],
-              note="Otec Marie Štěpánové (č. 51) podle jejího sňatku 1837. Svědkem při sňatku Josefa Češky 1854 byl "
-                   "„Jan Štěpán“ – snad on nebo syn."),
-    103: dict(n="Josefa (?) Kubáková (?)", y="", st="doc",
-              f=["z Bezdědic (?)"], r=["pohori_snatek_martin_hevera_marie_stepanova_1837"],
-              note="Matka Marie Štěpánové (č. 51) podle jejího sňatku 1837; křestní jméno, příjmení i obec čteny "
-                   "nejistě (snad Bezdědovice u Blatné)."),
+    100: dict(n="Vojtěch Hevera", y="† před 1837", st="doc",
+              f=["chalupník v Drahenicích čp. 4 (panství Březnice)", "postavení: střední – chalupník v Drahenicích",
+                 "† před únorem 1837"],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
+              note="Otec Martina Hevery (č. 50). Kurentový sňatek 1837 jsme četli „po † Matějovi (?)“, čitelný křest "
+                   "vnučky Františky 1852 ale jasně píše „syn † Vojtěcha Hevery, chalupníka z Drahenic č. 4, kraje "
+                   "plzeňského, panství březnického“. Drahenice leží u Březnice (okres Příbram) – matriky jsou "
+                   "v SOA Praha."),
+    101: dict(n="Anna Kudějová (?)", y="† před 1837", st="doc",
+              f=["z Dožic (?)", "† před únorem 1837"],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
+              note="Matka Martina Hevery (č. 50); rodné příjmení a obec podle křtu vnučky 1852 („Anny roz. Kudějove "
+                   "z Dožic“ ?), v kurentovém sňatku 1837 nepřečteny."),
+    102: dict(n="Jan Štěpán", y="† před 1852", st="doc",
+              f=["domkář ve Svučicích čp. 44 (1837)", "postavení: chudší – domkář ve Svučicích čp. 44", "† před 10. 8. 1852"],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
+              note="Otec Marie Štěpánové (č. 51) podle jejího sňatku 1837 a křtu vnučky 1852 (už zesnulý). Jmenovec "
+                   "farář Jan Štěpán, který v Pohoří křtil (1833, 1852), příbuzný není; „Jan Štěpán“ u sňatku 1854 "
+                   "je nejspíš on."),
+    103: dict(n="Josefa Kubátová (?)", y="", st="doc",
+              f=["z Vohar…ně (?)"],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
+              note="Matka Marie Štěpánové (č. 51). Sňatek 1837 (kurent) čteme „Jozefy (?) roz. Kubákowy (?) z Bezdědic "
+                   "(?)“, křest vnučky 1852 „Josefy roz. Kubátové z Vohar-ně (?)“ – příjmení i obec zůstávají nejisté."),
     120: dict(n="Tomáš Balík", y="† 1853/1854", st="doc",
               f=["chalupník ve Svučicích čp. 24 (1853)", "postavení: střední – chalupník ve Svučicích čp. 24",
                  "† mezi 7. 2. 1853 a 31. 1. 1854"],
@@ -724,12 +746,40 @@ P = {
               note="Matka Tomáše Balíka (č. 60) a Kateřiny Balíkové; příjmení „Šimonová“ shodně ve dvou zápisech "
                    "1853 a 1854."),
     122: dict(n="František Zajíček", y="† před 1853", st="doc",
-              f=["sedlák v Mišovicích čp. 12", "postavení: zámožný – sedlák, statek Mišovice čp. 12", "† před 7. 2. 1853"],
-              r=["pohori_snatek_tomas_balik_marie_zajickova_1853"],
-              note="Otec Marie Zajíčkové (č. 61) podle jejího sňatku 1853 – sedlák, tedy majitel celého statku."),
+              f=["sedlák v Mišovicích čp. 12 (1833, 1837)", "postavení: zámožný – sedlák, statek Mišovice čp. 12",
+                 "syn Jana Zajíčka, sedláka z Mišovic", "† před 7. 2. 1853"],
+              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_krest_marie_zajickova_1833",
+                 "pohori_krest_augustin_zajicek_1837"],
+              note="Otec Marie Zajíčkové (č. 61) podle jejího sňatku 1853 – sedlák, tedy majitel celého statku. "
+                   "Křty dětí 1833 a 1837 jmenují jeho rodiče Jana Zajíčka a Marii roz. Hrůzovou (?). Další děti "
+                   "Zajíčků z Mišovic jsou v rejstříku 1838–1855 (Josef, Terezie, František, Matěj…), ale v Mišovicích "
+                   "bylo víc rodin Zajíčků – zatím neověřeno, které jsou jeho."),
     123: dict(n="Marie Škvárová (?)", y="† před 1853", st="doc",
-              f=["ze Svučic čp. 10", "† před 7. 2. 1853"], r=["pohori_snatek_tomas_balik_marie_zajickova_1853"],
-              note="Matka Marie Zajíčkové (č. 61) podle jejího sňatku 1853; rodné příjmení čteme nejistě."),
+              f=["ze Svučic čp. 10", "dcera sedláka Jana Škváry (?) ze Svučic", "† před 7. 2. 1853"],
+              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_krest_marie_zajickova_1833",
+                 "pohori_krest_augustin_zajicek_1837"],
+              note="Matka Marie Zajíčkové (č. 61). Rodné příjmení čteme ve třech zápisech (1833, 1837, 1853) shodně, "
+                   "ale v kurentu nejistě – Škvárová; otec byl sedlák ve Svučicích."),
+    244: dict(n="Jan Zajíček", y="† 1833–1837", st="doc",
+              f=["sedlák v Mišovicích", "postavení: zámožný – sedlák v Mišovicích", "† mezi 2/1833 a 1/1837"],
+              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837"],
+              note="Otec Františka Zajíčka (č. 122) podle křtů vnoučat: v únoru 1833 bez křížku, v lednu 1837 už "
+                   "„† Jan Zajíček, sedlák z Myšowic“."),
+    245: dict(n="Marie Hrůzová (?)", y="† 1833–1837", st="doc",
+              f=["† mezi 2/1833 a 1/1837"],
+              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837"],
+              note="Matka Františka Zajíčka (č. 122) podle křtů vnoučat 1833 a 1837; rodné příjmení i obec („z L…ů“ ?) "
+                   "čteme v kurentu nejistě."),
+    246: dict(n="Jan Škvára (?)", y="† před 1833", st="doc",
+              f=["sedlák ve Svučicích", "postavení: zámožný – sedlák ve Svučicích", "† před 2/1833"],
+              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837"],
+              note="Otec Marie Škvárové (č. 123) podle křtů vnoučat 1833 a 1837 („po † Janu Škwárowi (?), sedláku ze "
+                   "Swůdčic“). Dům podle sňatku vnučky 1853 asi Svučice čp. 10."),
+    247: dict(n="Eleonora (?) Lam…ová (?)", y="", st="doc",
+              f=["z Drahonic (?)"],
+              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837"],
+              note="Matka Marie Škvárové (č. 123) podle křtů vnoučat 1833 a 1837; křestní jméno, rodné příjmení "
+                   "i obec čteme nejistě."),
     52: dict(n="Petr Krákora", y="? – před 1892", st="doc",
              f=["knížecí hlídač na Smíchově (?)", "† před 1892"], r=["mirovice_krest_anna_krakorova_1892"],
              note="Děd Anny Krákorové; podle jejího křtu 1892 už zesnulý."),
@@ -988,6 +1038,15 @@ SIDE = [
            "prapradědečka Václava Češky (č. 24) – Češkové a Balíkové byli sešvagření už 74 let před svatbou "
            "pradědečka Jana Češky s Růženou Balíkovou (1928).",
          r=["pohori_snatek_josef_ceska_katerina_balikova_1854"]),
+    dict(k=25, n="Františka Heverová (* 1852)",
+         t="Sestra prababičky Marie Heverové – narozena 10. 8. 1852 ve Svučicích čp. 44, v domku dědečka Jana "
+           "Štěpána, dcera domkáře Martina Hevery a Marie Štěpánové. Z jejího křtu víme, že Heverové pocházeli "
+           "z Drahenic u Březnice.",
+         r=["pohori_krest_frantiska_heverova_1852"]),
+    dict(k=61, n="Augustin Zajíček (1837)",
+         t="Mladší bratr praprababičky Marie Zajíčkové – narozen v lednu 1837 na statku v Mišovicích čp. 12. Křížek "
+           "u jména v křestní knize znamená, že zemřel, nejspíš jako malé dítě.",
+         r=["pohori_krest_augustin_zajicek_1837"]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte
