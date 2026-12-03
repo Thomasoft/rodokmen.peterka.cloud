@@ -4,6 +4,15 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 98 – svatby a úmrtí Maňásků a Řeznohů (Černívsko, kniha oddaných 1787–1807 a zemřelých 1867–1898):**
+  - **Matěj Maňásek** (č. 114) si vzal **Kateřinu Řeznohovou** (č. 115) **18. 11. 1828**; ona zemřela **12. 3. 1869**
+    (64 let, „vdaná 40 let“), on jako vdovec **17. 5. 1872** (72 let, stářím) – oba v ševcovském domku čp. 19.
+    Farář Kateřinu při úmrtí zapsal jako „rozenou Havlíčkovou“ – podle sňatku 1828 je to jeho chyba.
+  - Kateřinini rodiče **Vojtěch Řeznoha × Kateřina Trušová se vzali 5. 2. 1805** – asi tři týdny po jejím narození.
+  - **Nový předek 9. generace č. 460 Vojtěch Řeznoha st.** (otec Vojtěcha; obec „Lažany (?)“ čtená nejistě).
+  - Matějova matka **Barbora Vejlupková** zemřela už **před 11/1828** (ve sňatku syna s křížkem).
+  - **Nenašlo se:** sňatek Josefa Maňáska × Barbory v Uzeničkách 1795–1807 (orientačně) – nejspíš je ve faře
+    nevěsty (Bělčice). Stopa: 1799 se vdávala „Marie, dcera Prokopa Maňásky“ – snad Josefův otec Prokop.
 - **Kolo 97 – Maňáskovi a Řeznohovi v knihách narozených Černívsko 1787–1839 (8.–9. generace):**
   - **Matěj Maňásek** (č. 114) se narodil **25. 11. 1801** v Uzeničkách čp. 19 – nejstarší z **osmi dětí** ševce
     Josefa a Barbory (Kateřina 1803, Josef 1805, Martin 1807, Anna 1809, Marie 1812, Jan Nepomuk 1814, František 1817).
@@ -37,8 +46,11 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   (zemřely jako kojenci, otec nezapsán) a zajímavost „Pět týdnů před svatbou“. Je to 160 let staré a z veřejné
   matriky, podobně jako „Dcera z levého lože“ – kdybys to tam ale nechtěl, stačí říct a skryju to.
 - Podobně u **Kateřiny Řeznohové** (č. 115, Mariina matka): narodila se 1805 jako nemanželská, otec Vojtěch se
-  k ní přihlásil a rodiče se do roku 1806 vzali – je to v jejím profilu a v zajímavosti „Dvě Marie ze ševcovského
+  k ní přihlásil a rodiče se 5. 2. 1805 vzali – je to v jejím profilu a v zajímavosti „Dvě Marie ze ševcovského
   domku“. Stejné pravidlo: řekni, kdybys to nechtěl ukazovat.
+- **Kateřina Maňásková † 1869** je v knize zemřelých zapsaná jako „rozená Havlíčková“. Podle sňatku 1828 (Matěj ×
+  Kateřina Řeznohová), věku 64 a „vdaná 40 let“ jsem ji přiřadil Kateřině Řeznohové (č. 115) a „Havlíčkovou“
+  vzal jako chybu faráře. Kdybys to chtěl ponechat jako nejisté, stačí říct.
 
 ## Pro koho
 - Výchozí osoba: Tomáš Peterka, * 12. 6. 1990 České Budějovice (rodokmen je jeho vlastní; žijící – na web jen jméno a rok).
@@ -156,17 +168,19 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 v noci, 8. kolo):** 140 osob, 218 zápisů, 42 svazků, deník ř. 1–97;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 9. kolo):** 141 osob, 222 zápisů, 44 svazků, deník ř. 1–98;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
   - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
     `SAME = {112: 48, 113: 49}`; jejich synové Václav (č. 24) a Jan (č. 56) jsou předci dědy Jiřího i babičky Marty.
     Strom na webu dvojí výskyt zobrazuje (úprava AncestorTree.astro / global.css z jiné session – needitovat).
-  - **Další kolo:** Maňáskovi/Řeznohovi – **sňatky** Josefa Maňáska × Barbory Vejlupkové (před 11/1801; zkusit
-    Černívsko O kn. (1787–1807) oddíl Uzeničky, nebo fara nevěsty Bělčice – Myštice) a Vojtěcha Řeznohy × Kateřiny
-    Trušové (1/1805 – 12/1806, Černívsko O, oddíl Uzeničky); křest Barbory (* asi 1776–1780, Bělčice?) a otec
-    Václava Vejlupka; úmrtí Matěje a Kateřiny po 1866 (Černívsko Z kn. 11?, id asi 2620 – ověřit); sňatek Matěje ×
-    Kateřiny Řeznohové 1829–1836 není (orientačně) – zkusit O kn. 7 sn. 28 (1827–1829);
+  - **Další kolo:** Maňáskovi/Řeznohovi – **sňatek** Josefa Maňáska × Barbory Vejlupkové (před 11/1801; v Černívsku
+    O kn. 6 oddíl Uzeničky 1795–1807 není – zkusit faru nevěsty **Bělčice** (Myštice), případně O kn. 6 sn. 21–22,
+    1788–1795); křest Barbory (* asi 1776–1780, Bělčice?) a otec Václava Vejlupka; úmrtí Barbory 1817–1828 (v
+    Uzeničkách není – snad Myštice); **Prokop Maňásek** (1799 otec nevěsty Marie, O kn. 6 sn. 24) – otec Josefa
+    č. 228?; křest Vojtěcha Řeznohy (* asi 1782–1786, „z Lažan (?)“) a obec jeho otce č. 460; druhý sňatek Josefa
+    Maňáska s Annou Karoch (?) z Drahenic (1828–1847, O kn. 7); v rejstříku Z kn. 11 (id 2620) ještě „Kateřina
+    Maňásková, Uzeničky 1870“ a další Maňáskovi 1874–1894 (potomci Matějových bratrů?);
     Sedláčkovi z Černívska – původ Doroty (č. 99; rozená Sedláčková, nejspíš z rodiny mlynářů
     v Černívsku čp. 1?) a otec Jana Kiliána 1796 („Josef …“, N kn. 1 sn. 130 – zkusit přečíst);
     Procházka × Šatavová (?) – Mirovice O kn. 12 neprošlé
@@ -179,6 +193,11 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822 (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823
     (Blatná N kn. 11 str. 163); úmrtí Františka Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové
     (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 4. 12. v noci (deník ř. 98) – sňatky a úmrtí, Černívsko O kn. 6 (id 2615, oddíl Uzeničky sn. 21–27),
+    O kn. 7 sn. 28, Z kn. 11 (id 2620, rejstřík REJSTŘÍKY):** sňatek **230 × 231 5. 2. 1805** (sn. 27); **114 × 115
+    18. 11. 1828** (O kn. 7 fol. 27); **115 † 12. 3. 1869** čp. 19 (zapsána „rozená Havlíčka“ – chyba faráře; y
+    „1805 – 1869“); **114 † 17. 5. 1872** čp. 19 (y „1801 – 1872“); 229 y „† před 1828“; **nový č. 460 Vojtěch
+    Řeznoha st.** Svazky trebon_2615 a trebon_2620 přidány. Zajímavost „Dvě Marie…“ doplněna o sňatky a úmrtí.
   - **Hotovo 3. 12. v noci (deník ř. 97) – křty Maňásků a Řeznohů, Černívsko N kn. 1 (id 2610, oddíl Uzeničky:
     snímek = folio − 70, fol. 178–186) a N kn. 2 (id 2611, sn. 35–47), rejstřík kn. 12 sn. 14 (stará část M):**
     **č. 114 Matěj * 25. 11. 1801** čp. 19 (y „1801 – po 1864“, adresa **matej-manasek-1801**), sourozenci 1803–1817

@@ -245,3 +245,13 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   popisu svazku po oddílech. (4) **Po zkrácení kontextu se ztratila podrobná čtení**, která byla jen v úvahách,
   ne v souboru – musel jsem 6 snímků číst znovu. Návrh do skillu: přepis každého zápisu ukládat hned do
   `pracovni/<kolo>_poznamky.md` (nebo rovnou do `prepisy` přes zapis.py), ne až na konci kola.
+- **Kolo 98 (Černívsko O kn. 6–7, Z kn. 11, SOA Třeboň):** (1) **DigiArchiv: některé knihy mají rejstřík jmen přímo
+  na portálu** – záložka REJSTŘÍKY u Z kn. 11 (id 2620): po písmenech, řádek = jméno, obec, rok, a klik na řádek otevře
+  snímek se zápisem. Ušetří listování; návrh do `portaly.md` (SOA Třeboň → DigiArchiv): „podívej se, jestli kniha
+  nemá záložku REJSTŘÍKY“. (2) **Rozpor v rodném příjmení u úmrtí** („Kateřina, manželka Matěje M., rozená
+  Havlíčka“, přitom podle křtů dcer Řeznohová) vyřešil sňatek; pomohl údaj **„vdaná N let“** v zápisech úmrtí po
+  roce 1867 – z něj vyjde rok svatby. Návrh do `matriky.md` → Úmrtí: „vdaná/ženatý N let → hledej sňatek kolem
+  roku úmrtí − N; rozpor jména řeš sňatkem, ne jen věkem“. (3) **Křížek „+“ před jménem rodiče** ve sňatku (a matky
+  + rozené …) = rodič už nežil – dobrá horní mez data úmrtí; v předchozím kole jsme ho u jednoho sňatku brali jako
+  možnou chybu, druhý sňatek ho potvrdil. (4) Kniha oddaných O kn. 7: odhad „Uzeničky 1829–1836“ podle popisu snímků
+  minul svatbu z 11/1828 o jeden snímek – při hledání sňatku brát okraje rozsahu velkoryse (± 1 snímek).

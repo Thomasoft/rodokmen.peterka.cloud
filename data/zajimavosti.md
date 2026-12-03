@@ -126,8 +126,14 @@ Marie, Jan Nepomuk a nakonec v roce 1817 František. Babička Barbora byla dcera
 v zápisech se jmenuje Waylupková – dnes bychom psali Vejlupková (v pozdějších, hůř čitelných zápisech jsme ji
 nejdřív četli jako „Kylíčkovou“). A Matějova žena [Kateřina Řeznohová](/osoba/katerina-reznohova-1805/) přišla
 na svět v lednu 1805 v sousedním domku čp. 2 ještě před svatbou svých rodičů: farář ji zapsal jako nemanželskou,
-ale do kolonky otce připsal, že se k ní Vojtěch Řeznoha přihlásil. Do konce roku 1806 se rodiče vzali – bratr
-Tomáš už je v knize jako manželský syn. Kateřinin dědeček Josef Truš byl v Uzeničkách panským hajným.
+ale do kolonky otce připsal, že se k ní Vojtěch Řeznoha přihlásil. Rodiče se vzali 5. února 1805 – asi tři
+týdny po jejím narození, takže se Kateřina sňatkem stala manželskou dcerou. Kateřinin dědeček Josef Truš byl
+v Uzeničkách panským hajným.
+
+Matěj si Kateřinu vzal 18. listopadu 1828 – jemu bylo 26, jí 23 a bydlela v Uzeničkách čp. 17. Spolu žili v
+ševcovském domku čp. 19 přes čtyřicet let. Kateřina zemřela 12. března 1869 v 64 letech a farář do knihy
+zemřelých připsal „vdaná 40 let“ – jen jí spletl rodné příjmení na „Havlíčková“. Matěj ji přežil o tři roky:
+zemřel jako vdovec 17. května 1872 v 72 letech, podle zápisu „věkem sešlý“.
 
 ## Pět týdnů před svatbou
 Prapraprababička [Marie Maňásková](/osoba/marie-manaskova-1837/) měla ještě před svatbou dvě děti. V červenci

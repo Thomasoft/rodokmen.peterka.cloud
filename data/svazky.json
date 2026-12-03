@@ -292,5 +292,19 @@
   "svazek": "Z Černívsko 1807–1866, kniha 10",
   "popis": "Kniha zemřelých fary Černívsko, 133 snímků, rozdělená po obcích (začíná oddílem Uzenice). Oddíl Uzeničky (snímek → doba): sn. 30 = 1809–1810, 31 = 10/1810–5/1812, 32 = 1812–3/1816, 33 = 1816–2/1819, 34 = 3/1819–1822, 35 = 1822–1825, 36 = 8/1825–3/1827, 37 = fol. 40 (3/1827–4/1829), 38 = fol. 41 (6/1829–5/1830), 39 = fol. 42 (7/1830–10/1831), 40 = fol. 43 (1831–10/1832), 41 = fol. 44 (10/1832–10/1834), 42 = fol. 45 (1835–5/1836), 43 = fol. 46 (8/1836–9/1838), 44 = fol. 47 (1838–4/1839), 45 = fol. 48 (1839–3/1841), 46 = fol. 49 (4/1841–5/1842), 47 = fol. 50 (5/1842–2/1843), 48 = fol. 51 (3/1843–3/1847), 49 = fol. 52 (3/1847–8/1855, hustě psané), 50 = 9/1855–9/1860, 51 = fol. 54 (3/1861–1/1863), 52 = fol. 55 (11/1863–4/1865), 53 = fol. 56 (8/1865–12/1866, konec). Sloupce: den úmrtí a pohřbu | číslo domu | jméno a stav (od 1840 i rodiče) | katolík / nekatolík (do sloupce nekatolíků psáno pořadové číslo úmrtí ve farnosti v roce) | muž / žena | věk | nemoc | kněz | hřbitov.",
   "url": "https://digi.ceskearchivy.cz/2619/1"
+ },
+ "trebon_2615": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Černívsko",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "O Černívsko 1787–1807, kniha 6",
+  "popis": "Kniha oddaných fary Černívsko, 35 snímků, jeden snímek = jeden list, rozdělená po obcích podle bydliště nevěsty: Uzenice sn. 2–8 (od 1787), Hošovice od sn. 9, Malkov sn. 14–20, Uzeničky sn. 21 = 1788–1790, sn. 23 = asi 1795–1798, sn. 24 = 1798 – 2/1802, sn. 25 = 1802, sn. 26 = 1803 – 10/1804, sn. 27 = asi 1804–1807 (sn. 22 nečten). Sloupce: datum | číslo domu | ženich, náboženství, věk, vdovec / svobodný | nevěsta, náboženství, věk, vdova / svobodná | svědci | oddávající.",
+  "url": "https://digi.ceskearchivy.cz/2615/1"
+ },
+ "trebon_2620": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Černívsko",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "Z Černívsko 1867–1898, kniha 11",
+  "popis": "Kniha zemřelých fary Černívsko, 187 snímků, psaná chronologicky za celou farnost (už ne po obcích), 12 zápisů na dvojstranu; rok 1867 začíná na sn. 2, sn. 7 = 3/1869, sn. 17 = 5/1872. Na portálu má rejstřík jmen (záložka REJSTŘÍKY, po písmenech; klik na řádek otevře snímek se zápisem). U vdaných žen bývá „vdaná N let“ (délka manželství). Sloupce: den úmrtí / pohřbu | číslo domu a obec (s hejtmanstvím) | jméno, stav, rodiče nebo manžel | náboženství | pohlaví | věk | nemoc | kněz | hřbitov.",
+  "url": "https://digi.ceskearchivy.cz/2620/1"
  }
 }
