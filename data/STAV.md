@@ -100,7 +100,12 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 113 osob, 114 zápisů, 28 svazků, deník ř. 1–79;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 113 osob, 115 zápisů, 28 svazků, deník ř. 1–80;
+  - **Hotovo 3. 12. (deník ř. 80) – sňatek Františka Zajíčka (č. 122) × Marie Škvárové (?) (č. 123) 15. 10. 1822**
+    (O kn. 10 sn. 21, fol. 18; rejstřík oddaných Z index kn. 17 sn. 89): ženich z Mišovic čp. 12, 22 let; nevěsta
+    ze Svučic čp. 10, **16 let**, otec Jan Škvára (?) už †. Jméno matky nevěsty nezřetelné (L… z Dra…nic).
+    Úmrtí vdovy Marie (č. 123) v rejstříku Z 1847–1855 není. **Další krok tady:** děti 1823–1832 (první známé je
+    až Marie 1833) – rejstřík narozených Z Pars I (kn. 17 sn. 34–35) → N kn. 6 (id 6551).
   - **Hotovo 3. 12. (deník ř. 79) – sňatek Tomáše Balíka st. (č. 120) × Kateřiny Sýkorové (č. 121) 10. 5. 1812**
     (O kn. 10 sn. 9; rejstřík oddaných B index kn. 17 sn. 68): ženich chalupník, Svučice čp. 4, 21 let; nevěsta
     19 let, „vlastní dcera Matěje Sýkory, sedláka ze Svučic“; svědek Jan Balík, chalupník ze Svučic. Rodiče
