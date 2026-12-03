@@ -76,3 +76,16 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   „Děti“ (dítě v linii + sourozenci, nevlastní jen u společného rodiče, řazeno podle roku ve jménu),
   `rodina/[id].astro` nevlastní sourozence označí. Bez toho by se dcery z druhého manželství ukázaly jako děti
   první manželky. Hodilo by se do šablony skillu (a do `reference/data.md` popis pole `sourozenec`).
+
+## 2026-12-03 – DigiArchiv (SOA Třeboň): další drobnosti
+- **Číslo snímku v adrese ≠ roletka:** u některých knih je adresa posunutá (Libníč N kn. 9, id 5226: `/46` = „Snímek 45“;
+  Dubné kn. 30, id 3412: `/32` = „Snímek 34“, `/37` = „Snímek 39“). Do `snimek` a `odkaz` brát číslo z adresy, posun
+  zapsat do popisu svazku. Návod by mohl upozornit.
+- **Záložka REJSTŘÍKY není u všech knih** – kde chybí, je na jejím místě UŽIVATEL (přihlašovací formulář). Klikat na
+  záložky podle textu, ne podle souřadnic z jiné knihy.
+- **Fara Dubné** (knihy po vsích, id 3383–3433): rejstřík je jen uvnitř knihy na konci (po písmenech, s „pag.“),
+  dobrovolnický rejstřík nemá. U knihy oddaných je to rejstřík ženichů.
+- Dobrovolnický rejstřík (Libníč) občas vede **otce nevěsty místo nevěsty** („Ssanda Jakub 1813“ = sňatek jeho dcery
+  Kateřiny) – zápis vždy otevřít.
+- Výpis řádků tabulky přes `javascript_tool` s celými odkazy blokuje rozšíření („Cookie/query string data“); stačí
+  z odkazů vytáhnout jen čísla (`match(/\b\d{4}\b/)`).

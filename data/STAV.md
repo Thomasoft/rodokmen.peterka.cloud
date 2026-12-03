@@ -5,9 +5,13 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Pro koho
 - Výchozí osoba: Tomáš Peterka, * 12. 6. 1990 České Budějovice (rodokmen je jeho vlastní; žijící – na web jen jméno a rok).
-- Kdo s Claudem pracuje a jak chce komunikovat: Tomáš; česky, stručně, k věci. Ukládání do gitu (commit) dělá
-  sám – Claude jen navrhne, kdy uložit. Je opatrný na data: nic neposílat ven (e-mail, formuláře, zveřejnění webu)
-  bez jeho výslovného souhlasu.
+- Kdo s Claudem pracuje a jak chce komunikovat: Tomáš; česky, stručně, k věci. Je opatrný na data: nic neposílat
+  ven (e-mail, formuláře, zveřejnění webu) bez jeho výslovného souhlasu.
+- **Git (od 3. 12. 2026):** projekt je v lokálním gitu a **Claude commituje sám** po každém dokončeném kroku (kolo
+  hledání, oprava dat, úprava webu), nejlépe těsně před `./nasadit_nuc.sh` – Tomáš: „ať to má už historii vývoje
+  a dá se pak vracet“. Pravidla v `CLAUDE.md` (sekce Git): `git add <cesty>` jen se soubory měněnými v kroku (ne
+  `-A`, pracuje víc sessions), zpráva česky krátce co a proč, bez podpisu Claude/AI, nikdy push, reset --hard,
+  rebase/amend ani mazání větví; vracet přes `git revert`.
 
 ## Kde co je
 | Soubor | Obsah |
@@ -36,7 +40,54 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - **Nasazovat automaticky** (Tomáš 2. 12. 2026: „nasazuj automaticky prosím a pokračuj v hledání :)“): po každém
   dokončeném kole s novými ověřenými osobami nebo zápisy spustit `./nasadit_nuc.sh` bez ptaní (předtím `kontrola.py`).
   Když skript selže nebo kontrola na konci nevrátí 401, znovu naslepo nenasazovat – nahlásit Tomášovi. Citlivé
-  údaje (hlášky `CITLIVÉ`) dál schvaluje Tomáš přes `web.json` → `citlive_schvaleno`; heslo neměnit, nic necommitovat.
+  údaje (hlášky `CITLIVÉ`) dál schvaluje Tomáš přes `web.json` → `citlive_schvaleno`; heslo neměnit. Před nasazením
+  commit (viz Git výše).
+- `./nasadit_nuc.sh` si před sestavením stáhne z NUCu **`data/potomci.json`** (příznak „🔎 Hledat potomky“, který
+  rodina zapíná na stránce osoby; na NUCu `/var/www/rodokmen.peterka.cloud/stav/potomci.json`, API `nuc/potomci.php`,
+  v `nuc-nginx.conf` `location = /api/potomci`). Aktuální stav: `ssh nuc cat /var/www/rodokmen.peterka.cloud/stav/potomci.json`.
+
+## Úpravy webu nad rámec šablony skillu (3. 12. 2026, při aktualizaci skillu nepřepsat!)
+- `web/src/components/AncestorTree.astro` + stránka `/strom/` (`web/src/pages/strom.astro`): velký posouvatelný
+  strom předků; na stránce osoby nahradil Pedigree a MobileTree; `/strom/?o=<slug>` otevře strom na osobě.
+  Menu má položku Strom, úvod tlačítko „Strom všech předků“.
+- `web/src/pages/osoba/[slug].astro`: přehled „Co o něm víme“ – fakta se třídí podle značek `*`, `×` (i víc
+  manželství), `†`; ostatní fakta jdou do „Práce a bydliště“. Sourozenci a příbuzní ze `SIDE`, děti jako dřív.
+- `web/src/components/RelTags.astro` + `vztah()` ve `web/src/lib/data.js`: u prvního odkazu na osobu v každém oddílu
+  zajímavostí a příběhu se ukáže rok a vztah („1858 · děda dědy Stanislava“) → **každou zmínku o osobě z rodokmenu
+  v zajímavostech a příběhu psát jako odkaz `[jméno](/osoba/slug/)`**.
+- Stránka `/statistiky/` (příčiny smrti, postavení), řádky v profilu osoby, ★ ve stromu – **počítá jen přímou linii**.
+- Sloupec/řádek **Bydliště** (Předci, profil osoby): obce z `data/mista.json` (pole `re`) s čísly popisnými z faktů,
+  bez faktů o sňatku (`web/src/lib/mista.js`). U obcí, kde `re` je jen název, bere i skloňované tvary („z Jelma“).
+- `web/src/components/PotomciLive.astro`, sekce „Hledáme potomky“ na `/hledame/`, stránka `/vetve/` (Vedlejší větve).
+- Šablonu (`web/src`, `web/astro.config.mjs`) upravuje session „Rodokmen skill zprovoznění“ – výzkumná session
+  na ni nesahá, jen na data a `tools/`.
+
+## Jak psát fakta osob (`f` v osoby.py) – web podle nich počítá
+- Značky `*` narození, `×` sňatek, `†` úmrtí; **každé povolání a bydliště jako samostatný fakt**, bydliště ve tvaru
+  **„Obec čp. N (rok)“** (např. „podruh v Oselně čp. 5 (1851)“ – obec musí být v `mista.json`).
+- **Příčina smrti** v úmrtním faktu: `"† 3. 2. 1864 Oselno čp. 11, 66 let, příčina: souchotiny (tuberkulóza)"` –
+  dobový výraz a v závorce dnešní význam, věk jako „66 let“.
+- **Postavení** (samostatný fakt, jen když je jasné): `"postavení: zámožný – sedlák, celý statek čp. 13"`,
+  `"postavení: střední – chalupník / kovář"`, `"postavení: chudší – podruh, bez vlastního domu"`; první slovo
+  `zámožný` / `střední` / `chudší`, za pomlčkou důvod (povolání v zápisech, vlastnictví domu, katastr, berní rula).
+- **Význam** (jen s oporou v pramenech): `"význam: rychtář v Oselně (1820–1830)"` – purkmistr, starosta, konšel,
+  mlynář, učitel, vysloužilý voják…
+- Do `SIDE` (sourozenci) `příčina:` kvůli statistice nepsat – statistiky počítají jen přímou linii.
+
+## Vedlejší větve (potomci označených předků) – odděleně od hlavního rodokmenu
+- Pracuje se na nich **jen u předků, které Tomáš (rodina) na webu označí** příznakem „🔎 Hledat potomky“
+  (`data/potomci.json`, `{"<slug>": {"od": …, "pozn": …}}`). Dokud je prázdný, na potomcích nepracovat.
+  Podnět: přítelkyně je z Jelma (její děda tam měl statek) – jsou vzdálení příbuzní? U nás z Jelma č. 137 Kateřina
+  Nováková, z Hůr Šandovi a Čapek. Hledání předků přítelkyně je samostatné rozhodnutí (řeší hlavní session).
+- Vše o vedlejších větvích **jen do `data/vetve.json`** (web → `/vetve/`), postup do **`data/vetve_denik.md`**.
+  Nic z toho do `osoby.py` (ani `SIDE`), `zaznamy.json`, zajímavostí, příběhu ani `research_log.md`. Tomáš: „ať
+  klidně zapisuje, ale ať mají nějaký příznak, že to není přímá linie“. Údaj o přímém předkovi nalezený ve
+  vedlejším zápisu ale patří normálně do hlavních dat.
+- Formát: `{ "<slug předka>": { "uvod": "…", "osoby": [ { "id": "a1", "rodic": null, "jmeno": "…", "roky": "1802–1870",
+  "bydliste": "Jelmo čp. 4", "povolani": "…", "manzel": "…", "pozn": "…", "zdroje": [ { "popis": "křest 1802, Libníč
+  N 1784–1820, snímek 45", "url": "https://…", "prepis": "…", "preklad": "…" } ] } ] } }`; `rodic: null` = dítě
+  samotného předka, jinak `id` rodiče v seznamu. Zdroje jen jako odkazy na snímky (s přepisem a překladem).
+- Lhůty: narození po 100 letech, oddaní a zemřelí po 75; dál sčítání 1921 apod. Žijící jen základní údaje.
 - `nuc-nginx.conf` = jen kopie vhostu z NUCu pro informaci (otisk hesla je v mapě jako regex, protože
   `map_hash_bucket_size` na NUCu nejde zvýšit).
 
@@ -49,19 +100,42 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 dopoledne):** 96 osob, 95 zápisů, 23 svazků, deník ř. 1–63;
-  web sestavený a nasazený na NUC (401 bez hesla). Nic není uložené v gitu (commit dělá Tomáš).
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne):** 99 osob, 99 zápisů, 24 svazků, deník ř. 1–68;
+  web sestavený a nasazený na NUC (401 bez hesla). Od 3. 12. commituje Claude po každém kroku (viz Git nahoře).
   Tomáš chce dál hlavně **roky úmrtí a další děti** předků; Příběh rodu zatím **nepsat** („ještě to nepiš“).
-  - **Hotovo 3. 12. (deník ř. 61–63):** úmrtí Šimona Lišáka († 8. 1. 1825, 50 let), jeho vdovy Marianny Pistrové
-    († 23. 11. 1832), Martina Kukačky († 18. 3. 1876, 88½) a jeho ženy Anny Šimkové z Oselna čp. 3 († 1852), Marie
-    Anny Krejčové († 17. 7. 1859, 86) – Hosín Z kn. 21 (id 3871, **snímek = folio − 2**, rejstřík K sn. 235–240,
-    L od sn. 241). Hrdějovice N 1805–1820 celé s dokladem – Tomáš Lišák tam není.
-  1. **Věk Tomáše Lišáka (č. 78):** narodil se před ~1818 (syn 11/1838, otec † 1/1825), nejspíš před 1807.
-     Hledat **sňatek Tomáš Lišák × Terezie Šandová z Hůr čp. 20** (asi 1836–1838) – nejdřív zjistit faru Hůr
-     (DigiArchiv, stránka obce Hůry; Libníč má knihy po obcích), pak Hosín N kn. 9 Hrdějovice před 1805 (sn. ≤ 114).
-  2. Rejstřík K Z kn. 21 1825–1847 (sn. 235, 236, 237 levá) nečten – stopy Kukačků (Vojtěch zedník čp. 23, Matěj
-     podruh † 1832), jen když bude čas.
-  3. Další větve viz níže (Krumlovské panství – ztotožnit Křenovice/Lipnici; Boudové, Ježkovi, Češkové).
+  - **Schválené pořadí dalšího hledání (Tomáš 3. 12. 2026: „Ano, pošli“).** Stav: g6 13/64, g7 13/128, g8 7/256;
+    smysluplná hranice 10. generace (narození ~1650–1700), výjimečně 11. u statků.
+    1. **Potvrdit vazbu Peterkových** (č. 8, 9 jsou jen „prob“ – visí na nich čtvrtina stromu, předci dědy
+       Stanislava). Online to nejde (narození v Úsilném po 1876 má matriční úřad ČB) → v `archivni_dotazy.md` mít
+       připravené, co si Tomáš vyžádá (rodný list dědy Stanislava * 25. 7. 1927 s rodiči), nebo ať se zeptá rodiny
+       na rodný či oddací list. Nic za něj neposílat.
+    2. **Do šířky 6.–8. generace, nejdřív matčina strana:** Mirovice a Pohoří končí v 5. generaci (č. 48–63, 16 lidí
+       bez rodičů); knihy online, Pohoří má rejstřík NOZ kn. 17 (id 6562) 1808–1901.
+    3. **Do hloubky až potom a jen vybrané rody:** příjmení Peterka; statky Kukačka (Hrdějovice čp. 13 – Hosín má
+       rejstřík oddaných od 1599), Nídl (Oselno čp. 13), Šanda (Hůry čp. 20); linie z Jelma (Kateřina Nováková,
+       č. 137). Před 1650 matriky nejsou – jen pozemkové knihy a Berní rula 1654; co je jen v archivu →
+       `archivni_dotazy.md`.
+    Úmrtí a další děti předků dohledávat průběžně u lidí, které právě řeším, ne jako samostatné kolo. U přímých
+    předků doplňovat příčiny smrti, postavení a význam (formát níže v „Jak psát fakta osob“).
+  - **Hotovo 3. 12. dopoledne (deník ř. 61–63):** úmrtí Šimona Lišáka († 8. 1. 1825, 50 let), jeho vdovy Marianny
+    Pistrové († 23. 11. 1832), Martina Kukačky († 18. 3. 1876, 88½) a jeho ženy Anny Šimkové z Oselna čp. 3 († 1852),
+    Marie Anny Krejčové († 17. 7. 1859, 86) – Hosín Z kn. 21 (id 3871, **snímek = folio − 2**).
+  - **Hotovo 3. 12. odpoledne (deník ř. 64–68):** **sňatek Tomáše Lišáka × Terezie Šandové 7. 11. 1837** (Libníč
+    O kn. 14, id 5231, sn. 12; Tomášovi **37 let → * asi 1800**); **křest Terezie 10. 4. 1816 Hůry čp. 20** („Šandová
+    neb Lokabauerová“; Libníč N kn. 9, id 5226, sn. 46 – adresa o 1 vyšší než roletka) → matka Rosina Pelantová
+    potvrzena, noví předci č. 316 Martin Šanda, 318 Matěj Pelanta (?), 319 Marianna Ulow…ová (?); sňatek **Anny
+    Lišákové (* 1840) × Matěj Nimburský 9. 11. 1858** (Tomáš svolil třemi křížky – v 11/1858 žil); křest 1800
+    nemanž. Matěje, vnuka Martina Lišáka, v Hrdějovicích. Libníč má digitalizováno a **s dobrovolnickým rejstříkem**
+    i Libníč N kn. 1 (id 5218, bez rejstříku), O kn. 3 (5220), Z kn. 4 (5221), Hůry N kn. 10 (5227), Z kn. 12 (5229).
+  1. **Křest Tomáše Lišáka (asi XI/1799 – XI/1800):** v Hrdějovicích VII/1799 – IV/1801 není (s dokladem), v Lipí
+     a Křenovicích (fara Dubné) Lišákové nejsou. Zbývá: **sňatek Šimon Lišák × Marianna Pistrová** (asi 1799 – 1806;
+     Hosín O kniha – zjistit id; nebo fara nevěsty „Lipnice (?) čp. 8, panství Krumlovské“ – ztotožnit ves).
+  2. **Úmrtí Tomáše († po 11/1858) a Terezie:** Z Oselno kn. 15 (do 1887) je v rejstříku nemá → zemřeli jinde nebo
+     po 1887 (matriční úřad ČB). Zkusit Z Hůry kn. 12 (id 5229) a Libníč Z kn. 4 (do 1837 – ne).
+  3. Tereziini sourozenci: rejstřík Hůry N kn. 9 (Ssanda – Mariana 1816 2×, Anna 1818, Josef a Marie 1821, František
+     1824 …) a Hůry N kn. 10 (od 1829); sňatek Jakuba Šandy s Rosinou Pelantovou a s Kateřinou (Hůry O kn. 11).
+  4. Rejstřík K Z kn. 21 1825–1847 (sn. 235, 236, 237 levá) nečten – stopy Kukačků, jen když bude čas.
+  5. Další větve (Boudové, Ježkovi, Češkové).
   - **Web (2. 12. večer):** stránka rodiče má nový seznam **„Děti“** (dítě v linii + sourozenci ze `SIDE`). Nevlastní
     sourozence označuj v `SIDE` polem `sourozenec="otec"` / `"matka"`, nesourozence `"ne"` (popis v hlavičce SIDE
     v `osoby.py`); úprava v `tools/export_web.py` a `web/src/pages/osoba/[slug].astro`, `rodina/[id].astro`.
@@ -172,7 +246,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   (č. 18) × Anna Lišáková (č. 19); svědci Jan Poncar (švagr) a bratr Jan Viktora (sňatek 1922, sn. 17).
 - **Viktorovi, Lišákovi a Kubalové o generace dál (2. 12. noc, deník ř. 46–47):** sňatek **František Viktora
   * 17. 4. 1865 × Anna Lišáková * 13. 6. 1869, 6. 8. 1889** (Libníč O kn. 14 sn. 30) – oba nemanželští: František
-  syn Anny Viktorové (č. 36), dcery domkáře Jakuba Viktory ve „Štěpánově (?)“ čp. 79 (č. 72, 73); Anna dcera Marie
+  syn Anny Viktorové (č. 37), dcery domkáře Jakuba Viktory ve „Štěpánově (?)“ čp. 79 (č. 74, 75); Anna dcera Marie
   Lišákové * 18. 8. 1851 (č. 39; N kn. 13 sn. 80, 58), ta dcera podruha Tomáše Lišáka × Terezie Šandové z Hůr
   (č. 78, 79), děd. Šimon Lišák × Marie Pistrová (?), Jakub Šanda (sedlák Hůry 20) × Rosina Pelantová (?)
   (č. 156–159). Kubalové: **Jakub Kubal (Eliáš) * 19. 12. (?) 1825 × Marie Trostová * 17. 6. 1825, 1. 2. 1847**

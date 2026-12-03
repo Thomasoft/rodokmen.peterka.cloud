@@ -210,3 +210,13 @@ zemřela v červenci 1859 v 86 letech, dva týdny po pádu z vozu. Syn Martin, k
 na něm prožil celý život. Žena Anna (rozená Šimková, také z Úsilného) mu zemřela náhle v roce 1852 po čtyřiceti letech
 manželství. Martin sám zemřel na výměnku v březnu 1876 ve věku 88 a půl roku, „sešlostí věkem“. Na tu dobu to byl
 mimořádně dlouhý život – narodil se ještě za vlády Josefa II.
+
+## Tři křížky za dceru
+
+Když se v listopadu 1858 vdávala osmnáctiletá Anna Lišáková, byla podle tehdejších zákonů nezletilá a potřebovala
+souhlas otce. Její otec [Tomáš Lišák](/osoba/tomas-lisak-1800/), podruh z Úsilného (tehdy Oselna), ho dal přímo
+do matriky: „Já níže psaný otec nezletilé nevěsty v to manželstvo svoluji.“ Psát neuměl, a tak připojil tři křížky
+a jeho jméno za něj napsal sedlák Jakub Šimek. Tomáš se sám ženil o jednadvacet let dřív, v roce 1837, ve 37 letech.
+Jeho nevěsta [Terezie Šandová](/osoba/terezie-sandova-1816/) byla selská dcera ze statku čp. 20 v sousedních
+Hůrách. Statku se říkalo „u Lokabauerů“ a v křestní matrice je proto zapsaná jako „Terezie Šandová neb
+Lokabauerová“. I ona tehdy potřebovala povolení, protože jí bylo teprve jednadvacet a otec už nežil.

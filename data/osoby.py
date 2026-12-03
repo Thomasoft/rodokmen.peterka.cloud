@@ -68,7 +68,8 @@ P = {
                 "nájemník v Oselně čp. 31 (1886, 1909) a čp. 4 (?) (1904)",
                 "dělník v cihelně J. Pillmanna (?) v Budějovicích (1900)",
                 "vlastník domku v Oselně čp. 21 (1910, 1921), choval kozu (1910)",
-                "hlídač v cihelně v Českých Budějovicích (1914, 1921)"],
+                "hlídač v cihelně v Českých Budějovicích (1914, 1921)",
+                "postavení: chudší – nájemník a dělník v cihelně, od roku 1910 vlastní domek Oselno čp. 21"],
              r=["usilne_snatek_josef_peterka_rosalie_kubalova_1883", "usilne_snatek_jan_poncar_marie_peterkova_1904",
                 "usilne_snatek_frantisek_novotny_anna_peterkova_1909", "usilne_scitani_peterka_1900",
                 "usilne_scitani_peterka_1910", "usilne_scitani_peterka_1921"],
@@ -80,7 +81,7 @@ P = {
                   "Že je předkem dědy Stanislava, stojí na ztotožnění syna Josefa (č. 8)."),
     17: dict(n="Rosálie Kubalová", y="1861–1949", st="doc",
              f=["* 10. 3. 1861 Oselno čp. 31", "z Oselna čp. 32 (1883)", "× 8. 5. 1883 Libníč, Josef Peterka",
-                "vedla domácnost v Oselně čp. 21 (1900–1921)", "přestoupila k církvi československé (1922)",
+                "vedla domácnost v Oselně čp. 21 (1900–1921)", "postavení: chudší – žena dělníka, od roku 1910 vlastní domek", "přestoupila k církvi československé (1922)",
                 "† 21. 9. 1949 Úsilné čp. 21 (?)"],
              r=["usilne_snatek_josef_peterka_rosalie_kubalova_1883", "usilne_snatek_jan_poncar_marie_peterkova_1904",
                 "usilne_snatek_frantisek_novotny_anna_peterkova_1909", "usilne_scitani_peterka_1900",
@@ -107,7 +108,7 @@ P = {
     34: dict(n="Jakub Kubal", y="* 1825", st="doc",
              f=["* 19. 12. 1825 (?) Oselno čp. 11", "× 1. 2. 1847 Libníč, Marie Trostová",
                 "podruh v Oselně čp. 11 (1848–1856)", "podruh v Oselně čp. 31 (1861)",
-                "domkář v Oselně čp. 32 (1868, 1871, 1883)"],
+                "domkář v Oselně čp. 32 (1868, 1871, 1883)", "postavení: chudší – podruh, od 60. let domkář v Oselně čp. 32"],
              r=["usilne_krest_jakub_kubal_1825", "usilne_snatek_jakub_kubal_marie_trostova_1847",
                 "usilne_snatek_josef_peterka_rosalie_kubalova_1883", "usilne_krest_rosalie_kubalova_1861",
                 "usilne_krest_katerina_kubalova_1848", "usilne_krest_marie_kubalova_1850", "usilne_krest_jan_kubal_1853",
@@ -122,7 +123,7 @@ P = {
                   "domku čp. 32. Známe sedm jeho dětí (Kateřina 1848, Marie 1850, Jan 1853, Jakub 1856, dvojčata "
                   "Rosálie a Josef 1861, Matěj 1868). Kubalové žili v Oselně i později (1921 v čp. 20, 32 a 55)."),
     35: dict(n="Marie Trostová", y="* 1825", st="doc",
-             f=["* 17. 6. 1825 Oselno čp. 15", "× 1. 2. 1847 Libníč, Jakub Kubal"],
+             f=["* 17. 6. 1825 Oselno čp. 15", "× 1. 2. 1847 Libníč, Jakub Kubal", "postavení: chudší – žena podruha, později domkáře"],
              r=["usilne_krest_marie_trostova_1825", "usilne_snatek_jakub_kubal_marie_trostova_1847",
                 "usilne_snatek_josef_peterka_rosalie_kubalova_1883", "usilne_krest_rosalie_kubalova_1861",
                 "usilne_krest_matej_kubal_1868", "usilne_krest_jan_kubal_1871"],
@@ -130,7 +131,7 @@ P = {
                   "pokřtěna druhý den. Dcera Jakuba Trosta, obecního kováře, a Rosiny roz. Kukačkové z Hrdějic "
                   "čp. 5. Dům čp. 15 patřil Trostům ještě v roce 1921 (Jakub Trost)."),
     18: dict(n="František Viktora", y="* 1865", st="doc",
-             f=["* 17. 4. 1865", "čeledín v Oselně čp. 12 (1889)", "× 6. 8. 1889 Libníč, Anna Lišáková",
+             f=["* 17. 4. 1865", "čeledín v Oselně čp. 12 (1889)", "postavení: chudší – čeledín, později dělník", "× 6. 8. 1889 Libníč, Anna Lišáková",
                 "dělník v Oselně (1922, 1924)"],
              r=["usilne_snatek_frantisek_viktora_anna_lisakova_1889",
                 "budejovice_snatek_josef_peterka_anna_viktorova_1924", "budejovice_snatek_jan_viktora_katerina_kantorova_1922"],
@@ -143,7 +144,8 @@ P = {
                   "jako majitel bytu v Oselně nefiguruje (čp. 28 tehdy patřilo Matěji Očenáškovi)."),
     68: dict(n="Vojtěch Kubal", y="asi 1776–1849", st="doc",
              f=["vysloužilý voják (kapitulant), podruh v Oselně čp. 11 (1825)", "× 10. 1. 1825 Libníč, Kateřina Nídlová",
-                "podruh v Oselně čp. 11 (1847)", "† 16. 6. 1849 Oselno čp. 11, 73 let"],
+                "podruh v Oselně čp. 11 (1847)", "† 16. 6. 1849 Oselno čp. 11, 73 let, příčina: rakem (?) (rakovina; čteno nejistě)",
+                "postavení: chudší – podruh v Oselně čp. 11, bez vlastního domu", "význam: vysloužilý voják (kapitulant)"],
              r=["usilne_snatek_vojtech_kubal_katerina_nidlova_1825", "usilne_krest_jakub_kubal_1825",
                 "usilne_snatek_jakub_kubal_marie_trostova_1847", "usilne_krest_rosalie_kubalova_1861", "usilne_umrti_vojtech_kubal_1849",
                 "usilne_krest_mariana_kubalova_1827", "usilne_krest_katerina_kubalova_1833"],
@@ -162,7 +164,8 @@ P = {
                   "Oselno se do března 1787 zapisovalo v Českých Budějovicích, tam bude i jeho křest."),
     69: dict(n="Kateřina Nídlová", y="asi 1798–1864", st="doc",
              f=["z Oselna čp. 13", "× 10. 1. 1825 Libníč, Vojtěch Kubal",
-                "† 3. 2. 1864 Oselno čp. 11, 66 let, souchotiny"],
+                "† 3. 2. 1864 Oselno čp. 11, 66 let, příčina: souchotiny (tuberkulóza)",
+                "postavení: chudší – podruhyně v Oselně čp. 11"],
              r=["usilne_snatek_vojtech_kubal_katerina_nidlova_1825", "usilne_krest_jakub_kubal_1825",
                 "usilne_snatek_jakub_kubal_marie_trostova_1847", "usilne_krest_rosalie_kubalova_1861", "usilne_umrti_katerina_kubalova_1864",
                 "usilne_krest_mariana_kubalova_1827", "usilne_krest_katerina_kubalova_1833"],
@@ -174,7 +177,8 @@ P = {
                   "Nídlové byli v Oselně čp. 13 i později (sedláci Martin a Jakub Nídl 1853). Ovdověla v roce 1849 a zemřela jako podruhyně v Oselně čp. 11 na souchotiny "
                   "3. 2. 1864 – podle zápisu ve věku 66 let (sňatek 1825 by dával spíš 64)."),
     70: dict(n="Jakub Trost", y="asi 1786–1835", st="doc",
-             f=["obecní kovář v Oselně čp. 15 (1825–1835)", "† 10. 12. 1835 Oselno čp. 15, 49 let"],
+             f=["obecní kovář v Oselně čp. 15 (1825–1835)", "† 10. 12. 1835 Oselno čp. 15, 49 let, příčina: vodnatelnost (?) (otoky při selhání srdce či ledvin; čteno nejistě)",
+                "postavení: střední – obecní kovář, kovárna Oselno čp. 15"],
              r=["usilne_krest_marie_trostova_1825", "usilne_snatek_jakub_kubal_marie_trostova_1847",
                 "usilne_krest_rosalie_kubalova_1861", "usilne_umrti_jakub_trost_1835", "usilne_krest_matej_trost_1828",
                 "usilne_krest_vaclav_trost_1831", "usilne_umrti_katerina_trostova_1839"],
@@ -183,7 +187,7 @@ P = {
                   "syn Jan (kovář v čp. 15 v letech 1849–1854), druhý syn Matěj (* 1828) byl kovářským mistrem v čp. 31. "
                   "Dům čp. 15 patřil Trostům ještě v roce 1921."),
     71: dict(n="Rosina Kukačková", y="* 1800", st="doc",
-             f=["* 7. 6. 1800 Hrdějovice čp. 13"],
+             f=["* 7. 6. 1800 Hrdějovice čp. 13", "postavení: střední – žena obecního kováře v Oselně (sama ze statku Hrdějovice čp. 13)"],
              r=["hosin_krest_rozalie_kukackova_1800", "usilne_krest_marie_trostova_1825",
                 "usilne_snatek_jakub_kubal_marie_trostova_1847",
                 "usilne_krest_rosalie_kubalova_1861", "usilne_krest_matej_trost_1828", "usilne_krest_vaclav_trost_1831",
@@ -197,24 +201,24 @@ P = {
                   "1861), jinde „čp. 13“ (1835, 1868). V prosinci 1835 ovdověla a o pár měsíců později porodila "
                   "dceru Kateřinu."),
     19: dict(n="Anna Lišáková", y="* 1869", st="doc",
-             f=["* 13. 6. 1869 Oselno čp. 5", "z Oselna čp. 13 (1889)", "× 6. 8. 1889 Libníč, František Viktora"],
+             f=["* 13. 6. 1869 Oselno čp. 5", "z Oselna čp. 13 (1889)", "postavení: chudší – dcera podruha, žena čeledína", "× 6. 8. 1889 Libníč, František Viktora"],
              r=["usilne_krest_anna_lisakova_1869", "usilne_snatek_frantisek_viktora_anna_lisakova_1889",
                 "budejovice_snatek_josef_peterka_anna_viktorova_1924", "budejovice_snatek_jan_viktora_katerina_kantorova_1922", "usilne_snatek_matej_nimbursky_anna_lisakova_1858"],
              note="Matka Anny Viktorové (č. 9). Narodila se 13. 6. 1869 v Oselně čp. 5 jako nemanželská dcera "
                   "Marie Lišákové; kmotry jí byli podruh Matěj Nimburský a jeho žena Anna roz. Lišáková – "
                   "teta, Mariina starší sestra (sňatek 1858) – z téhož domu. Ve 20 letech se vdala za čeledína Františka Viktoru – i on byl nemanželské "
                   "dítě. Sňatek syna Jana (1922) píše „Anna Lišáková, dcera podruha z Voselna“."),
-    36: dict(n="Anna Viktorová", y="", st="doc",
+    36: dict(n="otec neuveden", st="unk", f=[], note="František Viktora (č. 18) byl nemanželský – otec není uveden."),
+    37: dict(n="Anna Viktorová", y="", st="doc",
              f=[], r=["usilne_snatek_frantisek_viktora_anna_lisakova_1889"],
              note="Matka Františka Viktory (č. 18), svobodná matka; podle jeho sňatku 1889 „Anna, dcera Jakuba "
                   "Viktory, domkáře ve Štěpánově (?) č. 79, a Anny rod. Kátrové (?)“. Nezaměňovat s pravnučkou "
                   "Annou Viktorovou (č. 9, * 1901)."),
-    37: dict(n="otec neuveden", st="unk", f=[], note="František Viktora (č. 18) byl nemanželský – otec není uveden."),
-    72: dict(n="Jakub Viktora", y="", st="doc",
-             f=["domkář (1889)"], r=["usilne_snatek_frantisek_viktora_anna_lisakova_1889"],
+    74: dict(n="Jakub Viktora", y="", st="doc",
+             f=["domkář (1889)", "postavení: chudší – domkář ve Štěpánově (?) čp. 79"], r=["usilne_snatek_frantisek_viktora_anna_lisakova_1889"],
              note="Dědeček Františka Viktory (č. 18); podle jeho sňatku 1889 domkář ve Štěpánově (?) čp. 79. "
                   "Obec jsme neověřili – snad Štěpánovice u Lišova, odkud byl Františkův křestní list."),
-    73: dict(n="Anna Kátrová (?)", y="", st="doc",
+    75: dict(n="Anna Kátrová (?)", y="", st="doc",
              f=[], r=["usilne_snatek_frantisek_viktora_anna_lisakova_1889"],
              note="Babička Františka Viktory (č. 18); podle jeho sňatku 1889 „Anny rod. Kátrové (?) tamtéž č. 24“. "
                   "Příjmení čteno nejistě."),
@@ -227,7 +231,7 @@ P = {
                   "Tomáše Lišáka v Oselně čp. 5. Datum narození 18. 8. 1851 je připsané tužkou i u křtu dcery."),
     78: dict(n="Tomáš Lišák", y="* asi 1800", st="doc",
              f=["podruh v Oselně čp. 2 (1837)", "× 7. 11. 1837 Oselno (fara Libníč), Terezie Šandová; ženichovi 37 let",
-                "podruh v Oselně čp. 5 (1851, 1858, 1869)",
+                "podruh v Oselně čp. 5 (1851, 1858, 1869)", "postavení: chudší – podruh v Oselně, bez vlastního domu",
                 "9. 11. 1858 svolil k sňatku dcery Anny (podepsal třemi křížky)"],
              r=["usilne_krest_marie_lisakova_1851", "usilne_krest_anna_lisakova_1869",
                 "usilne_snatek_frantisek_viktora_anna_lisakova_1889", "usilne_snatek_tomas_lisak_terezie_sandova_1837", "usilne_snatek_matej_nimbursky_anna_lisakova_1858"],
@@ -238,7 +242,7 @@ P = {
                   "třeba v Hrdějovicích kolem 1799–1801 (kniha Hosín N kn. 9 před snímkem 114), případně v rodišti "
                   "matky (Lipnice ?)."),
     79: dict(n="Terezie Šandová", y="* 1816", st="doc",
-             f=["* 10. 4. 1816 Hůry čp. 20, pokřtěna týž den (fara Libníč)", "bytem v Oselně čp. 5 (1837)",
+             f=["* 10. 4. 1816 Hůry čp. 20, pokřtěna týž den (fara Libníč)", "bytem v Oselně čp. 5 (1837)", "postavení: chudší – žena podruha (sama ze selského statku Hůry čp. 20)",
                 "× 7. 11. 1837 Oselno, Tomáš Lišák; nevěstě zapsáno 22 let"],
              r=["usilne_krest_marie_lisakova_1851", "usilne_krest_anna_lisakova_1869",
                 "usilne_snatek_frantisek_viktora_anna_lisakova_1889", "usilne_snatek_tomas_lisak_terezie_sandova_1837", "usilne_snatek_matej_nimbursky_anna_lisakova_1858", "hury_krest_terezie_sandova_1816"],
@@ -249,7 +253,7 @@ P = {
                   "povolení poručenského úřadu. Zápis sňatku jako matku uvádí Kateřinu roz. Frau…erovou (?) neb "
                   "Nýdovou (?) – nejspíš macechu, viz nejasnosti."),
     136: dict(n="Josef Kubal", y="", st="doc",
-              f=["chalupník v Oselně čp. 11 (1825)"],
+              f=["chalupník v Oselně čp. 11 (1825)", "postavení: střední – chalupník v Oselně čp. 11"],
               r=["usilne_snatek_vojtech_kubal_katerina_nidlova_1825", "usilne_krest_jakub_kubal_1825",
                  "usilne_krest_mariana_kubalova_1827", "usilne_krest_katerina_kubalova_1833"],
               note="Otec Vojtěcha Kubala (č. 68); v zápisech Josef Kubal neb Eliáš (dříve chybně čteno Klier), "
@@ -270,13 +274,14 @@ P = {
     138: dict(n="otec neuveden", st="unk", f=[],
               note="U Kateřiny Nídlové (č. 69) zápisy uvádějí jen matku – otec není znám."),
     139: dict(n="Veronika Nídlová", y="", st="doc",
-              f=["podruhyně v Oselně čp. 13 (1825)"],
+              f=["podruhyně v Oselně čp. 13 (1825)", "postavení: chudší – podruhyně (na otcově statku Oselno čp. 13)"],
               r=["usilne_snatek_vojtech_kubal_katerina_nidlova_1825", "usilne_krest_jakub_kubal_1825",
                  "usilne_krest_mariana_kubalova_1827", "usilne_krest_katerina_kubalova_1833"],
               note="Matka Kateřiny Nídlové (č. 69); svobodná matka. Dcera sedláka Jiřího Nídla z Oselna čp. 13 "
                    "a Magdaleny z Hluboké (křty vnuček 1827 a 1833) – jméno Veronika je ve čtyřech zápisech."),
     140: dict(n="Matěj Trost", y="asi 1755–1825", st="doc",
-              f=["mistr kovářský v Oselně čp. 15", "† 15. 4. 1825 Oselno čp. 15, 70 let"],
+              f=["mistr kovářský v Oselně čp. 15", "† 15. 4. 1825 Oselno čp. 15, 70 let, příčina: zapálení (zánět)",
+                "postavení: střední – kovářský mistr, kovárna Oselno čp. 15"],
               r=["usilne_krest_marie_trostova_1825", "usilne_umrti_matej_trost_1825", "usilne_krest_rozalie_trostova_1818",
                  "usilne_krest_matej_trost_1828"],
               note="Otec Jakuba Trosta (č. 70); kovářský mistr v Oselně čp. 15, poddaný panství Hluboká. Zemřel "
@@ -295,7 +300,8 @@ P = {
               f=["* 13. 8. 1757 (tužková poznámka)", "× 1786 Mariana Lenzová z Oselna (tužková poznámka)",
                  "sedlák v Hrdějovicích čp. 13", "× 15. 5. 1804 Libníč, Marie Anna Krejčová",
                  "výminkář – statek předal synovi Martinovi (nejpozději 1815)",
-                 "† 19. 6. 1822 Hrdějovice čp. 23, 68 (?) let, nejspíš neštěstí v kamenném lomu"],
+                 "† 19. 6. 1822 Hrdějovice čp. 23, 68 (?) let, příčina: zamačkání (?) v kamenném lomu (úraz – neštěstí v lomu)",
+                "postavení: zámožný – sedlák, vlastní statek Hrdějovice čp. 13"],
               r=["hosin_krest_martin_kukacka_1787", "hosin_krest_rozalie_kukackova_1800", "hosin_krest_tomas_kukacka_1802",
                  "usilne_snatek_vavrinec_kukacka_marie_anna_krejcova_1804",
                  "usilne_krest_marie_trostova_1825", "usilne_krest_matej_trost_1828", "usilne_krest_vaclav_trost_1831", "hosin_umrti_mariana_kukackova_1804",
@@ -323,7 +329,8 @@ P = {
                    "Zápis neuvádí rodiče ani manželku; ztotožňujeme podle jména, vsi, výměnku a věku. Křest vnučky "
                    "1825 ho proto uvádí jen jako „výměnkáře“, křty 1828 a 1831 jako zemřelého."),
     143: dict(n="Mariana Lenzová", y="asi 1769–1804", st="doc",
-              f=["z Oselna čp. 8", "× 1786 (?) Vavřinec Kukačka", "† 20. 4. 1804 Hrdějovice čp. 13, 35 let, souchotiny"],
+              f=["z Oselna čp. 8", "× 1786 (?) Vavřinec Kukačka", "† 20. 4. 1804 Hrdějovice čp. 13, 35 let, příčina: souchotiny (tuberkulóza)",
+                "postavení: zámožný – selka, žena sedláka na statku Hrdějovice čp. 13"],
               r=["hosin_krest_vojtech_kukacka_1794", "hosin_krest_anna_kukackova_1796", "hosin_krest_rozalie_kukackova_1800",
                  "hosin_krest_tomas_kukacka_1802", "usilne_krest_matej_trost_1828", "usilne_krest_vaclav_trost_1831", "hosin_umrti_mariana_kukackova_1804",
                  "hosin_krest_marianna_kukackova_1813", "hosin_krest_marianna_kukackova_1815",
@@ -337,14 +344,14 @@ P = {
                    "Křty vnoučat 1813–1820 (děti syna Martina) ji jmenují „Marianna rozená Lenzová z Oselna“, jednou "
                    "„z kovářovské chalupy čp. 8“ – tím je jisté, že Martin byl Rosinin vlastní bratr."),
     286: dict(n="Josef Lenz", y="", st="doc",
-              f=["kovář v Oselně čp. 8"],
+              f=["kovář v Oselně čp. 8", "postavení: střední – kovář, kovárna Oselno čp. 8"],
               r=["hosin_krest_anna_kukackova_1796", "hosin_krest_rozalie_kukackova_1800", "hosin_krest_tomas_kukacka_1802", "usilne_krest_matej_trost_1828"],
               note="Otec Mariany Lenzové (č. 143); kovář v Oselně – křty vnoučat v Hrdějovicích 1796–1802 ho uvádějí "
                    "jako „Josefa Lenze, kováře z Oselna“. Čp. 8 podle sňatku jeho syna Jana 1786 (Libníč O kn. 14, sn. 2: "
                    "„Jan Lenz, 24, syn Josefa Lenze, kováře z Oselna čp. 8“) a podle křtů pravnoučat 1828 a 1831. "
                    "Kovárna v Oselně tak byla v rodině dvakrát: u Lenzů v čp. 8 a později u Trostů v čp. 15."),
     278: dict(n="Jiří Nídl", y="", st="doc",
-              f=["sedlák v Oselně čp. 13"],
+              f=["sedlák v Oselně čp. 13", "postavení: zámožný – sedlák, statek Oselno čp. 13"],
               r=["usilne_krest_mariana_kubalova_1827", "usilne_krest_katerina_kubalova_1833"],
               note="Otec Veroniky Nídlové (č. 139), děd Kateřiny Nídlové (č. 69); sedlák v Oselně čp. 13, v roce 1827 "
                    "už nežil. Známe ho jen z křtů pravnuček 1827 a 1833."),
@@ -356,7 +363,8 @@ P = {
     156: dict(n="Šimon Lišák", y="asi 1775–1825", st="doc",
               f=["podruh v Hrdějovicích čp. 13 (1807–1809)", "podruh v Hrdějovicích čp. 17 (1812)",
                  "podruh v Hrdějovicích čp. 31 (1815–1818)", "„podruh z Hrdějic čp. 34“ (křest vnučky 1851)",
-                 "† 8. 1. 1825 Hrdějovice čp. 33 (?), 50 let, nervová horečka (tyfus)"],
+                 "† 8. 1. 1825 Hrdějovice čp. 33 (?), 50 let, příčina: nervová horečka – „Nervenfieber“ (tyfus)",
+                "postavení: chudší – podruh, bez vlastního domu (stěhoval se po Hrdějovicích)"],
               r=["usilne_krest_marie_lisakova_1851", "hosin_krest_josef_lisak_1807", "hosin_krest_marianna_lisakova_1809",
                  "hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_anna_lisakova_1818",
                  "hosin_umrti_simon_lisak_1825", "hosin_umrti_marianna_lisakova_1832", "hosin_umrti_martin_lisak_1851", "usilne_snatek_tomas_lisak_terezie_sandova_1837"],
@@ -370,7 +378,8 @@ P = {
                    "V Hrdějovicích se mu narodili Josef (1807), Marianna (1809), Václav (1812), Kateřina (1815) a Anna "
                    "(1818); syn Tomáš, náš předek, mezi nimi není (Hrdějovice 1805–1820 prošlé s dokladem)."),
     157: dict(n="Marie Pistrová", y="† 1832", st="doc",
-              f=["z Lipnice (?) čp. 8", "† 23. 11. 1832 Hrdějovice čp. 7, vdova po podruhovi"],
+              f=["z Lipnice (?) čp. 8", "† 23. 11. 1832 Hrdějovice čp. 7, vdova po podruhovi, příčina: zapálení střev (?) (zánět střev)",
+                "postavení: chudší – žena podruha, bez vlastního domu"],
               r=["usilne_krest_marie_lisakova_1851", "hosin_krest_josef_lisak_1807", "hosin_krest_marianna_lisakova_1809",
                  "hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_anna_lisakova_1818",
                  "hosin_umrti_marianna_lisakova_1832", "usilne_snatek_tomas_lisak_terezie_sandova_1837"],
@@ -380,18 +389,19 @@ P = {
                    "a zemřela 23. 11. 1832 v Hrdějovicích čp. 7 jako „vdova po † Šimonu Lišákovi, bývalém podruhu“; "
                    "věk je zapsán „20“, což je zjevně chyba – bylo jí asi kolem padesáti."),
     312: dict(n="Martin Lišák", y="", st="doc",
-              f=["podruh z Křenovic (?), Krumlovské panství (1812)"],
-              r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815"],
-              note="Otec Šimona Lišáka (č. 156); známe ho jen z křtů vnoučat v Hrdějovicích od roku 1812 (farář tehdy "
-                   "začal psát prarodiče). Podruh – ves čteme jako Křenovice, ale možná jsou to Krumanice či jiná ves "
-                   "Krumlovského panství; Lišákové tedy přišli k Hrdějovicím z jihu, od Krumlova."),
+              f=["podruh v Hrdějovicích (1800)", "postavení: chudší – podruh, bez vlastního domu", "podruh z Křenovic (?), Krumlovské panství (1812)"],
+              r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_matej_lisak_1800"],
+              note="Otec Šimona Lišáka (č. 156); známe ho z křtů vnoučat v Hrdějovicích od roku 1812 (farář tehdy "
+                   "začal psát prarodiče) a z křtu nemanželského vnuka Matěje 1800, kde je „podruh z Hrdějic“ – v "
+                   "Hrdějovicích tedy žil už roku 1800. Původ čteme jako Křenovice (Krumlovské panství), ale v knize "
+                   "narozených Křenovic 1784–1819 (fara Dubné) Lišákové nejsou – ves může být jiná."),
     313: dict(n="Marianna Pandlová (?)", y="", st="doc",
               f=["ze Svin… (?), Krumlovské panství"],
               r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815"],
               note="Matka Šimona Lišáka (č. 156); „Marianna rozená Pandlová (Pántlová ?)“ – příjmení i ves čteme "
                    "nejistě (Svin… – možná Svinná, nebo Trhové Sviny)."),
     314: dict(n="Vojtěch Pistr", y="", st="doc",
-              f=["bývalý sedlák čp. 8, Lipnice (?) (1812)"],
+              f=["bývalý sedlák čp. 8, Lipnice (?) (1812)", "postavení: zámožný – sedlák čp. 8 v Lipnici (?), roku 1812 už „bývalý“"],
               r=["hosin_krest_josef_lisak_1807", "hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815",
                  "hosin_krest_anna_lisakova_1818"],
               note="Otec Marie Pistrové (č. 157); v roce 1812 „bývalý sedlák“ z čp. 8 – statek už tedy nedržel (předal ho, "
@@ -402,7 +412,7 @@ P = {
               note="Matka Marie Pistrové (č. 157); „Dorota rozená Wilhelmová (?) ze Zaloge (?)“ – příjmení i ves čteme "
                    "nejistě."),
     158: dict(n="Jakub Šanda", y="", st="doc",
-              f=["sedlák v Hůrách čp. 20 (statek „u Lokabauerů“, 1816)", "† před listopadem 1837"],
+              f=["sedlák v Hůrách čp. 20 (statek „u Lokabauerů“, 1816)", "postavení: zámožný – sedlák, statek „u Lokabauerů“ Hůry čp. 20", "† před listopadem 1837"],
               r=["usilne_krest_marie_lisakova_1851", "usilne_snatek_tomas_lisak_terezie_sandova_1837", "hury_krest_terezie_sandova_1816"],
               note="Otec Terezie Šandové (č. 79); sedlák v Hůrách čp. 20, sousední vsi Úsilného. V křtu dcery 1816 "
                    "„Jakub Šanda neb […]ský (?) Lokabauer, sedlák, syn † Martina Šandy […] (?) ze vsi Hůry“ – "
@@ -420,7 +430,7 @@ P = {
               note="Matka Rosiny Pelantové (č. 159); z křtu vnučky Terezie 1816 („Marianny rozené Ulow…ové (?) ze vsi "
                    "Libnice (?)“) – rodné příjmení ani ves nejsou jisté; Libnice může být Libníč."),
     159: dict(n="Rosina Pelantová", y="", st="doc",
-              f=["z Hůr čp. 3"], r=["usilne_krest_marie_lisakova_1851", "usilne_krest_jakub_lisak_1848", "hury_krest_terezie_sandova_1816"],
+              f=["z Hůr čp. 3", "postavení: zámožný – selka, žena sedláka Jakuba Šandy (Hůry čp. 20)"], r=["usilne_krest_marie_lisakova_1851", "usilne_krest_jakub_lisak_1848", "hury_krest_terezie_sandova_1816"],
               note="Matka Terezie Šandové (č. 79): křest Terezie 1816 ji jmenuje „Rozina, dcera Matěje Pelanty (?) "
                    "[…]bauera (?) z Hůr a Marianny roz. Ulow…ové (?) z Libnice (?)“, stejně křty vnoučat 1848 a 1851 "
                    "(„Rosina Pelantová z Hůr čp. 3“). Sňatek Terezie 1837 jmenuje jako matku Kateřinu – nejspíš "
@@ -482,7 +492,7 @@ P = {
              note="Pokřtěna jako Růžena Anežka. Úmrtí 1970 jen podle rodinného zápisu Jany Peterkové "
                   "(„Růžena Češková, roz. Balíková 1901 – 1970“)."),
     20: dict(n="Josef Bouda", y="1877–1950", st="doc",
-             f=["* 8. 3. 1877 Knín čp. 23", "pokřtěn 9. 3. 1877 v Křtěnově", "domkář ve Velici čp. 39 (1905)",
+             f=["* 8. 3. 1877 Knín čp. 23", "pokřtěn 9. 3. 1877 v Křtěnově", "domkář ve Velici čp. 39 (1905)", "postavení: chudší – domkář ve Velici čp. 39",
                 "× 11. 7. 1905 Nákří, Marie Kadlecová", "† 1. 8. 1950 Praha"],
              r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877", "zahaji_snatek_tomas_bouda_anna_jezkova_1928"],
              note="Otec pradědečka Tomáše Boudy (č. 10). Narozen v Kníně čp. 23 (fara Křtěnov u Temelína, tehdy okres "
@@ -495,7 +505,7 @@ P = {
              note="Matka pradědečka Tomáše Boudy (č. 10). Narození podle sňatku 1905 (zápis v knize narozených Nákří, "
                   "tom. VI list 426 – zatím nečten)."),
     22: dict(n="František Ježek", y="* 1877", st="doc",
-             f=["* 10. 2. 1877 Olešník čp. 4", "pokřtěn 11. 2. 1877 v Zahájí", "čeledín v Olešníku čp. 14 (1900)",
+             f=["* 10. 2. 1877 Olešník čp. 4", "pokřtěn 11. 2. 1877 v Zahájí", "čeledín v Olešníku čp. 14 (1900)", "postavení: chudší – čeledín, později dělník",
                 "× 6. 11. 1900 Zahájí, Marie Kadlecová", "dělník v Olešníku čp. 30 (1928)"],
              r=["zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900",
                 "zahaji_snatek_tomas_bouda_anna_jezkova_1928"],
@@ -511,7 +521,7 @@ P = {
                   "sňatku 1900 bydliště Olešník. S matkou pradědečka Tomáše Boudy (č. 21) má stejné jméno, ale "
                   "jde o jinou rodinu – ta byla ze Zbudova. Křest je ve farnosti Dub (zatím nehledán)."),
     24: dict(n="Václav Češka", y="? – po 1888", st="doc",
-             f=["domkář ve Slavkovicích čp. 12 (1857–1888, 1912)", "syn domkáře ze Svučic čp. 40",
+             f=["domkář ve Slavkovicích čp. 12 (1857–1888, 1912)", "postavení: chudší – domkář ve Slavkovicích čp. 12", "syn domkáře ze Svučic čp. 40",
                 "první manželka Barbora Tuháčková z Uzeniček čp. 7, zemřela 24. 3. 1870 na souchotiny",
                 "druhá manželka Marie Heverová ze Svučic čp. 23 (sňatek po 1870, zatím nenalezen)"],
              r=["mirovice_snatek_josef_ceska_anna_krakorova_1912", "pohori_krest_josef_ceska_1888",
@@ -528,7 +538,7 @@ P = {
              note="Matka Josefa Češky; údaje z křtu syna 1888 a jeho sňatku 1912 (v matrikách „Svůdčice“; ve sňatku "
                   "1912 nejdřív čteno „Srudláč“)."),
     26: dict(n="Václav Krákora", y="", st="doc",
-             f=["dělník v Dolních Nerestcích čp. 24 (1892)", "domkář v Dolních Nerestcích čp. 21 (1912)"],
+             f=["dělník v Dolních Nerestcích čp. 24 (1892)", "domkář v Dolních Nerestcích čp. 21 (1912)", "postavení: chudší – dělník, později domkář"],
              r=["mirovice_krest_anna_krakorova_1892", "mirovice_snatek_josef_ceska_anna_krakorova_1912"],
              note="Otec Anny Krákorové; údaje z jejího křtu 1892 a sňatku 1912 (k sňatku nezletilé dcery připsal "
                   "vlastnoruční souhlas)."),
@@ -538,7 +548,7 @@ P = {
                   "z Voslova č. 1“). Křest 1892 uvádí u jejího otce Voslov čp. 4 (?)."),
     28: dict(n="Václav Češka", y="* asi 1865", st="doc",
              f=["služebný ve dvoře Ostrov čp. 5, záložník 11. pěšího pluku (1889)",
-                "× 28. 10. 1889 Pohoří, Marie Procházková", "domkář ve Svučicích čp. 33 (1928)"],
+                "× 28. 10. 1889 Pohoří, Marie Procházková", "domkář ve Svučicích čp. 33 (1928)", "postavení: chudší – služebný na panském dvoře, později domkář"],
              r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "pohori_snatek_jan_ceska_ruzena_balikova_1928"],
              note="Otec Jana Češky ze Svučic (č. 14). Při sňatku 1889 mu bylo 24 let; sloužil na panském dvoře "
                   "Ostrov (okres Blatná) jako jeho otec Jan, který měl domovské právo ve Svučicích čp. 40 – v domě "
@@ -552,7 +562,7 @@ P = {
                   "Šatavové (?) z Rástel, která v roce 1889 už nežila. Při sňatku jí bylo 26 let (čteno nejistě); "
                   "křestní list jí vydala fara v Kraštících (?)."),
     56: dict(n="Jan Češka", y="", st="doc",
-             f=["služebný ve dvoře Ostrov čp. 5 (1889), domovské právo ve Svučicích čp. 40"],
+             f=["služebný ve dvoře Ostrov čp. 5 (1889), domovské právo ve Svučicích čp. 40", "postavení: chudší – služebný na panském dvoře"],
              r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
              note="Otec Václava Češky (č. 28); podle jeho sňatku 1889. Domovské právo ve Svučicích čp. 40 – stejný "
                   "dům jako Josef Češka (č. 48), takže je nejspíš jeho syn a bratr prapradědečka Václava (č. 24). "
@@ -561,20 +571,20 @@ P = {
              f=["z Uzeniček čp. 19"], r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
              note="Matka Václava Češky (č. 28); podle jeho sňatku 1889."),
     58: dict(n="Josef Procházka", y="", st="doc",
-             f=["domkář ve Svučicích čp. 33 (1889)"], r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
+             f=["domkář ve Svučicích čp. 33 (1889)", "postavení: chudší – domkář ve Svučicích čp. 33"], r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
              note="Otec Marie Procházkové (č. 29); podle jejího sňatku 1889. Z jeho domu čp. 33 pak byli Češkové "
                   "(Václav 1928, Jan * 1903)."),
     59: dict(n="Marie Šatavová (?)", y="", st="doc",
              f=["selská dcera z Rástel čp. 10"], r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
              note="Matka Marie Procházkové (č. 29); v roce 1889 už nežila. Příjmení („rodem Šatava“) čteme nejistě."),
     30: dict(n="Petr Balík", y="", st="doc",
-             f=["chalupník ve Svučicích čp. 24 (1901, 1928)"], r=["pohori_snatek_jan_ceska_ruzena_balikova_1928", "pohori_krest_ruzena_balikova_1901"],
+             f=["chalupník ve Svučicích čp. 24 (1901, 1928)", "postavení: střední – chalupník ve Svučicích čp. 24"], r=["pohori_snatek_jan_ceska_ruzena_balikova_1928", "pohori_krest_ruzena_balikova_1901"],
              note="Otec Růženy Balíkové (č. 15); narodil se ve Svučicích čp. 24 (křest dcery 1901)."),
     31: dict(n="Anna Varhaníková", y="", st="doc",
              f=["z Rakovic čp. 7"], r=["pohori_snatek_jan_ceska_ruzena_balikova_1928", "pohori_krest_ruzena_balikova_1901"],
              note="Matka Růženy Balíkové (č. 15); narodila se v Rakovicích čp. 7 (křest dcery 1901)."),
     40: dict(n="Tomáš Bouda", y="", st="doc",
-             f=["nájemník v Kníně čp. 23 (1877)", "sedník a domkář ve Velici čp. 39 (1905)",
+             f=["nájemník v Kníně čp. 23 (1877)", "sedník a domkář ve Velici čp. 39 (1905)", "postavení: chudší – nájemník, později domkář",
                 "v prosinci 1905 výměnkář ve Velici čp. 39"],
              r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
              note="Děd pradědečka Tomáše Boudy – vnuk dostal jméno po něm. Syn Josef se mu narodil 1877 v Kníně "
@@ -586,7 +596,7 @@ P = {
              r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
              note="Babička pradědečka Tomáše Boudy; v matrikách „Kateřina rozená Marhoun z Kočína č. 18“."),
     42: dict(n="Jakub Kadlec", y="", st="doc",
-             f=["obecní sluha ve Zbudově čp. 29 (1905)"],
+             f=["obecní sluha ve Zbudově čp. 29 (1905)", "postavení: chudší – obecní sluha"],
              r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
              note="Otec Marie Kadlecové (č. 21); podle sňatku dcery 1905 a křtu vnuka 1905 („obecního slouhy“)."),
     43: dict(n="Marie Souchová", y="", st="doc",
@@ -616,19 +626,19 @@ P = {
              f=["z Labrova (?)"], r=["krtenov_krest_josef_bouda_1877"],
              note="Matka Tomáše Boudy (č. 40); podle křtu vnuka Josefa 1877. Rodná obec je špatně čitelná."),
     82: dict(n="Jan Marhoun", y="", st="doc",
-             f=["nájemník v Kočíně čp. 18 (1877)"], r=["krtenov_krest_josef_bouda_1877"],
+             f=["nájemník v Kočíně čp. 18 (1877)", "postavení: chudší – nájemník, bez vlastního domu"], r=["krtenov_krest_josef_bouda_1877"],
              note="Otec Kateřiny Marhounové (č. 41); podle křtu vnuka Josefa 1877."),
     83: dict(n="Marie Trnková", y="", st="doc",
              f=["z Malého Zablatí"], r=["krtenov_krest_josef_bouda_1877"],
              note="Matka Kateřiny Marhounové (č. 41); podle křtu vnuka Josefa 1877 („Marie rozená Trnková "
                   "z Malého Zablatí“)."),
     91: dict(n="Johanna Ježková", y="", st="doc",
-             f=["podruhyně v Olešníku čp. 4 (1877)", "dcera Matouše Ježka, podruha v Olešníku"],
+             f=["podruhyně v Olešníku čp. 4 (1877)", "postavení: chudší – podruhyně", "dcera Matouše Ježka, podruha v Olešníku"],
              r=["zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
              note="Matka Terezie Ježkové (č. 45); podle křtu vnuka Františka 1877 a jeho sňatku 1900. V rejstříku "
                   "zemřelých fary Zahájí je „Johana Ježková, Olešník, 1876“ – jestli je to ona, zatím nečteno."),
     182: dict(n="Matouš Ježek", y="", st="doc",
-              f=["podruh v Olešníku (1877: čp. 32)"],
+              f=["podruh v Olešníku (1877: čp. 32)", "postavení: chudší – podruh, bez vlastního domu"],
               r=["zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
               note="Otec Johanny Ježkové (č. 91) – podle něj nese rod Ježků příjmení. Podruh = člověk bez vlastního "
                    "domu, bydlel u někoho v podnájmu a pracoval za mzdu. Údaje z křtu pravnuka Františka 1877."),
@@ -637,7 +647,7 @@ P = {
               r=["zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
               note="Manželka Matouše Ježka (č. 182), matka Johanny (č. 91); podle křtu pravnuka Františka 1877."),
     48: dict(n="Josef Češka", y="? – před 1857", st="doc",
-             f=["domkář ve Svučicích čp. 40", "zemřel před 22. 9. 1857"],
+             f=["domkář ve Svučicích čp. 40", "postavení: chudší – domkář ve Svučicích čp. 40", "zemřel před 22. 9. 1857"],
              r=["pohori_krest_josef_ceska_1888", "pohori_krest_vaclav_ceska_1857",
                 "pohori_snatek_tomas_ceska_anna_brozakova_1871"],
              note="Děd Josefa Češky (č. 12) z otcovy strany. Při křtu vnuka Václava 22. 9. 1857 už nežil (křížek "
@@ -651,19 +661,19 @@ P = {
              note="Babička Josefa Češky (č. 12) z otcovy strany. Hošovice potvrdil křest vnuka 1857 („z Hošovic "
                   "okresu blatenského“); sňatek syna Tomáše 1871 uvádí „z Černíška (?) č. 1“. V roce 1857 už nežila."),
     50: dict(n="Martin Hevera", y="", st="doc",
-             f=["domkář ve Svučicích čp. 23"], r=["pohori_krest_josef_ceska_1888"],
+             f=["domkář ve Svučicích čp. 23", "postavení: chudší – domkář ve Svučicích čp. 23"], r=["pohori_krest_josef_ceska_1888"],
              note="Děd Josefa Češky (č. 12) z matčiny strany; v křtu 1888 jméno nad řádkem opraveno z „Matěje“ na „Martina“."),
     51: dict(n="Marie Štěpánová", y="", st="doc",
              f=["ze Svučic čp. 42"], r=["pohori_krest_josef_ceska_1888"],
              note="Babička Josefa Češky (č. 12) z matčiny strany; v křtu 1888 jméno nad řádkem opraveno z „Anny“ na „Marie“."),
     60: dict(n="Tomáš Balík", y="", st="doc",
-             f=["chalupník ve Svučicích čp. 24"], r=["pohori_krest_ruzena_balikova_1901"],
+             f=["chalupník ve Svučicích čp. 24", "postavení: střední – chalupník ve Svučicích čp. 24"], r=["pohori_krest_ruzena_balikova_1901"],
              note="Děd Růženy Balíkové (č. 15) z otcovy strany; křest 1901."),
     61: dict(n="Marie Zajíčková", y="", st="doc",
              f=["z Mišovic čp. 12"], r=["pohori_krest_ruzena_balikova_1901"],
              note="Babička Růženy Balíkové (č. 15) z otcovy strany; křest 1901."),
     62: dict(n="Jan Varhaník", y="", st="doc",
-             f=["chalupník v Rakovicích čp. 7"], r=["pohori_krest_ruzena_balikova_1901"],
+             f=["chalupník v Rakovicích čp. 7", "postavení: střední – chalupník v Rakovicích čp. 7"], r=["pohori_krest_ruzena_balikova_1901"],
              note="Děd Růženy Balíkové (č. 15) z matčiny strany; křest 1901."),
     63: dict(n="Marie Bočková (?)", y="", st="doc",
              f=["z Boud (?) čp. 15"], r=["pohori_krest_ruzena_balikova_1901"],
@@ -862,6 +872,10 @@ SIDE = [
          t="Sestra Tomáše Lišáka – narozena v listopadu 1818 v Hrdějovicích čp. 31. Zůstala v Hrdějovicích; její "
            "nemanželský syn Martin zemřel 25. 3. 1851 v čp. 9, rok a pět měsíců starý.",
          r=["hosin_krest_anna_lisakova_1818", "hosin_umrti_martin_lisak_1851"]),
+    dict(k=156, n="Marianna Lišáková (sestra Šimona ?)",
+         t="Dcera Martina Lišáka, podruha z Hrdějic – nejspíš sestra Šimona Lišáka, tedy teta Tomáše. 21. 2. 1800 se jí "
+           "v Hrdějovicích čp. 9 narodil nemanželský syn Matěj.",
+         r=["hosin_krest_matej_lisak_1800"]),
     dict(k=39, n="Anna Lišáková (* 1840)",
          t="Starší sestra Marie Lišákové – narozena 18. 2. (?) 1840. Dne 9. 11. 1858, v osmnácti "
            "letech, se vdala za Matěje Nimburského, podruha z Oselna čp. 2; otec Tomáš k sňatku nezletilé dcery svolil "
