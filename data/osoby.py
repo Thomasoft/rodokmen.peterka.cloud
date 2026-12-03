@@ -1192,16 +1192,19 @@ P = {
                    "(40 let) a manžela Matěje je to ale ona; Havlíčková byla nejspíš žena Matějova bratra Josefa "
                    "(deník ř. 98)."),
     228: dict(n="Josef Maňásek", y="asi 1771 – 1847", st="doc",
-              f=["* asi 1771 (při úmrtí 76 let)",
+              f=["* asi 1771 (při úmrtí 76 let; při sňatku 1799 ale zapsán 20 let, tj. * asi 1778)",
+                 "syn Prokopa Maňáska, ševce v Uzeničkách (č. 456)",
+                 "× 29. 1. 1799 Pohoří, Barbora Vejlupková z Myštic čp. 13 (č. 229; ženichovi 20 let, nevěstě 24)",
                  "švec (1801–1812), domkář a mistr ševcovský (obuvník) v Uzeničkách čp. 19, panství Drahenice (1817, 1833, 1836, 1837)",
-                 "1. manželka Barbora roz. Vejlupková (?) z Myštic (č. 229) – děti 1801–1817",
+                 "1. manželka Barbora roz. Vejlupková z Myštic (č. 229) – děti 1801–1817",
                  "† 13. 6. 1847 Uzeničky čp. 19, domkář, 76 let, stářím",
                  "2. manželka Anna roz. Karoch (?) z Drahenic († 11. 1. 1862 v čp. 19 jako jeho vdova, 75 let)",
                  "děti (všechny v čp. 19): Matěj (* 25. 11. 1801, č. 114), Kateřina (* 3. 11. 1803, † 1827), Josef (* 27. ? 10. 1805), Martin (* 6. 11. 1807, × 1833), Anna (* 18. 12. 1809), Marie (* 3. 2. 1812), Jan Nepomuk (* 6. 3. 1814), František (* 17. 9. 1817)"],
               r=["cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837",
                  "cernivsko_snatek_martin_manasek_marie_prokopova_1833", "cernivsko_umrti_josef_manasek_1847", "cernivsko_umrti_anna_manaskova_vdova_1862", "cernivsko_umrti_katerina_manaskova_1827",
                  "cernivsko_krest_matej_manasek_1801", "cernivsko_krest_katerina_manaskova_1803", "cernivsko_krest_josef_manasek_1805", "cernivsko_krest_martin_manasek_1807",
-                 "cernivsko_krest_anna_manaskova_1809", "cernivsko_krest_marie_manaskova_1812", "cernivsko_krest_jan_manasek_1814", "cernivsko_krest_frantisek_manasek_1817", "cernivsko_snatek_matej_manasek_katerina_reznohova_1828"],
+                 "cernivsko_krest_anna_manaskova_1809", "cernivsko_krest_marie_manaskova_1812", "cernivsko_krest_jan_manasek_1814", "cernivsko_krest_frantisek_manasek_1817", "cernivsko_snatek_matej_manasek_katerina_reznohova_1828",
+                 "pohori_snatek_josef_manasek_barbora_vejlupkova_1799"],
               note="Otec Matěje Maňáska (č. 114); podle křtů vnuček Marie 1836 a 1837 a sňatku syna Martina 1833 "
                    "(„obuwnický mistr z Uzeniček“). Švec byl i syn Matěj. S první ženou Barborou měl v letech "
                    "1801–1817 nejméně osm dětí, všechny pokřtěné v Černívsku z Uzeniček čp. 19 (N kn. 1 a 2, deník "
@@ -1210,11 +1213,18 @@ P = {
                    "čp. 21 narodil syn Josef (čteno jen orientačně, N kn. 3 sn. 40); to dítě zemřelo v dubnu 1839 "
                    "(Z kn. 10 sn. 45). Josef starší zemřel 13. 6. 1847 v čp. 19 ve věku 76 let; jeho vdova Anna, "
                    "rozená Karoch (?) z Drahenic, zemřela tamtéž 1862 v 75 letech – byla to jeho druhá žena, první "
-                   "žena Barbora (č. 229) zemřela před 18. 11. 1828 (sňatek syna Matěje ji uvádí s křížkem)."),
-    229: dict(n="Barbora Vejlupková (?)", y="† před 1828", st="doc",
-              f=["z Myštic, panství Blatná; dcera Václava Vejlupka (?), tkadlce a domkáře v Myšticích (č. 458)",
-                 "příjmení psáno Waylupková (1801–1807, 1833), Waylušková / Waylužková (1809–1814, 1836, 1837), Weylužková (1817) – dřív chybně čteno „Kylíčková“",
-                 "provdaná za ševce Josefa Maňáska do Uzeniček čp. 19 (nejpozději 1801)",
+                   "žena Barbora (č. 229) zemřela před 18. 11. 1828 (sňatek syna Matěje ji uvádí s křížkem). "
+                   "Svatbu s Barborou jsme našli ve faře nevěsty: 29. 1. 1799 v Pohoří, oddíl Myštice (O kn. 9, "
+                   "fol. 59) – „Jozef Maniaſka, syn Prokopa Maniaſky, ševce v Uzeničkách“, 20 let. Ten věk nesedí "
+                   "s věkem při úmrtí (76 let → * asi 1771); vlastní křest v rejstříku Pohoří 1754–1781 není. Josef "
+                   "pokřtěný 15. 1. 1774 a Vojtěch 1776 jsou děti jiného Maňáska – podruha Václava ze Svobodky čp. 3; "
+                   "Prokopovi se v Uzeničkách čp. 19 v lednu 1779 narodil syn Matěj, Josefův bratr (deník ř. 99)."),
+    229: dict(n="Barbora Vejlupková", y="asi 1775 – před 1828", st="doc",
+              f=["* asi 1774–1775 (při sňatku v lednu 1799 24 let); křest v rejstříku Pohoří 1754–1781 není",
+                 "z Myštic čp. 13, panství Blatná (fara Pohoří); dcera Václava Vejlupka, tkadlce a domkáře v Myšticích (č. 458)",
+                 "příjmení psáno Weylužková (1799, 1817), Waylupková (1801–1807, 1833), Waylušková / Waylužková (1809–1814, 1836, 1837) – dřív chybně čteno „Kylíčková“",
+                 "× 29. 1. 1799 Pohoří, Josef Maňásek, syn ševce Prokopa Maňáska z Uzeniček (č. 228; ženichovi 20 let, nevěstě 24)",
+                 "sestra Anna (* asi 1777) se ze stejného domu vdala 12. 11. 1799 za Matěje Lišku",
                  "děti 1801–1817: Matěj (č. 114), Kateřina, Josef, Martin, Anna, Marie, Jan Nepomuk, František",
                  "† před 18. 11. 1828",
                  "sňatky synů Matěje (1828) a Martina (1833) ji uvádějí s křížkem jako zemřelou, křty vnuček 1836 a 1837 bez něj",
@@ -1222,7 +1232,8 @@ P = {
               r=["cernivsko_krest_marie_manaskova_1836", "cernivsko_krest_marie_manaskova_1837",
                  "cernivsko_snatek_martin_manasek_marie_prokopova_1833",
                  "cernivsko_krest_matej_manasek_1801", "cernivsko_krest_katerina_manaskova_1803", "cernivsko_krest_josef_manasek_1805", "cernivsko_krest_martin_manasek_1807",
-                 "cernivsko_krest_anna_manaskova_1809", "cernivsko_krest_marie_manaskova_1812", "cernivsko_krest_jan_manasek_1814", "cernivsko_krest_frantisek_manasek_1817", "cernivsko_snatek_matej_manasek_katerina_reznohova_1828"],
+                 "cernivsko_krest_anna_manaskova_1809", "cernivsko_krest_marie_manaskova_1812", "cernivsko_krest_jan_manasek_1814", "cernivsko_krest_frantisek_manasek_1817", "cernivsko_snatek_matej_manasek_katerina_reznohova_1828",
+                 "pohori_snatek_josef_manasek_barbora_vejlupkova_1799", "pohori_snatek_matej_liska_anna_vejlupkova_1799"],
               note="Matka Matěje Maňáska (č. 114), žena Josefa Maňáska (č. 228). Rodné příjmení bylo v zápisech "
                    "1833–1837 špatně čitelné (dřív čteno „Kylíček“); osm křtů jejích dětí 1801–1817 ho píše zřetelně: "
                    "Waylupková / Waylužková – dnešním pravopisem Vejlupková. Křty 1809–1817 jmenují i jejího otce "
@@ -1230,8 +1241,13 @@ P = {
                    "Josef byl při smrti 1847 ženatý podruhé (vdova Anna roz. Karoch (?) † 1862), Barbora tedy "
                    "zemřela dřív – podle křížku u jejího jména ve sňatku syna Matěje už před 18. 11. 1828. V oddílu "
                    "Uzeničky knihy zemřelých 1810–1866 její zápis není (prošlo orientačně podle čísel domů); 96letá "
-                   "Barbora Maňásková, která zemřela v čp. 19 11. 10. 1832, je jiná – nejspíš Josefova matka. Kde "
-                   "a kdy Barbora zemřela, zůstává otevřené (deník ř. 96–98)."),
+                   "Barbora Maňásková, která zemřela v čp. 19 11. 10. 1832, je jiná – nejspíš Josefova matka (č. 457). "
+                   "Kde a kdy Barbora zemřela, zůstává otevřené (deník ř. 96–98). Sňatek se konal ve faře nevěsty – "
+                   "Myštice patřily tehdy k faře Pohoří: 29. 1. 1799, dům nevěsty Myštice čp. 13, „Barbora "
+                   "Weylužkowa, dcera Wáclawa Weylužka, kadlce“, 24 let (O kn. 9, fol. 59). Ze stejného domu se "
+                   "12. 11. 1799 vdávala i její sestra Anna, 22 let. Barbořin křest v rejstříku narozených Pohoří "
+                   "1754–1781 není (z Vejlupků je tam jen Kateřina 1764 a Mariana 1769) – narodila se asi jinde "
+                   "(deník ř. 99)."),
     230: dict(n="Vojtěch Řeznoha", y="asi 1782 – 1852", st="doc",
               f=["* asi 1782 (při úmrtí 70 let)",
                  "domkář (1806) a zedník (?) (1808–1812) v Uzeničkách čp. 2, 1819 v čp. 1",
@@ -1270,15 +1286,50 @@ P = {
                    "dcera Jozefa Truſſe, hajného z Uzeniček“. Rodné příjmení je tedy nejspíš Trušová (Truš, Truše), "
                    "ne „Tvaruž“, jak jsme ho četli dřív. Podle věku při úmrtí se narodila asi 1779 – při narození "
                    "dcery Kateřiny 1805 jí bylo asi 26. V čp. 2 žil v roce 1865 krejčí (?) Vojtěch Maňásek."),
-    458: dict(n="Václav Vejlupek (?)", y="", st="doc",
-              f=["tkadlec (psáno „kadlec“) a domkář v Myšticích, panství Blatná (křty vnoučat 1809–1817)",
-                 "příjmení psáno Waylušek / Waylužka / Weylužka (?)",
-                 "dcera Barbora (č. 229), provdaná Maňásková do Uzeniček"],
-              r=["cernivsko_krest_anna_manaskova_1809", "cernivsko_krest_marie_manaskova_1812", "cernivsko_krest_jan_manasek_1814", "cernivsko_krest_frantisek_manasek_1817"],
+    456: dict(n="Prokop Maňásek", y="† před 1832 (?)", st="doc",
+              f=["švec (sutor) v Uzeničkách čp. 19, poddaný panství Drahenice (1779, 1799)",
+                 "příjmení psáno Maniarzka (1779), Maniaſka (1799)",
+                 "manželka Barbora roz. Prokopcová (?) (1779, č. 457)",
+                 "děti: Josef (č. 228, × 1799), Matěj (* 1. 1779); nejspíš i Marie (× 11. 1799 v Černívsku, čteno orientačně)",
+                 "zemřel nejspíš před 11. 10. 1832 – tehdy v čp. 19 zemřela 96letá Barbora Maňásková jako vdova po ševci Prokopovi (?)"],
+              r=["pohori_snatek_josef_manasek_barbora_vejlupkova_1799", "pohori_krest_matej_manasek_1779", "cernivsko_umrti_barbora_manaskova_1832"],
+              note="Otec Josefa Maňáska (č. 228); podle Josefova sňatku 29. 1. 1799 v Pohoří („Jozef Maniaſka, syn "
+                   "Prokopa Maniaſky, ševce v Uzeničkách“). V lednu 1779 se mu v Uzeničkách čp. 19 – ve stejném "
+                   "domku, kde pak ševcovali syn Josef a vnuk Matěj – narodil syn Matěj („Maniarzka Procopius sutor, "
+                   "uxor Barbara Prokopeczin“; kniha Pohoří kn. 4, fol. 328). Ševcovské řemeslo v čp. 19 tak známe "
+                   "přes tři generace. Jeho vlastní původ zatím neznáme: v rejstříku Pohoří 1754–1781 je 1760 "
+                   "„Maniaš Prokop“, ale „Maniaš“ je tam jiná rodina (z Kožlí); Václav Maňásek, podruh ve Svobodce "
+                   "čp. 3 (děti Josef 1774, Vojtěch 1776), mohl být jeho bratr – nedoloženo. Ve sňatku dcery Marie "
+                   "v listopadu 1799 v Černívsku (O kn. 6, sn. 24, čteno orientačně) je „Maria, dcera Prokopa "
+                   "Maniſky“ (deník ř. 98, 99)."),
+    457: dict(n="Barbora Prokopcová (?)", y="asi 1736 – 1832 (?)", st="prob",
+              f=["manželka ševce Prokopa Maňáska (č. 456) v Uzeničkách čp. 19 (1779)",
+                 "rodné příjmení psáno „Prokopeczin“ (?) – tedy nejspíš Prokopcová; čteno nejistě",
+                 "syn Matěj (* 1. 1779)",
+                 "nejspíš ona: † 11. 10. 1832 Uzeničky čp. 19, vdova po ševci Prokopovi (?) Maňáskovi, 96 let (* tedy asi 1736)"],
+              r=["pohori_krest_matej_manasek_1779", "cernivsko_umrti_barbora_manaskova_1832"],
+              note="Nejspíš matka Josefa Maňáska (č. 228) – doložená je jen jako žena Prokopa Maňáska při křtu syna "
+                   "Matěje v lednu 1779; Josefův křest jsme nenašli, takže to, že byla i jeho matkou (a ne např. "
+                   "druhou ženou Prokopa), je odhad. Podporuje ho, že kmotrem Josefových dětí 1801–1817 byl opakovaně "
+                   "Matěj Prokopec (?), mlynář z Kostratí (?) – nejspíš příbuzný z její strany. 96letá „Barbora "
+                   "Maniaſková, vdova po … Prokopovi (?) Maniaſkovi, ševci z Uzeniček“, která zemřela 11. 10. 1832 "
+                   "v čp. 19, je podle jména, domu a řemesla nejspíš ona; při křtu Matěje by jí bylo asi 43 let "
+                   "(deník ř. 96, 99)."),
+    458: dict(n="Václav Vejlupek", y="", st="doc",
+              f=["tkadlec (psáno „kadlec“) a domkář v Myšticích, panství Blatná (1799 při sňatcích dcer; křty vnoučat 1809–1817)",
+                 "příjmení psáno Weylužek (1799), Waylušek / Waylužka / Weylužka",
+                 "dcery Barbora (č. 229, × 29. 1. 1799 Josef Maňásek) a Anna (× 12. 11. 1799 Matěj Liška), obě z Myštic čp. 13"],
+              r=["cernivsko_krest_anna_manaskova_1809", "cernivsko_krest_marie_manaskova_1812", "cernivsko_krest_jan_manasek_1814", "cernivsko_krest_frantisek_manasek_1817",
+                 "pohori_snatek_josef_manasek_barbora_vejlupkova_1799", "pohori_snatek_matej_liska_anna_vejlupkova_1799"],
               note="Otec Barbory Vejlupkové (č. 229); podle křtů jejích dětí Anny 1809, Marie 1812, Jana Nepomuka 1814 "
                    "a Františka 1817 v Černívsku („Barbora dcera Wáclawa Wayluška, kadlce z Myſſtic P. Blatna“). "
                    "Už v křtu nejstaršího vnuka Matěje 1801 je Barbora „kadlcowá“ (?) – z rodiny tkadlce. Myštice "
-                   "patří k Bělčicím (fara Bělčice, panství Blatná); tamní matriky jsme zatím neprohledali."),
+                   "dnes patří k Bělčicím, ale v 18. století patřily k faře Pohoří. Tam se v roce 1799 z domu Myštice "
+                   "čp. 13 vdávaly obě jeho dcery – Barbora v lednu za Josefa Maňáska, Anna v listopadu za Matěje "
+                   "Lišku (O kn. 9, fol. 59; deník ř. 99). Jeho manželku zatím neznáme; v rejstříku narozených Pohoří "
+                   "1754–1781 jsou z Vejlupků dcery Kateřina 1764 a Mariana 1769 (rodiče nečteni) a „Anna 1778, "
+                   "str. 320“ – na té straně je ale jen syn Antonín Jana Vejlupka z Myštic, Anna ne (chyba rejstříku). "
+                   "Barbora v rejstříku není."),
     460: dict(n="Vojtěch Řeznoha", y="", st="doc",
               f=["z Lažan (?) – obec i zaměstnání (?) čteny nejistě",
                  "syn Vojtěch (č. 230) se 5. 2. 1805 oženil v Černívsku s Kateřinou Trušovou"],
@@ -1638,12 +1689,19 @@ SIDE = [
            "z Kostratí (?). Nejspíš je to Josef, „syn Josefa Maňáska a Barbory“, jemuž se 9. 12. 1838 v Uzeničkách "
            "čp. 21 s Marií Havlíčkovou narodil syn Josef († 1839) – čteno orientačně.",
          r=["cernivsko_krest_josef_manasek_1805"]),
-    dict(k=228, n="Barbora Maňásková († 1832, 96 let)", sourozenec="ne",
-         t="Vdova po ševci … Prokopovi (?) Maňáskovi z Uzeniček čp. 19 – ze stejného domu a řemesla jako Josef "
-           "Maňásek, nejspíš jeho matka nebo jiná blízká příbuzná (zápis to neříká). Zemřela 11. 10. 1832 ve věku "
-           "96 let, narodila se tedy asi 1736. Pokud je to Josefova matka, byla by to nejstarší známá předkyně rodu "
-           "Maňásků – zatím jen stopa.",
-         r=["cernivsko_umrti_barbora_manaskova_1832"]),
+    dict(k=228, n="Matěj Maňásek (* 1779)",
+         t="Bratr Josefa Maňáska – syn ševce Prokopa Maňáska a Barbory rozené Prokopcové (?), pokřtěný v lednu 1779 "
+           "ve faře Pohoří, Uzeničky čp. 19; kmotrem byl rychtář Antonín Formánek. Další osud neznáme.",
+         r=["pohori_krest_matej_manasek_1779"]),
+    dict(k=228, n="Marie Maňásková (× 1799)",
+         t="Nejspíš sestra Josefa Maňáska – „Maria, dcera Prokopa Maniſky“ se v listopadu 1799 vdávala v Uzeničkách "
+           "(Černívsko O kn. 6, sn. 24) za Josefa Hr… (?), syna Vojtěcha, chalupníka, 28 let. Čteno jen orientačně, "
+           "zápis zatím nepřepsán.",
+         r=[]),
+    dict(k=229, n="Anna Vejlupková (× 1799)",
+         t="Sestra Barbory Vejlupkové – dcera tkadlce Václava Vejlupka z Myštic čp. 13. 12. 11. 1799 se v Pohoří "
+           "provdala (22 let) za devatenáctiletého Matěje Lišku, syna zemřelého domkáře Jakuba Lišky z … (Mirotic ?).",
+         r=["pohori_snatek_matej_liska_anna_vejlupkova_1799"]),
     dict(k=114, n="Martin Maňásek (* 1807)",
          t="Bratr Matěje Maňáska – syn ševcovského mistra Josefa Maňáska z Uzeniček a Barbory Vejlupkové (?) "
            "z Myštic; narozen 6. 11. 1807 v Uzeničkách čp. 19. 16. 7. 1833 se oženil v Černívsku (zapsán 24 let) "

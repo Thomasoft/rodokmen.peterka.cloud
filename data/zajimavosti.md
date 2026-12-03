@@ -118,7 +118,8 @@ zemřelých to potvrdila: první Marie zemřela 12. ledna 1836, pouhých pět dn
 prozradily i prarodiče: babička Barbora pocházela z Myštic u Blatné a dědeček z matčiny strany, Vojtěch,
 byl v Uzeničkách obecním sluhou. Dědeček Josef Maňásek, rovněž švec, zemřel v čp. 19 roku 1847 v 76 letech.
 Ve stejném domku zemřela už v říjnu 1832 Barbora Maňásková, vdova po ševci, ve věku 96 let – nejspíš Josefova
-matka. Ševcovské řemeslo se tu tedy nejspíš dědilo po tři generace.
+matka. Ševcovské řemeslo se tu dědilo po tři generace: už v lednu 1779 farář v Pohoří zapsal, že se v Uzeničkách
+čp. 19 narodil Matěj, syn ševce Prokopa Maňáska a jeho ženy Barbory.
 
 Starší knihy narozených pak ukázaly, jak to v ševcovském domku vypadalo o generaci dřív. Matěj se narodil
 25. listopadu 1801 jako první z osmi dětí ševce Josefa a Barbory – po něm přišli Kateřina, Josef, Martin, Anna,
@@ -134,6 +135,12 @@ Matěj si Kateřinu vzal 18. listopadu 1828 – jemu bylo 26, jí 23 a bydlela v
 ševcovském domku čp. 19 přes čtyřicet let. Kateřina zemřela 12. března 1869 v 64 letech a farář do knihy
 zemřelých připsal „vdaná 40 let“ – jen jí spletl rodné příjmení na „Havlíčková“. Matěj ji přežil o tři roky:
 zemřel jako vdovec 17. května 1872 v 72 letech, podle zápisu „věkem sešlý“.
+
+Svatbu Matějových rodičů jsme v Černívsku dlouho hledali marně – konala se totiž ve farnosti nevěsty. Myštice
+tehdy patřily k faře Pohoří a tamní kniha oddaných je rozdělená po vesnicích: v oddílu „Ves Myštice“ stojí, že
+29. ledna 1799 si dvacetiletý Josef, syn ševce Prokopa Maňáska z Uzeniček, vzal čtyřiadvacetiletou Barboru, dceru
+tkadlce Václava Vejlupka z Myštic čp. 13. O dva řádky níž je další svatba ze stejného domu: v listopadu téhož
+roku se vdávala Barbořina sestra Anna. Tkadlec Václav tak v jednom roce provdal dvě dcery.
 
 ## Pět týdnů před svatbou
 Prapraprababička [Marie Maňásková](/osoba/marie-manaskova-1837/) měla ještě před svatbou dvě děti. V červenci

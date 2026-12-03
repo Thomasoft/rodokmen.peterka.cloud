@@ -255,3 +255,15 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   + rozené …) = rodič už nežil – dobrá horní mez data úmrtí; v předchozím kole jsme ho u jednoho sňatku brali jako
   možnou chybu, druhý sňatek ho potvrdil. (4) Kniha oddaných O kn. 7: odhad „Uzeničky 1829–1836“ podle popisu snímků
   minul svatbu z 11/1828 o jeden snímek – při hledání sňatku brát okraje rozsahu velkoryse (± 1 snímek).
+- **Kolo 99 (4. 12. 2026) – historická fara a rejstříky v DigiArchivu (SOA Třeboň):** (1) **Stránka obce na
+  DigiArchivu ukazuje historickou faru** (u Myštic „Farní úřad Pohoří“, ne dnešní Bělčice) – podle ní se našla svatba
+  ve faře nevěsty, kterou jsme odhadovali jinde. Návrh do `portaly.md` → SOA Třeboň: „faru obce zjisti ze stránky
+  obce (…/<id>-<Obec>-<okres>-Cesko/matricni-knihy), ne z dnešní příslušnosti“. Kniha se otevře kliknutím na
+  pořadové číslo v seznamu (otevře novou kartu); JS ani `find` odkazy na knihy nevidí. (2) **Starší knihy mateřské
+  fary obsahují i vesnice pozdějších far** (Pohoří kn. 4 1754–1784 má Uzeničky, které od 1787 patří k Černívsku) –
+  když nová fara začíná matriky až kolem 1785, hledej starší křty ve faře, ze které vznikla. (3) **Rejstřík
+  narozených jako zvláštní kniha** (Pohoří kn. 15): po písmenech, muži vlevo, ženy vpravo, řádek = rok – jméno –
+  strana; podobná příjmení („Maniaš“ × „Maniaška“) jsou různé rodiny a rejstřík se mýlí (odkaz na stranu, kde
+  osoba není) – vždy ověřit na straně. Staré a nové stránkování se kolem 1770 liší o 1. (4) Kniha oddaných
+  rozdělená po vsích podle nevěsty má ozdobné nadpisy „Ves …“ – stačí najít nadpis a listovat po něm (snímky
+  nadpisů zapsat do popisu svazku).
