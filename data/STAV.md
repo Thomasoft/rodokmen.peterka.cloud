@@ -4,6 +4,12 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 100 – úmrtí ševce Prokopa a první dítě v ševcovském domku (Černívsko, kniha zemřelých 1787–1808):**
+  - **Prokop Maňásek** (č. 456) zemřel **17. 9. 1809** v Uzeničkách čp. 19, **74 let** (* asi 1735), na dušnost.
+  - Josef a Barbora Maňáskovi měli ještě před Matějem dceru **Barboru** (* 15. 11. 1799, necelý rok po svatbě);
+    zemřela v **květnu 1800** v půl roce, nejspíš při epidemii **neštovic**. Matěj tak byl druhé z devíti dětí.
+  - Kateřinina sestra **Anna Řeznohová** (* 1808) zemřela 3. 2. 1809 (psotník) – proto se 1819 narodila další Anna.
+  - V čp. 19 jinak v letech 1787–1810 nikdo nezemřel (Prokopova případná první žena tu není).
 - **Kolo 99 – svatba Matějových rodičů a nový předek 9. generace (fara Pohoří, kam do 1784 patřily i Uzeničky):**
   - **Josef Maňásek** (č. 228) si vzal **Barboru Vejlupkovou** (č. 229) **29. 1. 1799** v Pohoří – z domu nevěsty
     v **Myšticích čp. 13**; ženich „syn Prokopa Maňáska, ševce v Uzeničkách“, 20 let, nevěsta 24 let, dcera tkadlce
@@ -181,7 +187,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 10. kolo):** 143 osob, 225 zápisů, 46 svazků, deník ř. 1–99;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 11. kolo):** 143 osob, 229 zápisů, 47 svazků, deník ř. 1–100;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
   - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
@@ -191,7 +197,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     O kn. 9 = 6554, rejstřík N 1754–1781 kn. 15 = 6560, rejstřík NOZ 1808–1901 kn. 17 = 6562; kn. 3 NOZ 1721–1770,
     kn. 12 Z 1784–1807, kn. 13 Z 1808–1859, kn. 16 rejstřík NOZ 1781–1859 – id neověřené): **sňatek Prokopa
     Maňáska** (č. 456) s Barborou (asi 1765–1778, kn. 4 oddíl O 1771–1784, nebo kn. 3) – ukáže Prokopův původ
-    a Barbořino příjmení; **Prokopovo úmrtí** (1784–1832; Pohoří Z kn. 12 do 1807, pak Černívsko Z kn. 10 od 1810);
+    a Barbořino příjmení (Prokop * asi 1735 – sňatek asi 1755–1778; zkusit i jeho křest kolem 1735 v kn. 3);
     **úmrtí Barbory Vejlupkové** 1817–1828 (Myštice: Pohoří Z kn. 13); Josefův křest (* 1771–1778 – zkusit kn. 3
     nebo jinou faru; v rejstříku kn. 15 pod M není); rodiče Kateřiny 1764 a Mariany 1769 Vejlupkových (kn. 4
     str. 161, 230) – sestry Barbory?; sňatek Václava Vejlupka (kn. 3/4); stopa: „Maria, dcera Prokopa Maniſky“
@@ -210,6 +216,10 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822 (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823
     (Blatná N kn. 11 str. 163); úmrtí Františka Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové
     (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 4. 12. v noci (deník ř. 100) – Černívsko Z kn. 9 (id 2618, oddíl Uzeničky sn. 51–67, 1787 – 1/1807),
+    Z kn. 10 sn. 29–30 (1807–1810), N kn. 1 sn. 105:** **456 † 17. 9. 1809** (y „asi 1735 – 1809“); křest a úmrtí
+    **Barbory Maňáskové 1799–1800** (SIDE k=114, první dítě 228 × 229); **Anna Řeznohová (* 1808) † 3. 2. 1809**
+    (SIDE k=115). Svazek trebon_2618 přidán. Zajímavost „Dvě Marie…“ doplněna.
   - **Hotovo 4. 12. v noci (deník ř. 99) – fara Pohoří, O kn. 9 (id 6554, oddíl Myštice sn. 28), kn. 4 (id 6549),
     rejstřík kn. 15 (id 6560):** sňatek **228 × 229 29. 1. 1799** Myštice čp. 13 (229 přejmenována na „Barbora
     Vejlupková“, y „asi 1775 – před 1828“); sňatek sestry Anny × Matěj Liška 12. 11. 1799; křest Matěje Maňáska

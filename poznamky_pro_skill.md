@@ -267,3 +267,7 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   osoba není) – vždy ověřit na straně. Staré a nové stránkování se kolem 1770 liší o 1. (4) Kniha oddaných
   rozdělená po vsích podle nevěsty má ozdobné nadpisy „Ves …“ – stačí najít nadpis a listovat po něm (snímky
   nadpisů zapsat do popisu svazku).
+- **Kolo 100 (4. 12. 2026) – „vynechaný snímek“:** v kole 96 jsme knihu zemřelých prošli „od sn. 31“ a snímky 29–30
+  na začátku oddílu vynechali – právě tam bylo hledané úmrtí (1809). Návrh do `metodika.md`: když se úmrtí nenajde,
+  zkontroluj v deníku, jestli prošlý úsek opravdu začíná na **začátku oddílu obce** a navazuje na předchozí knihu
+  (tady Z kn. 9 končila 1/1807, Z kn. 10 začínala 7/1807 na sn. 29). Zapisovat do deníku i rozsah let, nejen snímky.

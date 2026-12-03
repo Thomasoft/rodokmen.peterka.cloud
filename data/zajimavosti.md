@@ -119,10 +119,13 @@ prozradily i prarodiče: babička Barbora pocházela z Myštic u Blatné a děde
 byl v Uzeničkách obecním sluhou. Dědeček Josef Maňásek, rovněž švec, zemřel v čp. 19 roku 1847 v 76 letech.
 Ve stejném domku zemřela už v říjnu 1832 Barbora Maňásková, vdova po ševci, ve věku 96 let – nejspíš Josefova
 matka. Ševcovské řemeslo se tu dědilo po tři generace: už v lednu 1779 farář v Pohoří zapsal, že se v Uzeničkách
-čp. 19 narodil Matěj, syn ševce Prokopa Maňáska a jeho ženy Barbory.
+čp. 19 narodil Matěj, syn ševce Prokopa Maňáska a jeho ženy Barbory. Prokop zemřel v čp. 19 v září 1809
+ve věku 74 let – zažil ještě narození svého vnuka Matěje.
 
 Starší knihy narozených pak ukázaly, jak to v ševcovském domku vypadalo o generaci dřív. Matěj se narodil
-25. listopadu 1801 jako první z osmi dětí ševce Josefa a Barbory – po něm přišli Kateřina, Josef, Martin, Anna,
+25. listopadu 1801 jako druhé z devíti dětí ševce Josefa a Barbory – jeho starší sestřička Barbora, narozená
+v listopadu 1799, zemřela v květnu 1800 v půl roce, nejspíš při epidemii neštovic, která tehdy v Uzeničkách
+zasáhla více malých dětí. Po Matějovi přišli Kateřina, Josef, Martin, Anna,
 Marie, Jan Nepomuk a nakonec v roce 1817 František. Babička Barbora byla dcera tkadlce Václava z Myštic a
 v zápisech se jmenuje Waylupková – dnes bychom psali Vejlupková (v pozdějších, hůř čitelných zápisech jsme ji
 nejdřív četli jako „Kylíčkovou“). A Matějova žena [Kateřina Řeznohová](/osoba/katerina-reznohova-1805/) přišla
