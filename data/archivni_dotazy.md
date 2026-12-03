@@ -2,23 +2,18 @@
 
 Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a proč). Doplňujte průběžně.
 
-## ➜ NEJDŮLEŽITĚJŠÍ: potvrdit rodiče dědy Stanislava (otcova strana, Peterkové)
-Na vazbě dědy Stanislava (č. 4) k rodičům **Josefu Peterkovi * 1899 a Anně Viktorové * 1901** (č. 8, 9) visí celá
-čtvrtina stromu – Peterkové, Kubalové, Trostové, Kukačkové, Viktorovi, Lišákové, Šandové. Zatím je to jen
-„pravděpodobné“ (sedí jméno, ves a doba, ale žádný doklad je přímo nespojuje). Online to doložit nejde.
-**Stačí jeden z dokladů (stačí fotka):**
-1. **Z rodiny / pozůstalosti po dědovi:** rodný list dědy Stanislava (* 25. 7. 1927 Úsilné), jeho oddací list
-   s babičkou Marií Boudovou, domovský list, výuční list, vojenská knížka, staré parte jeho rodičů (Josef Peterka,
-   Anna Peterková roz. Viktorová) – kdokoli z nich jmenuje rodiče. Zeptat se i strýce Míry.
-2. **Matriční úřad České Budějovice** (Magistrát, odbor správních agend – matrika): požádat o **úplný výpis /
-   kopii zápisu o narození Stanislava Peterky, * 25. 7. 1927 Úsilné**, s uvedením rodičů. Žádá přímý potomek (Tomáš
-   nebo táta Stanislav ml.) osobně s občanským průkazem (vztah k dědovi doloží svým rodným listem a rodným listem
-   táty), případně písemně s ověřeným podpisem; úřad vybírá správní poplatek. Pozor: rodina byla od 1922 v církvi
-   československé – zápis bývá v knize narozených **církve čs. České Budějovice** (na MÚ ČB jsou N 1924–1926 kn. 4
-   a N 1928–1929 kn. 5; zeptat se, kde je rok 1927), jinak v knize N Úsilné 1876–1948 (fara Libníč).
-3. Kdyby šlo snadno i to: zápis o narození **Anny Viktorové 6. 5. 1901 Oselno čp. 28** (táž kniha N Úsilné) –
-   potvrdí její rodiče Františka Viktoru a Annu Lišákovou.
-Claude za Tomáše nic neposílá; stačí, když Tomáš doklad vyfotí do `dokumenty/`.
+## Rodiče dědy Stanislava (otcova strana, Peterkové) – potvrdila rodina, zbývá doplnit doklad
+Že rodiče dědy Stanislava (č. 4) jsou **Josef Peterka * 1899 a Anna Viktorová * 1901** (č. 8, 9), potvrdil
+3. 12. 2026 Tomášův otec – pamatuje si jména i dům, rodina dědy pocházela z **Úsilného čp. 21** (sedí se sčítáním
+lidu a sňatkem 1924). Celá větev za nimi (Peterkové, Kubalové, Trostové, Kukačkové, Viktorovi, Lišákové, Šandové)
+se proto počítá do přímé linie. **Žádost na matriku teď není potřeba.**
+- **Doplnění:** rodný list dědy Stanislava (* 25. 7. 1927 Úsilné) se jmény rodičů hledá táta v rodinných papírech –
+  stačí ho vyfotit do `dokumenty/`, potvrdí vazbu na 100 %. Stejně by posloužil oddací list dědy s babičkou Marií
+  Boudovou, domovský nebo výuční list, vojenská knížka nebo parte jeho rodičů.
+- Kdyby se rodný list nenašel: kopii zápisu o narození vydá **matriční úřad České Budějovice** přímému potomkovi
+  (podrobnosti níže v oddílu Matriční úřad České Budějovice). Claude za Tomáše nic neposílá.
+- Kdyby šlo snadno i to: zápis o narození **Anny Viktorové 6. 5. 1901 Oselno čp. 28** (kniha N Úsilné 1876–1948) –
+  potvrdí její rodiče Františka Viktoru a Annu Lišákovou.
 
 ## Matriční úřad Mirovice (knihy fary Mirovice po r. 1914 – nejsou v archivu)
 - Narození **Jiřího Češky** 17. 5. 1928 Sochovice (č. 6) – kniha N 1915–1945; zápis obsahuje rodiče (potvrdí, že č. 12, 13
@@ -29,9 +24,10 @@ Claude za Tomáše nic neposílá; stačí, když Tomáš doklad vyfotí do `dok
 - **Narození dědy Stanislava Peterky** (č. 4, **25. 7. 1927 Úsilné** – podle úmrtního listu): rodina byla od
   roku 1922 v církvi československé, takže nejspíš v knize narozených **církve čs. České Budějovice** (na MÚ ČB
   leží N 1924–1926 kn. 4 a N 1928–1929 kn. 5 – zeptat se, kde je rok 1927), jinak N Úsilné 1876–1948 (fara
-  Libníč). Rodný list může dostat přímý potomek (Stanislav ml., Tomáš). **Nejdůležitější dotaz otcovy strany:**
-  potvrdí, že rodiče dědy jsou Josef Peterka * 2. 11. 1899 Oselno a Anna Viktorová * 6. 5. 1901 Oselno
-  (sňatek 1. 3. 1924, kniha oddaných církve čs. ČB – online, DigiArchiv 8968 sn. 81).
+  Libníč). Rodný list může dostat přímý potomek (Stanislav ml., Tomáš) osobně s občanským průkazem (vztah doloží
+  rodnými listy), případně písemně s ověřeným podpisem; úřad vybírá správní poplatek. **Teď není potřeba** – rodiče
+  (Josef Peterka * 2. 11. 1899 a Anna Viktorová * 6. 5. 1901, sňatek 1. 3. 1924, DigiArchiv 8968 sn. 81) potvrdila
+  rodina a rodný list dědy hledá táta doma. Jen záloha, kdyby se nenašel.
 - Narození **Anny Viktorové 6. 5. 1901 Oselno čp. 28** (N Úsilné 1876–1948) – dá prarodiče Viktory a Lišáky.
 - ~~Sňatek Františka Viktory a Anny Lišákové~~ – nalezen online (6. 8. 1889, Libníč kn. 14 sn. 30, deník ř. 47),
   na MÚ netřeba.

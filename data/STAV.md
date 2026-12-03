@@ -101,6 +101,12 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Rozpracováno (aktualizovat průběžně)
 - **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 111 osob, 110 zápisů, 27 svazků, deník ř. 1–76;
+  - **Rodiče dědy Stanislava potvrdila rodina (3. 12. 2026):** táta Stanislav „na 99 %“ – Josef Peterka * 1899
+    a Anna Viktorová * 1901 (č. 8, 9), pamatuje si jména i dům **Úsilné čp. 21**. Č. 8 a 9 změněny z „prob“ na
+    „doc“ (jejich údaje jsou ze snímků; vazbu na č. 4 zatím dokládá jen rodina – rodný list dědy hledá táta, žádost
+    na matriku netřeba). Větev za nimi se počítá do přímé linie. **Bod 1 schváleného pořadí je vyřízený → pokračuje
+    bod 2 (matčina strana, Mirovice a Pohoří).** V domě čp. 21 dnes bydlí žijící synovec dědy – jen
+    v `udaje_od_rodiny.md`, na web ne.
   - **Hotovo 3. 12. (deník ř. 76) – Pohoří Z kn. 14A (1892–1944, id 11191, bez rejstříku, ~8 zápisů na snímek;
     sn. 100 = 1916, 114 = 1919, 118 = přelom 1919/1920):** **Marie Balíková roz. Zajíčková (č. 61) † 26. 1. 1920
     Svučice čp. 24, 86 let, marasmus** (sn. 118) – přípisek u křtu potvrzen.
@@ -149,7 +155,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   Tomáš chce dál hlavně **roky úmrtí a další děti** předků; Příběh rodu zatím **nepsat** („ještě to nepiš“).
   - **Schválené pořadí dalšího hledání (Tomáš 3. 12. 2026: „Ano, pošli“).** Stav: g6 13/64, g7 13/128, g8 7/256;
     smysluplná hranice 10. generace (narození ~1650–1700), výjimečně 11. u statků.
-    1. **Potvrdit vazbu Peterkových** (č. 8, 9 jsou jen „prob“ – visí na nich čtvrtina stromu, předci dědy
+    1. ✔ VYŘÍZENO 3. 12. 2026 (potvrdila rodina, viz nahoře). **Potvrdit vazbu Peterkových** (č. 8, 9 byly jen „prob“ – visí na nich čtvrtina stromu, předci dědy
        Stanislava). Online to nejde (narození v Úsilném po 1876 má matriční úřad ČB) → v `archivni_dotazy.md` mít
        připravené, co si Tomáš vyžádá (rodný list dědy Stanislava * 25. 7. 1927 s rodiči), nebo ať se zeptá rodiny
        na rodný či oddací list. Nic za něj neposílat.

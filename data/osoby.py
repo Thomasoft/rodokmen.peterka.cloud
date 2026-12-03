@@ -36,7 +36,7 @@ P = {
             note="Narození (Dříteň u Českých Budějovic), rodné příjmení Boudová a úmrtí podle úmrtního listu "
                  "(matriční úřad Dříteň, 2024; foto v dokumentech od Tomáše) – Tomáš si pamatoval rok 1929. "
                  "Úmrtní list rodiče neuvádí."),
-    8: dict(n="Josef Peterka", y="* 1899", st="prob",
+    8: dict(n="Josef Peterka", y="* 1899", st="doc",
             f=["* 2. 11. 1899 Oselno čp. 21", "žil s rodiči v Oselně čp. 21 (1900, 1910 – žák)",
                "v únoru 1921 už u rodičů nebydlel", "dělník, bydlel v Oselně čp. 21 (1924)",
                "× 1. 3. 1924 České Budějovice, Anna Viktorová",
@@ -49,19 +49,24 @@ P = {
                  "(prošli jsme soupis všech domů; uvádí ale jen hlavy domácností). 1. 3. 1924 se tento Josef "
                  "(stejné datum narození, rodiče Josef Peterka a Rosina Kubalová) oženil v Českých Budějovicích "
                  "v církvi československé s Annou Viktorovou z Oselna – rodina přestoupila do nové církve v roce 1922. "
-                 "Jméno, ves, věk i sňatek tři roky před narozením dědy sedí, proto ho vedeme jako pravděpodobného "
-                 "otce dědy Stanislava; přímý doklad (zápis narození dědy se jmény rodičů) je na matričním úřadě "
-                 "v Českých Budějovicích."),
-    9: dict(n="Anna Viktorová", y="* 1901", st="prob",
+                 "Údaje o něm jsou přečtené přímo ze snímků (sčítání, sňatek). Že je otcem dědy Stanislava, potvrdila "
+                 "rodina: Tomášův otec Stanislav (3. 12. 2026) si pamatuje jména rodičů dědy i dům – rodina dědy "
+                 "pocházela z Úsilného čp. 21. To sedí s prameny: Josef se tam 2. 11. 1899 narodil, v roce 1924 tam "
+                 "bydlel s Annou Viktorovou (č. 9), dům od roku 1910 vlastnil jeho otec Josef (č. 16; sčítání 1910 "
+                 "a 1921) a matka Rosálie (č. 17) tam zemřela v roce 1949. Matrikou doložená vazba na dědu zatím "
+                 "chybí – rodný list dědy (zápis narození na matričním úřadě v Českých Budějovicích) hledá táta "
+                 "v rodinných papírech."),
+    9: dict(n="Anna Viktorová", y="* 1901", st="doc",
             f=["* 6. 5. 1901 Oselno čp. 28", "domácí dělnice, bydlela v Oselně čp. 21 (1924)",
                "× 1. 3. 1924 České Budějovice, Josef Peterka"],
             r=["budejovice_snatek_josef_peterka_anna_viktorova_1924"],
-            note="Manželka Josefa Peterky (č. 8) a podle všeho matka dědy Stanislava – rodina její jméno neznala. "
-                 "Údaje jsou ze zápisu sňatku v knize oddaných církve československé v Českých Budějovicích (1924): "
-                 "dcera Františka Viktory, dělníka v Oselně, a Anny roz. Lišákové; vyznání československé, "
-                 "křestní list jí vydala fara v Libníči. Za svědka jí šel bratr Jan Viktora, tesař z Nemanic. "
-                 "„Pravděpodobná“ je jen vazba na dědu Stanislava (stojí na ztotožnění Josefa, č. 8); zápis jejího "
-                 "sňatku je přečtený přímo ze snímku."),
+            note="Manželka Josefa Peterky (č. 8) a matka dědy Stanislava. Údaje jsou ze zápisu sňatku v knize "
+                 "oddaných církve československé v Českých Budějovicích (1924), přečteného přímo ze snímku: dcera "
+                 "Františka Viktory, dělníka v Oselně, a Anny roz. Lišákové; vyznání československé, křestní list "
+                 "jí vydala fara v Libníči. Za svědka jí šel bratr Jan Viktora, tesař z Nemanic. Při sňatku 1924 "
+                 "bydlela s Josefem v Oselně (Úsilném) čp. 21, v domě jeho rodičů (č. 16, 17). Že je maminkou dědy "
+                 "Stanislava, potvrdila rodina: Tomášův otec Stanislav (3. 12. 2026) si pamatuje jména rodičů dědy "
+                 "i dům čp. 21. Matrikou doloženo to zatím není – rodný list dědy hledá táta."),
     16: dict(n="Josef Peterka", y="* 1858", st="doc",
              f=["* 25. 11. 1858 Přestavlky", "nájemník v Borku u Českých Budějovic (Bídě) čp. 21 (1883)",
                 "× 8. 5. 1883 Libníč, Rosálie Kubalová", "v Oselně od roku 1884 (podle sčítání 1921)",
@@ -78,7 +83,8 @@ P = {
                   "v Prčici. V roce 1883 bydlel v Borku u Českých Budějovic, kde byl jeho otec František hospodským (?), "
                   "a po svatbě se usadil v nevěstině vsi Oselně (dnes Úsilné). Bydlel v nájmu, v roce 1900 už v čp. 21, "
                   "které mu v roce 1910 patřilo. Celý život pracoval v budějovických cihelnách, nakonec jako hlídač. "
-                  "Že je předkem dědy Stanislava, stojí na ztotožnění syna Josefa (č. 8)."),
+                  "Že je předkem dědy Stanislava, stojí na synovi Josefovi (č. 8) – tuto vazbu potvrdila rodina "
+                  "(3. 12. 2026: rodina dědy pocházela z domu čp. 21)."),
     17: dict(n="Rosálie Kubalová", y="1861–1949", st="doc",
              f=["* 10. 3. 1861 Oselno čp. 31", "z Oselna čp. 32 (1883)", "× 8. 5. 1883 Libníč, Josef Peterka",
                 "vedla domácnost v Oselně čp. 21 (1900–1921)", "postavení: chudší – žena dělníka, od roku 1910 vlastní domek", "přestoupila k církvi československé (1922)",
@@ -1098,10 +1104,10 @@ ISSUES = [
      "by měli společného praprapradědečka Josefa. Rodina o příbuzenství nevěděla. Potvrdí to Janův křest nebo sňatek "
      "(s Marií Maňáskovou z Uzeniček, v Pohoří 1858–1901 není – zkusit faru Uzeniček / Černíšku (?))."),
     ("Kdo byli rodiče dědy Stanislava Peterky (* 1927)?",
-     "Hypotéza: otec Josef Peterka (podle rodiny) je nejspíš Josef Peterka narozený 2. 11. 1899 v Úsilném (tehdy "
-     "Oselno) Josefu Peterkovi a Rozálii roz. Kubalové – sčítání lidu 1900 a 1910; v roce 1921 to byla jediná "
-     "rodina Peterků ve vsi. 1. 3. 1924 se oženil s Annou Viktorovou z Oselna (* 1901) – ta je tedy nejspíš "
-     "dědova maminka. Potvrdí to zápis narození dědy Stanislava na matričním úřadě v Českých Budějovicích."),
+     "Vyřešeno (podle rodiny): Josef Peterka narozený 2. 11. 1899 v Úsilném (tehdy Oselno) čp. 21 Josefu "
+     "Peterkovi a Rozálii roz. Kubalové a Anna Viktorová z Oselna (* 1901), oddaní 1. 3. 1924. Prameny je spojily "
+     "jménem, vsí a dobou; Tomášův otec Stanislav to 3. 12. 2026 potvrdil – pamatuje si jména i dům čp. 21. Na 100 % "
+     "to doloží rodný list dědy, který táta hledá v rodinných papírech."),
     ("Koho si vzal Josef Peterka (* 1899)?",
      "Vyřešeno: Annu Viktorovou (* 6. 5. 1901 Oselno čp. 28), dceru dělníka Františka Viktory a Anny roz. "
      "Lišákové – oddáni 1. 3. 1924 v Českých Budějovicích v církvi československé (kniha oddaných 1922–1926, "
@@ -1166,7 +1172,7 @@ ISSUES = [
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):
 # dict(rod=8, nadpis="Hypotéza: Novákové z Lhoty", text="…", polozky=[("Jan Novák", "kmotr 1681…")], zaznamy=["klic"])
 HYPOTEZY = [
-    dict(rod=8, nadpis="Proč je otec dědy Stanislava „pravděpodobný“",
+    dict(rod=8, nadpis="Jak jsme našli rodiče dědy Stanislava",
          text="Rodina ví, že děda Stanislav Peterka se narodil 25. 7. 1927 v Úsilném a jeho otec se jmenoval Josef. "
               "Zápis dědova narození je ale na archiv příliš mladý – leží na matričním úřadě v Českých "
               "Budějovicích. Proto jsme prošli sčítání lidu Úsilného (do roku 1924 Oselno) z let 1900, 1910 a 1921: "
@@ -1174,15 +1180,17 @@ HYPOTEZY = [
               "V roce 1921 to byla jediná rodina Peterků ve vsi. Rodina v roce 1922 přestoupila do církve "
               "československé – a v její knize oddaných v Českých Budějovicích je 1. 3. 1924 sňatek právě tohoto "
               "Josefa (stejné datum narození, stejní rodiče) s Annou Viktorovou z Oselna. Jméno, ves, věk (při "
-              "narození dědy by mu bylo 27 let) i sňatek tři roky před dědovým narozením sedí, přímý doklad ale chybí.",
+              "narození dědy mu bylo 27 let) i sňatek tři roky před dědovým narozením sedí. Tomášův otec Stanislav "
+              "to v prosinci 2026 potvrdil: pamatuje si jména dědových rodičů i dům – rodina dědy pocházela "
+              "právě z Úsilného čp. 21.",
          polozky=[("Josef Peterka (* 2. 11. 1899 Oselno)",
                    "syn Josefa a Rozálie Peterkových; 1900 a 1910 doma v čp. 21 (1910 žák), v únoru 1921 už u rodičů "
                    "nebydlel, 1924 dělník v čp. 21"),
                   ("Anna Viktorová (* 6. 5. 1901 Oselno)",
-                   "dcera dělníka Františka Viktory; 1. 3. 1924 se za Josefa provdala – nejspíš dědova maminka"),
-                  ("Co by to potvrdilo",
-                   "zápis narození dědy Stanislava (1927) se jmény rodičů – na matričním úřadě v Českých Budějovicích "
-                   "(knihy narozených církve československé 1924–1929 tam leží také)")],
+                   "dcera dělníka Františka Viktory; 1. 3. 1924 se za Josefa provdala – dědova maminka"),
+                  ("Co to potvrdí na 100 %",
+                   "rodný list dědy Stanislava (1927) se jmény rodičů – hledá ho táta v rodinných papírech; zápis "
+                   "je i na matričním úřadě v Českých Budějovicích")],
          zaznamy=["usilne_scitani_peterka_1900", "usilne_scitani_peterka_1910", "usilne_scitani_peterka_1921",
                   "budejovice_snatek_josef_peterka_anna_viktorova_1924"]),
 ]

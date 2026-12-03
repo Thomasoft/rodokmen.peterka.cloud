@@ -75,3 +75,17 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Tomáš (2. 12. 2026), doslova: „ale děda pocházel z Úsilného, byl jeden z mnoha dětí co vím a jeho příbuzný tam
   žijí dodnes.“ → děda Stanislav (č. 4) měl hodně sourozenců; v Úsilném dodnes žijí příbuzní (žijící – na web ne,
   jen jako možný zdroj: zeptat se jich na rodiče dědy, fotky, parte).
+
+## Od Tomášova otce Stanislava (přes Tomáše, 3. 12. 2026) – potvrzení rodičů dědy
+- Tomáš, doslova: „taťka mi řekl že na 99% to je správně, a jsou to dědovo rodiče, pamatuje si přibližně ten dům
+  i ty jména, ale 100% to potvrdí, když najde dědovo rodný list. Zatím bych to ale bral, jako že to máme správně.“ →
+  - táta Stanislav (č. 2) potvrzuje, že rodiče dědy Stanislava (č. 4) jsou **Josef Peterka * 1899 (č. 8)
+    a Anna Viktorová * 1901 (č. 9)**; pamatuje si jména i přibližně dům;
+  - dědův rodný list hledá táta – až ho najde, potvrdí to na 100 %. Žádost na matriku zatím netřeba.
+- Tomáš, doslova: „v tom domě Úsilné 21 bydlí teď Peterka Josef, což je nějaký synovec mého dědy. Děda pocházel
+  z toho domu úsilné 21 resp tam měl ty předky“ →
+  - rodina dědy Stanislava pocházela z domu **Úsilné (Oselno) čp. 21** – sedí s matrikami a sčítáním: tam se
+    2. 11. 1899 narodil Josef (č. 8), v roce 1924 tam bydlel s Annou Viktorovou (č. 9), dům od roku 1910 vlastnil
+    Josef st. (č. 16; sčítání 1910 a 1921) a Rosálie (č. 17) tam zemřela 1949;
+  - **dnes v domě bydlí Josef Peterka, synovec dědy Stanislava** – žijící boční příbuzný: **na web ne** bez
+    Tomášova souhlasu (ani jméno, ani že tam bydlí). Možný zdroj: fotky, parte, rodný list dědy, sourozenci dědy.
