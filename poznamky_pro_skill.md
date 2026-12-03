@@ -135,3 +135,9 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - **Po zhuštění kontextu (3. 12. 2026):** detaily čtení se ze shrnutí ztratily, ale snímky obrazovky z prohlížeče
   zůstaly v `tool-results/` session a šly znovu prohlédnout (i oříznout ImageMagickem) bez dalšího dotazu na archiv.
   Návrh: přepis zápisu psát do `pracovni/` hned po přečtení, ne až při zápisu do dat.
+- **Matriky rozdělené po obcích – čtení po číslech domů (3. 12. 2026):** Mirotice (SOA Třeboň) mají knihy N/O/Z
+  rozdělené po vesnicích; rejstřík narozených je kurentem a na pravé straně zčásti mizí ve hřbetu. Rychlejší než
+  rejstřík bylo projít oddíl vesnice stránku po stránce a ve zvětšení číst jen sloupec „číslo domu“ a první řádek
+  otce (1 načtení na ~9 křtů) – tak se s dokladem ukázalo, že na statku čp. 15 se 1848–1861 narodilo jediné dítě.
+  Návrh do `matriky.md`: když je znám dům, hledat po čísle domu v oddílu obce, ne po jménu v rejstříku. Záložka
+  „Rejstříky“ v DigiArchivu u knihy obsahuje jen známé osobnosti (u Mirotic Mikoláš Aleš), ne jmenný rejstřík.

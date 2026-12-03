@@ -119,9 +119,24 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 5. kolo):** 119 osob, 168 zápisů, 30 svazků, deník ř. 1–87;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 5. kolo):** 123 osob, 169 zápisů, 31 svazků, deník ř. 1–88;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
+  - **Hotovo 3. 12. (deník ř. 88) – Bočkovi z Boud čp. 15 a Šimsovi ze Střížovic:** Boudy („Buda“) patří k faře
+    **Mirotice** (ne Pohoří). Křest **Františka Bočka 17. 12. 1857** (Mirotice N kn. 10, id 5590, sn. 187; SIDE k=63)
+    dokládá **č. 127 Marie Šimsová** (dcera **Jana Šimsy, sedláka ze Střížovic**, okres Blatná, × **Kateřiny roz.
+    Antonové (?)**) a dědečka **† Františka Bočka, sedláka z Boud čp. 15**, × **† Magdalenu roz. Čvejšovou (?)** z Boud
+    → nová 8. generace č. 252–255. Anna Zemanová z Vejšic (Pohoří 1859) je sestra č. 127 (SIDE k=127). Záporně:
+    sňatek Varhaník × Bočková v Mirotících 1837 – 1/1877 není (rejstřík W, O kn. 15 fol. 137–138); sňatek Boček ×
+    Šimsová v rejstříku oddaných Mirotic B 1837–1876 není; v Boudách 10/1848 – 1/1861 se na čp. 15 narodil jen
+    František → **Marie Bočková (č. 63) se narodila jinde** (rodiče převzali statek asi kolem 1857).
+    Mirotice: N kn. 10 po obcích, snímek = stránka, Boudy sn. ≈ 163–200 (sn. 167 = 10/1848, 187 = 12/1857, 194 =
+    1/1861); O kn. 15 Boudy sn. ≈ folio − 25; index kn. 22: rejstřík oddaných latinkou (B sn. 103–104, C sn. 104
+    vpravo, K 110, T 119, W 120–121), rejstřík narozených kurentem („Buda“ vypadá jako „Lunda“).
+    **Další krok tady:** fara Střížovic (okres Blatná; kmotr Jan Šimsa z Dobšic → okolí Lnář/Kadova) – sňatek
+    Františka Bočka × Marie Šimsové (asi 1845–1856) a v téže faře křest **Marie Bočkové** (asi 1845–1857) a křest
+    Marie Šimsové; pak sňatek Jana Varhaníka × Marie Bočkové (Mirotice O kn. 15 po 1877? jiná fara?). Potom ostatní
+    linie 6. gen.: Krákorovi/Vojčkovi (Mirovice), Češka/Maňásková, Procházka/Šatavová.
   - **Hotovo 3. 12. (deník ř. 87) – sourozenci Petra Balíka a babička Štvánová:** všech 8 dětí Tomáše Balíka × Marie
     Zajíčkové (Pohoří N kn. 7, sn. 207–324; SIDE k=30): Anna 1854 († 1931), Jan 1856, Václav 1858 († 1858), Marie
     1859 (× asi 10/1889), Barbora 1862, Václav 1865 (1892 do **Hainburgu**, † tam 1939 ?), Petr 1868, František

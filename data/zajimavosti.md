@@ -280,3 +280,10 @@ nebo Švárová, čitelné zápisy z let 1854–1871 ale píšou jasně [Marie �
 Svučic čp. 10. Za kmotry chodili k Balíkům Štvánovi ze Svučic čp. 29, kde Marie bydlela, než se vdala, a sousedé
 Šandovi z jejích rodných Mišovic. U křtu Václava v roce 1858 farář zapsal kmotru jako „Barbora Švanová
 (Štvánová)“ – obě podoby jména tedy patří jedné rodině.
+
+## Sestry Šimsovy ze Střížovic
+Prababička [Marie Bočková](/osoba/marie-bockova/) pocházela ze selského statku v Boudách čp. 15 u Mirotic.
+Její matka [Marie Šimsová](/osoba/marie-simsova/) se tam přivdala ze Střížovic na Blatensku a rodina na sebe
+nezapomínala ani přes vzdálenost: když se v prosinci 1857 v Boudách narodil Mariin bratr František, přišli mu
+za kmotry Šimsovi – babička Kateřina, selka ze Střížovic, a Jan Šimsa, chalupník z Dobšic. O dva roky později
+zase stála Marie, „selka z Bud“, za kmotru synovi své sestry Anny, provdané Zemanové do Vejšic.

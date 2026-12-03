@@ -750,14 +750,18 @@ P = {
                 "cimelice_snatek_petr_balik_anna_varhanikova_1898"],
              note="Děd Růženy Balíkové (č. 15) z matčiny strany. Chalupu v Rakovicích čp. 7 (fara Čimelice) měl po otci "
                   "Martinovi (křest dcery Anny 1877). V únoru 1898 ještě žil – podpisem svolil k sňatku nezletilé "
-                  "dcery. Jeho sňatek s Marií Bočkovou v Pohoří (farnost Boud) 1858–1875 podle rejstříku není "
-                  "(písmena B i V) – nejspíš v Čimelicích, nebo před rokem 1858."),
+                  "dcery. Jeho sňatek s Marií Bočkovou zatím nenacházíme: není v Pohoří 1858–1875 (rejstřík B i V), "
+                  "v Čimelicích 1849–1879 (rejstřík ženichů W/V) ani v Mirotících, kam Boudy farností patří "
+                  "(rejstřík oddaných W 1837–1876, kniha oddaných – Boudy 9/1876–1877)."),
     63: dict(n="Marie Bočková", y="", st="doc",
              f=["z Boud čp. 15 (v zápisech „z Bud“)", "dcera Františka Bočka, sedláka z Boud čp. 15"],
              r=["pohori_krest_ruzena_balikova_1901", "cimelice_krest_anna_varhanikova_1877",
                 "cimelice_snatek_petr_balik_anna_varhanikova_1898"],
              note="Babička Růženy Balíkové (č. 15) z matčiny strany. Příjmení a dům potvrdily křest dcery Anny 1877 "
-                  "a její sňatek 1898 („Marie, rozená Bočkova z Bud č. 15“); Boudy u Mirovic patřily k faře Pohoří."),
+                  "a její sňatek 1898 („Marie, rozená Bočkova z Bud č. 15“). Boudy (v matrikách „Buda“) patřily "
+                  "k faře Mirotice. Její křest v Boudách 10/1848 – 1/1861 není: na čp. 15 se tehdy narodil jen bratr "
+                  "František (17. 12. 1857). Rodiče převzali statek nejspíš až po smrti dědečka Bočka kolem roku "
+                  "1857, takže se Marie narodila jinde – snad u matčiny rodiny Šimsů na Blatensku."),
     100: dict(n="Vojtěch Hevera", y="† před 1837", st="doc",
               f=["chalupník v Drahenicích čp. 4 (panství Březnice)", "postavení: střední – chalupník v Drahenicích",
                  "† před únorem 1837"],
@@ -913,20 +917,52 @@ P = {
                    "Nerestec č. 7“), už zesnulá; příjmení čteno nejistě. Horní Nerestce sousedí s Dolními Nerestcemi, "
                    "odkud byla Anna Krákorová (č. 13)."),
     126: dict(n="František Boček", y="", st="doc",
-              f=["sedlák v Boudách čp. 15", "postavení: zámožný – sedlák, statek Boudy čp. 15"],
-              r=["cimelice_krest_anna_varhanikova_1877"],
+              f=["sedlák v Boudách čp. 15 (1857, 1877)", "postavení: zámožný – sedlák, statek Boudy čp. 15",
+                 "syn † Františka Bočka, sedláka v Boudách čp. 15, a † Magdaleny roz. Čvejšové (?) z Boud"],
+              r=["cimelice_krest_anna_varhanikova_1877", "mirotice_krest_frantisek_bocek_1857"],
               note="Otec Marie Bočkové (č. 63) podle křtu vnučky Anny 1877 – v roce 1877 ještě žil (bez křížku). "
-                   "Kmotrem Anny byl „Franz B…k (?), gruntovník z Bud č. 15“, nejspíš on sám. V rejstříku oddaných "
-                   "Pohoří jsou dva jiné sňatky Františků Bočků (1859 s Barborou Vaňáčovou, 1871 s Marií Bidlovou) – "
-                   "vztah k němu nezjištěn."),
-    127: dict(n="Marie Šimsová (?)", y="", st="doc",
-              f=["ze Střížovic (?) čp. 3, okres Blatná"],
-              r=["cimelice_krest_anna_varhanikova_1877", "pohori_krest_vojtech_zeman_1859"],
-              note="Matka Marie Bočkové (č. 63) podle křtu vnučky Anny 1877 („Marie rodem Šimsa (?) ze Střížovic (?) "
-                   "č. 3, okres Blatná“); příjmení i obec čteny nejistě. Stopa (Pohoří 1859): kmotrou při křtu "
-                   "Vojtěcha Zemana z Vejšic byla „Marie Boček, sedlka z Bud“ – nejspíš ona – a matkou dítěte Anna, "
-                   "dcera Jana Šimsy, sedláka ze Střížovic, a Kateřiny roz. Antonové (?) z Blatné. Anna byla možná "
-                   "její sestra; Jan Šimsa a Kateřina by pak byli její rodiče (zatím nedoloženo)."),
+                   "Kmotrem Anny byl „Franz B…k (?), gruntovník z Bud č. 15“, nejspíš on sám. Křest syna Františka "
+                   "17. 12. 1857 (Mirotice N kn. 10, sn. 187) jmenuje jeho rodiče: † Františka Bočka, sedláka "
+                   "z Boud čp. 15, a † Magdalenu roz. Čvejšovou (?) z Boud – statek tedy převzal po otci. V Boudách "
+                   "10/1848 – 1/1861 je to jediné dítě na čp. 15. Jeho sňatek s Marií Šimsovou v rejstříku oddaných "
+                   "Mirotic 1837–1876 (písmeno B) není – byl nejspíš ve farnosti nevěsty na Blatensku. V rejstříku "
+                   "oddaných Pohoří jsou dva jiné sňatky Františků Bočků (1859 s Barborou Vaňáčovou, 1871 s Marií "
+                   "Bidlovou) – vztah k němu nezjištěn."),
+    127: dict(n="Marie Šimsová", y="", st="doc",
+              f=["ze Střížovic (okres Blatná)", "dcera Jana Šimsy, sedláka ze Střížovic, a Kateřiny roz. Antonové (?)",
+                 "selka v Boudách čp. 15 (1857, 1859)"],
+              r=["cimelice_krest_anna_varhanikova_1877", "mirotice_krest_frantisek_bocek_1857",
+                 "pohori_krest_vojtech_zeman_1859"],
+              note="Matka Marie Bočkové (č. 63). Křest vnučky Anny 1877 píše „Marie rodem Šimsa ze Střížovic č. 3, "
+                   "okres Blatná“, křest syna Františka 1857 v Mirotících „Marie, dcera Jana Šimsy, sedláka ze "
+                   "Střížovic, okres Blatná, a Kateřiny roz. Antonové (?)“. Kmotry tehdy byli Jan Šimsa, chalupník "
+                   "z Dobšic (?), a Kateřina Šimsová, selka ze Střížovic – nejspíš její bratr a matka. V roce 1859 "
+                   "šla jako „Marie Boček, sedlka z Bud“ za kmotru synovi Anny Zemanové z Vejšic, která byla dcerou "
+                   "týchž rodičů – tedy její sestře."),
+    252: dict(n="František Boček", y="† před 1857", st="doc",
+              f=["sedlák v Boudách čp. 15", "postavení: zámožný – sedlák, statek Boudy čp. 15", "† před 17. 12. 1857"],
+              r=["mirotice_krest_frantisek_bocek_1857"],
+              note="Otec Františka Bočka (č. 126) podle křtu vnuka Františka 17. 12. 1857 (Mirotice N kn. 10, sn. 187): "
+                   "„† Františka Bočka, sedláka z Bud N 15“ – v roce 1857 už nežil."),
+    253: dict(n="Magdalena Čvejšová (?)", y="† před 1857", st="doc",
+              f=["z Boud", "† před 17. 12. 1857"],
+              r=["mirotice_krest_frantisek_bocek_1857"],
+              note="Matka Františka Bočka (č. 126) podle křtu vnuka 1857: „† matky Magdaleny roz. Čvejš (?) z Bud“. "
+                   "Příjmení je v kurentu nejisté; stejně psaná rodina bydlela v Boudách čp. 26 a 28 (Vojtěch, "
+                   "chalupník čp. 26, a jeho syn Jan, domkář čp. 28)."),
+    254: dict(n="Jan Šimsa", y="", st="doc",
+              f=["sedlák ve Střížovicích (okres Blatná)"],
+              r=["mirotice_krest_frantisek_bocek_1857", "pohori_krest_vojtech_zeman_1859"],
+              note="Otec Marie Šimsové (č. 127) podle křtu vnuka Františka Bočka 1857 a otec Anny Zemanové z Vejšic "
+                   "podle křtu jejího syna Vojtěcha 1859 – v obou zápisech „Jan Šimsa, sedlák ze Střížovic“, bez "
+                   "křížku. Při křtu v Mirotících 1857 byl kmotrem jiný Jan Šimsa, chalupník z Dobšic (?), nejspíš "
+                   "jeho syn."),
+    255: dict(n="Kateřina Antonová (?)", y="", st="doc",
+              f=["z Blatenska (obec čtena nejistě)"],
+              r=["mirotice_krest_frantisek_bocek_1857", "pohori_krest_vojtech_zeman_1859"],
+              note="Matka Marie Šimsové (č. 127): křest vnuka 1857 „Kateřiny roz. Antoní (?) z … (?), okres Blatná“, "
+                   "křest vnuka Vojtěcha Zemana 1859 „Kateřiny roz. Antonové (?) z Blatné“. Kmotrou v roce 1857 byla "
+                   "„Kateřina Šimsová, selka ze Střížovic“ – nejspíš ona sama."),
     244: dict(n="Jan Zajíček", y="asi 1761 – 1834", st="doc",
               f=["sedlák v Mišovicích čp. 12", "postavení: zámožný – sedlák v Mišovicích",
                  "† 1/1834 Mišovice čp. 12, 73 let, příčina: stáří"],
@@ -1356,6 +1392,16 @@ SIDE = [
            "matce 38 let; kmotrou byla Marie Štvánová, chalupnice ze Svučic čp. 29. Podle přípisku zemřel v únoru "
            "1872, necelý rok starý.",
          r=["pohori_krest_frantisek_balik_1871"]),
+    dict(k=63, n="František Boček (* 1857)",
+         t="Bratr prababičky Marie Bočkové – narozen 17. 12. 1857 na statku v Boudách čp. 15, pokřtěn v Mirotících. "
+           "Kmotry mu byli matčini příbuzní Jan Šimsa, chalupník z Dobšic (?), a Kateřina Šimsová, selka ze "
+           "Střížovic. Je to jediné dítě, které se na čp. 15 narodilo v letech 1848–1861.",
+         r=["mirotice_krest_frantisek_bocek_1857"]),
+    dict(k=127, n="Anna Šimsová, provdaná Zemanová",
+         t="Sestra Marie Šimsové – dcera Jana Šimsy, sedláka ze Střížovic, a Kateřiny roz. Antonové (?). Provdala se "
+           "za Tomáše Zemana do Vejšic čp. 15 (fara Pohoří); při křtu jejího syna Vojtěcha v roce 1859 byla "
+           "kmotrou „Marie Boček, sedlka z Bud“ – její sestra.",
+         r=["pohori_krest_vojtech_zeman_1859"]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte
