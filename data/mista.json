@@ -271,5 +271,12 @@
   "lat": 49.4743,
   "lon": 13.9362,
   "osm": "Černívsko, Uzeničky, okres Strakonice, Jihočeský kraj, 387 43, Česko"
+ },
+ "Myštice": {
+  "re": "Myšti",
+  "dotaz": "Myštice, Česko",
+  "lat": 49.4595,
+  "lon": 13.9736,
+  "osm": "Myštice, okres Strakonice, Jihočeský kraj, Česko"
  }
 }

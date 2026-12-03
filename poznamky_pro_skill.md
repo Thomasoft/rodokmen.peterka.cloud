@@ -212,3 +212,14 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - **Hošovice = úředně Hostišovice (obec Bělčice):** `mista.py pridej "Hošovice" "Hošov" "Hostišovice, okres Strakonice"`
   – nářeční/starý tvar v matrice a úřední název se liší; Nominatim našel jen úřední. Návrh do `mista.py` nápovědy:
   zkusit i tvar ze záložky POPIS (DigiArchiv tam uvádí úřední názvy obcí).
+- **Kolo 95 (Černívsko N kn. 1–3, SOA Třeboň):** (1) **N kn. 1 (2610) má snímky po dvojicích prohozené** (sn. 130 =
+  fol. 239, 131 = 238, 132 = 241, 133 = 240 …) – při postupném listování to vypadá jako skok zpět v čase; do mapy knihy
+  zapisovat folio z hlavičky, ne odhad ze snímku. (2) **Rejstřík kn. 12 (2621)** má u písmen tři části (kniha 1, 2 a 3)
+  a čísla v „Folium“ u nejnovější části nesedí ani na folia knihy 2, ani 3 – data ano; hledat podle data. Návrh do
+  `matriky.md` → Rejstříky: „když číslo ze rejstříku nevede na správnou stránku, hledej podle data“.
+  (3) **Dvě děti stejného jména u týchž rodičů** (Marie 1836 a Marie 1837): před ztotožněním předka projít i pozdější
+  křty sourozenců – druhé stejné jméno obvykle znamená, že starší dítě zemřelo; jinak se snadno vezme špatný křest
+  (tady by „první nalezený“ byl ten starší). Návrh do `metodika.md` → ztotožnění. (4) **Nemanželské dítě, otec se
+  přihlásil:** „Voluit inscribi proprio manu praesentibus testibus“ + jména svědků pod zápisem; v knize 1796 v kolonce
+  dítěte „krom manželství“. Návrh do slovníčku `matriky.md`. (5) **Dlouhé ſ v kurentu** – „ſſewcowský“ (ševcovský)
+  se snadno přečte jako „prawcowský / provaznický“, protože ſſ vypadá jako pp. Návrh do `matriky.md` → Čtení písma.
