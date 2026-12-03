@@ -1028,23 +1028,23 @@ SIDE = [
     dict(k=24, n="Josef Češka (* asi 1822)",
          t="Bratr prapradědečka Václava – syn Josefa Češky, domkáře ze Svučic čp. 40, a † Anny Sedláčkové z Hošovic. "
            "Sloužil u vojska (snad u vozatajstva) a k sňatku potřeboval svolení velitelství ve Vídni. 31. 1. 1854 si "
-           "ve 32 letech vzal Kateřinu Balíkovou (31) ze Svučic čp. 24, sestru prapradědečka Tomáše Balíka (č. 60). "
+           "ve 32 letech vzal Kateřinu Balíkovou (31) ze Svučic čp. 24, sestru praprapradědečka Tomáše Balíka (č. 60). "
            "V letech 1879–1888 se objevuje jako domkář ve Svučicích čp. 40 se ženou Kateřinou Balíkovou; tužková "
            "poznámka u sňatku zmiňuje řízení o prohlášení za mrtvého z roku 1889.",
          r=["pohori_snatek_josef_ceska_katerina_balikova_1854"]),
     dict(k=60, n="Kateřina Balíková (* asi 1823)",
-         t="Sestra prapradědečka Tomáše Balíka – dcera chalupníka Tomáše Balíka ze Svučic čp. 24 a Kateřiny "
+         t="Sestra praprapradědečka Tomáše Balíka – dcera chalupníka Tomáše Balíka ze Svučic čp. 24 a Kateřiny "
            "Šimonové. 31. 1. 1854 se v Pohoří provdala za vojáka Josefa Češku ze Svučic čp. 40, bratra "
            "prapradědečka Václava Češky (č. 24) – Češkové a Balíkové byli sešvagření už 74 let před svatbou "
            "pradědečka Jana Češky s Růženou Balíkovou (1928).",
          r=["pohori_snatek_josef_ceska_katerina_balikova_1854"]),
     dict(k=25, n="Františka Heverová (* 1852)",
-         t="Sestra prababičky Marie Heverové – narozena 10. 8. 1852 ve Svučicích čp. 44, v domku dědečka Jana "
+         t="Sestra praprababičky Marie Heverové – narozena 10. 8. 1852 ve Svučicích čp. 44, v domku dědečka Jana "
            "Štěpána, dcera domkáře Martina Hevery a Marie Štěpánové. Z jejího křtu víme, že Heverové pocházeli "
            "z Drahenic u Březnice.",
          r=["pohori_krest_frantiska_heverova_1852"]),
     dict(k=61, n="Augustin Zajíček (1837)",
-         t="Mladší bratr praprababičky Marie Zajíčkové – narozen v lednu 1837 na statku v Mišovicích čp. 12. Křížek "
+         t="Mladší bratr prapraprababičky Marie Zajíčkové – narozen v lednu 1837 na statku v Mišovicích čp. 12. Křížek "
            "u jména v křestní knize znamená, že zemřel, nejspíš jako malé dítě.",
          r=["pohori_krest_augustin_zajicek_1837"]),
 ]
