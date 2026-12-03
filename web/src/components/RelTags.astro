@@ -1,0 +1,29 @@
+---
+// V textech (zajímavosti, příběh) doplní k odkazu na osobu rok a vztah – u prvního výskytu v každém oddílu (## nadpis),
+// aby se nepletli stejnojmenní předci: „Josef Peterka (1858 · děda dědy Stanislava)“. Rodiče a prarodiče jen rok.
+// U každého odkazu je totéž i v bublině po najetí myší.
+import { people, vztah } from '../lib/data.js';
+const map = Object.fromEntries(
+  Object.values(people).filter((p) => p.k > 1).map((p) => [p.slug, [p.years || '', Math.floor(Math.log2(p.k)) > 2 ? vztah(p) : '', vztah(p)]])
+);
+---
+<script is:inline define:vars={{ map }}>
+  document.querySelectorAll('.prose').forEach((prose) => {
+    let seen = new Set();
+    prose.querySelectorAll('h2, a[href^="/osoba/"]').forEach((el) => {
+      if (el.tagName === 'H2') { seen = new Set(); return; }
+      const slug = el.getAttribute('href').split('/')[2];
+      const d = map[slug];
+      if (!d) return;
+      el.title = [d[0], d[2]].filter(Boolean).join(' · ');
+      if (seen.has(slug)) return;
+      seen.add(slug);
+      const text = [d[0], d[1]].filter(Boolean).join(' · ');
+      if (!text) return;
+      const tag = document.createElement('span');
+      tag.className = 'rel-tag';
+      tag.textContent = text;
+      el.after(tag);
+    });
+  });
+</script>

@@ -1,0 +1,212 @@
+# Zajímavosti z rodokmenu
+
+<!-- Každá zajímavost: ## nadpis, pak pár vět. Odkazy na osoby: [Jan Novák](/osoba/jan-novak-1850/) – adresa je v web/src/data/site.json. -->
+
+## Úsilné se do roku 1924 jmenovalo Oselno
+Děda [Stanislav Peterka](/osoba/stanislav-peterka-1927/) pocházel z Úsilného u Českých Budějovic. Obec se tak ale
+jmenuje teprve od roku 1924 – do té doby nesla název **Oselno**, a tak ji budeme hledat i ve starých matrikách
+(farnost Libníč). Patřila k panství Hluboká a od 16. století se v okolí těžilo stříbro: Úsilné leželo
+v rudolfovském rudném revíru a z Úsilného do Rudolfova vedla Eliášova dědičná štola, kterou razili dvě stě let
+(1574–1777) k odvodňování dolů. Ve vsi fungovala škola v letech 1884–1963, kaple sv. Václava stojí od roku 1900.
+*(Zdroj: DigiArchiv SOA Třeboň, stránka obce Úsilné – Dějiny.)*
+
+## Cihláři z Oselna
+Prapradědeček [Josef Peterka](/osoba/josef-peterka-1858/) se narodil v listopadu 1858 v Přestavlkách u
+Sedlce-Prčice, asi 60 km severně od Úsilného. V roce 1883 bydlel v Borku u Českých Budějovic, kde byl jeho otec
+František hospodským (?), a v květnu se oženil s [Rozálií Kubalovou](/osoba/rosalie-kubalova-1861/), dcerou
+domkáře z Oselna – dnešního Úsilného. Zůstal v její vsi a celý život chodil do budějovických cihelen: v roce 1900
+jako dělník, v letech 1914 i 1921 jako hlídač. V domě čp. 21, kde Peterkovi bydleli, pracovali v cihelnách
+i podnájemníci ze sousedních bytů. Z nájemníka se Josef časem stal majitelem domku a v roce 1910 choval kozu.
+Starší dcera Marie pomáhala doma, mladší Anna ve čtrnácti letech sloužila u mlékaře v Budějovicích. Nejmladší
+[Josef](/osoba/josef-peterka-1899/) se narodil v listopadu 1899, o třináct let později než Anna – a podle všeho
+to byl otec dědy Stanislava.
+
+## Prababička Anna Viktorová a svatba v nové církvi
+Jméno maminky dědy Stanislava už v rodině nikdo nevěděl. Pomohla poznámka na okraji křtu praprababičky
+[Rozálie Kubalové](/osoba/rosalie-kubalova-1861/) – mimochodem dvojčete, narodila se 10. března 1861 spolu
+s bratrem Josefem: v roce 1922 přestoupila z katolické církve do nové církve československé. Když přestoupila
+rodina, mohla se v nové církvi i ženit, a její knihy z Českých Budějovic jsou online. Rejstřík nemají, a tak jsme
+je procházeli snímek po snímku, svatbu po svatbě – a na 81. snímku byla: 1. března 1924 se tu čtyřiadvacetiletý
+dělník [Josef Peterka](/osoba/josef-peterka-1899/) oženil s dvaadvacetiletou **[Annou Viktorovou](/osoba/anna-viktorova-1901/)**,
+dcerou dělníka Františka Viktory ze stejné vsi. Oba tehdy bydleli v Peterkově domě čp. 21. Za svědky šli nejspíš
+Josefův švagr Jan Poncar, manžel sestry Marie, a Annin starší bratr Jan Viktora, tesař z Nemanic. Za tři roky
+se v Úsilném narodil děda Stanislav.
+
+## Voják, kovář a dvojí příjmení: předci z Oselna
+Knihy fary Libníč vedené jen pro Oselno (dnešní Úsilné) nás po tátově linii dovedly až na začátek 19. století.
+Praprapraprapradědeček **[Vojtěch Kubal](/osoba/vojtech-kubal-1776/)** byl „vysloužilý kapitulant“. Tak se říkalo
+vojákovi, který si odsloužil celou tehdy mnohaletou vojenskou službu. Oženil se až v lednu 1825 a podle zápisu
+mu bylo 47 let. Rodina měla dvě příjmení: v zápisech stojí „Kubal neb Eliáš“. Syn [Jakub](/osoba/jakub-kubal-1825/)
+je ve křtu zapsán jako Elias a nad jménem je připsáno Kubal. Vojtěch se dožil 73 let a zemřel v červnu 1849.
+Jeho žena Kateřina, ve vsi „Eliášová“, ho přežila o patnáct let. Nakonec zůstalo příjmení Kubal.
+
+Jakubova žena [Marie Trostová](/osoba/marie-trostova-1825/) pocházela z rodiny vesnických kovářů. Kovárna
+v Oselně čp. 15 patřila Trostům nejméně od jejího dědečka Matěje před rokem 1825 a ještě v roce 1921 dům vlastnil
+Jakub Trost. Kovářský mistr Matěj zemřel v dubnu 1825 v sedmdesáti letech, dva měsíce před narozením vnučky Marie.
+Jeho žena Kateřina, rozená Schmidtmayerová, byla Němka z Českých Budějovic. Když se v kovárně v roce 1818 narodila
+vnučka, šli jí za kmotry budějovičtí měšťané. Mariin otec Jakub zemřel jako obecní kovář v prosinci 1835, ve 49 letech.
+Jeho nejmladší dcera se narodila až po jeho smrti a dožila se jen dvou a půl roku. Kovárnu převzal Mariin bratr Jan,
+druhý bratr Matěj byl kovářským mistrem o pár domů dál.
+
+Kubalové byli dlouho jen podruzi, tedy bydleli v cizím. Vojtěch dožil v rodném domě „u Eliášů“ čp. 11, kde
+hospodařil syn jeho sestry Terezie. Jakub s Marií tam bydleli ještě deset let po svatbě a narodily se tam jejich
+první čtyři děti. Teprve kolem roku 1868 měli vlastní domek čp. 32. Jakubova sestra Kateřina zůstala svobodná
+a v rodném domě vychovávala tři děti. O generaci výš se rodina Kateřiny Nídlové ukázala jako selská:
+její babička Veronika byla dcerou sedláka Jiřího Nídla z Oselna čp. 13.
+
+Na straně prababičky Anny Viktorové měly děti často jen maminku. Její tatínek
+[František Viktora](/osoba/frantisek-viktora-1865/) i maminka [Anna Lišáková](/osoba/anna-lisakova-1869/) se
+narodili jako nemanželské děti. Annina maminka Marie Lišáková ji měla v sedmnácti. Všichni byli podruzi, čeledíni
+a dělníci, kteří bydleli v cizích domech. František přišel do Oselna sloužit jako čeledín odjinud a v srpnu 1889
+si tu vzal dvacetiletou Annu.
+
+## Češkové a Češkové: nejspíš přece jen příbuzní
+Dědeček Jiří Češka a babička Marta Češková byli oba Češkové. Rodina tvrdila, že spolu příbuzní nebyli. Sňatek
+pradědečkova otce [Václava Češky](/osoba/vaclav-ceska-1865/) z roku 1889 ale ukazuje, že jeho otec Jan měl
+domovské právo ve Svučicích čp. 40. V tom domě žil Josef Češka, dědečkův pradědeček. Na svatbě šel Václavovi
+za svědka Tomáš Češka z Vejšic, Josefův syn. Nejspíš tedy byl Josef pro dědečka pradědeček a pro babičku
+prapradědeček. Byli by vzdálení příbuzní, o čemž už nikdo nevěděl. Jistotu dá až křest nebo
+sňatek Jana Češky. Ten se zatím nenašel.
+
+## Dvě rodiny Češků ze sousedních vsí
+Babička [Marta](/osoba/marta-ceskova-1933/) se narodila jako Češková ve Svučicích a vdala se za
+[Jiřího Češku](/osoba/jiri-ceska-1928/) ze Sochovic – vsi jsou od sebe jen asi 2 km. Podle rodiny spolu
+příbuzní nebyli. Příjmení Češka je ale na Mirovicku a Blatensku kolem roku 1900 časté: v matrikách fary Mirovice
+žila velká rodina Češků v Myslíně (mezi lety 1897 a 1912 tam pokřtili nejméně devět dětí) a v roce 1889 se
+v Sochovicích objevuje Martin Češka, domkář z Chobotu, a Václav Češka, čeledín z Uzenic. Jestli mají obě větve
+společného předka, ukážou starší matriky. Stopa se zúžila: pradědeček [Josef Češka](/osoba/josef-ceska-1888/), otec
+dědy Jiřího, se narodil ve **Slavkovicích** – a ty jsou od Svučic jen asi 2,5 km a patřily ke stejné faře v Pohoří.
+A jeho křest z roku 1888 prozradil víc: Josefův dědeček, také Josef Češka, byl **domkářem přímo ve Svučicích**
+(čp. 40) a Josefova matka Marie Heverová pocházela ze Svučic čp. 23. Babiččini Češkové žili ve Svučicích v čp. 33.
+Oba rody tedy vycházejí ze stejné malé vsi – jestli jde o jednu rodinu, ukážou ještě starší zápisy.
+
+## Svatba se soudním „povolením dospělosti“
+Pradědeček [Josef Češka](/osoba/josef-ceska-1888/), švec ze Slavkovic, se 15. února 1912 v Mirovicích oženil
+s [Annou Krákorovou](/osoba/anna-krakorova-1892/) z Dolních Nerestec. Josefovi tehdy chyběly asi dva měsíce do
+24 let a Anně ještě nebylo 20 – a plnoletost začínala v Rakousku-Uhersku až ve 24 letech. Oba je proto musel
+nejdřív okresní soud v Mirovicích 23. ledna 1912 prohlásit za zletilé a otec nevěsty Václav Krákora připsal
+do matriky vlastní rukou souhlas se sňatkem. Ohlášky se četly v Mirovicích i v Pohoří, kam patřily Josefovy
+Slavkovice. Josefův otec Václav a Annin otec Václav byli oba domkáři – lidé s malým domkem a kouskem pole.
+
+## Prababička Anna opustila katolickou církev
+Na okraji křtu prababičky [Anny Krákorové](/osoba/anna-krakorova-1892/) z roku 1892 farář později připsal dvě
+poznámky: že se v únoru 1912 vdala za Josefa Češku a že v roce 1926 „přestoupila k církvi československé“.
+Nová církev československá vznikla v roce 1920 a ve dvacátých letech do ní z katolické církve odešly statisíce
+lidí – úřad to musel farnosti oznámit, a proto je to zapsané přímo u jejího křtu. Neodešla sama: u křtu jejího
+manžela [Josefa Češky](/osoba/josef-ceska-1888/) v Pohoří stojí, že z katolické církve vystoupil 9. listopadu 1926
+a přestoupil k církvi československé – podle oznámení okresní správy v Písku.
+
+## Velice, ne Dříteň: rodinná paměť se nemýlila
+Tomáš si vzpomněl, že pradědeček [Tomáš Bouda](/osoba/tomas-bouda-1905/) se „možná narodil ve Velici“ a že
+prababička byla „možná Anna Ježková“. Obojí sedí. Velice je dnes část obce Dříteň, ale kdysi patřila k jiné faře –
+do Nákří – a proto jsme Boudy v dříteňských matrikách nenašli. Tomáš se narodil 12. prosince 1905 v domku čp. 39
+a farář k jeho křtu později připsal, že se 29. října 1928 v Zahájí oženil s Annou Ježkovou. Za kmotru mu šla
+babička Kateřina, která neuměla psát, a tak se do matriky podepsala křížky.
+
+## Z nájemníků domkáři
+Boudové nebyli ve Velici odjakživa. Pradědečkův otec [Josef Bouda](/osoba/josef-bouda-1877/) se narodil v roce
+1877 v Kníně u Temelína, kde jeho otec Tomáš i děd Václav bydleli jako nájemníci – v cizím domě, bez vlastního
+hospodářství. Později se rodina přestěhovala do Velice a tam už měl Tomáš vlastní domek čp. 39. V roce 1905 ho
+předal synovi Josefovi, který se v červenci oženil s Marií Kadlecovou, dcerou obecního sluhy ze sousedního Zbudova,
+a v prosinci se jim narodil syn Tomáš. Josef zemřel v srpnu 1950 v Praze – co ho tam přivedlo, zatím nevíme.
+
+## Svatba schovaná u sousední vsi
+Zápis o svatbě pradědečka [Tomáše Boudy](/osoba/tomas-bouda-1905/) a prababičky [Anny Ježkové](/osoba/anna-jezkova-1903/)
+z 29. října 1928 vypadal napoprvé ztracený. V knize oddaných fary Zahájí končí oddíl obce Olešník v květnu 1928
+a další svazek má až matriční úřad. Farář ale poslední svatby roku 1928 dopsal na volné listy oddílu sousedních
+Munic – a našli jsme je díky jmennému rejstříku, který ke knize sepsali dobrovolníci. Tomáš byl tehdy
+dvaadvacetiletý zedník z Velice, Anna o necelé tři roky starší dcera dělníka z Olešníku. Vzali se v kostele
+Zvěstování Panny Marie v Zahájí. Olešník, kde Anna vyrostla, se později stal domovem babičky Marie a dědy Stanislava.
+
+## Dvě babičky Marie Kadlecové
+Babička [Marie Boudová](/osoba/marie-boudova-1930/) měla dvě babičky a obě se za svobodna jmenovaly Marie Kadlecová.
+Otcova maminka [Marie Kadlecová](/osoba/marie-kadlecova-1879/) byla dcerou obecního sluhy ze Zbudova u Hluboké,
+maminčina maminka [Marie Kadlecová](/osoba/marie-kadlecova-1878/) dcerou tesaře z Dubu u Volyně, asi 22 km dál
+na západ. Narodily se jen rok po sobě, ale podle zápisů šlo o dvě různé rodiny.
+
+## Ježkovi: podruzi z Olešníku
+Prababička Anna dostala příjmení po tatínkovi [Františkovi Ježkovi](/osoba/frantisek-jezek-1877/) – a ten ho měl po
+mamince [Terezii](/osoba/terezie-jezkova/): narodil se v roce 1877 v Olešníku jako nemanželský syn a otce matrika
+neuvádí. Terezie byla dcerou [Johanny Ježkové](/osoba/johanna-jezkova/) a Johanna dcerou Matouše Ježka; obě
+generace byly podruzi – lidé bez vlastního domu a pole, kteří bydleli v podnájmu u sedláků a pracovali za mzdu.
+František začínal jako čeledín, v roce 1900 se ve 23 letech oženil s Marií Kadlecovou a pak byl v Olešníku
+dělníkem. Plnoletost tehdy začínala až ve 24 letech, a tak k svatbě potřeboval povolení okresního soudu v Hluboké.
+
+## Prapraděda Václav: dvě manželky a syn skoro v padesáti
+Prapradědeček [Václav Češka](/osoba/vaclav-ceska/), domkář ve Slavkovicích čp. 12, měl za sebou dlouhý první
+život, než se narodil pradědeček [Josef](/osoba/josef-ceska-1888/). Už v roce 1857 byl ženatý s Barborou
+Tuháčkovou, dcerou sedláka z nedalekých Uzeniček. Jejich první syn Václav se narodil v září 1857 a nedožil se ani
+roku, syn František zemřel v roce 1869. Barbora sama zemřela 24. března 1870 ve 43 letech na souchotiny
+(tuberkulózu) – farář k ní podle zápisu přišel „pozdě“. Václav se pak oženil podruhé, s Marií Heverovou ze Svučic,
+a v dubnu 1888 se jim narodil Josef. Václavovi tehdy bylo nejméně kolem padesáti a Josefův nevlastní bratr Václav
+ml. z prvního manželství se o půl roku později, v listopadu 1888, sám ženil. Kde a kdy se Václav s Marií vzali,
+zatím nevíme – v Pohoří to není.
+
+## Strýc Tomáš za svědka
+Na svatbě pradědečka Josefa Češky v Mirovicích v roce 1912 šel za svědka „Tomáš Češka, domkář z Vejšic čp. 33“.
+Teď víme, kdo to nejspíš byl: Václavův rodný bratr Tomáš, který se v únoru 1871 ze Svučic čp. 40 přiženil do
+Vejšic čp. 33 k Anně Brožákové. Josefovi tedy na svatbě dělal svědka jeho strýc – bratr otce. Oba bratři byli
+synové Josefa Češky, domkáře ve Svučicích čp. 40, a Anny Sedláčkové z Hošovic; ti oba zemřeli už před rokem 1857.
+
+## Svatba za pět dní
+Prababička [Růžena Balíková](/osoba/ruzena-balikova-1901/) a pradědeček [Jan Češka](/osoba/jan-ceska-1903/), oba ze
+Svučic, si na faře v Pohoří sepsali snubní protokol ve čtvrtek 2. srpna 1928 a už v úterý 7. srpna byli svoji.
+Normálně se ohlášky četly tři neděle po sobě; snoubenci dostali výjimku od vikariátu ve Starém Sedle i od okresní
+správy v Blatné, a tak se ohlásili jen jednou, v neděli 5. srpna. Za svědka šel strojník Josef Balík z Růženina
+rodného domu čp. 24.
+
+## Jaro 1804 v Hrdějovicích
+[Rosina Kukačková](/osoba/rosina-kukackova-1800/), maminka Marie Trostové, se narodila 7. června 1800 na statku čp. 13
+v Hrdějovicích. Byla deváté z jedenácti dětí sedláka [Vavřince Kukačky](/osoba/vavrinec-kukacka-1757/) a jeho ženy
+[Mariany](/osoba/mariana-lenzova-1769/), dcery kováře Josefa Lenze z Oselna. Za kmotry chodili k Kukačkovým pořád
+stejní sousedé, Jakub a Mariana Voukovi.
+
+Jaro 1804 bylo pro rodinu těžké. 15. dubna pokřtili nejmladší Františku a o pět dní později maminka Mariana zemřela,
+bylo jí 35 let a farář zapsal souchotiny. Malá Františka ji přežila o necelé tři týdny. Pět dní po jejím pohřbu,
+15. května, se Vavřinec v Libníči znovu oženil s Marií Annou Krejčovou z Oselna. Na statku zůstalo nejméně šest
+dětí a hospodářství s malými dětmi se bez hospodyně neobešlo. Rosině byly tehdy necelé čtyři roky. Když se jí
+o dvacet let později narodila dcera, farář zapsal jako babičku macechu Krejčovou. Další dva křty uvádějí
+vlastní maminku Lenzovou. Díky tomu jsme poznali, že šlo o dvě různé ženy.
+
+Lenzové a Kukačkové se spojili dvakrát. V roce 1786, kdy si Vavřinec bral Marianu, se její bratr Jan Lenz oženil
+s Mariannou Kukačkovou z Hrdějovic. V Oselně tak byly v rodině dvě kovárny: Lenzova v čp. 8 a později
+Trostova v čp. 15.
+
+## Vavřinec Kukačka: syn voják a výměnek
+
+Rosinin bratr Jakub sloužil v armádě jako mušketýr, tedy pěšák. V prosinci 1810 byl doma na dovolené
+a 16. prosince zemřel. Ve farní knize je zapsaný jako dvacetiletý. Nejpozději v roce 1815 předal otec
+[Vavřinec](/osoba/vavrinec-kukacka-1757/) statek čp. 13 nejstaršímu synovi Martinovi a sám šel na výměnek.
+Výměnek znamenal, že bydlel jinde ve vsi a syn ho živil. Zemřel 19. června 1822 jako výminkář v Hrdějovicích
+čp. 23, bylo mu přes šedesát let. Kaplan zapsal jako příčinu nejspíš „zamačkání v kamenném lomu“. Šlo tedy
+asi o neštěstí v lomu, i když písmo čteme nejistě. O tři roky později se Rosině v Oselně narodila
+první dcera Marie. Farář tehdy zapsal dědečka Vavřince už jen jako „výměnkáře“.
+
+## Podruh na statku, kam se rody po sto letech sejdou
+
+V březnu 1807 se v Hrdějovicích narodil Josef, syn podruha [Šimona Lišáka](/osoba/simon-lisak-1775/). Rodina tehdy
+neměla vlastní dům a bydlela jako podruzi přímo na statku čp. 13 sedláka [Vavřince Kukačky](/osoba/vavrinec-kukacka-1757/).
+Šimon i Vavřinec jsou Tomášovi předkové v osmém pokolení, ale každý v jiné větvi. Ty se spojily teprve
+o 117 let později, když si v roce 1924 [Josef Peterka](/osoba/josef-peterka-1899/) (Vavřincův prapravnuk)
+vzal [Annu Viktorovou](/osoba/anna-viktorova-1901/) (Šimonovu prapravnučku). Lišákové se potom jako podruzi
+stěhovali od sedláka k sedlákovi: 1812 bydleli v čp. 17, 1815 v čp. 31. Šimon zemřel v lednu 1825
+v padesáti letech na „nervovou horečku“ (tyfus) a vdova Marianna ho přežila o necelých osm let. Ke Hrdějovicím
+přišli z jihu, z Krumlovského panství. Šimonův otec Martin byl také podruh, „z Křenovic“ (čteme to nejistě).
+
+## Kukačka, neboli Čapek
+
+Když farář v roce 1818 křtil vnuka Vavřince Kukačky, zapsal otce jako „Martin Kukačka vel Čapek“. Latinské
+vel znamená „neboli“. Křest Vavřincovy dcery Anny z roku 1811 zase jmenuje jeho otce Jan Čapek (čteme to nejistě).
+Na vsi to bylo běžné: rod měl své příjmení, ale lidé mu říkali podle statku nebo podle dřívějšího hospodáře.
+Kukačkovi z čp. 13 byli tedy po předcích Čapkové. Sedí to i s tužkovou poznámkou, kterou kdosi připsal
+k Vavřincově svatbě z roku 1804: „syn Jana Čapka z Hůr“.
+
+## Výměnek na statku čp. 13
+
+Kukačkův statek v Hrdějovicích čp. 13 živil po předání vždycky i staré hospodáře „na výměnku“ – a jejich konce
+jsou zapsané v knize zemřelých. [Vavřinec Kukačka](/osoba/vavrinec-kukacka-1757/) zemřel jako výminkář v roce 1822,
+zřejmě při neštěstí v kamenném lomu. Jeho druhá žena Marie Anna, rozená Krejčová z Úsilného, ho přežila o 37 let:
+zemřela v červenci 1859 v 86 letech, dva týdny po pádu z vozu. Syn Martin, který statek převzal kolem roku 1815,
+na něm prožil celý život. Žena Anna (rozená Šimková, také z Úsilného) mu zemřela náhle v roce 1852 po čtyřiceti letech
+manželství. Martin sám zemřel na výměnku v březnu 1876 ve věku 88 a půl roku, „sešlostí věkem“. Na tu dobu to byl
+mimořádně dlouhý život – narodil se ještě za vlády Josefa II.

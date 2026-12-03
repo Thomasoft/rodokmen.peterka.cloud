@@ -1,0 +1,98 @@
+{
+ "mirovice_krest_anna_krakorova_1892": {
+  "boxes": [
+   [
+    0.015,
+    0.0,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "mirovice_snatek_josef_ceska_anna_krakorova_1912": {
+  "boxes": [
+   [
+    0.01,
+    0.0,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "usilne_snatek_josef_peterka_rosalie_kubalova_1883": {
+  "boxes": [
+   [
+    0.455,
+    0.0,
+    0.995,
+    0.29
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "usilne_snatek_jan_poncar_marie_peterkova_1904": {
+  "boxes": [
+   [
+    0.405,
+    0.21,
+    0.985,
+    0.47
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "usilne_snatek_frantisek_novotny_anna_peterkova_1909": {
+  "boxes": [
+   [
+    0.2,
+    0.5,
+    0.5,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "pohori_krest_josef_ceska_1888": {
+  "boxes": [
+   [
+    0.0,
+    0.24,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "pohori_snatek_jan_ceska_ruzena_balikova_1928": {
+  "boxes": [
+   [
+    0.48,
+    0.0,
+    0.94,
+    0.49
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "pohori_krest_ruzena_balikova_1901": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ }
+}

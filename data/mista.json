@@ -1,0 +1,216 @@
+{
+ "Sochovice": {
+  "re": "Socho",
+  "dotaz": "Sochovice, Česko",
+  "lat": 49.5072,
+  "lon": 14.0054,
+  "osm": "Sochovice, Plíškovice, Mirovice, okres Písek, Jihočeský kraj, 398 06, Česko"
+ },
+ "Svučice": {
+  "re": "Svuči",
+  "dotaz": "Svučice, Česko",
+  "lat": 49.4992,
+  "lon": 13.9852,
+  "osm": "Svučice, Mišovice, okres Písek, Jihočeský kraj, 262 85, Česko"
+ },
+ "Mirovice": {
+  "re": "Mirov",
+  "dotaz": "Mirovice, Česko",
+  "lat": 49.5158,
+  "lon": 14.0366,
+  "osm": "Mirovice, okres Písek, Jihočeský kraj, 398 06, Česko"
+ },
+ "Volyně": {
+  "re": "Volyn",
+  "dotaz": "Volyně, Česko",
+  "lat": 49.1665,
+  "lon": 13.8867,
+  "osm": "Volyně, okres Strakonice, Jihočeský kraj, 387 01, Česko"
+ },
+ "Dolní Nerestce": {
+  "re": "Doln\\w* Nerest",
+  "dotaz": "Dolní Nerestce, Česko",
+  "lat": 49.5003,
+  "lon": 14.0628,
+  "osm": "Dolní Nerestce, Horní Nerestce, Nerestce, okres Písek, Jihočeský kraj, 398 04, Česko"
+ },
+ "Horosedly": {
+  "re": "Horos",
+  "dotaz": "Horosedly, Česko",
+  "lat": 49.5128,
+  "lon": 14.054,
+  "osm": "Horosedly, okres Písek, Jihočeský kraj, Česko"
+ },
+ "Kosova Hora": {
+  "re": "Kosov\\w* Hor",
+  "dotaz": "Kosova Hora, Česko",
+  "lat": 49.6538,
+  "lon": 14.4724,
+  "osm": "Kosova Hora, okres Příbram, Středočeský kraj, 262 91, Česko"
+ },
+ "Slavkovice": {
+  "re": "Slavkov",
+  "dotaz": "Slavkovice, Mišovice",
+  "lat": 49.4917,
+  "lon": 14.02,
+  "osm": "Slavkovice, Mišovice, okres Písek, Jihočeský kraj, 398 06, Česko"
+ },
+ "Úsilné": {
+  "re": "Úsiln|Oseln",
+  "dotaz": "Úsilné, Česko",
+  "lat": 49.0126,
+  "lon": 14.5058,
+  "osm": "Úsilné, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Borek": {
+  "re": "Bor(ek|ku) u Č",
+  "dotaz": "Borek, okres České Budějovice",
+  "lat": 49.0234,
+  "lon": 14.5009,
+  "osm": "Borek, okres České Budějovice, Jihočeský kraj, 373 67, Česko"
+ },
+ "Olešník": {
+  "re": "Olešn",
+  "dotaz": "Olešník, okres České Budějovice",
+  "lat": 49.1074,
+  "lon": 14.3639,
+  "osm": "Olešník, okres České Budějovice, Jihočeský kraj, 373 50, Česko"
+ },
+ "České Budějovice": {
+  "re": "Budějovic",
+  "dotaz": "České Budějovice, Česko",
+  "lat": 48.9747,
+  "lon": 14.4743,
+  "osm": "České Budějovice, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Rakovice": {
+  "re": "Rakovic",
+  "dotaz": "Rakovice, okres Písek",
+  "lat": 49.4672,
+  "lon": 14.0484,
+  "osm": "Rakovice, okres Písek, Jihočeský kraj, Česko"
+ },
+ "Mišovice": {
+  "re": "Mišovic",
+  "dotaz": "Mišovice, okres Písek",
+  "lat": 49.4953,
+  "lon": 14.0053,
+  "osm": "Mišovice, okres Písek, Jihočeský kraj, Česko"
+ },
+ "Pohoří": {
+  "re": "Pohoří",
+  "dotaz": "Pohoří, okres Písek",
+  "lat": 49.4862,
+  "lon": 14.0141,
+  "osm": "Pohoří, Mišovice, okres Písek, Jihočeský kraj, 398 06, Česko"
+ },
+ "Dříteň": {
+  "re": "Dřít",
+  "dotaz": "Dříteň, Česko",
+  "lat": 49.1428,
+  "lon": 14.346,
+  "osm": "Dříteň, okres České Budějovice, Jihočeský kraj, 373 51, Česko"
+ },
+ "Hošovice": {
+  "re": "Hošov",
+  "dotaz": "Hošovice, Česko"
+ },
+ "Uzeničky": {
+  "re": "Uzenič",
+  "dotaz": "Uzeničky, Česko",
+  "lat": 49.4865,
+  "lon": 13.9537,
+  "osm": "Uzeničky, okres Strakonice, Jihočeský kraj, Česko"
+ },
+ "Velice": {
+  "re": "Velic",
+  "dotaz": "Velice, Dříteň",
+  "lat": 49.123,
+  "lon": 14.3612,
+  "osm": "Velice, Dříteň, okres České Budějovice, Jihočeský kraj, 373 50, Česko"
+ },
+ "Knín": {
+  "re": "Knín",
+  "dotaz": "Knín, Temelín",
+  "lat": 49.1578,
+  "lon": 14.389,
+  "osm": "Knín, Temelín, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Kočín": {
+  "re": "Kočín",
+  "dotaz": "Kočín, Temelín",
+  "lat": 49.161,
+  "lon": 14.3655,
+  "osm": "Kočín, Temelín, okres České Budějovice, Jihočeský kraj, 373 51, Česko"
+ },
+ "Zbudov": {
+  "re": "Zbudov",
+  "dotaz": "Zbudov, Česko",
+  "lat": 49.0923,
+  "lon": 14.3101,
+  "osm": "Zbudov, Dívčice, okres České Budějovice, Jihočeský kraj, 373 48, Česko"
+ },
+ "Dívčice": {
+  "re": "Dívčic",
+  "dotaz": "Dívčice, Česko",
+  "lat": 49.1096,
+  "lon": 14.3083,
+  "osm": "Dívčice, okres České Budějovice, Jihočeský kraj, 373 48, Česko"
+ },
+ "Zahájí": {
+  "re": "Zaháj",
+  "dotaz": "Zahájí, okres České Budějovice",
+  "lat": 49.0893,
+  "lon": 14.3707,
+  "osm": "Zahájí, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Nákří": {
+  "re": "Nákř",
+  "dotaz": "Nákří, Česko",
+  "lat": 49.1163,
+  "lon": 14.3309,
+  "osm": "Nákří, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Dub": {
+  "re": "Dub\\b|Dubu\\b",
+  "dotaz": "Dub, okres Prachatice",
+  "lat": 49.1083,
+  "lon": 14.0114,
+  "osm": "Dub, okres Prachatice, Jihočeský kraj, 384 25, Česko"
+ },
+ "Přestavlky": {
+  "re": "Přestavl",
+  "dotaz": "Přestavlky, Sedlec-Prčice",
+  "lat": 49.5694,
+  "lon": 14.551,
+  "osm": "Přestavlky, Sedlec-Prčice, okres Příbram, Středočeský kraj, 257 92, Česko"
+ },
+ "Libníč": {
+  "re": "Libní",
+  "dotaz": "Libníč, okres České Budějovice",
+  "lat": 49.0199,
+  "lon": 14.543,
+  "osm": "Libníč, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Hůry": {
+  "re": "Hůr",
+  "dotaz": "Hůry, okres České Budějovice",
+  "lat": 49.0065,
+  "lon": 14.5411,
+  "osm": "Hůry, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Hrdějovice": {
+  "re": "Hrděj",
+  "dotaz": "Hrdějovice, Česko",
+  "lat": 49.0189,
+  "lon": 14.4786,
+  "osm": "Hrdějovice, okres České Budějovice, Jihočeský kraj, 373 61, Česko"
+ },
+ "Jelmo": {
+  "re": "Jelmo",
+  "dotaz": "Jelmo, Česko",
+  "lat": 49.028,
+  "lon": 14.5571,
+  "osm": "Jelmo, Libníč, okres České Budějovice, Jihočeský kraj, 373 71, Česko"
+ }
+}

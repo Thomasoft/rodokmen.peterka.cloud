@@ -1,0 +1,78 @@
+# Poznámky pro správce skillu „rodokmen“
+
+Sem Claude průběžně zapisuje, co by se mělo ve skillu zlepšit: chyby nástrojů, nové archivy a postupy, nápady.
+Jen technické věci, žádné údaje o rodině. Nic se neposílá automaticky – když budete chtít, Claude poznámky vypíše
+a vy je zkopírujete do e-mailu na sarsonj@gmail.com. Klidně připište i vlastní zkušenosti – užitečné změny autor rád
+zapracuje do skillu, aby je měli i ostatní. Děkujeme!
+
+
+## 2. 12. 2026
+- Claude Code v desktopové aplikaci (záložka Code): příkaz `claude` není v PATH shellu, takže instalaci Playwrightu
+  podle `instalace.md` (`claude plugin install playwright@claude-plugins-official`) Claude nespustí sám. Chtělo by to
+  v návodu zmínit, že v desktopové aplikaci ho musí nainstalovat uživatel (nebo rovnou doporučit Claude in Chrome).
+- Rodinný zápis typu „Pra .. rodiče táty“ (nejasná generace) – užitečné by bylo v `data.md` doporučení, jak takovou
+  nejistotu zapsat (teď: zapsat s poznámkou „potvrdit“ a doptat se).
+- SOA Třeboň (DigiArchiv): okno „Podmínky použití (listopad 2026)“ se nám ukázalo až po několika hodinách práce
+  a ~8 otevřených knihách – poprvé při otevření nové knihy přes adresu `https://digi.ceskearchivy.cz/<id>`. Do té doby
+  se knihy otevíraly bez něj, takže výklad podmínek s uživatelem proběhl „naprázdno“ a skutečné znění („Používání
+  nástrojů umělé inteligence realizujících stahování snímků z DigiArchivu není povoleno“) uviděl až teď. Možná by
+  stálo za to v `portaly.md` dát přímo citaci znění a doporučit, ať si ho uživatel přečte na `/help/2` hned na začátku.
+- DigiArchiv, technické: některé knihy nemají záložku REJSTŘÍKY (Pohoří kn. 8, N 1872–1901); v knize 6553 je číslo
+  snímku v adrese na konci o 1–2 vyšší než folio; panel „Index | Poznámky uživatelů“ přes snímek skryje CSS
+  `#poznamky_b{display:none}` (vedle `#navigat_b,#thumbs_b`). V okně 1522 px je na místě REJSTŘÍKŮ záložka UŽIVATEL
+  (přihlášení) – klikat podle snímku obrazovky, ne podle pevných souřadnic.
+- DigiArchiv (SOA Třeboň), záložka **Rejstříky** – dva druhy: (a) u knih-indexů jen „písmeno → snímek“, (b) u matrik
+  **dobrovolnický jmenný rejstřík** (Příjmení | Jméno | Lokalita | Rok); řádek má `onclick` s `page=<snímek>`, takže
+  JS ve stránce vypíše jména i čísla snímků naráz (URL v textu ořezat, jinak výstup blokuje filtr). Ušetřilo to
+  desítky snímků. Do `portaly.md` by se hodilo: „než napíšeš ‚online není‘, projdi jmenný rejstřík knihy“.
+- Past, která mě stála chybný závěr: v knize oddaných Zahájí (O 1873–1928, kn. 10) končí oddíl obce Olešník v květnu
+  1928, ale svatby z podzimu 1928 farář **dopsal na volné listy oddílu jiné vsi** (Munice). Knihy dělené po vsích
+  mohou mít pozdní zápisy kdekoli, kde zbylo místo – kontrolovat konce všech oddílů nebo rejstřík. Patří do
+  `matriky.md` (pasti).
+- Zápis sňatku 1928 uvádí jiné datum narození ženicha (17. 12.) než jeho křest (12. 12.) – opisy ve 20. letech se
+  mýlí i v číslech; do `metodika.md` jako příklad, že platí původní zápis.
+- **Sčítání lidu (SOkA, DigiArchiv SOA Třeboň) jako náhrada za matriky na matričním úřadě** – fungovalo skvěle:
+  když narození po roce 1876 nejsou online, sčítání 1900/1910/1921 dá celé domácnosti s přesnými daty narození
+  a rodišti (u nás rodiště předka 60 km daleko, které matrika oddaných neuměla). Na stránce obce v DigiArchivu
+  je záložka se sčítáním vedle matrik. Struktura svazků (do `portaly.md`/`matriky.md`): 1921 – na každý dům
+  sběrný arch domovní se seznamem bytů a jejich majitelů, prázdná zadní strana, pak sčítací arch každého bytu
+  (2 snímky); další dům = snímek + 2 + 2 × počet bytů, takže se dá skákat bez náhledů. 1910 – na domácnost
+  titulní strana (číslo domu, vlastník, dobytek) a strana s osobami. 1900 – jeden arch popisný na dům (osoby
+  vpředu, dobytek vzadu). Past: sběrné archy 1921 uvádějí jen majitele bytů – „v obci nikdo toho jména“ platí jen
+  pro hlavy domácností. Rozpory v datech mezi ročníky sčítání jsou běžné (u nás 10. vs. 20. 3.).
+- `mista.json`: regulár „Borek u Č“ nechytal tvar „v Borku u Českých Budějovic“ ani „Borku (Bídě) u Č…“ – skloňované
+  názvy chtějí regulár typu `Bor(ek|ku) u Č` a doplňky v závorce psát až za „u <obce>“. Kontrola na to upozorní
+  („doložený předek nemá obec“), ale nápověda by mohla zmínit skloňování.
+- **Matriky církve československé jako obchvat 1920–1930:** katolické knihy po roce 1919 bývají na matričním úřadě,
+  ale knihy oddaných církve čs. (husitské) jsou v DigiArchivu SOA Třeboň online (O České Budějovice 1922–1926 =
+  id 8968, bez rejstříku, 4 sňatky na snímek). Spouštěč: poznámka „přestoupil(a) k církvi československé“ na okraji
+  křtu rodiče. Svatbu pradědečka 1924 jsme tak našli projitím ~80 snímků (2 výřezy ve zvětšení na snímek stačily
+  na jména ženicha a nevěsty). Do `portaly.md`/`metodika.md` by se hodila věta o tomto obchvatu.
+- DigiArchiv prohlížeč: `Z.Viewport.getX()/getY()/getZoom()` vrátí střed a zvětšení – přepočet souřadnic obrazovky na
+  snímek pro `zoomAndPanToView` je pak přesný (obr. x = getX + (sx − střed obrazovky)/getZoom).
+- `mista.py pridej "Hrdějice"` nenašel (ani s dotazem „Hrdějice, Borek“) – historický název z matriky 1861; obec
+  jsme nechali jen v poznámce osoby. Návod by mohl radit, co s místy, která nejdou ztotožnit (nechat mimo fakta).
+- **Domovská příslušnost jako vodítko k příbuzenství:** zápisy oddaných po roce 1870 uvádějí u čeledínů a služebných
+  „příslušný do <obec> č. <dům>“. U nás to spojilo dvě větve stejného příjmení (služebný ve dvoře, ale domovské právo
+  v rodném domě druhé větve) a potvrdil to svědek z druhé větve. Do `metodika.md` (spojování záznamů) by se hodilo.
+- Index NOZ fary Pohoří (DigiArchiv id 6562): rejstřík oddaných je po písmenech, v každém oddílu nejdřív starší kniha
+  (kurent, fol. + rok), pak „Ab a° 1872“ (fol. + den/měsíc + rok) a „1895“ (další kniha). Po sloupcích ve zvětšení
+  0,85 se čte dobře; „v rejstříku není“ šlo doložit pro celé období 1858–1899 jedním snímkem na písmeno.
+- **„Hrdějice“ vyřešeno:** zkomolený tvar v matrice = Hrdějovice (fara Hosín). Pomohlo hledat obec v DigiArchivu
+  (hledací pole nahoře, obec → záložka Matriční knihy = seznam knih fary). Do `matriky.md` by se hodila rada: nenajde-li
+  `mista.py` obec, zkus jména obcí ve 2–3 farách kolem bydliště snoubenců (písaři tvary zkracovali).
+- **DigiArchiv – rejstříky na konci knih a „rejstřík“ jako mapa písmen:** u fary Hosín je abecední rejstřík na
+  posledních snímcích knihy Z/O (Z kn. 21: K sn. 235–236; O kn. 16A: P sn. 431–432), záložka REJSTŘÍKY u samostatného
+  indexu (kn. 25) jen přiřazuje písmeno → snímky. Kniha bez rejstříku (N kn. 11) se dá projít podle data: pár
+  orientačních snímků a pak dopočítat (≈ 15 křtů na snímek).
+- **Claude in Chrome blokuje výstup JS s dotazovacím řetězcem URL** („BLOCKED: Cookie/query string data“) – při
+  vytahování id knih z odkazů vracet jen číslice (regex na id), ne celé `href`.
+- **Hosín Z 1880–1949 (kn. 21A) a O 1944–1949 (16B) nejsou digitalizované** („připravováno k digitalizaci“) –
+  úmrtí po roce 1880 tam online nejsou; obecně se vyplatí v seznamu knih fary nejdřív zkontrolovat, co je online.
+- **Web – seznam „Děti“ na stránce rodiče (přáno uživatelem 2. 12. 2026):** sourozenci ze `SIDE` byli vidět jen
+  u dítěte z přímé linie a na stránce rodiny; uživatel je chtěl i u rodičů. Upraveno v projektu: `tools/export_web.py`
+  posílá u bočních příbuzných pole `sib` z nového nepovinného pole `SIDE` `sourozenec="otec"|"matka"|"ne"`
+  (nevlastní sourozenec / nejde o sourozence, např. druhá manželka); `web/src/pages/osoba/[slug].astro` skládá sekci
+  „Děti“ (dítě v linii + sourozenci, nevlastní jen u společného rodiče, řazeno podle roku ve jménu),
+  `rodina/[id].astro` nevlastní sourozence označí. Bez toho by se dcery z druhého manželství ukázaly jako děti
+  první manželky. Hodilo by se do šablony skillu (a do `reference/data.md` popis pole `sourozenec`).

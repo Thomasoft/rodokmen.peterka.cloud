@@ -1,0 +1,33 @@
+---
+// Celý strom předků přes celou obrazovku; /strom/?o=<slug> otevře strom na konkrétní osobě.
+import Base from '../layouts/Base.astro';
+import AncestorTree from '../components/AncestorTree.astro';
+import { people } from '../lib/data.js';
+const list = Object.values(people).filter((p) => p.k > 1 && p.st !== 'unk').sort((a, b) => a.name.localeCompare(b.name, 'cs') || a.k - b.k);
+const label = (p) => `${p.name}${p.years ? ` (${p.years})` : ''}`;
+---
+<Base title="Strom předků" full>
+  <AncestorTree k={1} full>
+    <strong class="atree-title">Strom předků</strong>
+    <form class="atree-search" autocomplete="off">
+      <input list="atree-names" placeholder="Najít předka…" aria-label="Najít předka" />
+      <datalist id="atree-names">{list.map((p) => <option value={label(p)} data-slug={p.slug} />)}</datalist>
+      <button type="submit">Najít</button>
+    </form>
+  </AncestorTree>
+
+  <script>
+    const norm = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+    const form = document.querySelector<HTMLFormElement>('.atree-search')!;
+    const input = form.querySelector('input')!;
+    const opts = [...document.querySelectorAll<HTMLOptionElement>('#atree-names option')];
+    const find = () => {
+      const q = norm(input.value);
+      if (!q) return;
+      const hit = opts.find((o) => norm(o.value) === q) || opts.find((o) => norm(o.value).includes(q));
+      if (hit) document.querySelector('.atree')!.dispatchEvent(new CustomEvent('atree-focus', { detail: hit.dataset.slug }));
+    };
+    form.addEventListener('submit', (e) => { e.preventDefault(); find(); });
+    input.addEventListener('change', find);   // výběr z nabídky rovnou najde
+  </script>
+</Base>

@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import PersonLink from '../components/PersonLink.astro';
+import { people, lineByK, genName, statusClass } from '../lib/data.js';
+import { residences, potomci } from '../lib/mista.js';
+import PotomciLive from '../components/PotomciLive.astro';
+const bydliste = (p) => residences(p).map((x) => `${x.name}${x.cp.length ? ` čp. ${x.cp.join(', ')}` : ''}`).join(' · ');
+const list = Object.values(people).sort((a, b) => a.k - b.k);
+const gens = [...new Set(list.map((p) => p.gen))];
+---
+<Base title="Předci">
+  <h1>Všichni předci</h1>
+  <p class="lead">Po generacích, v pořadí podle Kekulého čísla (otec má číslo 2n, matka 2n + 1). U každé generace vidíte, kolik předků z možného počtu už známe – ty ostatní teprve hledáme. Podívejte se, <a href="/hledame/">co ještě hledáme</a>, třeba víte víc. Lupa 🔎 u jména znamená, že u té osoby hledáme i potomky jejích dalších dětí.</p>
+  {gens.map((g) => (
+    <>
+      <h2>{genName(g)} <span class="muted small">({list.filter((p) => p.gen === g).length} z {2 ** g})</span></h2>
+      <div class="table-box"><table>
+        <thead><tr><th>#</th><th>Jméno</th><th>Bydliště</th><th>Vztah</th><th>Rod</th><th>Stav</th></tr></thead>
+        <tbody>
+          {list.filter((p) => p.gen === g).map((p) => (
+            <tr>
+              <td class="small muted">{p.k}</td>
+              <td><PersonLink slug={p.slug} /><span class="flag-mark" data-slug={p.slug} hidden={!potomci[p.slug]} title="Hledáme potomky">🔎</span></td>
+              <td class="small">{bydliste(p)}</td>
+              <td class="small">{p.rel}</td>
+              <td class="small">{p.line && lineByK[p.line] && <><span class="dot" style={`display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:${lineByK[p.line].color};margin-right:.3rem`}></span>{lineByK[p.line].name}</>}</td>
+              <td><span class={`chip ${statusClass(p.st)}`}>{p.status}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table></div>
+    </>
+  ))}
+  <PotomciLive />
+</Base>

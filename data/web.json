@@ -1,0 +1,20 @@
+{
+ "nazev": "Rodokmen Peterkových",
+ "popis": "",
+ "zapati": "Dohledáno v digitalizovaných matrikách státních oblastních archivů",
+ "kontakt": {"jmeno": "", "email": ""},
+ "prihlaseni": {
+  "uvod": "Tenhle web je jen pro rodinu a příbuzné.",
+  "otazka": "Heslo pro vstup",
+  "odpoved": "peterka"
+ },
+ "uvod": {
+  "nadpis": "",
+  "odstavce": [],
+  "foto": "",
+  "foto_popis": ""
+ },
+ "pribeh": {"menu": "", "rod": 8, "tlacitko": ""},
+ "zajimavosti_na_uvodu": [],
+ "citlive_schvaleno": ["Narodil se jako nemanželský syn Terezie Ježkové"]
+}

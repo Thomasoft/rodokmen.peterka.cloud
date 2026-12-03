@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import { issues, config, people } from '../lib/data.js';
+import PersonLink from '../components/PersonLink.astro';
+import PotomciLive from '../components/PotomciLive.astro';
+import { residences, potomci } from '../lib/mista.js';
+const anc = Object.values(people).filter((p) => p.k >= 4 && p.st !== 'unk').sort((a, b) => a.k - b.k);
+const bydliste = (p) => residences(p).map((x) => `${x.name}${x.cp.length ? ` čp. ${x.cp.join(', ')}` : ''}`).join(' · ');
+import { Content as Dotazy } from '../generated/dotazy.md';
+---
+<Base title="Co hledáme">
+  <h1>Co ještě hledáme</h1>
+  <p class="lead">Otevřené otázky a hypotézy. Pokud o něčem z toho víte z rodinné paměti nebo dokumentů, ozvěte se{config.kontakt?.email ? <> na <a href={`mailto:${config.kontakt.email}`}>{config.kontakt.email}</a></> : ' autorovi rodokmenu'}.</p>
+  <h2>Hledáme potomky</h2>
+  <p class="small muted">U těchto předků chceme zjistit, kam vedou větve jejich dalších dětí až k dnešku – třeba jestli nejsme příbuzní s někým, koho známe. Označit další můžete na stránce osoby tlačítkem „🔎 Hledat potomky“. Co najdeme, je na stránce <a href="/vetve/">Vedlejší větve</a> – mimo hlavní rodokmen.</p>
+  <ul class="facts flag-list">
+    {anc.map((p) => (
+      <li class="flag-mark" data-slug={p.slug} hidden={!potomci[p.slug]}>
+        <PersonLink slug={p.slug} /> <span class="small muted">{p.rel}{bydliste(p) && ` · ${bydliste(p)}`}</span>
+        <span class="small flag-note">{potomci[p.slug]?.pozn ? ` – ${potomci[p.slug].pozn}` : ''}</span>
+      </li>
+    ))}
+  </ul>
+  <p class="small muted flag-empty" hidden={Object.keys(potomci).length > 0}>Zatím nikdo označený není.</p>
+  <script>
+    document.addEventListener('potomci', (e) => {
+      const d = (e as CustomEvent<Record<string, { pozn?: string }>>).detail;
+      document.querySelectorAll<HTMLElement>('.flag-list li[data-slug]').forEach((li) => {
+        const x = d[li.dataset.slug!];
+        li.querySelector('.flag-note')!.textContent = x?.pozn ? ` – ${x.pozn}` : '';
+      });
+      document.querySelector<HTMLElement>('.flag-empty')!.hidden = Object.keys(d).length > 0;
+    });
+  </script>
+  <PotomciLive />
+
+  <h2>Otevřené otázky</h2>
+  <div class="grid2">
+    {issues.filter((i) => !i.text.startsWith('Vyřešeno')).map((i) => (
+      <div class="card">
+        <h3>{i.title}</h3>
+        <p class="small"><span class={`chip ${i.text.startsWith('Vyřešeno') ? 'st-doc' : i.text.startsWith('Hypotéza') ? 'st-prob' : 'st-unk'}`}>{i.text.split(':')[0]}</span> {i.text.slice(i.text.indexOf(':') + 1)}</p>
+      </div>
+    ))}
+  </div>
+  <h2>Prameny mimo online matriky</h2>
+  <div class="prose small"><Dotazy /></div>
+  <p><a href="/denik/">Výzkumný deník – všechna hledání včetně neúspěšných →</a></p>
+</Base>

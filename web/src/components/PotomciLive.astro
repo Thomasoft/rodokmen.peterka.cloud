@@ -1,0 +1,14 @@
+---
+// Aktuální stav příznaků „hledat potomky“ z NUC (/api/potomci) – přepne lupy .flag-mark[data-slug] na stránce.
+// Bez spojení zůstane stav ze sestavení webu (data/potomci.json).
+---
+<script>
+  fetch('/api/potomci', { headers: { Accept: 'application/json' }, cache: 'no-store' })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((d) => {
+      if (!d || typeof d !== 'object') return;
+      document.querySelectorAll<HTMLElement>('.flag-mark[data-slug]').forEach((el) => { el.hidden = !d[el.dataset.slug!]; });
+      document.dispatchEvent(new CustomEvent('potomci', { detail: d }));
+    })
+    .catch(() => {});
+</script>

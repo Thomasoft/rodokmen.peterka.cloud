@@ -1,0 +1,24 @@
+---
+// Jedna osoba vedlejší větve a pod ní její děti (rekurzivně) – stránka /vetve/.
+const { o, all } = Astro.props;
+const kids = all.filter((x) => x.rodic === o.id);
+const bits = [o.roky, o.bydliste, o.povolani].filter(Boolean);
+---
+<li>
+  <strong>{o.jmeno}</strong>{bits.length > 0 && <span class="small muted"> – {bits.join(' · ')}</span>}
+  {o.manzel && <div class="small">× {o.manzel}</div>}
+  {o.pozn && <div class="small">{o.pozn}</div>}
+  {o.zdroje?.length > 0 && (
+    <div class="small muted">Zdroje: {o.zdroje.map((z, i) => <>{i > 0 && ' · '}{z.url ? <a href={z.url} target="_blank" rel="noopener">{z.popis || 'snímek'}</a> : z.popis}</>)}</div>
+  )}
+  {o.zdroje?.filter((z) => z.prepis || z.preklad).map((z) => (
+    <details class="transcript small">
+      <summary>Text zápisu{z.popis ? `: ${z.popis}` : ''}</summary>
+      <div class="tr-grid">
+        {z.prepis && <div><h4>Přepis originálu</h4><p class="tr-orig">{z.prepis}</p></div>}
+        {z.preklad && <div><h4>Překlad</h4><p class="tr-cs">{z.preklad}</p></div>}
+      </div>
+    </details>
+  ))}
+  {kids.length > 0 && <ul>{kids.map((k) => <Astro.self o={k} all={all} />)}</ul>}
+</li>

@@ -1,0 +1,34 @@
+---
+// Vedlejší větve: bonus mimo hlavní rodokmen – potomci dalších dětí předků označených „🔎 Hledat potomky“.
+// Data: data/vetve.json (zapisuje výzkum). Nic odsud nejde do stromu, statistik, zajímavostí ani hledání.
+import Base from '../layouts/Base.astro';
+import PersonLink from '../components/PersonLink.astro';
+import VetevOsoba from '../components/VetevOsoba.astro';
+import { people } from '../lib/data.js';
+import { vetve, potomci } from '../lib/mista.js';
+const done = Object.entries(vetve).filter(([slug, v]) => people[slug] && v.osoby?.length);
+const waiting = Object.keys(potomci).filter((s) => people[s] && !done.some(([d]) => d === s));
+---
+<Base title="Vedlejší větve">
+  <div data-pagefind-ignore>
+    <h1>Vedlejší větve</h1>
+    <p class="lead">Bonus mimo hlavní rodokmen: kam vedou větve dalších dětí předků, které jsme označili lupou 🔎 – třeba abychom zjistili, jestli nejsme příbuzní s někým, koho známe. Do stromu, statistik ani zajímavostí se nepočítají.</p>
+
+    {done.map(([slug, v]) => (
+      <section id={slug}>
+        <h2>Potomci: <PersonLink slug={slug} /></h2>
+        <p class="small muted">{people[slug].rel}{potomci[slug]?.pozn && ` · ${potomci[slug].pozn}`}</p>
+        {v.uvod && <p>{v.uvod}</p>}
+        <ul class="vetev">{v.osoby.filter((o) => !o.rodic).map((o) => <VetevOsoba o={o} all={v.osoby} />)}</ul>
+      </section>
+    ))}
+
+    {waiting.length > 0 && (
+      <>
+        <h2>Označení, zatím bez výsledků</h2>
+        <ul class="facts">{waiting.map((s) => <li><PersonLink slug={s} /> <span class="small muted">{potomci[s]?.pozn}</span></li>)}</ul>
+      </>
+    )}
+    {done.length === 0 && waiting.length === 0 && <p class="muted">Zatím nikoho nehledáme. Předka označíte na jeho stránce tlačítkem „🔎 Hledat potomky“.</p>}
+  </div>
+</Base>

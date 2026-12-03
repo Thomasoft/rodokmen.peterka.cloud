@@ -1,0 +1,242 @@
+# Stav rodokmenu a pravidla práce
+
+Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
+pak konec `research_log.md` a sekci „Rozpracováno“.
+
+## Pro koho
+- Výchozí osoba: Tomáš Peterka, * 12. 6. 1990 České Budějovice (rodokmen je jeho vlastní; žijící – na web jen jméno a rok).
+- Kdo s Claudem pracuje a jak chce komunikovat: Tomáš; česky, stručně, k věci. Ukládání do gitu (commit) dělá
+  sám – Claude jen navrhne, kdy uložit. Je opatrný na data: nic neposílat ven (e-mail, formuláře, zveřejnění webu)
+  bez jeho výslovného souhlasu.
+
+## Kde co je
+| Soubor | Obsah |
+|---|---|
+| `data/osoby.py` | Přímí předci podle Kekulého čísla + rody, boční příbuzní, otevřené otázky, hypotézy. |
+| `data/zaznamy.json` | Každý použitý zápis z matriky (klíč = název obrázku). |
+| `data/svazky.json` | Matriční svazky (archiv, signatura, odkaz). |
+| `data/prepisy.json` | Přepis originálu a český překlad každého zápisu. |
+| `data/zvyrazneni.json` | Rámečky – které místo výřezu čteme. |
+| `data/research_log.md` | Deník VŠECH hledání, i neúspěšných. |
+| `data/udaje_od_rodiny.md` | Co řekla rodina, rodinné dokumenty. |
+| `data/zajimavosti.md`, `data/pribeh.md` | Texty na web. |
+| `data/archivni_dotazy.md` | Co by šlo zjistit jen v archivu. |
+| `data/mista.json`, `data/dokumenty.json`, `data/web.json` | Mapa, rodinné fotky a dokumenty, nastavení webu. |
+| `vyrezy/`, `zdroje/` | Výřezy zápisů pro web (1800 px) a v plném rozlišení. |
+| `dokumenty/` | Rodinné dokumenty a fotky od uživatele (originály). |
+| `pracovni/` | Pracovní soubory (stažené stránky, kontrolní obrázky) – nejdou na web. |
+| `web/` | Rodinný web. `cd web && npm run nahled` (data + sestavení + náhled); po změně dat stačí `npm run data && npm run build`. |
+
+## Zveřejnění
+- Web běží na domácím NUCu: **https://rodokmen.peterka.cloud** (nginx + Let's Encrypt, chráněný přihlášením
+  skillu; nasazeno na Tomášovo přání 2. 12. 2026). Heslo je v `data/web.json` → `prihlaseni` – neměnit bez Tomášova pokynu.
+- Aktualizace jen skriptem **`./nasadit_nuc.sh`** (v kořeni projektu): `npm run data -- --nasazeni` + `npm run build`,
+  rsync `web/dist/` na NUC (`/var/www/rodokmen.peterka.cloud/public`), zapíše otisk hesla do `heslo.map` a ověří,
+  že web bez hesla vrací 401. Ne Cloudflare/Netlify/Docker.
+- **Nasazovat automaticky** (Tomáš 2. 12. 2026: „nasazuj automaticky prosím a pokračuj v hledání :)“): po každém
+  dokončeném kole s novými ověřenými osobami nebo zápisy spustit `./nasadit_nuc.sh` bez ptaní (předtím `kontrola.py`).
+  Když skript selže nebo kontrola na konci nevrátí 401, znovu naslepo nenasazovat – nahlásit Tomášovi. Citlivé
+  údaje (hlášky `CITLIVÉ`) dál schvaluje Tomáš přes `web.json` → `citlive_schvaleno`; heslo neměnit, nic necommitovat.
+- `nuc-nginx.conf` = jen kopie vhostu z NUCu pro informaci (otisk hesla je v mapě jako regex, protože
+  `map_hash_bucket_size` na NUCu nejde zvýšit).
+
+## Pravidla
+1. Než něco ohlásím jako nové, prohledám `osoby.py`, `zaznamy.json` a `research_log.md` (jméno, místo, rok).
+2. Údaj je „doloženo“ (doc) jen tehdy, když jsem ho přečetl přímo na snímku. Čtení od pomocníků ověřím sám.
+3. Každé hledání (i neúspěšné) zapíšu do `research_log.md`.
+4. Nejistá čtení označím (?) – nic nedomýšlím.
+5. Ke každému novému zápisu: výřez (`tools/vyrez.py`), rámeček (`tools/ramecek.py`) a přepis s překladem.
+6. Po změně dat spustím `python3 -I tools/kontrola.py`.
+
+## Rozpracováno (aktualizovat průběžně)
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 dopoledne):** 96 osob, 95 zápisů, 23 svazků, deník ř. 1–63;
+  web sestavený a nasazený na NUC (401 bez hesla). Nic není uložené v gitu (commit dělá Tomáš).
+  Tomáš chce dál hlavně **roky úmrtí a další děti** předků; Příběh rodu zatím **nepsat** („ještě to nepiš“).
+  - **Hotovo 3. 12. (deník ř. 61–63):** úmrtí Šimona Lišáka († 8. 1. 1825, 50 let), jeho vdovy Marianny Pistrové
+    († 23. 11. 1832), Martina Kukačky († 18. 3. 1876, 88½) a jeho ženy Anny Šimkové z Oselna čp. 3 († 1852), Marie
+    Anny Krejčové († 17. 7. 1859, 86) – Hosín Z kn. 21 (id 3871, **snímek = folio − 2**, rejstřík K sn. 235–240,
+    L od sn. 241). Hrdějovice N 1805–1820 celé s dokladem – Tomáš Lišák tam není.
+  1. **Věk Tomáše Lišáka (č. 78):** narodil se před ~1818 (syn 11/1838, otec † 1/1825), nejspíš před 1807.
+     Hledat **sňatek Tomáš Lišák × Terezie Šandová z Hůr čp. 20** (asi 1836–1838) – nejdřív zjistit faru Hůr
+     (DigiArchiv, stránka obce Hůry; Libníč má knihy po obcích), pak Hosín N kn. 9 Hrdějovice před 1805 (sn. ≤ 114).
+  2. Rejstřík K Z kn. 21 1825–1847 (sn. 235, 236, 237 levá) nečten – stopy Kukačků (Vojtěch zedník čp. 23, Matěj
+     podruh † 1832), jen když bude čas.
+  3. Další větve viz níže (Krumlovské panství – ztotožnit Křenovice/Lipnici; Boudové, Ježkovi, Češkové).
+  - **Web (2. 12. večer):** stránka rodiče má nový seznam **„Děti“** (dítě v linii + sourozenci ze `SIDE`). Nevlastní
+    sourozence označuj v `SIDE` polem `sourozenec="otec"` / `"matka"`, nesourozence `"ne"` (popis v hlavičce SIDE
+    v `osoby.py`); úprava v `tools/export_web.py` a `web/src/pages/osoba/[slug].astro`, `rodina/[id].astro`.
+- Fáze 0 hotová 2. 12. 2026 (skill 0.12.1, projekt založen, hlídač sítě nezapnut, git bez prvního uložení).
+- **Prohlížeč pro archivy: Claude in Chrome** (Tomáš 2. 12. 2026: „používej klidně Chrome“; Playwright se neinstaluje).
+  Všechny dosavadní obce spadají pod SOA Třeboň (digi.ceskearchivy.cz – jen v prohlížeči, tempo ≥ 10 s, `portaly.md`).
+- Fáze 1 – rozhovor s rodinou běží od 2. 12. 2026. Známe 11 osob (detaily v `udaje_od_rodiny.md`):
+  - Otcova strana: děda Stanislav Peterka (č. 4, 1927–2026, pocházel z **Úsilného u Č. Budějovic**), babička Marie
+    Boudová (č. 5, 1929/30–2024, parte v `dokumenty/`; odkud byla, nevíme). Pradědečky (8–11) neznáme.
+  - Matčina strana (z rodinného zápisu mámy Jany): děda Jiří Češka (č. 6, * 1928 Sochovice, † 2001 Mirovice),
+    babička Marta roz. Češková (č. 7, * 1933 Svučice, † 2021 Volyně); pradědečci Josef Češka * 1888 × Anna
+    Krákorová (?) * 1892 (Sochovice, č. 12, 13) a Jan Češka * 1903 × Růžena Balíková * 1901 (Svučice, č. 14, 15).
+- Otevřené otázky na rodinu: babička č. 7 Marie, nebo Marta? (Tomáš řekl Marie, zápis rodiny Marta); nadpis „Pra ..
+  rodiče táty“ v zápisu – jsou č. 12, 13 opravdu rodiče Jiřího?; odkud byla babička Boudová; jména rodičů dědy
+  Stanislava Peterky; nafotit další strany sešitu „rodová linie“ (jsou v něm fotky). Rodné příjmení Anny (Krákorová)
+  už matrika potvrdila; „rodina Zdeňkova“ z parte je nejspíš sestra Tereza.
+- **Fary (DigiArchiv, deník ř. 1–3):** Sochovice → **Mirovice** (online N do 1914, O do 1914, Z do 1894; novější
+  na MÚ Mirovice), Svučice → **Pohoří**, Úsilné → **Libníč** (do 1924 obec „Oselno“).
+- **Podmínky DigiArchivu:** před otevřením první knihy vysvětlit Tomášovi výklad podmínek použití (portaly.md) – okno
+  „Rozumím a přijímám“ odklikává on sám. Stav 2. 12. 2026: Tomáš otevření knih schválil, okno se zatím neobjevilo.
+  **2. 12. 2026 ve 13:55 okno poprvé vyskočilo** (kniha Pohoří 11, karta v Chrome nechaná otevřená): „Podmínky
+  použití (listopad 2026)“ – snímky jen pro on-line prohlížení, kopírování a využití v jiných projektech zakázáno;
+  „Používání nástrojů umělé inteligence realizujících stahování snímků z DigiArchivu není povoleno.“ **Práce
+  v DigiArchivu pozastavena, dokud Tomáš nerozhodne** (výklad správce skillu v portaly.md: omezuje stahování, ne čtení
+  v prohlížeči tempem člověka – je to výklad, ne svolení archivu). Jiné cesty: FamilySearch (po přihlášení Tomáše),
+  nebo snímky přečte / pošle Tomáš. Před případným zveřejněním webu rozhodnout i o výřezech ze SOA Třeboň (8 zápisů).
+  **Rozhodnutí Tomáše 2. 12. 2026:** „jo pokračuj“ – pokračovat čtením v prohlížeči tempem člověka; okno
+  podmínek odklikl on sám. Výřezy ze SOA Třeboň **veřejně nebudou** (Tomáš: „ty věci z archivu pak veřejně určitě
+  mít nebudu“). Rodině ukáže strom – na to později udělat samostatnou verzi webu bez snímků z archivu, upravenou
+  podle Tomáše.
+- Náhled webu: http://localhost:4321 (`npx astro preview --ignore-lock --port 4321` ve `web/`); po změně dat
+  `npm run data && npm run build`. Přihlášení na webu zatím vypnuté (jen místní náhled).
+- **Hotovo 2. 12. (stav 13:50): 32 předků v datech, 24 doloženo matrikou, 8 zápisů, 5 svazků, deník ř. 1–17.**
+  - Matčina strana: křest Anny Krákorové 1892 (Mirovice kn. 9A, ř. 7); sňatek Josef Češka × Anna Krákorová
+    15. 2. 1912 (Mirovice kn. 13 sn. 264, ř. 9); křest Josefa Češky 24. 4. 1888 Slavkovice čp. 12 (Pohoří kn. 8
+    sn. 198, ř. 15) – jeho děd Josef Češka byl domkář ve **Svučicích čp. 40**, matka Marie Heverová ze Svučic čp. 23;
+    sňatek Jan Češka × Růžena Balíková 7. 8. 1928 Pohoří (kn. 11A sn. 159, ř. 16); křest Růženy 1. 3. 1901 Svučice
+    čp. 24 (kn. 8 sn. 326, ř. 17). Doloženi pradědečci 12–15 a jejich rodiče a prarodiče (24–31, 48–55, 60–63).
+  - Otcova strana: v Úsilném (= Oselno, fara Libníč) jen **hypotéza** rodu 8 – Josef Peterka z Borku × Rosálie
+    Kubalová (sňatek 1883, ř. 12) a jejich dcery (sňatky 1904, 1909, ř. 13). Narození v Úsilném po 1876 nejsou online
+    (MÚ České Budějovice, `archivni_dotazy.md`). Prarodiče č. 4, 5 bydleli v **Olešníku**.
+  - Rodina: sestra Tereza, strýc Míra, tety Marta Hájková a Irena Severová (SIDE, žijící).
+- **Stav 2. 12. 2026 15:10: 32 předků, 12 zápisů, 8 svazků, deník ř. 1–23.** Nové (ř. 19–23): prapraděda
+  Václav (č. 24) měl první ženu Barboru Tuháčkovou († 24. 3. 1870, souchotiny), děti Václav 1857–1858, František
+  († 1869), Václav * 1862 (× 1888); jeho rodiče Josef (č. 48) a Anna Sedláčková (č. 49) zemřeli před 1857; bratr
+  Tomáš (× 1871 Vejšice čp. 33 = svědek 1912). Druhý sňatek Václav × Marie Heverová v Pohoří 24. 11. 1869 –
+  20. 11. 1888 **není** (s dokladem) → zkusit Mirovice (index NOZ kn. 23), Blatná, Čížová. Pohoří má index NOZ
+  1808–1901 (kn. 17, id 6562): N sn. 3–36, Z sn. 37–65, O asi sn. 66–90 (zatím neotevřeno).
+  **Výřezy:** u 4 nových zápisů (ř. 21–23) výřezy záměrně nejsou – po okně podmínek DigiArchivu (zákaz stahování
+  snímků AI nástroji) jen čtu v prohlížeči a odkazuji na snímek. Kontrola proto hlásí „chybí výřez“. Rozhodne
+  Tomáš (např. si výřezy uloží sám).
+  Mapa: Hošovice zatím bez souřadnic – OpenStreetMap vrátil 503, brzda do 15:32; pak `python3 -I tools/slusne.py
+  tools/mista.py` (dotaz „Hošovice, Česko“ – ověřit, že jde o Hošovice u Blatné/Bělčic, ne u Volyně).
+- **Od taťky (2. 12. 15:05):** otec dědy = **Josef Peterka** (č. 8 – sedí na hypotézu rodu z Úsilného, jméno po
+  otci), otec babičky = **Tomáš Bouda** (č. 10); jména matek rodina neví. Dříteň = fara Bílá Hůrka; online Boudové
+  nejsou, sňatek je asi v nedigitalizované kn. 7B, narození babičky na MÚ Dříteň (deník ř. 24–25,
+  `archivni_dotazy.md`). Další cesta na otcově straně: rodné listy z MÚ (Dříteň, České Budějovice) – může si o ně
+  požádat Tomášův otec.
+- **Boudové – průlom (2. 12. 15:50, deník ř. 26–32):** Tomáš si vzpomněl „možná Velice“ a „Anna Ježková“ – obojí
+  sedí. **Velice = část obce Dříteň, ale fara Nákří** (ne Bílá Hůrka). Křest **Tomáše Boudy * 12. 12. 1905 Velice
+  čp. 39** (Nákří kn. 6, id 5767, sn. 326) s poznámkou **oddán 29. 10. 1928 s Annou Ježkovou v Zahájí**. Rodiče
+  **Josef Bouda (č. 20, * 8. 3. 1877 Knín čp. 23, † 1. 8. 1950 Praha II)** × **Marie Kadlecová (č. 21, * 15. 12. 1879
+  Zbudov čp. 29)**, sňatek 11. 7. 1905 Nákří (kn. 7A, id 10852, sn. 199). Prarodiče Tomáš Bouda (č. 40, nájemník
+  Knín 23 → domkář Velice 39) × Kateřina Marhounová z Kočína 18 (č. 41); Jakub Kadlec, obecní sluha Zbudov 29 (č. 42)
+  × Marie Souchová z Dívčic 10 (č. 43). Křest Josefa 1877 (Křtěnov kn. 10, id 5025, sn. 532 = str. 515) dal další
+  generaci: Václav Bouda, nájemník Knín 23 (č. 80) × Rosalie Žemličková z „Labrova“ (?) (č. 81); Jan Marhoun,
+  nájemník Kočín 18 (č. 82) × Marie Trnková z Malého Zablatí (č. 83). Rejstříky: Nákří index NOZ kn. 10 (id 5771:
+  N sn. 3–105, O sn. 106–145, Z 146–218), Křtěnov index N kn. 13 (id 5028, B sn. 6–18).
+  **Další kroky Boudové:** sňatek Tomáš Bouda × Kateřina Marhounová (asi 1870–1876; Křtěnov O 1848–1890 kn. 11, nebo
+  fara Kočína); Tomášovo narození (Knín, rejstřík kn. 13 – kandidát „Tomáš, syn Martina, Knín 7, 21. 9. 1854“?);
+  Křest Marie Kadlecové (Nákří N tom. VI fol. 426). Babička Marie * 1930 se nejspíš narodila ve
+  Velici čp. 39 (N Nákří 1907–1949 je na MÚ Dříteň).
+- **Ježkovi – sňatek 1928 nalezen (2. 12. 16:25, deník ř. 34–39):** sňatek Tomáš Bouda × Anna Ježková
+  29. 10. 1928 **je online** – Zahájí kn. 10 (O 1873–1928, id 8702), **sn. 72, dopsaný v oddílu Munice** (ř. 33
+  opraven). Anna (č. 11) * 27. 2. 1903 Olešník čp. 23 (křest na MÚ Zliv), rodiče **František Ježek (č. 22,
+  * 10. 2. 1877 Olešník 4, nemanželský)** × **Marie Kadlecová (č. 23, * 2. 12. 1878 Dub u Volyně)**, sňatek
+  6. 11. 1900 Zahájí (sn. 99). Dál po ženské linii: Terezie Ježková (č. 45) → Johanna Ježková, podruhyně Olešník 4
+  (č. 91) → Matouš Ježek, podruh, × Anna Hovorková (č. 182, 183); Kadlecovi: Vojtěch, tesař v Dubu (č. 46) ×
+  Terezie Valvodová (?) z Dubu 30 (č. 47). **Nástroj:** DigiArchiv u knih Zahájí má dobrovolnické jmenné
+  rejstříky (záložka Rejstříky → písmeno → řádek vede na snímek; číslo snímku je v onclick `page=`) – vždy je
+  projít, než napíšu „není online“. Stopa Marie Ježková * 1907 (dcera Václava) je jiná rodina, ne sestra Anny.
+  **Další kroky Ježkovi:** narození Terezie Ježkové (asi 1845–1857, Zahájí N kn. 4/5 nebo index kn. 17 sn. 14–18);
+  úmrtí Johanny 1876 (Z kn. 13, sn. 132); křest Marie Kadlecové 2. 12. 1878 (fara Dub u Prachatic, SOA Třeboň).
+- **Čeká na rodinu (nejdůležitější):** ~~jméno otce dědy Stanislava~~ (Josef, 2. 12.); ~~odkud byla babička
+  Boudová~~ (Dříteň, úmrtní list); ~~matka babičky Marie~~ (Anna Ježková, potvrzeno); jméno matky dědy Stanislava
+  (č. 9) – nevědí; ~~odkud pocházel Tomáš Bouda~~ (Velice); babička č. 7 Marie, nebo Marta?; další strany sešitu
+  „rodová linie“. Nové: proč Josef Bouda (* 1877) zemřel 1950 v Praze – neví rodina?
+- **Další krok – matčina strana (Pohoří, Chrome):** kn. 11 O 1858–1894 (id 6556): sňatky Václav Češka × Marie
+  Heverová (asi 1875–1888), Václav Češka × Marie Procházková (rodiče Jana * 1903, asi 1885–1903), Petr Balík ×
+  Anna Varhaníková (rodiče Růženy * 1901, asi 1875–1900). Pak křty Jana Češky 30. 4. 1903 (MÚ? N Pohoří po 1901
+  není online) a hledat vazbu Svučice čp. 40 ↔ čp. 33 (společný předek obou Češků). Stopy v deníku ř. 16
+  (sn. 153 Chmel Svučice čp. 40, sn. 160 Josef Češka z Mišovic, sn. 162 Češková z Vejšic čp. 33).
+  Starší stopa: sňatek Josefa Krákory, Mirovice kn. 13 sn. 259 (asi červen 1911).
+- **Peterkové – sčítání lidu (2. 12. večer, deník ř. 40–42):** Tomáš: děda byl „jeden z mnoha dětí“, příbuzní
+  v Úsilném žijí dodnes (na web ne). Sčítání Úsilného 1900, 1910, 1921 (SOkA ČB, DigiArchiv id 630432, 630591,
+  630139): v **čp. 21** cihlář **Josef Peterka * 25. 11. 1858 Přestavlky** u Sedlce-Prčice (č. 16) × **Rozálie
+  Kubalová * 10. 3. 1861 Oselno** (č. 17; 1921 píše 20. 3.), děti Marie 1884, Anna 1886, **Josef * 2. 11. 1899**.
+  V roce 1921 jediná domácnost Peterků ve vsi, Josef ml. už doma ne → **č. 8 = Josef * 1899, stav „prob“**
+  (doklad: narození dědy na MÚ ČB). Ze sňatku 1883 další generace: František Peterka, hospodský (?) v Borku (č. 32)
+  × Barbora Pešková (?) z Chýšek (?) (č. 33); Jakub Kubal, domkář Oselno 32 (č. 34) × Marie Trostová z Oselna 15
+  (č. 35). Hypotéza rodu 8 přepsána na vysvětlení „proč pravděpodobný“.
+- **Prababička od taťky nalezena (2. 12. večer, deník ř. 43–45):** křest Rozálie Kubalové (Libníč kn. 13, id 5230,
+  sn. 69): * 10. 3. 1861 Oselno čp. 31, dvojče s Josefem; děd. Vojtěch Kubal × Kateřina Nídlová, Jakub Trost
+  (kovář čp. 15) × Rosina Kukačková z „Hrdějic“ čp. 5 (č. 68–71); na okraji přestup k církvi čs. 1922
+  a † 21. 9. 1949 Úsilné čp. 21 (?). Proto prošlá **kniha oddaných církve čs. České Budějovice 1922–1926**
+  (id 8968, bez rejstříku) sn. 3–81 s dokladem: **sn. 81, 1. 3. 1924: Josef Peterka * 2. 11. 1899 Oselno 21
+  × Anna Viktorová * 6. 5. 1901 Oselno 28** (č. 9, „prob“ jako č. 8), rodiče František Viktora, dělník
+  (č. 18) × Anna Lišáková (č. 19); svědci Jan Poncar (švagr) a bratr Jan Viktora (sňatek 1922, sn. 17).
+- **Viktorovi, Lišákovi a Kubalové o generace dál (2. 12. noc, deník ř. 46–47):** sňatek **František Viktora
+  * 17. 4. 1865 × Anna Lišáková * 13. 6. 1869, 6. 8. 1889** (Libníč O kn. 14 sn. 30) – oba nemanželští: František
+  syn Anny Viktorové (č. 36), dcery domkáře Jakuba Viktory ve „Štěpánově (?)“ čp. 79 (č. 72, 73); Anna dcera Marie
+  Lišákové * 18. 8. 1851 (č. 39; N kn. 13 sn. 80, 58), ta dcera podruha Tomáše Lišáka × Terezie Šandové z Hůr
+  (č. 78, 79), děd. Šimon Lišák × Marie Pistrová (?), Jakub Šanda (sedlák Hůry 20) × Rosina Pelantová (?)
+  (č. 156–159). Kubalové: **Jakub Kubal (Eliáš) * 19. 12. (?) 1825 × Marie Trostová * 17. 6. 1825, 1. 2. 1847**
+  (O sn. 14, N sn. 35); **Vojtěch Kubal neb Eliáš, vysloužilý kapitulant, 47 (?) × Kateřina Nídlová, 10. 1. 1825**
+  (O sn. 8; přezdívka dřív chybně čtena „Klier“, opraveno 2. 12. podle Z 1864, deník ř. 51); generace 8: Josef
+  Kubal (Eliáš), chalupník čp. 11 × Kateřina Nováková (?) (č. 136, 137), Veronika (?)
+  Nídlová (č. 139), Matěj Trost, kovář čp. 15 × Kateřina Schmiedmayer (?) (č. 140, 141), Vavřinec Kukačka
+  × Marie Anna Krejčová (?) (č. 142, 143; dřív chybně „Dvořáková“, opraveno 2. 12., deník ř. 53). Bez výřezů
+  (DigiArchiv), odkazy na snímky.
+- **Oselno – úmrtí a sourozenci (2. 12. večer, deník ř. 50–52):** Z kn. 15 (id 5232) a N kn. 13 (id 5230) přes
+  jmenné rejstříky: úmrtí Matěje Trosta 1825, Jakuba Trosta 1835, Vojtěcha Kubala 1849, Kateřiny Nídlové 1864;
+  **nová generace 9: Jiří Nídl, sedlák Oselno 13 × Magdalena N. z Hluboké (č. 278, 279)**; Kateřina Nováková
+  „z Jelma čp. 4“; Kateřina Schmidtmayerová „z Českých Budějovic“; Vavřinec Kukačka sedlák Hrdějovice 13 –
+  matka Rosiny jednou Krejčová z Oselna čp. 3, dvakrát Lenzová z čp. 8 (ISSUES – Vavřinec byl ženatý dvakrát). 15 sourozenců a tet do SIDE (k=17, 34,
+  35, 39, 68, 70). Neprošlé: N sn. 45 (Kateřina Trostová 1836), sn. 3–7 (Kubalové 1787–1794 – děti Josefa?),
+  Lišák Jakub 1848 sn. 55, Lišáková Marie 1875 sn. 90; Z Rozina Kubalová 1886 sn. 46, Kateřina Kubalová 1865
+  sn. 36, Lišáková 1877 sn. 42, Jakub Lišák 1884 sn. 45; sňatek Jakuba Trosta × Rosiny Kukačkové (O kn. 14,
+  id 5231, asi 1815–1824) a úmrtí Josefa Kubala (před 1825).
+- **Matčina strana – Češkové ze Svučic čp. 33 (2. 12. noc, deník ř. 48):** index NOZ Pohoří kn. 17 (id 6562) má
+  rejstřík oddaných na sn. 67–70 (B sn. 68–69, C/Č sn. 69). **Sňatek Václav Češka × Marie Procházková
+  28. 10. 1889** (kn. 11 sn. 104): ženichův otec **Jan Češka, příslušný do Svučic čp. 40** (č. 56) × Marie Maňásková
+  z Uzeniček 19 (č. 57); nevěstin otec Josef Procházka, domkář Svučice 33 (č. 58) × Marie Šatavová (?) z Rástel
+  (č. 59); svědek Tomáš Češka z Vejšic (syn č. 48) → **hypotéza: obě větve Češků příbuzné** (ISSUES). Další kroky:
+  sňatek Jan Češka × Marie Maňásková (ne v Pohoří; fara Uzeniček? „Černíšek (?)“ = fara křtu Václava 1865);
+  Petr Balík × Anna Varhaníková (ne v Pohoří 1872–1899 → fara Rakovice); Tomáš Balík (č. 60) – rejstřík O Pohoří
+  fol. 76 asi 1853 (starší kniha O do 1857, id zjistit).
+- **Další krok – otcova strana:** potvrdit s taťkou jméno Anna Viktorová (maminka dědy Stanislava); křest Anny
+  Viktorové 6. 5. 1901 je v N Úsilné 1876–1948 na MÚ ČB (není online, viz archivni_dotazy); původ Františka
+  Viktory – „Štěpánov / fara Štěpánovice (?)“, N 1865 (ISSUES); kn. 14 sn. 2 (Josef Kubal 1786 – sňatek č. 136?);
+  křest Josefa Peterky 25. 11. 1858 (fara Prčice – SOA Praha, eBadatelna, nutné přihlášení Tomáše);
+  Borek u ČB (fara Hosín) – úmrtí Františka a Barbory Peterkových: Hosín Z 1880–1949 (kn. 21A) není digitalizovaná
+  → archivni_dotazy. Sčítání 1890 Úsilné –
+  další děti 1887–1898? Kniha oddaných církve čs. 1922–1926 je dál nepročtená (sn. 82–144) – může mít sňatky
+  dalších příbuzných. Druhou session na stejný archiv nespouštět – SOA Třeboň jen jedním prohlížečem.
+- Kontrola hlásí obce bez souřadnic: Voslov (Anna Vojčková, č. 27 – mista.py obec nenašel), Hošovice (?), Smíchov.
+- **Kukačkové, Kubalové, Trostové a Peterkové v Borku (2. 12. noc, deník ř. 53–54):** „Hrdějice“ = **Hrdějovice,
+  fara Hosín** (knihy Hosín: N 9 1784–1820 id 3859, N 10 1821–1864 id 3860, N 11 1864–1891 id 3861, O 15 id 3865,
+  O 16 id 3866, O 16A 1880–1944 id 10003, Z 20 1784–1824 id 3870, Z 21 1825–1879 id 3871, index O kn. 25 id 3875;
+  Z 21A 1880–1949 a O 16B nejsou digitalizované). **Vavřinec Kukačka byl ženatý dvakrát**: 1786 Marie Lencová
+  (tužková poznámka), 15. 5. 1804 Libníč Marie Anna Krejčová z Oselna 3 (O kn. 14 sn. 4). Terezie Kubalová
+  × Josef Novotný 1803 (sn. 4) – otec „Jan“ Kubal (rozpor s Josefem, ISSUES). Kateřina Trostová × František
+  Kindlmann 1833 (sn. 11). **Křest Marie Peterkové 2. 2. 1884 Borek 27** (Hosín N kn. 11 sn. 291) – potvrzuje
+  prababičku **Barboru „rodem Pěšek z Malé Chyšky“** (č. 33) a Františka Peterku, nádeníka v Borku 27 (č. 32).
+  Záporné: Vavřinec v Hosíně 1825–1829 nezemřel; sňatek Jakub Trost × Rosina ani v Libníči, ani v Hosíně 1784–1825;
+  Peterkové v Hosíně oddaní 1881–1910 žádní (jen Karel 1935, stopa).
+  **Dál:** (úmrtí Vavřince nalezeno 1822, viz níže); Malá Chyška – fara (Chyšky u Milevska → SOA Třeboň)
+  a křest Barbory Peškové (asi 1830–1840).
+- **Rosina Kukačková = Rozálie * 7. 6. 1800 Hrdějovice čp. 13 (2. 12. noc, deník ř. 55):** Hosín N kn. 9 (id 3859,
+  po obcích, Hrdějovice od sn. 90) prošlá 1787 – XI/1802. Matka **Mariana Lenzová, dcera Josefa Lenze, kováře
+  z Oselna čp. 8** (č. 143, nová gen. 11: č. 286); Krejčová (1804) byla macecha → SIDE. 9 sourozenců 1787–1802
+  (SIDE k=71, každý se zápisem).
+- **Úmrtí v čp. 13 (deník ř. 56–57):** Mariana Lenzová † 20. 4. 1804 (35, souchotiny), Františka † 10. 5. 1804,
+  Tomáš † 1803; syn Jakub † 16. 12. 1810 (voják na dovolené); **Vavřinec † 19. 6. 1822 jako výminkář v čp. 23**
+  (68 ?, nejspíš neštěstí v kamenném lomu; Z kn. 20 sn. 82). Statek čp. 13 vedl nejpozději 1815 syn Martin
+  (jeho děti † 1815, 1819, 1822). Hosín Z kn. 20 oddíl Hrdějovice 1784–1824 prošlý celý (sn. 60–84), rejstřík
+  Z kn. 21 písmena K a Č 1825–1829 taky. **Dál:** úmrtí Marie Anny Krejčové (1822–1828, Hosín Z kn. 21 rejstřík K
+  pod „Kukačková“); křest Mariany Lenzové a sňatek 1786 (Oselno do III/1787 zapisováno v Českých Budějovicích –
+  N/O sv. Mikuláš).
+- **Hosín N kn. 9 dočtená – Hrdějovice 1805–1820 (deník ř. 59):** 12 křtů. Vavřinec × Krejčová: dcery 1805, 1806,
+  1811 (SIDE k=71); křest 1811 jmenuje **Vavřincova otce Jan Čapek (?)** a Martin je 1818 „Kukačka vel Čapek“ –
+  tužka „syn Jana Čapka z Hůr“ tím dostává oporu (narození 1757 neověřeno). Martin × Anna Šimková (?) (otec sedlák
+  čp. 2, ves nepřečtena): 4 děti 1813–1820. **Lišákové:** Šimon (č. 156) podruh v Hrdějovicích čp. 13 → 17 → 31
+  → 34, děti Josef 1807, Marianna 1809, Václav 1812, Kateřina 1815, Anna 1818 (SIDE k=78). **Nová generace:**
+  č. 312 Martin Lišák, podruh z Křenovic (?), Krumlovské panství × č. 313 Marianna Pandlová (?); č. 314 Vojtěch
+  Pistr, bývalý sedlák čp. 8 z Lipnice (?) × č. 315 Dorota Wilhelmová (?). **Tomáš Lišák (č. 78) mezi 1805–1820
+  není** (sn. 151, 153, 163 jen orientačně). **Dál:** křest Tomáše Lišáka v Hosín N kn. 10 (od 1821; Šimon v čp. 31
+  či 34); ztotožnit Křenovice/Lipnici (Krumlovské panství – rejstříky obcí, mapa); Šimkovi (ves Anny, sedlák čp. 2).

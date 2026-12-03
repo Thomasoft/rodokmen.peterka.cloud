@@ -1,0 +1,214 @@
+---
+// Velký posouvatelný strom předků. Vlevo osoba k, doprava její rodiče, prarodiče… (Kekulé: otec 2k, matka 2k+1).
+// Na začátku je rozbalený na OPEN úrovní (osoba + 4 generace); větve, za kterými jsou další předci, mají tlačítko
+// „+ N“ – rozbalí o generaci dál jen tu větev, „−“ ji zase sbalí. Posun tažením myší, kolečkem nebo prsty,
+// přiblížení Ctrl/⌘ + kolečkem, štípnutím na touchpadu nebo tlačítky. Rozložení počítá skript v prohlížeči.
+import { byK, lineByK, href, standing } from '../lib/data.js';
+const { k = 1, height = '72vh', full = false } = Astro.props;
+
+// strom jako data: { s slug, n jméno, y roky, st stav, c barva rodu, r vztah, a = předek podruhé, u = „otec neuveden“,
+// q = neznámý rodič (otazník), p = [otec, matka] }
+function build(kk, d) {
+  const p = byK[kk];
+  if (!p) return { q: 1 };
+  if (p.st === 'unk' && /neuveden/.test(p.name)) return { u: p.name };
+  const sd = standing(p);
+  const node = { s: p.slug, n: p.name, y: p.years || '', st: p.st, c: p.line ? lineByK[p.line]?.color : undefined, r: p.rel, h: href.person(p.slug),
+    v: sd.notable.length ? 1 : undefined, l: sd.level || undefined };
+  if (p.k !== kk) return { ...node, a: 1 };   // předek v rodokmenu podruhé – větev je nakreslená jinde
+  if (byK[2 * kk] || byK[2 * kk + 1]) node.p = [build(2 * kk, d + 1), build(2 * kk + 1, d + 1)];
+  return node;
+}
+const tree = build(k, 0);
+const count = (n) => (n.p ? n.p.reduce((a, x) => a + (x.s && !x.a ? 1 + count(x) : 0), 0) : 0);
+const depth = (n) => (n.p ? 1 + Math.max(...n.p.map(depth)) : 0);
+const known = count(tree);
+const maxD = depth(tree);
+---
+{maxD === 0 && !full ? (
+  <p class="muted">Rodiče {byK[k]?.sex === 'F' ? 'této předkyně' : 'tohoto předka'} zatím neznáme. <slot /></p>
+) : (
+<div class={`atree ${full ? 'atree-full' : ''}`} data-pagefind-ignore data-tree={JSON.stringify(tree)} data-root={k}>
+  <div class="atree-bar">
+    <slot />
+    {!full && <span class="small muted">{known} {known === 1 ? 'známý předek' : known < 5 ? 'známí předci' : 'známých předků'}, {maxD} {maxD < 5 ? 'generace' : 'generací'}</span>}
+    <span class="atree-btns">
+      <button type="button" data-a="in" aria-label="Přiblížit">+</button>
+      <button type="button" data-a="out" aria-label="Oddálit">−</button>
+      <button type="button" data-a="fit">Na obrazovku</button>
+      <button type="button" data-a="all">Rozbalit vše</button>
+      <button type="button" data-a="reset">Sbalit</button>
+    </span>
+    <span class="small muted atree-hint">Větve rozbalíte tlačítkem + u jména. Posouvejte tažením nebo kolečkem, přibližujte Ctrl/⌘ + kolečkem.</span>
+  </div>
+  <div class="atree-vp" style={full ? undefined : `height:${height}`}>
+    <div class="atree-sizer"><div class="atree-in"></div></div>
+  </div>
+</div>
+)}
+
+<script>
+  type N = {
+    s?: string; n?: string; y?: string; st?: string; c?: string; r?: string; h?: string; v?: 1; l?: string;
+    a?: 1; u?: string; q?: 1; p?: N[];
+    d: number; open: boolean; up?: N; row: number;
+  };
+  const OPEN = 4;                                   // výchozí hloubka: osoba + 4 generace = 5 úrovní
+  const BW = 210, BH = 54, COLW = 262, ROWH = 62, QH = 26, PAD = 16, HEAD = 34;
+  const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+  const head = (d: number, root: number) => (d === 0 ? (root === 1 ? 'výchozí osoba' : '') : d === 1 ? 'rodiče' : d === 2 ? 'prarodiče' : `${d}. generace`);
+
+  for (const el of document.querySelectorAll<HTMLElement>('.atree')) {
+    const vp = el.querySelector<HTMLElement>('.atree-vp')!;
+    const sizer = el.querySelector<HTMLElement>('.atree-sizer')!;
+    const inner = el.querySelector<HTMLElement>('.atree-in')!;
+    const rootK = Number(el.dataset.root);
+    const tree = JSON.parse(el.dataset.tree!) as N;
+    const all: N[] = [];
+    const init = (n: N, d: number, up?: N) => {
+      n.d = d; n.up = up; n.open = d < OPEN; all.push(n);
+      n.p?.forEach((x) => init(x, d + 1, n));
+    };
+    init(tree, 0);
+    const hidden = (n: N): number => (n.p ? n.p.reduce((a, x) => a + (x.s && !x.a ? 1 + hidden(x) : 0), 0) : 0);
+
+    let W = 0, H = 0, z = 1;
+    const X = (d: number) => PAD + d * COLW;
+    const Y = (y: number) => HEAD + PAD + y;
+
+    // rozložení: každý list stromu dostane vlastní řádek, rodič je uprostřed mezi svými rodiči; otazník je nízký
+    const layout = () => {
+      let y = 0, maxD = 0;
+      const vis: N[] = [];
+      const place = (n: N): number => {
+        vis.push(n); maxD = Math.max(maxD, n.d);
+        if (n.p && n.open) {
+          const ys = n.p.map(place);
+          n.row = (ys[0] + ys[ys.length - 1]) / 2;
+        } else {
+          const h = n.q || n.u ? QH : BH;
+          n.row = y + (h - BH) / 2;          // střed nízkého okénka stejně jako u normálního
+          y += h + (ROWH - BH);
+        }
+        return n.row;
+      };
+      place(tree);
+      return { vis, maxD, rows: y };
+    };
+
+    const render = () => {
+      const { vis, maxD, rows } = layout();
+      W = PAD * 2 + maxD * COLW + BW + 30;
+      H = HEAD + PAD * 2 + Math.max(rows - (ROWH - BH), BH);
+      let html = '';
+      for (let d = 0; d <= maxD; d++) { const t = head(d, rootK); if (t) html += `<div class="atree-head" style="left:${X(d)}px;width:${BW}px">${t}</div>`; }
+      let paths = '';
+      for (const n of vis) {
+        if (!n.p || !n.open) continue;
+        const x1 = X(n.d) + BW, y1 = Y(n.row) + BH / 2, xm = x1 + (COLW - BW) / 2;
+        for (const u of n.p) paths += `<path class="${u.s ? '' : 'q'}" d="M${x1} ${y1}H${xm}V${Y(u.row) + BH / 2}H${X(u.d)}"/>`;
+      }
+      html += `<svg width="${W}" height="${H}" aria-hidden="true">${paths}</svg>`;
+      vis.forEach((n, i) => {
+        const pos = `left:${X(n.d)}px;top:${Y(n.row)}px;width:${BW}px;height:${BH}px`;
+        if (n.q || n.u) {
+          html += `<span class="atree-box empty" style="left:${X(n.d)}px;top:${Y(n.row) + (BH - QH) / 2}px;width:${BW}px;height:${QH}px">${n.u ? esc(n.u) : '?'}</span>`;
+          return;
+        }
+        const cls = `atree-box st-${n.st}${n.d === 0 ? ' root' : ''}${n.a ? ' alias' : ''}`;
+        html += `<a class="${cls}" href="${esc(n.h)}" ${n.a ? '' : `data-slug="${esc(n.s)}"`} style="${pos}${n.c ? `;border-left-color:${esc(n.c)}` : ''}" title="${esc(`${n.n}${n.y ? `, ${n.y}` : ''} – ${n.r}${n.l ? ` · ${n.l}` : ''}`)}">` +
+          `<span class="nm">${n.v ? '★ ' : ''}${esc(n.n)}</span><span class="y">${n.a ? `${esc(n.y)} · předci viz výše` : esc(n.y) || '&nbsp;'}</span></a>`;
+        // rozbalovací tlačítko: u sbalené větve „+ počet předků“, u rozbalené za výchozí hloubkou „−“
+        if (n.p && !n.a && (!n.open || n.d >= OPEN)) {
+          const cnt = hidden(n);
+          html += n.open
+            ? `<button type="button" class="atree-tog open" data-i="${i}" style="left:${X(n.d) + BW - 4}px;top:${Y(n.row) + BH / 2 - 12}px" title="Sbalit předky">−</button>`
+            : `<button type="button" class="atree-tog" data-i="${i}" style="left:${X(n.d) + BW - 4}px;top:${Y(n.row) + BH / 2 - 12}px" title="Rozbalit o generaci dál">+ ${cnt}</button>`;
+        }
+      });
+      inner.innerHTML = html;
+      inner.style.width = `${W}px`; inner.style.height = `${H}px`;
+      inner.style.transform = `scale(${z})`;
+      sizer.style.width = `${W * z}px`; sizer.style.height = `${H * z}px`;
+      // na stránce osoby okno jen tak vysoké, jak je potřeba (nejvýš 72 % obrazovky)
+      if (!el.classList.contains('atree-full')) vp.style.height = `${Math.min(window.innerHeight * 0.72, H * z + 4)}px`;
+      inner.querySelectorAll<HTMLButtonElement>('.atree-tog').forEach((b) => b.addEventListener('click', (e) => {
+        e.preventDefault();
+        const n = vis[Number(b.dataset.i)];
+        keep(n, () => { n.open = !n.open; });
+      }));
+    };
+    // změna stromu tak, aby uzel n zůstal na obrazovce na stejném místě
+    const keep = (n: N, change: () => void) => {
+      const sx = X(n.d) * z - vp.scrollLeft, sy = Y(n.row) * z - vp.scrollTop;
+      change(); render();
+      vp.scrollLeft = X(n.d) * z - sx; vp.scrollTop = Y(n.row) * z - sy;
+    };
+
+    const fitZ = () => Math.min(1, (vp.clientWidth - 8) / W, (vp.clientHeight - 8) / H);
+    // přiblížení kolem bodu (cx, cy) v okně stromu – bod pod kurzorem zůstane na místě
+    const zoom = (nz: number, cx = vp.clientWidth / 2, cy = vp.clientHeight / 2) => {
+      nz = Math.max(Math.min(fitZ(), 0.3), Math.min(1.8, nz));
+      const px = (vp.scrollLeft + cx) / z, py = (vp.scrollTop + cy) / z;
+      z = nz;
+      inner.style.transform = `scale(${z})`;
+      sizer.style.width = `${W * z}px`; sizer.style.height = `${H * z}px`;
+      vp.scrollLeft = px * z - cx; vp.scrollTop = py * z - cy;
+    };
+    const center = (n: N) => {
+      vp.scrollLeft = (X(n.d) + BW / 2) * z - vp.clientWidth / 2;
+      vp.scrollTop = (Y(n.row) + BH / 2) * z - vp.clientHeight / 2;
+    };
+
+    el.querySelectorAll<HTMLButtonElement>('.atree-btns button').forEach((b) =>
+      b.addEventListener('click', () => {
+        const a = b.dataset.a;
+        if (a === 'in') zoom(z * 1.25);
+        else if (a === 'out') zoom(z * 0.8);
+        else if (a === 'fit') { zoom(fitZ()); vp.scrollLeft = 0; vp.scrollTop = 0; }
+        else if (a === 'all') keep(tree, () => all.forEach((n) => (n.open = true)));
+        else if (a === 'reset') { all.forEach((n) => (n.open = n.d < OPEN)); z = 1; render(); center(tree); }
+      })
+    );
+    // Ctrl/⌘ + kolečko a štípnutí na touchpadu (posílá kolečko s ctrlKey) přibližuje; samotné kolečko posouvá
+    vp.addEventListener('wheel', (e) => {
+      if (!(e.ctrlKey || e.metaKey)) return;
+      e.preventDefault();
+      const r = vp.getBoundingClientRect();
+      const d = Math.max(-60, Math.min(60, e.deltaY));
+      zoom(z * Math.exp(-d * 0.01), e.clientX - r.left, e.clientY - r.top);
+    }, { passive: false });
+    // tažení myší posouvá (prsty posouvají nativně)
+    let drag: { x: number; y: number } | null = null, moved = 0;
+    vp.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      drag = { x: e.clientX, y: e.clientY }; moved = 0;
+    });
+    vp.addEventListener('pointermove', (e) => {
+      if (!drag) return;
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      drag = { x: e.clientX, y: e.clientY };
+      moved += Math.abs(dx) + Math.abs(dy);
+      if (moved > 4) { vp.classList.add('dragging'); vp.setPointerCapture(e.pointerId); vp.scrollLeft -= dx; vp.scrollTop -= dy; }
+    });
+    const end = () => { drag = null; vp.classList.remove('dragging'); };
+    vp.addEventListener('pointerup', end);
+    vp.addEventListener('pointercancel', end);
+    vp.addEventListener('click', (e) => { if (moved > 4) { e.preventDefault(); e.stopPropagation(); moved = 0; } }, true);
+
+    // najít osobu: rozbalit cestu k ní, zvýraznit ji a posunout se na ni (hledání posílá událost atree-focus)
+    const show = (slug: string | null) => {
+      const n = slug ? all.find((x) => x.s === slug && !x.a) : undefined;
+      if (!n) return false;
+      for (let u = n.up; u; u = u.up) u.open = true;
+      if (z < 0.7) z = 1;
+      render();
+      inner.querySelector(`.atree-box[data-slug="${CSS.escape(n.s!)}"]`)?.classList.add('focus');
+      center(n);
+      return true;
+    };
+    el.addEventListener('atree-focus', (e) => show((e as CustomEvent<string>).detail));
+    // výchozí pohled: osoba z adresy (?o=slug), jinak kořen stromu
+    if (!show(new URLSearchParams(location.search).get('o'))) { render(); center(tree); }
+  }
+</script>

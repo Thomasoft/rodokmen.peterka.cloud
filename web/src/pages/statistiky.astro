@@ -1,0 +1,106 @@
+---
+// Statistiky z toho, co o předcích víme: příčiny smrti, věk, postavení a význam.
+// Data: fakta osob (osoby.py → f): „† datum místo, věk, příčina: …“, „postavení: zámožný – …“, „význam: …“.
+// Jen přímá linie – sourozenci, vedlejší větve ani hledaní potomci (data/vetve.json) se nepočítají.
+import Base from '../layouts/Base.astro';
+import PersonLink from '../components/PersonLink.astro';
+import { people, CAUSES, deathInfo, standing } from '../lib/data.js';
+
+const list = Object.values(people).filter((p) => p.k > 1).sort((a, b) => a.k - b.k);
+const deaths = list.map((p) => ({ p, d: deathInfo(p) })).filter((x) => x.d);
+
+const cats = [...CAUSES.map(([c]) => c), 'Jiná příčina'].map((c) => ({
+  c,
+  anc: deaths.filter((x) => x.d.cat === c),
+})).filter((x) => x.anc.length > 0).sort((a, b) => b.anc.length - a.anc.length);
+const maxCat = Math.max(1, ...cats.map((x) => x.anc.length));
+const noCause = deaths.filter((x) => !x.d.cause);
+
+const aged = deaths.filter((x) => x.d.age).sort((a, b) => a.d.age - b.d.age);
+const avg = aged.length ? Math.round(aged.reduce((s, x) => s + x.d.age, 0) / aged.length) : 0;
+const bands = [['do 40 let', 0, 39], ['40–59 let', 40, 59], ['60–79 let', 60, 79], ['80 a víc', 80, 200]].map(([t, a, b]) => ({ t, xs: aged.filter((x) => x.d.age >= a && x.d.age <= b) }));
+const maxBand = Math.max(1, ...bands.map((b) => b.xs.length));
+const century = (y) => (y ? `${Math.floor((y - 1) / 100) + 1}. století` : 'neznámo');
+const byCent = [...new Set(aged.map((x) => century(x.d.year)))].sort().map((c) => {
+  const xs = aged.filter((x) => century(x.d.year) === c);
+  return { c, n: xs.length, avg: Math.round(xs.reduce((s, x) => s + x.d.age, 0) / xs.length) };
+});
+
+const st = list.map((p) => ({ p, s: standing(p) }));
+const levels = ['zámožný', 'střední', 'chudší'].map((l) => ({ l, xs: st.filter((x) => x.s.level === l) }));
+const statusOther = st.filter((x) => x.s.status.length && !x.s.level);
+const notable = st.filter((x) => x.s.notable.length);
+const yrs = (n) => `${n} ${n === 1 ? 'rok' : n < 5 ? 'roky' : 'let'}`;
+---
+<Base title="Statistiky">
+  <h1>Statistiky rodokmenu</h1>
+  <p class="lead">Co se dá spočítat z toho, co o přímých předcích zatím víme (sourozenci a vedlejší větve se nepočítají). Čísla porostou s každým dalším dohledaným zápisem – zatím je to malý vzorek, berte ho jako zajímavost, ne vědu.</p>
+
+  <h2 id="umrti">Na co umírali</h2>
+  {cats.length ? (
+    <>
+      <p class="small muted">Příčinu smrti známe u {deaths.length - noCause.length} z {deaths.length} předků, u kterých známe úmrtí.</p>
+      <div class="stat-bars">
+        {cats.map((x) => (
+          <div class="stat-row">
+            <div class="stat-label">{x.c}</div>
+            <div class="stat-bar"><span style={`width:${(x.anc.length / maxCat) * 100}%`}></span><b>{x.anc.length}</b></div>
+            <div class="stat-who small">
+              {x.anc.map((a, i) => <>{i > 0 && ' · '}<PersonLink slug={a.p.slug} /> <span class="muted">– {a.d.cause}{a.d.age ? `, ${yrs(a.d.age)}` : ''}</span></>)}
+            </div>
+          </div>
+        ))}
+      </div>
+    </>
+  ) : <p class="muted">Příčiny smrti zatím nemáme zapsané.</p>}
+  {noCause.length > 0 && <p class="small muted">Úmrtí bez známé příčiny: {noCause.map((x, i) => <>{i > 0 && ', '}<PersonLink slug={x.p.slug} /></>)}.</p>}
+
+  <h2>Kolika let se dožili</h2>
+  {aged.length ? (
+    <>
+      <div class="stats">
+        <div><strong>{avg}</strong>let v průměru</div>
+        <div><strong>{aged[aged.length - 1].d.age}</strong>nejvíc ({aged[aged.length - 1].p.name})</div>
+        <div><strong>{aged[0].d.age}</strong>nejméně ({aged[0].p.name})</div>
+        <div><strong>{aged.length}</strong>předků se známým věkem</div>
+      </div>
+      <div class="stat-bars">
+        {bands.map((b) => (
+          <div class="stat-row">
+            <div class="stat-label">{b.t}</div>
+            <div class="stat-bar"><span style={`width:${(b.xs.length / maxBand) * 100}%`}></span><b>{b.xs.length}</b></div>
+            <div class="stat-who small">{b.xs.map((x, i) => <>{i > 0 && ' · '}<PersonLink slug={x.p.slug} /> <span class="muted">{x.d.age}</span></>)}</div>
+          </div>
+        ))}
+      </div>
+      {byCent.length > 1 && (
+        <div class="table-box"><table>
+          <thead><tr><th>Zemřeli v</th><th>Počet</th><th>Průměrný věk</th></tr></thead>
+          <tbody>{byCent.map((c) => <tr><td>{c.c}</td><td>{c.n}</td><td>{c.avg} let</td></tr>)}</tbody>
+        </table></div>
+      )}
+      <p class="small muted">Věk je podle zápisu o úmrtí, jinak z let narození a úmrtí – u starých zápisů bývá jen přibližný.</p>
+    </>
+  ) : <p class="muted">Věk při úmrtí zatím neznáme u nikoho.</p>}
+
+  <h2>Postavení a význam</h2>
+  <p class="small muted">Jak na tom předci byli: sedlák s celým statkem patřil ve vsi k zámožným, chalupník a řemeslník ke středu, domkář, podruh, nájemník nebo čeledín k chudším. Odhad stojí na povolání, velikosti hospodářství a dalších údajích ze zápisů.</p>
+  {levels.some((l) => l.xs.length) || statusOther.length ? (
+    <div class="grid2">
+      {levels.filter((l) => l.xs.length).map((l) => (
+        <div class="card"><h3>{l.l === 'zámožný' ? 'Zámožní' : l.l === 'střední' ? 'Střední vrstva' : 'Chudší'} <span class="small muted">({l.xs.length})</span></h3>
+          <ul class="facts small">{l.xs.map((x) => <li><PersonLink slug={x.p.slug} /> – {x.s.status[0].replace(/^\S+\s*[–-]\s*/, '')}</li>)}</ul>
+        </div>
+      ))}
+      {statusOther.length > 0 && (
+        <div class="card"><h3>Jiné</h3><ul class="facts small">{statusOther.map((x) => <li><PersonLink slug={x.p.slug} /> – {x.s.status[0]}</li>)}</ul></div>
+      )}
+    </div>
+  ) : <p class="muted">Postavení zatím u předků vyznačené nemáme – doplňujeme.</p>}
+  {notable.length > 0 && (
+    <>
+      <h3>★ Významní předci</h3>
+      <ul class="facts">{notable.map((x) => <li><PersonLink slug={x.p.slug} /> – {x.s.notable.join('; ')}</li>)}</ul>
+    </>
+  )}
+</Base>
