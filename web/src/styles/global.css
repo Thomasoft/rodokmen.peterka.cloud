@@ -316,3 +316,30 @@ li.flag-mark { margin-left: 0; }
 .atree-box.has-tw .nm { padding-right: 1.4rem; }
 .atree-box.twin { outline: 2px dashed #b4532a; outline-offset: 2px; }
 .atree-box.alias .y { font-style: italic; }
+/* ukázané spojení: obě linie od společných předků ke společnému potomkovi zvýrazněné */
+.atree-in path.hl { stroke: #b4532a; stroke-width: 3; }
+.atree-in path.tw.on { stroke-width: 2.5; stroke-dasharray: 7 4; }
+.atree-box.hl { box-shadow: 0 0 0 2px #b4532a; }
+.atree-box.root.hl { box-shadow: 0 0 0 2px #e0a07a; }
+/* panel „Společní předci“ nad stromem */
+.atree-twins { margin: 0 0 0.6rem; }
+.atree-full .atree-twins { margin: 0; padding: 0.4rem 1rem; border-bottom: 1px solid var(--line); background: var(--paper); }
+.tw-g { border-left: 4px solid #b4532a; background: #fbf1e8; border-radius: 8px; padding: 0.45rem 0.8rem; font-size: 0.9rem; }
+.atree-full .tw-g { background: #fbf1e8; }
+.tw-g + .tw-g { margin-top: 0.4rem; }
+.tw-h { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.5rem; }
+.tw-h button { font: inherit; font-size: 0.85rem; border: 1px solid #b4532a; color: #fff; background: #b4532a; border-radius: 6px; padding: 0.2rem 0.7rem; cursor: pointer; }
+.tw-h button:hover { background: #8f3f1d; }
+.tw-b { font: 700 0.75rem/1 var(--sans); color: #b4532a; border: 1.5px solid #b4532a; border-radius: 4px; padding: 0.1rem 0.25rem; }
+.tw-g details { margin-top: 0.3rem; }
+.tw-g summary { cursor: pointer; color: #8f3f1d; font-size: 0.85rem; }
+.tw-chart { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0.15rem 0.6rem; margin: 0.4rem 0 0.2rem; max-width: 46rem; font-size: 0.85rem; }
+.tw-top, .tw-bot { grid-column: 1 / -1; text-align: center; }
+.tw-top { font-weight: 600; padding-bottom: 0.15rem; border-bottom: 1px dashed #d8b8a2; margin-bottom: 0.15rem; }
+.tw-bot { margin-top: 0.25rem; padding-top: 0.25rem; border-top: 1px dashed #d8b8a2; }
+.tw-c { padding-left: 0.6rem; border-left: 2px solid #b4532a; }
+.tw-c.e { border-left-color: transparent; }
+.tw-m { align-self: center; font-size: 0.78rem; color: #8f3f1d; white-space: nowrap; }
+.tw-l { display: block; font-size: 0.72rem; color: var(--muted); }
+.tw-f { font-size: 0.8rem; color: #6b4a33; padding-top: 0.2rem; }
+@media (max-width: 760px) { .tw-chart { grid-template-columns: 1fr auto 1fr; gap: 0.15rem 0.3rem; font-size: 0.8rem; } .tw-m { font-size: 0.7rem; white-space: normal; text-align: center; } }
