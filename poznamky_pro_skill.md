@@ -115,3 +115,13 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   zakládat nové osoby s tím jménem.
 - **Rejstřík: posun folio → snímek se v knize mění (3. 12. 2026):** v Pohoří N kn. 6 platí na začátku snímek = folio + 3, od asi fol. 89 už folio + 4 (fol. 89 = sn. 93, 101 = 105, 102 = 106, 123 = 127, 136 = 140). Když na očekávaném snímku zápis není, zkusit sousední snímek dřív, než se uzavře „nenašel“; rok v rejstříku navíc může být špatně čtený („Ignác 1823“ byl ve skutečnosti 1826). Návrh do `matriky.md`: mapu folio → snímek ověřovat průběžně, ne jen na začátku knihy.
 - **Nefunkční odkazy v `zajimavosti.md` po změně roku narození:** adresa osoby (`/osoba/jmeno-rok/`) se odvozuje z roku v `y`; po upřesnění roku se starší odkazy v zajímavostech rozbijí. `kontrola.py` to nehlásí, ozve se až `npm run data` („POZOR: nefunkční odkaz“) – návrh: kontrolovat odkazy `/osoba/…` v markdownu už v `kontrola.py`.
+- **`zapis.py` neumí přejmenovat klíč zápisu (3. 12. 2026):** křest „Jan Balík 1814“ se ukázal jako 1815 (hlavička
+  roku na předchozím snímku), ale klíč `pohori_krest_jan_balik_1814` zůstal – přejmenování by znamenalo ručně měnit
+  `zaznamy.json`, `prepisy.json`, výřezy a všechny `r` v `osoby.py`. Návrh: `zapis.py prejmenuj <starý> <nový>`,
+  který to udělá najednou.
+- **Rok v rejstříku a na stránce matriky (3. 12. 2026):** rok se v knize píše jen jednou na začátku roku („1815 Anno“),
+  takže zápis z ledna leží na stránce, kde je nahoře ještě vidět konec předchozího roku. Rejstřík i první čtení pak
+  dají o rok méně. Návrh do `matriky.md`: u zápisů z ledna/února vždy dohledat hlavičku roku nad zápisem.
+- **Podobná příjmení v jednom rejstříku (3. 12. 2026):** v Pohoří jsou vedle sebe Balík (Svučice) a Balák (Hvožďany);
+  v kurentu se í/á liší jen čárkou a rejstřík je slévá. Dva ze šesti „Balíků“ v rejstříku oddaných byli Balákové.
+  Návrh: v pasti „podobná jména“ doporučit ověřit u každého zápisu obec a dům, ne jen příjmení.

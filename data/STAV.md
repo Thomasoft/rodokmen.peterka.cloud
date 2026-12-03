@@ -114,7 +114,17 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 115 osob, 138 zápisů, 28 svazků, deník ř. 1–84;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 4. kolo):** 115 osob, 150 zápisů, 28 svazků, deník ř. 1–85;
+  - **Hotovo 3. 12. (deník ř. 85) – Balíkovi ze Svučic doplněni:** křest Martina 13. 11. 1836; **Matěj Sýkora
+    (č. 242) † 30. 5. 1818 Svučice čp. 4**, sedlák, 70 let; Jan (syn č. 120) se narodil **24. 1. 1815** (ne 1814;
+    klíč `pohori_krest_jan_balik_1814` zůstal), × 7. 9. 1852 Josefa Klímová z Minic čp. 2, syn František † 1856;
+    Václav, syn č. 60 × 61, † 11. 7. 1858. **Bratr Josef (SIDE k=120):** asi 1782 – 21. 3. 1856, c. k. invalida,
+    čp. 50; žena **Anna Češková z Drahenic čp. 16** († 5. 8. 1856); děti Josef (× 1843), Jan (1819–1884, × 1854),
+    Matěj (× 1862), Antonín 1833, Anna 1836. Zajímavost „Vojáci od Balíků“. **Další krok tady:** děti Tomáše ml.
+    (č. 60) a Marie Zajíčkové v N kn. 7 (id 6552) přes rejstřík narozených B Pars II (index kn. 17); úmrtí Jana
+    (* 1815) – Minice (fara?) po 1856; Drahenice čp. 16 / Antonín Češka (fara Drahenice?, SOA Praha) jako možný
+    původ Josefa Češky (č. 48); sňatky dcer Tomáše st. (Marie 1817, Barbora 1819, Anna 1822) – v O kn. 10 číst
+    podle let, rejstřík je jen pod ženichy.
   - **Hotovo 3. 12. (deník ř. 84) – všechny děti Tomáše Balíka st. a Kateřiny (Svučice čp. 24):** Matěj 1813,
     Jan 1814, Marie 1817, Barbora 1819, Anna 1822, Tomáš 1824, Kateřina 1827 († 1829), Kateřina 1830, Františka 1832
     († 1/1837), Martin († 12/1836, 5 neděl) → SIDE k=60; zajímavost „Deset dětí z chalupy ve Svučicích“. Ignác 1826,

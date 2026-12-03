@@ -1246,7 +1246,7 @@
   "druh": "N",
   "datum": "1. 1830",
   "nazev": "Křest Františka Balíka, Svučice čp. 50",
-  "shrnuti": "Narozen v lednu 1830 (první zápis roku; den čten nejistě) ve Svučicích čp. 50: František, manželský syn Josefa Balíka, patentálního invalidy (vysloužilého vojáka), syna † Jana Balíka, chalupníka ze Svučic, a † Lidmily roz. Myškové (?) ze Svučic; matka Anna, dcera † Antonína Šupky (?), sedláka z Drahenic (?), a Anny roz. Jan…kové (?). Kmotři Jan Kraschuber (?), sedlák ze Svučic, a Anna Štrnadová (?), chalupnice z … (?); křtil farář Jan Štěpán. Dítě zemřelo 17. 1. 1830 (Z kn. 13, sn. 34 vpravo: „František, syn Josefa Balíka, patental-invalidy“, Svučice čp. 50).",
+  "shrnuti": "Narozen v lednu 1830 (první zápis roku; den čten nejistě) ve Svučicích čp. 50: František, manželský syn Josefa Balíka, patentálního invalidy (vysloužilého vojáka), syna † Jana Balíka, chalupníka ze Svučic, a † Lidmily roz. Myškové (?) ze Svučic; matka Anna, dcera † Antonína Češky (?; dřív čteno Šupky), sedláka z Drahenic (?), a Anny roz. Jan…kové (?). Kmotři Jan Kraschuber (?), sedlák ze Svučic, a Anna Štrnadová (?), chalupnice z … (?); křtil farář Jan Štěpán. Dítě zemřelo 17. 1. 1830 (Z kn. 13, sn. 34 vpravo: „František, syn Josefa Balíka, patental-invalidy“, Svučice čp. 50). Příjmení matky Češková potvrzuje sňatek syna Matěje 1862.",
   "odkaz": "https://digi.ceskearchivy.cz/6551/119/1750/700/60/0"
  },
  {
@@ -1274,9 +1274,9 @@
   "svazek": "trebon_6551",
   "snimek": 40,
   "druh": "N",
-  "datum": "24. 1. 1814",
+  "datum": "24. 1. 1815",
   "nazev": "Křest Jana Balíka, Svučice čp. 24",
-  "shrnuti": "Narozen 24. 1. 1814 ve Svučicích čp. 24: Jan, manželský syn Tomáše Balíka, chalupníka; matka Kateřina roz. Sýkorová ze Svučic (panství Drahenice). Kmotři Jan Zajíček (?), sedlák z Mišovic, a Marie Šperdová, chalupnice ze Svučic. Rejstřík narozených B (index kn. 17, sn. 3): „Balík Jan 37 1814“.",
+  "shrnuti": "Narozen 24. 1. 1815 ve Svučicích čp. 24: Jan, manželský syn Tomáše Balíka, chalupníka; matka Kateřina roz. Sýkorová ze Svučic (panství Drahenice). Kmotři Jan Zajíček (?), sedlák z Mišovic, a Marie Šperdová, chalupnice ze Svučic. Rok: nad lednem na předchozím snímku 39 stojí nadpis „1815 Anno“ (rejstřík narozených B, index kn. 17, sn. 3: „Balík Jan 37“ – rok tam dřív čten jako 1814); potvrzuje to tužkou „24/1 1815“ u jeho sňatku 1852. Klíč zápisu zůstal s rokem 1814.",
   "odkaz": "https://digi.ceskearchivy.cz/6551/40/2400/580/50/0"
  },
  {
@@ -1378,5 +1378,125 @@
   "nazev": "Křest Matěje Balíka, Svučice čp. 50",
   "shrnuti": "Narozen 1831 (den a měsíc nedočteny) ve Svučicích čp. 50: Matěj, syn Josefa Balíka, domkáře (?), syna † Jana Balíka, chalupníka ze Svučic, a † Lidmily roz. Myškové ze Svučic; u jména pozdější přípisek „† 28/6 1912“. Matku a kmotry jsme nečetli. Rejstřík narozených B (index kn. 17, sn. 4): „Balík Mathias 123 1831“.",
   "odkaz": "https://digi.ceskearchivy.cz/6551/127/2400/1720/50/0"
+ },
+ {
+  "klic": "pohori_krest_anna_balikova_1836",
+  "svazek": "trebon_6552",
+  "snimek": 29,
+  "druh": "N",
+  "datum": "14. 6. 1836",
+  "nazev": "Křest Anny Balíkové, Svučice čp. 50",
+  "shrnuti": "Narozena 14. 6. 1836 ve Svučicích čp. 50: Anna, manželská dcera Josefa Balíka, invalidy (?), syna † Jana Balíka, chalupníka ze Svučic, a † Lidmily roz. Myškové ze Svučic; matka Anna, dcera † Antonína Češky (?; čteno i Šupky), sedláka z Drahenic, a Anny roz. Janotové (?) z … (?). Kmotři Anna Šternová (?), chalupnice z … (?), a Jan Krašhuber (?), sedlák ze Svučic. U jména pozdější přípisek „† 19/I 1916“ (měsíc čten nejistě). Rejstřík narozených B (index kn. 17), Pars II: pag. 29.",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/29/2280/1196/70/0"
+ },
+ {
+  "klic": "pohori_krest_antonin_balik_1833",
+  "svazek": "trebon_6552",
+  "snimek": 4,
+  "druh": "N",
+  "datum": "14. 1. 1833",
+  "nazev": "Křest Antonína Balíka, Svučice čp. 50",
+  "shrnuti": "Narozen 14. 1. 1833 ve Svučicích čp. 50: Antonín, manželský syn Josefa Balíka, invalidy (vysloužilého vojáka), syna † Jana Balíka, chalupníka ze Svučic, a † Lidmily roz. Myškové ze Svučic; matka Anna, dcera † Antonína Češky (?), sedláka z Drahenic, a Anny roz. Janotové (?) z … (?). Kmotři Jan Štern (?), chalupník z … (?), a Marianna Krašhuberová (?), selka ze Svučic (oba křížky).",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/4/2300/2630/50/0"
+ },
+ {
+  "klic": "pohori_krest_martin_balik_1836",
+  "svazek": "trebon_6552",
+  "snimek": 33,
+  "druh": "N",
+  "datum": "13. 11. 1836",
+  "nazev": "Křest Martina Balíka, Svučice čp. 24",
+  "shrnuti": "Narozen 13. 11. 1836 ve Svučicích čp. 24: Martin, manželský syn Tomáše Balíka, chalupníka, syna † Jana Balíka, chalupníka ze Svučic, a † Lidmily roz. Šálkové ze Svučic; matka Kateřina, dcera † Matěje Sýkory, sedláka ze Svučic, a † Marie roz. Zajíčkové z Mišovic. Kmotři Matěj Šperda (?), chalupník ze Svučic, a Dorota Zajíčková (?) z Mišovic (oba křížky). Dítě zemřelo 20. 12. 1836 (Z kn. 13, sn. 45 vlevo).",
+  "odkaz": "https://digi.ceskearchivy.cz/6552/33/2800/1381/70/0"
+ },
+ {
+  "klic": "pohori_snatek_jan_balik_josefa_klimova_1852",
+  "svazek": "trebon_6555",
+  "snimek": 77,
+  "druh": "O",
+  "datum": "7. 9. 1852",
+  "nazev": "Sňatek Jana Balíka a Josefy Klímové",
+  "shrnuti": "Oddáni 7. 9. 1852 v Pohoří: Jan Balík, c. k. invalida, syn Tomáše Balíka, chalupníka ze Svučic čp. 24 (kraj plzeňský, panství Březnice), a † Kateřiny roz. Sýkorové ze Svučic čp. 4; ženich ze Svučic čp. 24 (napsané „Minice“ škrtnuto), katolík, svobodný, 37 let, tužkou „24/1 1815“. Nevěsta Josefa, dcera † Františka Klímy, domkáře z Minic čp. 2, a Josefy roz. Dítkové (?; tužkou nad tím jiné příjmení) z … (?) čp. 13; bydlela v Minicích čp. 2, katolička, svobodná, 32 let, tužkou „2/5 1820“. Svědci (čteni nejistě) z Minic a ze Svučic; oddával c. k. farář Jan Štěpán. Rejstřík oddaných B (index kn. 17, sn. 68): „Balík Jan 74 1852“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6555/77/2250/2125/60/0"
+ },
+ {
+  "klic": "pohori_snatek_jan_balik_marie_sounova_1854",
+  "svazek": "trebon_6555",
+  "snimek": 82,
+  "druh": "O",
+  "datum": "30. 10. 1854",
+  "nazev": "Sňatek Jana Balíka (syna Josefa) a Marie Šounové (?)",
+  "shrnuti": "Oddáni 30. 10. 1854 v Pohoří: Jan Balík, vysloužilý voják ze Svučic čp. 50, syn Josefa Balíka, domkáře ze Svučic čp. 50, a Anny roz. Duškové (?; tužkou opraveno „Češkové“) z Drahenic (tužkou „č. 16“), vše kraj plzeňský, panství Březnice; katolík, svobodný, 36 let. Tužkové přípisky u ženicha: „narozen 9/2 1819 Slavětín č. 16, fara Bělčice“, „† 5/6 1884“, „po II. oddán s Kateř. Bílovou (?) z … č. 13 dne 4/6 1867“. Nevěsta Marie, dcera † Václava Šouna (?), chalupníka ze Svučic čp. 5, a † Barbory roz. Šikerové (?) z … (?); ze Svučic čp. 5, katolička, svobodná, 26 let; tužkou „† v Praze 15/9 1866“. Svědci Petr Bašta (?) z Minic a Martin Prošek (?) ze Svučic; oddával farář Jan Štěpán. Rejstřík oddaných B (index kn. 17, sn. 68): „Balík Jan 79“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6555/82/2250/1125/60/0"
+ },
+ {
+  "klic": "pohori_snatek_josef_balik_katerina_1843",
+  "svazek": "trebon_6555",
+  "snimek": 56,
+  "druh": "O",
+  "datum": "14. 2. 1843",
+  "nazev": "Sňatek Josefa Balíka (syna Josefa), Svobodka čp. 14",
+  "shrnuti": "Oddáni 14. 2. 1843 (měsíc čten nejistě) v Pohoří: Josef, syn Josefa Balíka, domkáře ze Svučic, a Anny roz. Duškové (?) z Drahenic (?); ženich bydlel na Svobodce čp. 14, katolík, svobodný, 25 let. Nevěsta Kateřina, dcera Matěje Novy (?), domkáře z … (?), a Anny roz. Nováčkové (?) z … (?); ze Svobodky čp. 14, katolička, svobodná, 26 let. Svědci nečteni. Rejstřík oddaných B (index kn. 17, sn. 68): „Balík Josef 53 1843“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6555/56/1100/533/120/0"
+ },
+ {
+  "klic": "pohori_snatek_matej_balik_barbora_prevratilova_1862",
+  "svazek": "trebon_6556",
+  "snimek": 11,
+  "druh": "O",
+  "datum": "18. 11. 1862",
+  "nazev": "Sňatek Matěje Balíka a Barbory Převrátilové",
+  "shrnuti": "Oddáni 18. 11. 1862 v Pohoří (oddával farář Josef Balzar): Matěj Balík, domkář ze Svučic čp. 50, syn † Josefa Balíka, domkáře ze Svučic čp. 50, a † Anny roz. Češkové z Drahenic čp. 16; asi 31 let. Nevěsta Barbora Převrátilová ze Svučic čp. 35, dcera † Prokopa Převrátila, podruha ze Svučic čp. 35, a Františky roz. Rosnerové (?) ze Svučic čp. 29; asi 17 let. Sňatek s povolením c. k. okresního úřadu v Březnici z 30. 10. 1862. Svědci nečteni. Rejstřík oddaných B (index kn. 17, sn. 68, Pars II): „Balík Matěj a Převrátil Barbora 10“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6556/11/2550/2671/70/0"
+ },
+ {
+  "klic": "pohori_umrti_anna_balikova_1856",
+  "svazek": "trebon_6558",
+  "snimek": 81,
+  "druh": "Z",
+  "datum": "5. 8. 1856",
+  "nazev": "Úmrtí Anny Balíkové, vdovy po Josefovi, Svučice čp. 50",
+  "shrnuti": "Zemřela 5. 8. 1856 ve Svučicích čp. 50: Anna Balíková, vdova po † Josefovi Balíkovi, domkáři ze Svučic čp. 50, okres Březnice v Písecku; katolička, žena, 62 let, příčina „dušnost“. Zaopatřil i pohřbil P. Jakub Wenzl, kooperátor. Rejstřík zemřelých B (index kn. 17, sn. 38): „Balíková Anna 158“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6558/81/2700/1170/75/0"
+ },
+ {
+  "klic": "pohori_umrti_frantisek_balik_1856",
+  "svazek": "trebon_6558",
+  "snimek": 79,
+  "druh": "Z",
+  "datum": "12. 2. 1856",
+  "nazev": "Úmrtí Františka Balíka, Minice čp. 2",
+  "shrnuti": "Zemřel 12. 2. 1856 v Minicích čp. 2: František Balík, syn Jana Balíka, domkáře z Minic čp. 2, a matky Josefy roz. Klímové z Minic čp. 2, okres Mirovice v Písecku; katolík, chlapec, 6 dní, příčina „psotník“. Pohřbil P. Jakub Wenzl, kooperátor. Rejstřík zemřelých B (index kn. 17, sn. 38): „Balík František 154 1856“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6558/79/2700/2470/75/0"
+ },
+ {
+  "klic": "pohori_umrti_josef_balik_1856",
+  "svazek": "trebon_6558",
+  "snimek": 80,
+  "druh": "Z",
+  "datum": "21. 3. 1856",
+  "nazev": "Úmrtí Josefa Balíka, Svučice čp. 50",
+  "shrnuti": "Zemřel 21. 3. 1856 ve Svučicích čp. 50: Josef Balík, c. k. invalida a domkář ze Svučic čp. 50, okres Březnice (v Písecku), katolík, muž, 74 let, příčina „slabota“. Zaopatřil i pohřbil P. Jakub Wenzl, kooperátor. Rejstřík zemřelých B (index kn. 17, sn. 38): „Balík Josef 156“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6558/80/2700/617/90/0"
+ },
+ {
+  "klic": "pohori_umrti_matej_sykora_1818",
+  "svazek": "trebon_6558",
+  "snimek": 19,
+  "druh": "Z",
+  "datum": "30. 5. 1818",
+  "nazev": "Úmrtí Matěje Sýkory, Svučice čp. 4",
+  "shrnuti": "Zemřel 30. 5. 1818 ve Svučicích čp. 4: Matěj Sýkora, sedlák, katolík, muž, 70 let, příčina „věkem“ (?) (stářím). Zaopatřil P. Emanuel Meyer, kurát; pohřben v Pohoří. Rejstřík zemřelých (index kn. 17): „Sýkora Matěj, pag. 33, 1818“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6558/19/1050/1635/60/0"
+ },
+ {
+  "klic": "pohori_umrti_vaclav_balik_1858",
+  "svazek": "trebon_6558",
+  "snimek": 88,
+  "druh": "Z",
+  "datum": "11. 7. 1858",
+  "nazev": "Úmrtí Václava Balíka, Svučice čp. 24",
+  "shrnuti": "Zemřel 11. 7. 1858 ve Svučicích čp. 24: Václav, syn Tomáše Balíka, chalupníka ze Svučic čp. 24, okres Březnice, a Marie roz. Zajíčkové z Mišovic; katolík, chlapec, 2 měsíce, příčina „psotník“. Pohřbil P. Jakub Wenzl, kooperátor. Rejstřík zemřelých B (index kn. 17, sn. 38): „Balík Václav 171 1858“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6558/88/1150/617/90/0"
  }
 ]

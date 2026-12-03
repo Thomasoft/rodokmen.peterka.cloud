@@ -664,7 +664,9 @@ P = {
                   "Josef (* asi 1822, voják, × 1854 Kateřina Balíková), Václav (č. 24) a Tomáš (1871 do Vejšic). "
                   "Josef Češka, domkář ve Svučicích čp. 40, se ženou Kateřinou Balíkovou z let 1879–1888 je tedy "
                   "jeho syn Josef (sňatek 1854). Vlastní sňatek s Annou Sedláčkovou v Pohoří 1808–1857 není (rejstřík "
-                  "C/Č, deník ř. 69) – nejspíš ve faře nevěsty (Hošovice / „Černíšek“ = Černívsko ?) nebo před 1808."),
+                  "C/Č, deník ř. 69) – nejspíš ve faře nevěsty (Hošovice / „Černíšek“ = Černívsko ?) nebo před 1808. "
+                  "Stopa k původu: Anna Češková (asi 1794–1856), žena Josefa Balíka ze Svučic, byla dcerou † Antonína "
+                  "Češky, sedláka z Drahenic čp. 16 (sňatek jejího syna Matěje 1862) – vztah k Josefovi nezjištěn."),
     49: dict(n="Anna Sedláčková", y="? – před 1857", st="doc",
              f=["z Hošovic, okres blatenský (1857; 1888 „Hošovice čp. 29“)", "zemřela před 31. 1. 1854"],
              r=["pohori_krest_josef_ceska_1888", "pohori_krest_vaclav_ceska_1857",
@@ -700,7 +702,7 @@ P = {
                 "† 6. 10. 1907 Svučice, 82 let, příčina: sešlost věkem",
                 "význam: celý život na rodné chalupě ve Svučicích čp. 24; s manželkou Marií spolu 54 let"],
              r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
-                "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896", "pohori_krest_tomas_balik_1824"],
+                "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896", "pohori_krest_tomas_balik_1824", "pohori_umrti_vaclav_balik_1858"],
              note="Děd Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Sňatek 7. 2. 1853 v Pohoří, chalupu "
                   "čp. 24 převzal po otci Tomášovi. Zemřel 6. 10. 1907 jako výminkář na chalupě čp. 24, kde se podle "
                   "zápisu i narodil (Z kn. 14A, sn. 71). Křest 7. 12. 1824 Svučice čp. 24 (N kn. 6, sn. 90) s přípiskem "
@@ -714,7 +716,7 @@ P = {
                 "† 26. 1. 1920 Svučice, 86 let, příčina: marasmus (sešlost věkem)",
                 "význam: dožila se 86 let, z toho 67 let na chalupě ve Svučicích čp. 24"],
              r=["pohori_krest_ruzena_balikova_1901", "pohori_snatek_tomas_balik_marie_zajickova_1853",
-                "pohori_krest_marie_zajickova_1833", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896"],
+                "pohori_krest_marie_zajickova_1833", "pohori_umrti_marie_balikova_1920", "pohori_umrti_tomas_balik_1907", "pohori_umrti_jan_balik_1896", "pohori_umrti_vaclav_balik_1858"],
              note="Babička Růženy Balíkové (č. 15) z otcovy strany; křest 1901. Dcera sedláka Františka Zajíčka "
                   "z Mišovic čp. 12; při sňatku 1853 jí bylo 19 a oba rodiče už nežili. Křest 1833 našel rejstřík "
                   "narozených (index kn. 17, sn. 34: „Zajíčkowa Marye, pag. 8“). Zemřela 26. 1. 1920 jako vdova "
@@ -757,27 +759,28 @@ P = {
                  "postavení: střední – chalupník ve Svučicích čp. 24",
                  "† 19. 1. 1854 Svučice čp. 24, 63 let, příčina: zápal plic"],
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812",
-                 "pohori_umrti_tomas_balik_1854", "pohori_umrti_katerina_balikova_1829", "pohori_krest_katerina_balikova_1830", "pohori_krest_matej_balik_1813", "pohori_krest_jan_balik_1814", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_umrti_martin_balik_1836", "pohori_umrti_frantiska_balikova_1837"],
+                 "pohori_umrti_tomas_balik_1854", "pohori_umrti_katerina_balikova_1829", "pohori_krest_katerina_balikova_1830", "pohori_krest_matej_balik_1813", "pohori_krest_jan_balik_1814", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_umrti_martin_balik_1836", "pohori_umrti_frantiska_balikova_1837", "pohori_krest_martin_balik_1836", "pohori_snatek_jan_balik_josefa_klimova_1852"],
               note="Otec Tomáše Balíka (č. 60). Oženil se 10. 5. 1812 v Pohoří, už jako chalupník ze Svučic (zapsán "
                    "dům čp. 4; svědkem Jan Balík, chalupník ze Svučic – příbuzný, nejspíš bratr; otec Jan zemřel už 14. 4. 1811). Chalupník ve "
-                   "Svučicích čp. 24 při synově křtu 1824. Při synově sňatku 7. 2. 1853 žil (bez křížku); zemřel "
+                   "Svučicích čp. 24 při synově křtu 1824. Při sňatcích synů Jana 7. 9. 1852 a Tomáše 7. 2. 1853 žil (bez křížku); zemřel "
                    "19. 1. 1854 na zápal plic, 63 let (Pohoří Z kn. 13, sn. 75, pag. 145) – dvanáct dní před svatbou "
                    "dcery Kateřiny. Chalupa Svučice čp. 24 zůstala Balíkům do 20. století. Rodiče jmenuje až křest "
                    "dcery Kateřiny 29. 1. 1830: „syn po † Janu Balíkovi, chalupníku ze Swudčic, a † Lidmily roz. "
-                   "Šálkowy (?) ze Swudčic“. Jeho bratr Josef Balík byl vysloužilý voják (patentální invalida) ve "
-                   "Svučicích čp. 48 a 50. Děti (všechny Svučice čp. 24, kmotři skoro vždy Matěj Šperda nebo Marie "
-                   "Šperdová ze Svučic a Jan nebo Marie Zajíčkovi z Mišovic): Matěj (17. 1. 1813), Jan (24. 1. 1814), "
+                   "Šálkowy (?) ze Swudčic“. Jeho starší bratr Josef Balík (asi 1782 – 1856) byl vysloužilý voják "
+                   "(patentální invalida) ve Svučicích čp. 48 a 50. Děti (všechny Svučice čp. 24, kmotři skoro vždy "
+                   "Matěj Šperda nebo Marie Šperdová ze Svučic a Jan nebo Marie Zajíčkovi z Mišovic): Matěj "
+                   "(17. 1. 1813), Jan (24. 1. 1815 – dřív chybně 1814; voják, × 1852 do Minic), "
                    "Marie (2. 3. 1817), Barbora (11. 12. 1819), Anna (1/1822), Tomáš (7. 12. 1824), Kateřina "
                    "(30. 7. 1827 – 17. 9. 1829), Kateřina (29. 1. 1830), Františka (28. 9. 1832 – 13. 1. 1837) a Martin "
-                   "(asi 11/1836 – 20. 12. 1836). Ostatní Balíkové v rejstříku narozených 1823–1831 (Ignác, Václav, "
-                   "Matěj) jsou děti bratra Josefa z čp. 50; Antonín (1833) a Anna (asi 1836) z N kn. 7 čekají na "
-                   "ověření. Číslo domu 4 v oddacím zápisu 1812 je nejspíš dům nevěsty – v roce 1814 tam hospodařil "
+                   "(13. 11. 1836 – 20. 12. 1836). Ostatní Balíkové v rejstříku narozených 1823–1836 (Ignác, Václav, "
+                   "Matěj, Antonín, Anna) jsou děti bratra Josefa z čp. 50. Číslo domu 4 v oddacím zápisu 1812 je dům "
+                   "nevěsty – statek jejího otce Matěje Sýkory († 1818 v čp. 4); v roce 1815 tam hospodařil "
                    "Jan Sýkora, sedlák (N kn. 6 sn. 40)."),
     240: dict(n="Jan Balík", y="asi 1751 – 1811 (?)", st="doc",
               f=["chalupník ve Svučicích", "postavení: střední – chalupník ve Svučicích čp. 24",
                  "† nejspíš 14. 4. 1811 Svučice čp. 24, 60 (?) let"],
-              r=["pohori_krest_katerina_balikova_1830", "pohori_krest_frantisek_balik_1830", "pohori_umrti_jan_balik_1811", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_krest_ignac_balik_1826", "pohori_krest_vaclav_balik_1827", "pohori_krest_matej_balik_1831"],
-              note="Otec Tomáše Balíka (č. 120) a Josefa Balíka (patentálního invalidy) podle dvou křtů vnoučat "
+              r=["pohori_krest_katerina_balikova_1830", "pohori_krest_frantisek_balik_1830", "pohori_umrti_jan_balik_1811", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_krest_ignac_balik_1826", "pohori_krest_vaclav_balik_1827", "pohori_krest_matej_balik_1831", "pohori_krest_antonin_balik_1833", "pohori_krest_anna_balikova_1836", "pohori_krest_martin_balik_1836"],
+              note="Otec Tomáše Balíka (č. 120, asi 1790) a Josefa Balíka (patentálního invalidy, asi 1782) podle křtů vnoučat "
                    "z ledna 1830 (N kn. 6, sn. 119) – „po † Janu Balíkovi, chalupníku ze Swudčic“. Úmrtí: 14. 4. 1811 "
                    "zemřel „Jan Balík, chalupník z Swudčic“, dům čp. 24, asi 60 let (Z kn. 13, sn. 8, pag. 12) – "
                    "stejný dům, na kterém pak hospodařil Tomáš, proto ho ztotožňujeme (bez výslovného dokladu "
@@ -785,45 +788,53 @@ P = {
                    "jiný Jan – nejspíš starší syn, který chalupu převzal první."),
     241: dict(n="Lidmila Šálková (?)", y="† před 1827", st="doc",
               f=["ze Svučic", "† před 30. 7. 1827"],
-              r=["pohori_krest_katerina_balikova_1830", "pohori_krest_frantisek_balik_1830", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_krest_ignac_balik_1826", "pohori_krest_vaclav_balik_1827", "pohori_krest_matej_balik_1831"],
+              r=["pohori_krest_katerina_balikova_1830", "pohori_krest_frantisek_balik_1830", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_krest_ignac_balik_1826", "pohori_krest_vaclav_balik_1827", "pohori_krest_matej_balik_1831", "pohori_krest_antonin_balik_1833", "pohori_krest_anna_balikova_1836", "pohori_krest_martin_balik_1836"],
               note="Matka Tomáše Balíka (č. 120). Rodné příjmení se v zápisech dělí podle synů: křty Tomášových dětí "
-                   "(1827, 1830, 1832) píšou shodně „Lidmily roz. Šálkowy (?) ze Swudčic“, křty dětí jeho bratra Josefa "
-                   "(1826, 1827, 1830, 1831) „Myškowy“ – v roce 1827 nejzřetelněji „Myškowy ze Swudčic“, 1826 snad "
+                   "(1827, 1830, 1832, 1836) píšou shodně „Lidmily roz. Šálkowy (?) ze Swudčic“, křty dětí jeho bratra Josefa "
+                   "(1826, 1827, 1830, 1831, 1833, 1836) „Myškowy“ – v roce 1827 nejzřetelněji „Myškowy ze Swudčic“, 1826 snad "
                    "„z Kožli“. Buď písař jedno jméno četl dvojím způsobem, nebo byli Tomáš a Josef nevlastní bratři "
-                   "(dvě Lidmily) – rozhodl by sňatek Jana Balíka (asi 1780–1790, kniha bez rejstříku). Při křtu "
-                   "Ignáce 6/1826 zapsána bez křížku, od 7/1827 už „†“."),
+                   "(dvě Lidmily; Josef byl asi o osm let starší) – rozhodl by sňatek Jana Balíka (asi 1780–1790, kniha bez rejstříku). Při křtu "
+                   "Ignáce 6/1826 zapsána bez křížku, od 7/1827 už „†“. Její úmrtí ale rejstřík zemřelých B 1808–1836 "
+                   "neuvádí a v Z kn. 13 (sn. 30–31, 1826–1827) není – chybějící křížek 1826 byl nejspíš opomenutí "
+                   "a zemřela před rokem 1808 nebo mimo farnost."),
     121: dict(n="Kateřina Sýkorová", y="asi 1793 – 1846", st="doc",
-              f=["ze Svučic", "dcera Matěje Sýkory, sedláka ze Svučic, a Marie Zajíčkové z Mišovic",
+              f=["ze Svučic čp. 4", "dcera Matěje Sýkory, sedláka ze Svučic, a Marie Zajíčkové z Mišovic",
                  "× 10. 5. 1812 Pohoří, Tomáš Balík; nevěstě 19 let",
                  "chalupnice ve Svučicích čp. 24",
                  "† 7. 3. 1846 Svučice čp. 24, 52 let, příčina: úbytě (?)"],
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812",
-                 "pohori_umrti_katerina_balikova_1846", "pohori_umrti_katerina_balikova_1829", "pohori_krest_katerina_balikova_1830", "pohori_krest_matej_balik_1813", "pohori_krest_jan_balik_1814", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_umrti_martin_balik_1836", "pohori_umrti_frantiska_balikova_1837"],
+                 "pohori_umrti_katerina_balikova_1846", "pohori_umrti_katerina_balikova_1829", "pohori_krest_katerina_balikova_1830", "pohori_krest_matej_balik_1813", "pohori_krest_jan_balik_1814", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_umrti_martin_balik_1836", "pohori_umrti_frantiska_balikova_1837", "pohori_krest_martin_balik_1836", "pohori_snatek_jan_balik_josefa_klimova_1852"],
               note="Matka Tomáše Balíka (č. 60) a Kateřiny Balíkové. Příjmení ve čtyřech zápisech: vlastní sňatek "
                    "1812 „Kateřina Sykorowa, wlastní dcera Matěge Sykory, sedláka z Swudic“, křest syna 1824, sňatky "
                    "dětí 1853 a 1854 („Šýko-rowé“). Dřív jsme ho v kurentu mylně četli jako Šimonová (opraveno "
                    "po přečtení jejího sňatku). Sedlácká dcera ze Svučic, vdala se na chalupu. Zemřela 7. 3. 1846 jako chalupnice "
                    "ve Svučicích čp. 24, 52 let, nejspíš na souchotiny („úbytě“ ?) – Pohoří Z kn. 13, sn. 60, pag. 116; "
-                   "věk sedí se sňatkem 1812. Manžel Tomáš ji přežil o osm let."),
-    242: dict(n="Matěj Sýkora", y="† 1812–1824", st="doc",
-              f=["sedlák ve Svučicích", "postavení: zámožný – sedlák ve Svučicích", "† mezi 5/1812 a 12/1824"],
-              r=["pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812", "pohori_krest_katerina_balikova_1830", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832"],
+                   "věk sedí se sňatkem 1812. Manžel Tomáš ji přežil o osm let. Rodný dům potvrzuje sňatek syna Jana "
+                   "7. 9. 1852: „† Kateřiny rozené Sýkorové ze Swučic č. 4“ – statek jejího otce Matěje († 1818)."),
+    242: dict(n="Matěj Sýkora", y="asi 1748 – 1818", st="doc",
+              f=["sedlák ve Svučicích čp. 4", "postavení: zámožný – sedlák ve Svučicích",
+                 "† 30. 5. 1818 Svučice čp. 4, 70 let, příčina: stáří"],
+              r=["pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812", "pohori_krest_katerina_balikova_1830", "pohori_krest_marie_balikova_1817", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_umrti_matej_sykora_1818", "pohori_krest_martin_balik_1836"],
               note="Otec Kateřiny Sýkorové (č. 121): při jejím sňatku 10. 5. 1812 „Matěj Sýkora, sedlák ze Svučic“ "
-                   "(bez křížku), při křtu vnuka Tomáše 7. 12. 1824 už „† Matěj Sýkora, sedlák ze Swudic“. Číslo domu "
-                   "zápisy neuvádějí. Ve křtech vnoučat 1817 a 1819 bez křížku, od 1827 „†“ (1824 už „†“). Stopa: při "
-                   "sňatku 1812 je u ženicha zapsán dům čp. 4 a v roce 1814 tam žil „Jan Sýkora, sedlák ze Svučic“ "
-                   "s ženou Kateřinou (křest dcery Anny 14. 4. 1814, N kn. 6 sn. 40) – možná Matějův syn, který "
-                   "statek převzal; doloženo to není."),
+                   "(bez křížku), při křtu vnuka Tomáše 7. 12. 1824 už „† Matěj Sýkora, sedlák ze Swudic“. Zemřel "
+                   "30. 5. 1818 jako sedlák ve Svučicích čp. 4, 70 let, stářím (Z kn. 13, sn. 19; rejstřík „Sýkora "
+                   "Matěj, pag. 33, 1818“) – čp. 4 je dům zapsaný u ženicha při sňatku dcery 1812 a vnuk Jan 1852 "
+                   "uvádí matku „ze Swučic č. 4“. Ve křtu vnučky Barbory 12/1819 je ještě bez křížku (písař ho "
+                   "vynechal), od 1824 „†“. V roce 1815 hospodařil na čp. 4 „Jan Sýkora, sedlák ze Svučic“ s ženou "
+                   "Kateřinou (křest dcery Anny 14. 4. 1815, N kn. 6 sn. 40) – nejspíš Matějův syn, který statek "
+                   "převzal; doloženo to není."),
     243: dict(n="Marie Zajíčková", y="† před 1824", st="doc",
               f=["z Mišovic", "† před 7. 12. 1824"],
-              r=["pohori_krest_tomas_balik_1824", "pohori_krest_katerina_balikova_1830", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832"],
+              r=["pohori_krest_tomas_balik_1824", "pohori_krest_katerina_balikova_1830", "pohori_krest_barbora_balikova_1819", "pohori_krest_anna_balikova_1822", "pohori_krest_katerina_balikova_1827", "pohori_krest_frantiska_balikova_1832", "pohori_krest_martin_balik_1836"],
               note="Matka Kateřiny Sýkorové (č. 121). Křest vnučky Barbory 1819 ji jmenuje „matka Marye Zajíčkowa“; "
                    "křty vnoučat 1827, 1830 a 1832 shodně „† Marye roz. Zajíčkowy z Myššowic“ – pocházela tedy "
                    "z Mišovic (jen křest Tomáše 1824 píše „z Minic“, nejspíš omyl). Kmotry Balíkových dětí byli "
                    "1813–1832 pravidelně Jan Zajíček, sedlák z Mišovic, a Marie Zajíčková, selka z Mišovic – "
                    "nejspíš č. 244 a 245. Je proto možné, že Marie byla sestra Jana Zajíčka (č. 244); pak by "
                    "Tomáš Balík (č. 60) a Marie Zajíčková (č. 61), kteří se vzali 1853, byli bratranec a sestřenice "
-                   "z druhého kolena. Doložené to není – rozhodl by křest Marie (asi 1765–1775, Mišovice)."),
+                   "z druhého kolena. Doložené to není – rozhodl by křest Marie (asi 1765–1775, Mišovice). "
+                   "Mezi zemřelými Sýkorovými v Pohoří 1808–1824 není (rejstřík zemřelých, zápisy 1810, 1813 a 1814 "
+                   "jsou děti) – zemřela nejspíš před rokem 1808."),
     122: dict(n="František Zajíček", y="1797 (?) – 1841", st="doc",
               f=["sedlák v Mišovicích čp. 12 (1833–1841)", "postavení: zámožný – sedlák, statek Mišovice čp. 12",
                  "syn Jana Zajíčka, sedláka z Mišovic",
@@ -1156,10 +1167,13 @@ SIDE = [
          t="Nejstarší bratr praprapradědečka Tomáše Balíka – narozen 17. 1. 1813 ve Svučicích čp. 24, osm měsíců "
            "po svatbě rodičů. Mezi zemřelými farnosti do roku 1836 není; další osud neznáme.",
          r=["pohori_krest_matej_balik_1813"]),
-    dict(k=60, n="Jan Balík (* 1814)",
-         t="Bratr praprapradědečka Tomáše Balíka – narozen 24. 1. 1814 ve Svučicích čp. 24, kmotrem byl Jan "
-           "Zajíček, sedlák z Mišovic. Mezi zemřelými farnosti do roku 1836 není.",
-         r=["pohori_krest_jan_balik_1814"]),
+    dict(k=60, n="Jan Balík (* 1815)",
+         t="Bratr praprapradědečka Tomáše Balíka – narozen 24. 1. 1815 (dřív chybně 1814) ve Svučicích čp. 24. "
+           "Sloužil u vojska; 7. 9. 1852 se jako „c. k. invalida“ (37 let) oženil s Josefou Klímovou (32), dcerou "
+           "† domkáře Františka Klímy z Minic čp. 2, a žil tam jako domkář. Jejich syn František zemřel 12. 2. 1856 "
+           "šest dní po narození. Kmotrem při jeho křtu byl Jan "
+           "Zajíček, sedlák z Mišovic. Úmrtí zatím nenalezeno (v rejstříku zemřelých do 1859 jako Balík Jan není).",
+         r=["pohori_krest_jan_balik_1814", "pohori_snatek_jan_balik_josefa_klimova_1852", "pohori_umrti_frantisek_balik_1856"]),
     dict(k=60, n="Marie Balíková (* 1817)",
          t="Sestra praprapradědečka Tomáše Balíka – narozena 2. 3. 1817 ve Svučicích čp. 24. Mezi zemřelými "
            "farnosti do roku 1836 není.",
@@ -1182,17 +1196,26 @@ SIDE = [
            "ve čtyřech letech (příčina snad „psí kašel“), tři týdny po malém bratru Martinovi.",
          r=["pohori_krest_frantiska_balikova_1832", "pohori_umrti_frantiska_balikova_1837"]),
     dict(k=60, n="Martin Balík (1836)",
-         t="Nejmladší známý bratr praprapradědečka Tomáše Balíka – narodil se asi v listopadu 1836 ve Svučicích "
-           "čp. 24 a zemřel 20. 12. 1836 ve věku pěti týdnů. Matce Kateřině bylo tehdy asi 43 let.",
-         r=["pohori_umrti_martin_balik_1836"]),
+         t="Nejmladší známý bratr praprapradědečka Tomáše Balíka – narodil se 13. 11. 1836 ve Svučicích čp. 24 "
+           "a zemřel 20. 12. 1836 ve věku pěti týdnů. Matce Kateřině bylo tehdy asi 43 let. Kmotrem byl nejspíš "
+           "soused Matěj Šperda, který sám zemřel o deset dní později.",
+         r=["pohori_umrti_martin_balik_1836", "pohori_krest_martin_balik_1836"]),
     dict(k=120, n="Josef Balík (vysloužilý voják)",
-         t="Bratr prapraprapradědečka Tomáše Balíka – syn † Jana Balíka, chalupníka ze Svučic, a † Lidmily. "
-           "Sloužil u vojska a vrátil se jako „patentální invalida“; bydlel ve Svučicích čp. 48 (1824) a čp. 50 "
-           "(1826–1831). Žena Anna, dcera † Antonína Šupky (?), sedláka z Drahenic (?). Synové František († 11. 6. 1824) "
-           "a František (* a † leden 1830) zemřeli malí; dál Ignác (* 6/1826), Václav (* 7/1827) a Matěj (* 1831, "
-           "† 28. 6. 1912). V křtech jeho dětí je matka Lidmila zapsaná jako „roz. Myšková“, u Tomášových dětí "
-           "jako „Šálková“ (?).",
-         r=["pohori_krest_frantisek_balik_1830", "pohori_krest_ignac_balik_1826", "pohori_krest_vaclav_balik_1827", "pohori_krest_matej_balik_1831"]),
+         t="Bratr prapraprapradědečka Tomáše Balíka – syn † Jana Balíka, chalupníka ze Svučic, a † Lidmily; podle "
+           "věku při úmrtí narozen asi 1782, tedy o osm let starší než Tomáš. Sloužil u vojska a vrátil se jako "
+           "„patentální invalida“; bydlel ve Svučicích čp. 48 (1824) a čp. 50 (1826–1856), na stáří jako domkář. "
+           "Zemřel 21. 3. 1856 ve Svučicích čp. 50, 74 let („slabota“). Žena Anna, rozená Češková z Drahenic čp. 16, "
+           "dcera † Antonína Češky, sedláka (ve starších zápisech čteno i Šupková nebo Dušková; jasně až sňatek "
+           "syna Matěje 1862), zemřela 5. 8. 1856 na dušnost, 62 let. Děti: Josef (* asi 1818, × 1843 na Svobodku "
+           "čp. 14), Jan (* 9. 2. 1819 Slavětín, fara Bělčice; vysloužilý voják, × 1854 Marie ze Svučic čp. 5 "
+           "a 1867 Kateřina Bílová (?), † 5. 6. 1884), František († 11. 6. 1824), Ignác (* 6/1826), Václav "
+           "(* 7/1827), František (* a † leden 1830), Matěj (* 1831, × 18. 11. 1862 Barbora Převrátilová, "
+           "† 28. 6. 1912), Antonín (* 14. 1. 1833) a Anna (* 14. 6. 1836, † 19. 1. 1916 ?). V křtech jeho dětí "
+           "je matka Lidmila zapsaná jako „roz. Myšková“, u Tomášových dětí jako „Šálková“ (?).",
+         r=["pohori_krest_frantisek_balik_1830", "pohori_krest_ignac_balik_1826", "pohori_krest_vaclav_balik_1827", "pohori_krest_matej_balik_1831",
+            "pohori_krest_antonin_balik_1833", "pohori_krest_anna_balikova_1836", "pohori_snatek_josef_balik_katerina_1843",
+            "pohori_snatek_jan_balik_marie_sounova_1854", "pohori_snatek_matej_balik_barbora_prevratilova_1862",
+            "pohori_umrti_josef_balik_1856", "pohori_umrti_anna_balikova_1856"]),
     dict(k=25, n="Františka Heverová (* 1852)",
          t="Sestra praprababičky Marie Heverové – narozena 10. 8. 1852 ve Svučicích čp. 44, v domku dědečka Jana "
            "Štěpána, dcera domkáře Martina Hevery a Marie Štěpánové. Z jejího křtu víme, že Heverové pocházeli "
@@ -1228,6 +1251,10 @@ SIDE = [
            "zápisu si vzal život ve stavu nepříčetnosti (úřední šetření okresního soudu v Březnici). Pohřben 3. 9. "
            "1896 v Pohoří.",
          r=["pohori_umrti_jan_balik_1896"]),
+    dict(k=30, n="Václav Balík (1858)",
+         t="Bratr prapradědečka Petra Balíka – syn Tomáše Balíka a Marie rozené Zajíčkové, zemřel 11. 7. 1858 na "
+           "chalupě ve Svučicích čp. 24 ve dvou měsících (psotník). Křest zatím nečten.",
+         r=["pohori_umrti_vaclav_balik_1858"]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte

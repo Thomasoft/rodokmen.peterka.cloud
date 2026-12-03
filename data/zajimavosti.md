@@ -236,7 +236,7 @@ a zemřela v Československé republice.
 Prapraprapradědeček [Tomáš Balík](/osoba/tomas-balik-1790/) se v květnu 1812 oženil s [Kateřinou
 Sýkorovou](/osoba/katerina-sykorova-1793/), dcerou sedláka ze Svučic, a hospodařil na chalupě čp. 24, kde před ním
 žil jeho otec [Jan Balík](/osoba/jan-balik-1751/) († 1811). Za 24 let se jim narodilo nejméně deset dětí: Matěj
-(1813), Jan (1814), Marie (1817), Barbora (1819), Anna (1822), praprapradědeček
+(1813), Jan (1815), Marie (1817), Barbora (1819), Anna (1822), praprapradědeček
 [Tomáš](/osoba/tomas-balik-1824/) (1824), Kateřina (1827), druhá Kateřina (1830), Františka (1832) a Martin (1836).
 Tři z nich zemřely malé – dvouletá Kateřina v září 1829 a v zimě 1836/37 během tří týdnů pětitýdenní Martin
 a čtyřletá Františka. Za kmotry chodili k Balíkům skoro pokaždé tíž lidé: soused Matěj Šperda nebo jeho žena
@@ -244,6 +244,15 @@ a sedlák [Jan Zajíček](/osoba/jan-zajicek-1761/) nebo selka Marie Zajíčkov�
 později, v roce 1853, si syn Tomáš vzal Zajíčkovu vnučku [Marii](/osoba/marie-zajickova-1833/). Matka Kateřiny
 Sýkorové se přitom za svobodna taky jmenovala Zajíčková a pocházela z Mišovic – je tedy možné, že obě rodiny byly příbuzné už
 předtím. Doložené to zatím není.
+
+## Vojáci od Balíků
+Bratr prapraprapradědečka [Tomáše Balíka](/osoba/tomas-balik-1790/) Josef sloužil u vojska a vrátil se jako
+„patentální invalida“ – vysloužilec s nárokem na invalidní podporu. Ve Svučicích pak žil v domku čp. 50 a zemřel tam
+v březnu 1856 v 74 letech; žena Anna, selská dcera z Drahenic, ho přežila o necelých pět měsíců. Vojákem byl
+i Tomášův syn Jan (* 1815): když se v roce 1852 ve 37 letech ženil do Minic, zapsal ho farář jako „c. k. invalidu“.
+Josefův syn Jan (1819–1884) se ženil v roce 1854 jako „vysloužilý voják“ a téhož roku si Tomášova dcera Kateřina
+vzala vojáka Josefa Češku ze Svučic čp. 40. Vojenská služba tehdy trvala až čtrnáct let, a tak se muži vraceli
+domů kolem třicítky a rodiny zakládali až potom.
 
 ## Heverové přišli od Březnice
 Ve starém zápisu sňatku z roku 1837, psaném kurentem, jsme jméno otce prapradědečka
