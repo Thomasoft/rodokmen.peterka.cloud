@@ -220,3 +220,20 @@ a jeho jméno za něj napsal sedlák Jakub Šimek. Tomáš se sám ženil o jedn
 Jeho nevěsta [Terezie Šandová](/osoba/terezie-sandova-1816/) byla selská dcera ze statku čp. 20 v sousedních
 Hůrách. Statku se říkalo „u Lokabauerů“ a v křestní matrice je proto zapsaná jako „Terezie Šandová neb
 Lokabauerová“. I ona tehdy potřebovala povolení, protože jí bylo teprve jednadvacet a otec už nežil.
+
+## Sedlák z Mišovic, který se nedožil narození syna
+Prapraprababička [Marie Zajíčková](/osoba/marie-zajickova-1833/) se narodila 17. února 1833 na selském statku
+v Mišovicích čp. 12. Její otec, sedlák [František Zajíček](/osoba/frantisek-zajicek/), měl s manželkou Marií ještě
+syna Augustina (1837), který brzy zemřel, a dceru Terezii (1839). V lednu 1842 se narodil další syn a dostal jméno
+po otci, protože ten už nežil: v křestní knize je před jménem otce křížek. Ani malý František se nedožil dospělosti.
+Vdova zůstala na statku se dvěma dcerami. Marie se v devatenácti, v únoru 1853, provdala za chalupníka
+[Tomáše Balíka](/osoba/tomas-balik-1826/) do Svučic. Pozdější přípisek u jejího křtu uvádí datum úmrtí 26. ledna
+1920; kdyby se potvrdil, dožila se 86 let.
+
+## Heverové přišli od Březnice
+Ve starém zápisu sňatku z roku 1837, psaném kurentem, jsme jméno otce prapradědečka
+[Martina Hevery](/osoba/martin-hevera-1801/) četli „Matěj (?)“. Křest jeho dcery Františky z roku 1852 je ale psán
+čitelnou latinkou a říká jasně: Martin byl synem [Vojtěcha Hevery](/osoba/vojtech-hevera/), chalupníka
+z **Drahenic čp. 4** – vesnice u Březnice, tehdy v Plzeňském kraji a na březnickém panství. Martin se do Svučic
+přiženil a v roce 1852 bydlel v domku tchána, domkáře Jana Štěpána (čp. 44). Pro prababičku
+[Marii Heverovou](/osoba/marie-heverova/) to dává stopu: v Pohoří se nenarodila, mohla se narodit právě u Březnice.

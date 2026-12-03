@@ -745,15 +745,17 @@ P = {
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854"],
               note="Matka Tomáše Balíka (č. 60) a Kateřiny Balíkové; příjmení „Šimonová“ shodně ve dvou zápisech "
                    "1853 a 1854."),
-    122: dict(n="František Zajíček", y="† před 1853", st="doc",
-              f=["sedlák v Mišovicích čp. 12 (1833, 1837)", "postavení: zámožný – sedlák, statek Mišovice čp. 12",
-                 "syn Jana Zajíčka, sedláka z Mišovic", "† před 7. 2. 1853"],
+    122: dict(n="František Zajíček", y="† 1841/1842", st="doc",
+              f=["sedlák v Mišovicích čp. 12 (1833–1839)", "postavení: zámožný – sedlák, statek Mišovice čp. 12",
+                 "syn Jana Zajíčka, sedláka z Mišovic", "† mezi 2/1839 a 27. 1. 1842 (syn František se narodil už po jeho smrti)"],
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_krest_marie_zajickova_1833",
-                 "pohori_krest_augustin_zajicek_1837"],
-              note="Otec Marie Zajíčkové (č. 61) podle jejího sňatku 1853 – sedlák, tedy majitel celého statku. "
-                   "Křty dětí 1833 a 1837 jmenují jeho rodiče Jana Zajíčka a Marii roz. Hrůzovou (?). Další děti "
-                   "Zajíčků z Mišovic jsou v rejstříku 1838–1855 (Josef, Terezie, František, Matěj…), ale v Mišovicích "
-                   "bylo víc rodin Zajíčků – zatím neověřeno, které jsou jeho."),
+                 "pohori_krest_augustin_zajicek_1837", "pohori_krest_terezie_zajickova_1839",
+                 "pohori_krest_frantisek_zajicek_1842"],
+              note="Otec Marie Zajíčkové (č. 61) – sedlák, tedy majitel celého statku Mišovice čp. 12. Křty dětí "
+                   "jmenují jeho rodiče Jana Zajíčka a Marii roz. Hrůzovou (?). Děti v Pohoří: Marie 1833, Augustin "
+                   "1837 (zemřel), Terezie 1839, František 27. 1. 1842 – u něj je otec zapsán už s křížkem, zemřel "
+                   "tedy nejpozději v lednu 1842 (úmrtí hledat v Pohoří Z kn. 13, 1840–1842). Zajíčkovi z Mišovic "
+                   "čp. 4 (Václav) jsou jiná rodina."),
     123: dict(n="Marie Škvárová (?)", y="† před 1853", st="doc",
               f=["ze Svučic čp. 10", "dcera sedláka Jana Škváry (?) ze Svučic", "† před 7. 2. 1853"],
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_krest_marie_zajickova_1833",
@@ -1047,6 +1049,13 @@ SIDE = [
          t="Mladší bratr prapraprababičky Marie Zajíčkové – narozen v lednu 1837 na statku v Mišovicích čp. 12. Křížek "
            "u jména v křestní knize znamená, že zemřel, nejspíš jako malé dítě.",
          r=["pohori_krest_augustin_zajicek_1837"]),
+    dict(k=61, n="Terezie Zajíčková (* 1839)",
+         t="Mladší sestra prapraprababičky Marie Zajíčkové – narozena v únoru 1839 na statku v Mišovicích čp. 12.",
+         r=["pohori_krest_terezie_zajickova_1839"]),
+    dict(k=61, n="František Zajíček (1842)",
+         t="Nejmladší bratr prapraprababičky Marie Zajíčkové – narodil se 27. 1. 1842 už po smrti otce, sedláka "
+           "Františka, a dostal jméno po něm. Sám zemřel jako malé dítě (přípisek 4. března, rok nejistý).",
+         r=["pohori_krest_frantisek_zajicek_1842"]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte

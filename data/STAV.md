@@ -100,7 +100,15 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 poledne, 3. kolo):** 111 osob, 105 zápisů, 25 svazků, deník ř. 1–73;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 111 osob, 107 zápisů, 25 svazků, deník ř. 1–74;
+  - **Hotovo 3. 12. (deník ř. 74) – další děti Františka Zajíčka (č. 122), Mišovice čp. 12:** Terezie * 10. 2. 1839
+    (sn. 60), **František * 27. 1. 1842 (sn. 86) – otec už s křížkem → č. 122 † mezi 2/1839 a 27. 1. 1842**;
+    synek † 4. 3. 1843 (?). Josef pag. 49 (1838) a Terezie pag. 68 (1840) jsou z Mišovic **čp. 4** (Václav Zajíček) –
+    jiná rodina; Zajíčkové v rejstříku po 1842 nejsou děti č. 122. Dvě nové zajímavosti (Zajíček, Heverové z Drahenic).
+  - **Další krok:** úmrtí č. 122 v Pohoří Z kn. 13 (1808–1859, asi id 6558) – roky 1839–1842, nejlépe přes rejstřík
+    zemřelých v indexu kn. 17 (id 6562); úmrtí Marie Balíkové roz. Zajíčkové 26. 1. 1920 (Pohoří Z, mladší kniha);
+    Hevera Josef pag. 317 (1869/70); sňatek č. 24 × Barbora Tuháčková – fara Uzeniček.
+- **Stav 3. 12. 2026 poledne (3. kolo, část 1):** 111 osob, 105 zápisů, 25 svazků, deník ř. 1–73;
   - **Hotovo 3. 12. (deník ř. 71–73) – křty z Pohoří N kn. 7 (1832–1873, id 6552, snímek = pagina; rejstřík
     narozených v indexu kn. 17: H sn. 10–12, Z sn. 34–35, W sn. 32):** **Marie Zajíčková (č. 61) * 17. 2. 1833
     Mišovice čp. 12** (přípisek „† 26/1 1920“ – ověřit v Z), bratr Augustin 1837 → **8. generace: č. 244–247**
