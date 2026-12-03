@@ -224,8 +224,9 @@ Lokabauerová“. I ona tehdy potřebovala povolení, protože jí bylo teprve j
 ## Sedlák z Mišovic, který se nedožil narození syna
 Prapraprababička [Marie Zajíčková](/osoba/marie-zajickova-1833/) se narodila 17. února 1833 na selském statku
 v Mišovicích čp. 12. Její otec, sedlák [František Zajíček](/osoba/frantisek-zajicek/), měl s manželkou Marií ještě
-syna Augustina (1837), který brzy zemřel, a dceru Terezii (1839). V lednu 1842 se narodil další syn a dostal jméno
-po otci, protože ten už nežil: v křestní knize je před jménem otce křížek. Ani malý František se nedožil dospělosti.
+syna Augustina (1837), který brzy zemřel, a dceru Terezii (1839). Sedlák František zemřel 14. prosince 1841,
+ve 44 letech – kniha zemřelých uvádí nejspíš mrtvici. O šest týdnů později, 27. ledna 1842, se narodil syn a dostal
+jméno po otci; v křestní knize je před jménem otce už křížek. Malý František zemřel v březnu 1843, ve 13 měsících.
 Vdova zůstala na statku se dvěma dcerami. Marie se v devatenácti, v únoru 1853, provdala za chalupníka
 [Tomáše Balíka](/osoba/tomas-balik-1826/) do Svučic. Pozdější přípisek u jejího křtu uvádí datum úmrtí 26. ledna
 1920; kdyby se potvrdil, dožila se 86 let.
