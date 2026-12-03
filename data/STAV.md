@@ -99,6 +99,20 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 5. Ke každému novému zápisu: výřez (`tools/vyrez.py`), rámeček (`tools/ramecek.py`) a přepis s překladem.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
+## FamilySearch – záložní cesta k matrikám (od 3. 12. 2026)
+Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysearch.org/cs/home/portal/ jsem tam přihlášený“
+(3. 12. 2026).
+- **Jen čtení.** Do FamilySearch nic nezapisovat: žádné osoby ani úpravy ve Family Tree, žádný GEDCOM, žádné zprávy
+  jiným uživatelům, žádné změny nastavení účtu. Naše data nesmí jít ven.
+- **Hlavní cestou zůstává DigiArchiv** (rejstříky, lepší skeny). FamilySearch použít, když DigiArchiv blokuje, když
+  tam kniha není, nebo pro porovnání špatně čitelného zápisu (doporučení, Tomáš ho může změnit).
+- Postup podle skillu (`portaly.md`, sekce FamilySearch): katalog po farách (autor „State Regional Archive. Třeboň“),
+  jen konkrétní snímky, žádné hromadné procházení – na rychlé dotazy přijde 429 a blokace.
+- Tomášovy otevřené karty neměnit; pracovat v nové kartě a pak ji zavřít.
+- Stažení snímku (Download do `~/Downloads`) vždy nejdřív odsouhlasit s Tomášem; přesouvat jen soubor s očekávaným
+  názvem.
+- Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
+
 ## Rozpracováno (aktualizovat průběžně)
 - **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 115 osob, 138 zápisů, 28 svazků, deník ř. 1–84;
   - **Hotovo 3. 12. (deník ř. 84) – všechny děti Tomáše Balíka st. a Kateřiny (Svučice čp. 24):** Matěj 1813,
