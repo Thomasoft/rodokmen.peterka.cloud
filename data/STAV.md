@@ -44,6 +44,9 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   commit (viz Git výše).
 - **Rozhodnuto (Tomáš 3. 12. 2026: „Ano, ponechat“):** zmínka o sebevraždě Jana Balíka († 31. 8. 1896, SIDE k=30)
   na webu **zůstává** ve stávající ohleduplné formě. Znovu se na to neptat; text nezostřovat ani nerozvádět.
+- **Rozhodnuto (Tomáš 3. 12. 2026: „Ano, ukázat“):** příčina úmrtí **Petra Balíka (č. 30, † 21. 8. 1941)** – kornatění
+  tepen a stáří – je na webu i na jeho kartě (`web.json` → `citlive_schvaleno`). Platí **jen pro něj**; u dalších
+  úmrtí mladších než 100 let příčinu na kartu nedávat a ptát se, dokud Tomáš neřekne obecné pravidlo.
 - `./nasadit_nuc.sh` si před sestavením stáhne z NUCu **`data/potomci.json`** (příznak „🔎 Hledat potomky“, který
   rodina zapíná na stránce osoby; na NUCu `/var/www/rodokmen.peterka.cloud/stav/potomci.json`, API `nuc/potomci.php`,
   v `nuc-nginx.conf` `location = /api/potomci`). Aktuální stav: `ssh nuc cat /var/www/rodokmen.peterka.cloud/stav/potomci.json`.

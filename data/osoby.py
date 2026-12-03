@@ -589,7 +589,7 @@ P = {
              f=["* 29. 6. 1868 Svučice čp. 24", "× 7. 2. 1898 Čimelice, Anna Varhaníková; ženichovi 29 let",
                 "chalupník ve Svučicích čp. 24 (1898, 1901, 1928)", "rolník ve Svučicích čp. 24 (1941)",
                 "postavení: střední – chalupník ve Svučicích čp. 24",
-                "† 21. 8. 1941 Svučice čp. 24, 73 let",
+                "† 21. 8. 1941 Svučice čp. 24, 73 let, příčina: kornatění tepen a stáří (arteriosclerosis, marasmus senilis)",
                 "význam: celý život na rodné chalupě ve Svučicích čp. 24, kde byl chalupníkem už jeho otec Tomáš"],
              r=["pohori_snatek_jan_ceska_ruzena_balikova_1928", "pohori_krest_ruzena_balikova_1901",
                 "pohori_krest_petr_balik_1868", "cimelice_snatek_petr_balik_anna_varhanikova_1898", "pohori_umrti_petr_balik_1941"],
