@@ -100,7 +100,15 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 115 osob, 126 zápisů, 28 svazků, deník ř. 1–83;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 115 osob, 138 zápisů, 28 svazků, deník ř. 1–84;
+  - **Hotovo 3. 12. (deník ř. 84) – všechny děti Tomáše Balíka st. a Kateřiny (Svučice čp. 24):** Matěj 1813,
+    Jan 1814, Marie 1817, Barbora 1819, Anna 1822, Tomáš 1824, Kateřina 1827 († 1829), Kateřina 1830, Františka 1832
+    († 1/1837), Martin († 12/1836, 5 neděl) → SIDE k=60; zajímavost „Deset dětí z chalupy ve Svučicích“. Ignác 1826,
+    Václav 1827, Matěj 1831 jsou děti bratra Josefa (čp. 50). Příjmení Lidmily (č. 241): u Tomášových dětí Šálková (?),
+    u Josefových Myšková. Č. 243 Marie Zajíčková byla z Mišovic (ne z Minic) – možná sestra Jana Zajíčka (č. 244),
+    nedoloženo. **Další krok tady:** N kn. 7 (id 6552) – Antonín 1833 (pag. 3), Anna asi 1836 (pag. 29), křest
+    Martina asi 11/1836 (pag. 33); sňatky Matěje, Jana, Marie, Barbory a Anny Balíkových (index oddaných B, sn. 68);
+    křest Marie Zajíčkové (č. 243) asi 1765–1775 a Tomáše st. asi 1790 – knihy před 1808 bez rejstříku.
   - **Hotovo 3. 12. (deník ř. 83) – rodiče Tomáše Balíka st.:** křest dcery Kateřiny 29. 1. 1830 (N kn. 6 sn. 119)
     jmenuje **† Jana Balíka, chalupníka ze Svučic (č. 240), a † Lidmilu roz. Šálkovou / Myškovou (?) (č. 241)**;
     Jan nejspíš **† 14. 4. 1811 Svučice čp. 24, asi 60 let** (Z kn. 13 sn. 8). Bratr Josef Balík, vysloužilý voják
