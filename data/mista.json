@@ -113,7 +113,10 @@
  },
  "Hošovice": {
   "re": "Hošov",
-  "dotaz": "Hošovice, Česko"
+  "dotaz": "Hostišovice, okres Strakonice",
+  "lat": 49.4911,
+  "lon": 13.9178,
+  "osm": "Hostišovice, Závišín, Bělčice, okres Strakonice, Jihočeský kraj, Česko"
  },
  "Uzeničky": {
   "re": "Uzenič",

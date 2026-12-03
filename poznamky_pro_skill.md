@@ -199,3 +199,16 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   než se zápis prohlásí za „nenalezený“.
 - **„Dcera z levého lože“ (1826):** starší český výraz pro nemanželské dítě; vysvětlil, proč otec matky chybí ve všech
   zápisech. Návrh do `matriky.md` → slovníček: „z levého lože / levoboček“ = nemanželský.
+- **Kniha oddaných po obcích, ale ne lineárně (3. 12. 2026, Černívsko O kn. 7, SOA Třeboň):** oddíly obcí se v knize
+  střídají a jedna obec má i dva úseky; záložka POPIS na DigiArchivu jen vyjmenuje obce, rejstřík ani mapa knihy
+  tam nejsou. Ze dvou rychle přečtených snímků jsem odvodil „oddíl Uzeničky končí 1830“ a „sn. 30–31 = Hošovice
+  1820–1823“ – obojí špatně (rok 1833 přečtený jako 1823). Sňatek, který jsem tím „vyloučil“, pak ležel o 8 snímků
+  dál. Návrh do `matriky.md`: u knih po obcích si nejdřív projít nadpisy obcí a první/poslední rok **každého**
+  snímku (mapa knihy), a teprve pak psát „v knize není“; letopočet ověřit ve zvětšení (2/3 a 3/8 v kurentu splývají).
+- **Formule „vlastní syn / vlastní dcera“** (Černívsko 1807–1830) znamená jen „syn / dcera“, ne zdůraznění manželského
+  původu – i u nemanželského Jana „vlastní syn Doroty Sedláčkové“ bez otce. Návrh do slovníčku `matriky.md`.
+- **Vojenské povolení ke sňatku (1825, 1854):** ve sloupci povolení „Von k. k. Infanterie Regiments … Commando, dato …,
+  No. …“ prozradí, že ženich byl voják, i když je jeho stav v hlavním sloupci nečitelný. Návrh do `matriky.md`.
+- **Hošovice = úředně Hostišovice (obec Bělčice):** `mista.py pridej "Hošovice" "Hošov" "Hostišovice, okres Strakonice"`
+  – nářeční/starý tvar v matrice a úřední název se liší; Nominatim našel jen úřední. Návrh do `mista.py` nápovědy:
+  zkusit i tvar ze záložky POPIS (DigiArchiv tam uvádí úřední názvy obcí).

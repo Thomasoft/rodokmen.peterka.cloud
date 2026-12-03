@@ -588,18 +588,23 @@ P = {
     56: dict(n="Jan Češka", y="* 1838", st="doc",
              f=["* 3. 11. 1838 Svučice čp. 40",
                 "syn Josefa Češky, domkáře ve Svučicích čp. 40, a Anny Sedláčkové z Černívska (křest 1838)",
-                "služebný v Uzeničkách čp. 6 (1865)", "služebný ve dvoře Ostrov čp. 5 (1889), domovské právo ve Svučicích čp. 40",
+                "× 1. 2. 1864 Černívsko, Marie Maňásková z Uzeniček čp. 19 (ženichovi zapsáno 31 let, správně 25)",
+                "služebný v Uzeničkách čp. 6 (1864, 1865)", "služebný ve dvoře Ostrov čp. 5 (1889), domovské právo ve Svučicích čp. 40",
                 "postavení: chudší – služebný na panském dvoře"],
-             r=["pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
+             r=["pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "cernivsko_snatek_jan_ceska_marie_manaskova_1864"],
              note="Otec Václava Češky (č. 28). Narodil se 3. 11. 1838 ve Svučicích čp. 40 Josefu Češkovi a Anně, "
                   "dceři Doroty Sedláčkové z Černívska – tedy stejným rodičům jako Václav Češka (č. 24) z druhé větve, "
                   "takže Jan je jeho bratr a Josef s Annou (č. 48 a 49) jsou v rodokmenu dvakrát. Do čp. 40 měl domovské "
                   "právo ještě v roce 1889. Při křtu syna Václava 1865 v Uzeničkách farář jako Janovu matku zapsal "
-                  "„Dorotu roz. Sedláčkovou z Černívska čp. 4“ – nejspíš zaměnil Annu s její matkou Dorotou. Jeho sňatek "
-                  "s Marií Maňáskovou není v Pohoří 1858–1901 ani v Černívsku v oddílu Uzenice 6/1858 – 1/1865."),
-    57: dict(n="Marie Maňásková", y="", st="doc",
-             f=["z Uzeniček čp. 19", "dcera Matěje Maňásky, obuvníka z Uzeniček čp. 19, a Kateřiny roz. Řyno…pa (?) (podle křtu syna 1865)"],
-             r=["cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
+                  "„Dorotu roz. Sedláčkovou z Černívska čp. 4“ – nejspíš zaměnil Annu s její matkou Dorotou. Stejně ji "
+                  "týž farář (Jakub Wenzl) zapsal už při Janově sňatku s Marií Maňáskovou 1. 2. 1864 v Černívsku "
+                  "(O kn. 7, fol. 38, oddíl Uzeničky) – ženich tam byl „služebný v Uzeničkách čp. 6“ a zapsali mu "
+                  "31 let místo 25. K sňatku dal povolení c. k. úřad v Březnici."),
+    57: dict(n="Marie Maňásková", y="asi 1837", st="doc",
+             f=["* asi 1837 (27 let při sňatku 1. 2. 1864)", "z Uzeniček čp. 19",
+                "× 1. 2. 1864 Černívsko, Jan Češka, služebný v Uzeničkách čp. 6",
+                "dcera Matěje Maňásky, obuvníka z Uzeniček čp. 19, a Kateřiny roz. Řynoha (?) (sňatek 1864; křest syna 1865 „Řyno…pa“)"],
+             r=["cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "cernivsko_snatek_jan_ceska_marie_manaskova_1864"],
              note="Matka Václava Češky (č. 28); podle jeho křtu 1865 a sňatku 1889. Její otec Matěj Maňásek byl "
                   "obuvníkem (ševcem) v Uzeničkách čp. 19; rodné příjmení matky Kateřiny se nedá spolehlivě přečíst. "
                   "Za kmotru synovi šla Anna Maňásková, žena krejčího (?) Vojtěcha Maňásky z Uzeniček čp. 2 – nejspíš příbuzná."),
@@ -696,14 +701,17 @@ P = {
               f=["z Olešníku čp. 4"],
               r=["zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
               note="Manželka Matouše Ježka (č. 182), matka Johanny (č. 91); podle křtu pravnuka Františka 1877."),
-    48: dict(n="Josef Češka", y="? – před 1857", st="doc",
-             f=["domkář ve Svučicích čp. 40", "postavení: chudší – domkář ve Svučicích čp. 40",
+    48: dict(n="Josef Češka", y="asi 1796 – před 1857", st="doc",
+             f=["* asi 1796 (29 let při sňatku 1825)",
+                "× 11. 10. 1825 Černívsko, Anna Sedláčková z Hošovic čp. 29 (svatba ve faře nevěsty)",
+                "1825 voják (?) – ke sňatku svolení c. k. pěšího pluku (?) z 27. 7. 1825, č. 6199",
+                "domkář ve Svučicích čp. 40", "postavení: chudší – domkář ve Svučicích čp. 40",
                 "1826 a 1828 u jména zkratka „… kn. mysliv…“ (?) – snad služba u knížecích myslivců; 1831 a 1838 domkář",
                 "děti: Josef (* asi 1822), Marie (* 1826), Václav (* 1828), Anna (* 1831), Jan (* 1838), Tomáš",
                 "žil ještě 31. 1. 1854 (sňatek syna Josefa)", "zemřel před 22. 9. 1857"],
              r=["pohori_krest_josef_ceska_1888", "pohori_krest_vaclav_ceska_1857",
                 "pohori_snatek_tomas_ceska_anna_brozakova_1871", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_maria_ceskova_1859", "pohori_krest_jan_ceska_1853",
-                "pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831"],
+                "pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825", "cernivsko_snatek_jan_ceska_marie_manaskova_1864"],
              note="Děd Josefa Češky (č. 12) z otcovy strany a zároveň praděd Václava Češky (č. 28) – v rodokmenu je "
                   "dvakrát (také jako č. 112), protože jeho synové Václav (č. 24) a Jan (č. 56, * 1838) jsou předky "
                   "dědečka Jiřího i babičky Marty. Byl synem † Martina Češky, domkáře ze Svučic, a † Anny (křest syna "
@@ -711,18 +719,23 @@ P = {
                   "vnuka Václava 22. 9. 1857 už ne (křížek před jménem), stejně ve sňatku syna Tomáše 1871. Synové: "
                   "Josef (* asi 1822, voják, × 1854 Kateřina Balíková), Václav (č. 24), Jan (č. 56) a Tomáš (1871 do Vejšic). "
                   "Josef Češka, domkář ve Svučicích čp. 40, se ženou Kateřinou Balíkovou z let 1879–1888 je tedy "
-                  "jeho syn Josef (sňatek 1854). Vlastní sňatek s Annou Sedláčkovou v Pohoří 1808–1857 není (rejstřík "
-                  "C/Č, deník ř. 69) – nejspíš ve faře nevěsty (Hošovice / „Černíšek“ = Černívsko ?) nebo před 1808. "
+                  "jeho syn Josef (sňatek 1854). Sňatek s Annou Sedláčkovou byl ve faře nevěsty: 11. 10. 1825 v Černívsku "
+                  "(O kn. 7, oddíl Hošovice) – proto v Pohoří chyběl (deník ř. 69, 94). Josef tehdy sloužil u vojska "
+                  "a ke sňatku potřeboval svolení pluku. Syn Josef (* asi 1822 podle věku při sňatku 1854) by se tak "
+                  "narodil před svatbou rodičů – viz Otevřené otázky. "
                   "Stopa k původu: Anna Češková (asi 1794–1856), žena Josefa Balíka ze Svučic, byla dcerou † Antonína "
                   "Češky, sedláka z Drahenic čp. 16 (sňatek jejího syna Matěje 1862) – vztah k Josefovi nezjištěn."),
-    49: dict(n="Anna Sedláčková", y="? – před 1857", st="doc",
-             f=["z Černívska, panství Drahenice (1838), z Hošovic, okres blatenský (1826, 1828, 1857; 1888 „Hošovice čp. 29“)",
+    49: dict(n="Anna Sedláčková", y="asi 1804 – před 1854", st="doc",
+             f=["* asi 1804 (21 let při sňatku 1825)",
+                "× 11. 10. 1825 Černívsko, Josef Češka ze Svučic čp. 40 (nevěsta z Hošovic čp. 29, sňatek povolila matka)",
+                "z Černívska, panství Drahenice (1838), z Hošovic, okres blatenský (1826, 1828, 1857; 1888 „Hošovice čp. 29“)",
+                "bratr nejspíš Jan (* asi 1799, × 1824 z Hošovic čp. 29, rovněž syn Doroty Sedláčkové)",
                 "nemanželská dcera Doroty Sedláčkové („dcera z levého lože“, křest dcery Marie 1826); otec v žádném zápisu neuveden",
                 "dcera † Doroty Sedláčkové z Černívska (křest syna Jana 1838)", "zemřela před 31. 1. 1854",
                 "jméno: Anna (zápisy 1838, 1853, 1854, 1857, 1859, 1871, 1888), jednou omylem Dorota (křest vnuka Václava 1865)"],
              r=["pohori_krest_josef_ceska_1888", "pohori_krest_vaclav_ceska_1857",
                 "pohori_snatek_tomas_ceska_anna_brozakova_1871", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_maria_ceskova_1859", "pohori_krest_jan_ceska_1853",
-                "pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831"],
+                "pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825", "cernivsko_snatek_jan_ceska_marie_manaskova_1864"],
              note="Babička Josefa Češky (č. 12) z otcovy strany a zároveň prababička Václava Češky (č. 28) – v rodokmenu "
                   "je dvakrát (také jako č. 113). Dvě podoby jména: všechny zápisy z fary Pohoří ji jmenují Anna – křest "
                   "syna Jana 1838 („Anna, dcera po † Dorotě Sedláčkové z Černíska, panství Drahenického“), křty vnuků "
@@ -1124,18 +1137,20 @@ P = {
               f=["z Mirovic (?)"], r=["mirovice_krest_vojtech_vojcek_1856"],
               note="Matka Anny Kulasové (č. 55); podle křtu vnuků 1856, příjmení i obec čteny nejistě."),
     114: dict(n="Matěj Maňásek", y="", st="doc",
-              f=["obuvník v Uzeničkách čp. 19 (1865)"], r=["cernivsko_krest_vaclav_ceska_1865"],
+              f=["obuvník v Uzeničkách čp. 19 (1864, 1865)", "žil ještě 1. 2. 1864 (sňatek dcery Marie, bez křížku)"], r=["cernivsko_krest_vaclav_ceska_1865", "cernivsko_snatek_jan_ceska_marie_manaskova_1864"],
               note="Otec Marie Maňáskové (č. 57) a pradědeček Václava Češky (č. 28); podle křtu vnuka 1865. "
                    "Švec v Uzeničkách (fara Černívsko). V Uzeničkách čp. 2 žil tehdy krejčí (?) Vojtěch Maňásek, "
                    "v Uzenicích čp. 18 František Maňásek – příbuzenství nezjištěno."),
     115: dict(n="Kateřina", y="", st="doc",
-              f=["z Uzeniček"], r=["cernivsko_krest_vaclav_ceska_1865"],
+              f=["z Uzeniček", "rodné příjmení snad Řynoha (?) (sňatek dcery 1864), 1865 „Řyno…pa“ (?)"], r=["cernivsko_krest_vaclav_ceska_1865", "cernivsko_snatek_jan_ceska_marie_manaskova_1864"],
               note="Matka Marie Maňáskové (č. 57); podle křtu vnuka Václava 1865. Rodné příjmení je v zápisu "
                    "nečitelné (začíná asi „Řyno…“)."),
     96: dict(n="Martin Češka", y="† před 1831", st="doc",
-             f=["domkář ve Svučicích", "žil ještě 21. 9. 1828 (křest vnuka Václava)",
+             f=["domkář ve Svučicích, panství drahenické",
+                "11. 10. 1825 povolil synu Josefovi sňatek (Černívsko)",
+                "žil ještě 21. 9. 1828 (křest vnuka Václava)",
                 "† mezi zářím 1828 a podzimem 1830 (křest vnuka Martina, syna Vojtěcha, Pohoří N kn. 6, fol. 120)"],
-             r=["pohori_krest_jan_ceska_1838", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831"],
+             r=["pohori_krest_jan_ceska_1838", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825"],
              note="Otec Josefa Češky (č. 48); podle křtu vnuka Jana 1838 („syn po † Martinovi Češkovi, domkáři ze "
                   "Svučic“). Stejné rodiče uvádí i křest Jana, syna Vojtěcha Češky ze Svučic čp. 38, z 18. 11. 1834 – "
                   "Vojtěch byl tedy Josefův bratr. Martin je společný předek obou větví Češků (dědečka Jiřího "
@@ -1144,20 +1159,24 @@ P = {
                   "a vnučky Anny 1831 už s křížkem."),
     97: dict(n="Anna", y="† před 1828", st="doc",
              f=["ze Svučic", "žila ještě na jaře 1826 (křest vnučky Marie)", "† před 21. 9. 1828 (křest vnuka Václava)"],
-             r=["pohori_krest_jan_ceska_1838", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831"],
+             r=["pohori_krest_jan_ceska_1838", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825"],
              note="Matka Josefa Češky (č. 48), žena Martina Češky (č. 96); podle křtů vnoučat 1826–1838. Rodné příjmení "
                   "je ve všech zápisech špatně čitelné – začíná na „Šr…“ (1828 snad „Šrámovy“); jednou (1827, křest "
-                  "vnuka Františka Xavera) snad omylem „Dorota“."),
+                  "vnuka Františka Xavera) snad omylem „Dorota“. Ve sňatku syna Josefa 1825 ji snad jmenuje pozdější "
+                  "vpisek přes zápis („a matky … Anny rozené Šr…“ ?) – čtení nejisté."),
     99: dict(n="Dorota Sedláčková", y="† před 1831", st="doc",
-             f=["z Černívska, panství Drahenice", "domkářka v Hošovicích (1826, 1828)",
+             f=["z Černívska, panství Drahenice", "domkářka v Hošovicích, nejspíš čp. 29 (1824, 1825, 1826, 1828)",
                 "matka nemanželské dcery Anny (č. 49) – „dcera z levého lože“ (1826)",
+                "děti: Jan (* asi 1799, × 26. 10. 1824 Kateřina z Chobotu), Anna (* asi 1804, č. 49)",
+                "povolila sňatek synu Janovi (1824) i dceři Anně (11. 10. 1825)",
                 "žila ještě 21. 9. 1828 (křest vnuka Václava)", "† před jarem 1831 (křest vnučky Anny)"],
-             r=["pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831"],
+             r=["pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825", "cernivsko_snatek_jan_sedlacek_1824", "cernivsko_snatek_jan_ceska_marie_manaskova_1864"],
              note="Matka Anny Sedláčkové (č. 49); podle křtu vnuka Jana 1838 („Anna, dcera po † Dorotě Sedláčkové "
                   "z Černíska, panství Drahenického“). Otce Anny žádný zápis neuvádí, protože se Anna narodila mimo "
                   "manželství: křest vnučky Marie 1826 píše „Anna, dcera z levého lože Doroty rozené Sedláčkovy "
-                  "z Hošovic“. V letech 1826–1828 žila jako domkářka v Hošovicích (sousední ves Černívska, stejná "
-                  "fara), na jaře 1831 už nežila. Její jméno se omylem objevilo i při křtu pravnuka Václava 1865, kde "
+                  "z Hošovic“. V letech 1824–1828 žila jako domkářka v Hošovicích (sousední ves Černívska, stejná "
+                  "fara), z domku čp. 29 se 1824 ženil syn Jan (otec rovněž neuveden) a 1825 vdávala dcera Anna; "
+                  "oběma dávala svolení jen matka. Na jaře 1831 už nežila. Její jméno se omylem objevilo i při křtu pravnuka Václava 1865, kde "
                   "je zapsána jako Janova matka."),
 }
 
@@ -1424,6 +1443,12 @@ SIDE = [
            "V letech 1879–1888 se objevuje jako domkář ve Svučicích čp. 40 se ženou Kateřinou Balíkovou; tužková "
            "poznámka u sňatku zmiňuje řízení o prohlášení za mrtvého z roku 1889.",
          r=["pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_jan_ceska_1853"]),
+    dict(k=49, n="Jan (Sedláček ?) (* asi 1799)",
+         t="Nejspíš starší bratr prapraprababičky Anny Sedláčkové – „vlastní syn Doroty Sedláčkové, domkářky "
+           "z Hošovic“, otec v zápisu neuveden. 26. 10. 1824 se ve 25 letech oženil v Černívsku s Kateřinou "
+           "z Chobotu čp. 2; svolení dávala matka. Bydlel v Hošovicích čp. 29 – ve stejném domku, ze kterého se "
+           "o rok později vdávala Anna. Příjmení v zápisu výslovně není, další osud nezjištěn.",
+         r=["cernivsko_snatek_jan_sedlacek_1824"]),
     dict(k=60, n="Kateřina Balíková (* 1830)",
          t="Sestra praprapradědečka Tomáše Balíka – dcera chalupníka Tomáše Balíka ze Svučic čp. 24 a Kateřiny "
            "Sýkorové, narozená 29. 1. 1830 (jméno dostala po sestře, která zemřela v září 1829). 31. 1. 1854 se "
@@ -1637,11 +1662,18 @@ ISSUES = [
      "Jiří a Marta tedy měli společné předky Josefa a Annu (pro Tomáše praprapradědeček a prapraprababička),"
      "v rodokmenu jsou dvakrát (č. 48 = 112, 49 = 113). Dosvědčuje to i domovské právo Jana v čp. 40 (1889) "
      "a svědek Tomáš Češka z Vejšic, Josefův syn, na svatbě Janova syna Václava. Rodina o příbuzenství nevěděla. "
-     "Janův sňatek s Marií Maňáskovou zatím nenalezen."),
+     "Janův sňatek s Marií Maňáskovou: 1. 2. 1864 v Černívsku (O kn. 7, fol. 38; i tam farář zapsal matku "
+     "jako Dorotu). Sňatek Josefa a Anny: 11. 10. 1825 v Černívsku (deník ř. 94)."),
     ("Je Dorota Sedláčková (matka Jana Češky podle křtu 1865) táž osoba jako Anna Sedláčková (č. 49)?",
      "Vyřešeno (Tomáš 3. 12. 2026: „spoj to, pokud to bude pravda“): Janova matka je Anna – křest Jana 1838 ji "
      "zapisuje jako „Annu, dceru po † Dorotě Sedláčkové z Černíska“. Dorota byla tedy Annina matka (č. 99) "
      "a farář v Uzeničkách 1865 jména zaměnil. Spojeno přes SAME (112 → 48, 113 → 49)."),
+    ("Narodil se Josef Češka mladší (* asi 1822) před svatbou rodičů?",
+     "Otevřené: rodiče Josef Češka a Anna Sedláčková se brali až 11. 10. 1825 (Černívsko), syn Josef měl ale "
+     "při sňatku 31. 1. 1854 udáno 32 let (* asi 1822). Buď se narodil před svatbou (a sňatkem byl legitimován), "
+     "nebo je věk ve sňatku 1854 nepřesný – ty bývají. V rejstříku narozených Pohoří C/Č 1822–1832 Josef není "
+     "(deník ř. 92) – rozhodne jeho křest, hledat v Černívsku (Hošovice čp. 29) 1820–1825, nejspíš jako syn "
+     "svobodné Anny Sedláčkové."),
     ("Kde jsou „Rástely“, odkud byla Marie Šatavová (?) (č. 59)?",
      "Hypotéza: Ráztely u Mirovic (fara Mirovice) – ale sňatek 1889 píše „vše politický okres Blatná“, kdežto "
      "Ráztely patřily asi k Písku. V knize oddaných Mirovice 1836–1879 jsme oddíl Ráztely zatím nenašli (deník ř. 91)."),

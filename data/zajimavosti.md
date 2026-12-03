@@ -64,7 +64,7 @@ si tu vzal dvacetiletou Annu.
 Dědeček [Jiří Češka](/osoba/jiri-ceska-1928/) a babička [Marta](/osoba/marta-ceskova-1933/) byli oba Češkové.
 Rodina tvrdila, že spolu příbuzní nebyli – matriky ale ukázaly, že měli společné předky. Rozhodl zápis
 ze 3. listopadu 1838. Toho dne se ve Svučicích v domku čp. 40 narodil [Jan Češka](/osoba/jan-ceska-1838/),
-Martin pradědeček. Jeho rodiče [Josef Češka](/osoba/josef-ceska/) a [Anna Sedláčková](/osoba/anna-sedlackova/)
+Martin pradědeček. Jeho rodiče [Josef Češka](/osoba/josef-ceska-1796/) a [Anna Sedláčková](/osoba/anna-sedlackova-1804/)
 z Černívska jsou titíž, kterým se narodil i [Václav Češka](/osoba/vaclav-ceska-1828/), dědeček Jiřího. Jiřího dědeček
 a Martin pradědeček tedy byli bratři. Jiřího tatínek Josef a Martin dědeček Václav byli bratranci a Jiří
 s Martiným tatínkem bratranci z druhého kolene. Josef s Annou jsou proto v rodokmenu dvakrát – jednou za
@@ -74,11 +74,13 @@ rodiče, domkář [Martin Češka](/osoba/martin-ceska/) a jeho žena Anna ze Sv
 Cestou se vyjasnila i malá záhada. Když se v roce 1865 v Uzeničkách u Blatné narodil Janův syn
 [Václav](/osoba/vaclav-ceska-1865/), farář zapsal jako Janovu matku „Dorotu Sedláčkovou“. Janův vlastní křest
 ale říká, že jeho maminka Anna byla dcerou [Doroty Sedláčkové](/osoba/dorota-sedlackova/) z Černívska – farář
-tedy jen zaměnil matku s babičkou. Václavova maminka [Marie Maňásková](/osoba/marie-manaskova/) byla dcera ševce
-[Matěje Maňáska](/osoba/matej-manasek/) z Uzeniček čp. 19.
+tedy jen zaměnil matku s babičkou. Václavova maminka [Marie Maňásková](/osoba/marie-manaskova-1837/) byla dcera ševce
+[Matěje Maňáska](/osoba/matej-manasek/) z Uzeniček čp. 19. Jan si ji vzal 1. února 1864 v Černívsku a týž farář
+tam Janovu matku zapsal také jako Dorotu. Jak obě větve Češků vedou ke stejnému páru, ukáže ve
+[stromu](/strom/) obrázek „Jak to je?“ u společných předků.
 
 ## „Dcera z levého lože“
-Proč u [Anny Sedláčkové](/osoba/anna-sedlackova/) žádný zápis neuvádí otce? Odpověď dal křest její dcery
+Proč u [Anny Sedláčkové](/osoba/anna-sedlackova-1804/) žádný zápis neuvádí otce? Odpověď dal křest její dcery
 Marie na jaře 1826 ve Svučicích čp. 40. Farář tam o Anně napsal, že je „dcera z levého lože Doroty rozené
 Sedláčkovy z Hošovic“ – tak se tehdy říkalo dítěti narozenému mimo manželství. Její maminka
 [Dorota Sedláčková](/osoba/dorota-sedlackova/) žila ještě v roce 1828 jako domkářka v Hošovicích, sousední vsi
@@ -87,6 +89,16 @@ kdy zemřeli Josefovi rodiče: babička Anna ze Svučic už tehdy nežila, děde
 zemřel až během dalších dvou let. Josef a Anna měli nejméně šest dětí: Josefa (* asi 1822), Marii (1826),
 Václava (1828), Annu (1831), Jana (1838) a Tomáše. Dcera Anna se podle pozdějšího přípisku u svého křtu
 dožila 87 let.
+
+## Svatba s povolením pluku
+Kde se [Josef Češka](/osoba/josef-ceska-1796/) a [Anna Sedláčková](/osoba/anna-sedlackova-1804/) vzali, dlouho
+nebylo jasné – v Pohoří, kam patřily Svučice, jejich sňatek není. Našel se ve faře nevěsty v Černívsku:
+11. října 1825. Josefovi bylo 29 let a sloužil u vojska, a tak mu nestačilo svolení otce
+[Martina](/osoba/martin-ceska/) – potřeboval i povolení pluku, vydané 27. července 1825. Za jednadvacetiletou
+Annu z Hošovic čp. 29 dávala svolení jen maminka [Dorota](/osoba/dorota-sedlackova/). Ze stejného domku se
+o rok dřív, 26. října 1824, ženil pětadvacetiletý Jan, další Dorotin syn – nejspíš Annin starší bratr, také
+bez zapsaného otce. Vojákem byl později i Josefův stejnojmenný syn, který k sňatku v roce 1854 potřeboval
+svolení velitelství ve Vídni.
 
 ## Dvě rodiny Češků ze sousedních vsí
 Babička [Marta](/osoba/marta-ceskova-1933/) se narodila jako Češková ve Svučicích a vdala se za

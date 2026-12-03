@@ -119,16 +119,17 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 134 osob, 183 zápisů, 38 svazků, deník ř. 1–93;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 134 osob, 186 zápisů, 38 svazků, deník ř. 1–94;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
   - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
     `SAME = {112: 48, 113: 49}`; jejich synové Václav (č. 24) a Jan (č. 56) jsou předci dědy Jiřího i babičky Marty.
     Strom na webu dvojí výskyt zobrazuje (úprava AncestorTree.astro / global.css z jiné session – needitovat).
-  - **Další kolo:** sňatek Josefa Češky × Anny Sedláčkové (asi 1818–1825, nejstarší syn Josef * asi 1822; fara
-    nevěsty Černívsko, **O kn. 7 (id 2616) oddíl Hošovice sn. 30–55**, sn. 30 = 1820–21; v Pohoří 1808–1857 není);
-    sňatek Jan Češka × Marie Maňásková (asi 1860–1864) – v Černívsku O kn. 7 není (oddíl Uzeničky končí 1830,
-    Uzenice 1860–65 prošlé), zkusit Pohoří O kn. 10/11 (fara ženicha) nebo jinou knihu Černívska; Procházka × Šatavová (?) – Mirovice O kn. 12 neprošlé
+  - **Další kolo:** křest Josefa Češky ml. (* asi 1822, tedy před svatbou rodičů 1825? – ISSUES) v Černívsku N
+    (Hošovice čp. 29, 1820–1825; v Pohoří rejstřík C/Č 1822–1832 není); Maňáskovi z Uzeniček čp. 19 – sňatek
+    Matěje Maňáska × Kateřiny Řynohové (?) asi 1825–1836 (Černívsko O kn. 7, oddíl Uzeniček sn. 29–34; stopa
+    16. 7. 1833 Martin Maňásek, syn Josefa, obuvníka z čp. 19, sn. 31) a křest Marie (* asi 1837, Černívsko N);
+    Procházka × Šatavová (?) – Mirovice O kn. 12 neprošlé
     mezery fol. 1–12, ~50–55, 126–144, 154–159, 166–194, 196–209, nebo index kn. 23 S (sn. ~165–175) „Šatava“;
     ověřit faru „Hraštice (?)“ (křestní list Marie Procházkové 1881). Krákorovi/
     Vojčkovi zbývá: křty dětí 26 × 27 podle rejstříku (Jan 2. 5. 1880 čp. 4 fol. 198, František 4/1881, Josef Matěj
@@ -138,6 +139,16 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822 (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823
     (Blatná N kn. 11 str. 163); úmrtí Františka Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové
     (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 3. 12. (deník ř. 94) – oba sňatky Češků z Černívska O kn. 7 (id 2616):** **Josef Češka × Anna
+    Sedláčková 11. 10. 1825** (sn. 45, oddíl Hošovice; ženich 29 let, voják – povolení pluku 27. 7. 1825; nevěsta
+    21 let z Hošovic čp. 29, svolila jen matka Dorota) a **Jan Češka × Marie Maňásková 1. 2. 1864** (sn. 39, oddíl
+    Uzeniček; Jan služebný v Uzeničkách čp. 6, zapsáno 31 let místo 25, matka opět „Dorota“; nevěsta 27 let,
+    dcera ševce Matěje Maňáska z čp. 19 a Kateřiny Řynohové (?)). Vedle: **Jan, syn Doroty Sedláčkové, × Kateřina
+    z Chobotu 26. 10. 1824** (sn. 44, Hošovice čp. 29) – nejspíš Annin bratr, SIDE k=49. Č. 48 * asi 1796, č. 49
+    * asi 1804, č. 57 * asi 1837 (adresy osob se změnily na josef-ceska-1796, anna-sedlackova-1804,
+    marie-manaskova-1837). Opraveno: oddíl Uzeniček v O kn. 7 pokračuje sn. 30–40 až do 1866 (ř. 93 se mýlil).
+    Zajímavost „Svatba s povolením pluku“; v „Češkové a Češkové“ odkaz na obrázek „Jak to je?“ ve stromu.
+    Hošovice = Hostišovice (obec Bělčice) na mapě.
   - **Hotovo 3. 12. (deník ř. 93) – křest Václava Češky (č. 24) 21. 9. 1828 Svučice čp. 40** (Pohoří N kn. 6, id 6551,
     fol. 107 rub = **sn. 111**; rejstřík kn. 17: fol. N = sn. N + 4) a sourozenci **Marie * 1826** (sn. 96) a **Anna
     * 1831** (sn. 128, † 17. 10. (?) 1918 podle přípisku) – SIDE k=24. Křest Marie 1826: Anna Sedláčková (č. 49) byla
