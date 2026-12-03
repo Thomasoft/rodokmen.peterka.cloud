@@ -65,8 +65,13 @@ Dědeček Jiří Češka a babička Marta Češková byli oba Češkové. Rodina
 pradědečkova otce [Václava Češky](/osoba/vaclav-ceska-1865/) z roku 1889 ale ukazuje, že jeho otec Jan měl
 domovské právo ve Svučicích čp. 40. V tom domě žil Josef Češka, dědečkův pradědeček. Na svatbě šel Václavovi
 za svědka Tomáš Češka z Vejšic, Josefův syn. Nejspíš tedy byl Josef pro dědečka pradědeček a pro babičku
-prapradědeček. Byli by vzdálení příbuzní, o čemž už nikdo nevěděl. Jistotu dá až křest nebo
-sňatek Jana Češky. Ten se zatím nenašel.
+prapradědeček. Byli by vzdálení příbuzní, o čemž už nikdo nevěděl.
+Další doklad přinesl Václavův křest. Narodil se 29. dubna 1865 v Uzeničkách u Blatné, kde jeho otec
+[Jan](/osoba/jan-ceska/) tehdy sloužil. Farář k Janovi připsal, že je synem Josefa Češky, domkáře ze Svučic,
+a Doroty rozené Sedláčkové z Černívska. Žena dědečkova pradědečka Josefa byla také Sedláčková z Černívska,
+jen ji jiné zápisy jmenují Anna. Skoro jistě jde o tytéž lidi. Václavova maminka
+[Marie Maňásková](/osoba/marie-manaskova/) byla dcera ševce [Matěje Maňáska](/osoba/matej-manasek/)
+z Uzeniček čp. 19.
 
 ## Dvě rodiny Češků ze sousedních vsí
 Babička [Marta](/osoba/marta-ceskova-1933/) se narodila jako Češková ve Svučicích a vdala se za

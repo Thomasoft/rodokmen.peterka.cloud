@@ -316,7 +316,7 @@
   "druh": "O",
   "datum": "28. 10. 1889",
   "nazev": "Sňatek Václava Češky a Marie Procházkové, Pohoří",
-  "shrnuti": "V Pohoří oddáni 28. 10. 1889 (farář František Beránek). Ženich Václav Češka, 24 let, služebný ve dvoře Ostrov čp. 5 a záložník 11. pěšího pluku, manželský syn Jana Češky, služebného ve dvoře Ostrov čp. 5, příslušného do Svučic čp. 40, a Marie roz. Maňáskové z Uzeniček čp. 19. Nevěsta Marie Procházková ze Svučic čp. 33, 26 let (?), manželská dcera Josefa Procházky, domkáře ve Svučicích čp. 33, a † Marie roz. Šatavové (?), selské dcery z Rástel čp. 10. Svědci František Váca (?), rolník z Rástel čp. 2, a Tomáš Češka, domkář z Vejšic čp. 33. Křestní list ženicha vydala fara v Černíšku (?) 6. 10. 1889, nevěsty fara v Kraštících (?) 13. 4. 1881. Ohlášky 13., 20. a 27. 10. 1889.",
+  "shrnuti": "V Pohoří oddáni 28. 10. 1889 (farář František Beránek). Ženich Václav Češka, 24 let, služebný ve dvoře Ostrov čp. 5 a záložník 11. pěšího pluku, manželský syn Jana Češky, služebného ve dvoře Ostrov čp. 5, příslušného do Svučic čp. 40, a Marie roz. Maňáskové z Uzeniček čp. 19. Nevěsta Marie Procházková ze Svučic čp. 33, 26 let (?), manželská dcera Josefa Procházky, domkáře ve Svučicích čp. 33, a † Marie roz. Šatavové (?), selské dcery z Rástel čp. 10. Svědci František Váca (?), rolník z Rástel čp. 2, a Tomáš Češka, domkář z Vejšic čp. 33. Křestní list ženicha vydala fara v Černívsku („Černisku“) 6. 10. 1889, nevěsty fara v Hrašticích (?) 13. 4. 1881. Ohlášky 13., 20. a 27. 10. 1889.",
   "odkaz": "https://digi.ceskearchivy.cz/6556/104/1780/1945/100/0"
  },
  {
@@ -1778,5 +1778,15 @@
   "nazev": "Křest dvojčat Vojčkových",
   "shrnuti": "Dvojčata narozená 7. 12. 1856 v Dolních Nerestcích čp. 24: Vojtěch, pokřtěný 8. 12., a druhý chlapec narozený mrtvý. Otec Vojtěch Vojček, domkář tamtéž, syn Josefa Vojčka, domkáře v Dolních Nerestcích čp. 24, a zesnulé Josefy roz. Hývové (?) z Dolních Nerestec čp. 2; matka Anna, dcera Matěje Kulase, chalupníka z Horosedel čp. 18, a Marie roz. Málkové (?) z Mirovic (?). Kmotři Barbora Chvátalová (?), vdova z Horosedel čp. 15, a František Ginter (?), chalupník z Let (?) čp. 22. Starší bratři Anny Vojčkové, matky prababičky Anny Krákorové.",
   "odkaz": "https://digi.ceskearchivy.cz/5611/297/2446/1605/90/0"
+ },
+ {
+  "svazek": "trebon_2612",
+  "snimek": 202,
+  "druh": "N",
+  "datum": "29. 4. 1865",
+  "nazev": "Křest Václava Češky, Uzeničky",
+  "shrnuti": "Václav, narozený 29. 4. 1865 v Uzeničkách čp. 12 (okres Březnice, fara Černívsko), pokřtěný 30. 4. 1865 farářem Jakubem Wenzlem (?); katolík, chlapec, manželský. Otec Jan Češka, služebný z Uzeniček čp. 6, syn Josefa Češky, domkáře ze Svučic („Svudčic“), a Doroty roz. Sedláčkové z Černívska („Černíska“) čp. 4. Matka Marie, dcera Matěje Maňásky, obuvníka z Uzeniček čp. 19, a Kateřiny roz. Řyno…pa (?) z Uzeniček. Kmotři Václav Hamou… (?), šenkýř z Uzeniček čp. 1, a Anna Maňásková, manželka Vojtěcha Maňásky, krejčího (?) z Uzeniček čp. 2. Porodní bába Alžběta Jarotá (?), zkoušená, z Uzeniček. Je to prapradědeček Václav Češka (* asi 1865 podle sňatku 1889, křestní list mu tehdy vydala fara v Černívsku).",
+  "odkaz": "https://digi.ceskearchivy.cz/2612/202/1289/841/110/0",
+  "klic": "cernivsko_krest_vaclav_ceska_1865"
  }
 ]

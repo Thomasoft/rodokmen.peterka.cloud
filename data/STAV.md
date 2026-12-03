@@ -119,10 +119,16 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 129 osob, 178 zápisů, 36 svazků, deník ř. 1–90;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 131 osob, 179 zápisů, 38 svazků, deník ř. 1–91;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
-  - **Další kolo:** **Češka/Maňásková a Procházka/Šatavová** (maminčina strana 6. gen., zatím nezačato). Krákorovi/
+  - **Čeká na Tomáše:** je Dorota Sedláčková (matka Jana Češky č. 56 podle křtu 1865) táž jako Anna Sedláčková
+    (č. 49)? Při „ano“ nezakládat 112/113, ale zapsat Jana jako syna č. 48 × 49 (implex – obě větve Češků příbuzné).
+  - **Další kolo:** Janův křest v Pohoří (rejstřík N C/Č v indexu kn. 17, id 6562; Jan * asi 1825–1845, Svučice
+    čp. 40) – rozhodne Dorota × Anna; sňatek Jan Češka × Marie Maňásková (Černívsko O kn. 7 oddíl Uzeničky po 1830
+    nenalezen – zkusit O Černívsko od 1866 nebo index fary); Procházka × Šatavová (?) – Mirovice O kn. 12 neprošlé
+    mezery fol. 1–12, ~50–55, 126–144, 154–159, 166–194, 196–209, nebo index kn. 23 S (sn. ~165–175) „Šatava“;
+    ověřit faru „Hraštice (?)“ (křestní list Marie Procházkové 1881). Krákorovi/
     Vojčkovi zbývá: křty dětí 26 × 27 podle rejstříku (Jan 2. 5. 1880 čp. 4 fol. 198, František 4/1881, Josef Matěj
     19. 2. 1885 fol. 201 – zjistit, která kniha N Mirovice je 1875–1890 po obcích); sňatek Vojček × Kulasová (O kn. 12
     fol. 43 ? podle poznámky na fol. 16, nebo jiná fara); „Voslov“ = Oslov? (najít faru Oslova a křest Anny * asi 1859);
@@ -130,6 +136,13 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822 (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823
     (Blatná N kn. 11 str. 163); úmrtí Františka Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové
     (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 3. 12. (deník ř. 91) – křest Václava Češky (č. 28) 29. 4. 1865 Uzeničky čp. 12** (fara Černívsko,
+    N kn. 3, id 2612, sn. 202): otec Jan Češka, služebný Uzeničky čp. 6, **syn Josefa Češky, domkáře ze Svučic,
+    a Doroty roz. Sedláčkové z Černívska čp. 4** (→ skoro jistě č. 48 × 49, sporné jméno Dorota × Anna); matka
+    Marie, dcera **Matěje Maňásky, obuvníka z Uzeniček čp. 19** (nový **č. 114**), a **Kateřiny** (č. 115, příjmení
+    nečitelné). Opraveno čtení sňatku 1889: „Černíšek (?)“ = **Černívsko**, „Kraštice (?)“ → „Hraštice (?)“.
+    Svazky trebon_2612 (N Černívsko) a trebon_2616 (O Černívsko po obcích, mapa oddílů v popisu). Mirovice O kn. 12:
+    oddíl Ráztely nenalezen (mapa probraných folií v deníku ř. 91). Na mapu přidány Uzeničky a Černívsko.
   - **Hotovo 3. 12. (deník ř. 90) – Krákorovi a Vojčkovi z Dolních Nerestec:** **sňatek č. 26 × 27 4. 3. 1878
     v Mirovicích** (O kn. 12, id 5615, fol. 147 = sn. 152): Václavovi 31 let (→ * asi 1847), nádeník čp. 20, otec Petr
     „invalida na Smíchově u Prahy“; Anně 18 let (→ * asi 1859), čp. 4, otec † Vojtěch Vojček „pobřežný ve Voslově“.

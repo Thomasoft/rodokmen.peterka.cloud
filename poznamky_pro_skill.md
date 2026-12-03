@@ -174,3 +174,14 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - **Knihy oddaných po obcích nevěsty (Mirovice O kn. 12, 3. 12. 2026):** sňatek je v oddílu obce, kde bydlela
   nevěsta, ne ženich; posun snímek ↔ folio se v knize mění (+3 na začátku, +5 od fol. ~145). Návrh do `matriky.md`:
   u knih po obcích nejdřív zjistit oddíl obce nevěsty a posun ověřit na místě.
+- **DigiArchiv – fara podle obce (3. 12. 2026):** adresa `https://digi.ceskearchivy.cz/<Obec-bez-diakritiky>`
+  (např. `/Uzenicky`, `/Raztely`) přesměruje na stránku obce; přidáním `/matricni-knihy` se ukáže, ke které faře
+  obec patřila a jaké knihy (včetně id svazku) existují. Tvar `/Matriky-…-Cernivsko` nefunguje (vrátí na Úvod).
+  Id svazků jdou z tabulky vytáhnout průchodem vnořenými iframy. Návrh do `portaly.md` → SOA Třeboň.
+- **Kniha oddaných po obcích bez obsahu (Mirovice O kn. 12, 3. 12. 2026):** oddíly obcí nejdou abecedně a velké obce
+  mají pokračování na víc místech (Zalužany fol. 145, 195, 210–250). Hledat oddíl malé obce sondami naslepo je drahé
+  (12 snímků, oddíl Ráztely nenalezen). Návrh do `matriky.md`: u knih po obcích bez obsahu začít jmenným rejstříkem
+  (odkazuje na folio), a teprve když ho nejde použít, dělat mapu oddílů sondami po ~20 foliích.
+- **Zamítnutý skript pro geokódování (3. 12. 2026):** smyčka v Bashi, která přes `slusne.py curl` volala Nominatim
+  pro víc obcí a výstup zpracovávala vnořeným `python3`, byla zamítnuta automatickým hlídačem oprávnění. Neobcházel
+  jsem to; `tools/mista.py pridej` po jedné obci prošel. Návrh: v návodu rovnou psát „obce přidávej jen přes mista.py“.

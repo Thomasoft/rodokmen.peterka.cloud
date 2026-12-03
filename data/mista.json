@@ -261,5 +261,12 @@
   "lat": 49.424,
   "lon": 13.8841,
   "osm": "Blatná, okres Strakonice, Jihočeský kraj, 388 01, Česko"
+ },
+ "Černívsko": {
+  "re": "Černí",
+  "dotaz": "Černívsko, Česko",
+  "lat": 49.4743,
+  "lon": 13.9362,
+  "osm": "Černívsko, Uzeničky, okres Strakonice, Jihočeský kraj, 387 43, Česko"
  }
 }

@@ -564,37 +564,48 @@ P = {
                   "z Voslova č. 1“) i její vlastní sňatek 1878. Křest 1892 uvádí u jejího otce Voslov čp. 4 (?). "
                   "V Dolních Nerestcích 1858 – 6/1861 se nenarodila (s dokladem) – nejspíš ve Voslově, kde otec "
                   "sloužil jako pobřežný. Voslov je asi Oslov u Vltavy (okres Písek) – zatím neověřeno."),
-    28: dict(n="Václav Češka", y="* asi 1865", st="doc",
-             f=["služebný ve dvoře Ostrov čp. 5, záložník 11. pěšího pluku (1889)",
+    28: dict(n="Václav Češka", y="* 1865", st="doc",
+             f=["* 29. 4. 1865 Uzeničky čp. 12", "služebný ve dvoře Ostrov čp. 5, záložník 11. pěšího pluku (1889)",
                 "× 28. 10. 1889 Pohoří, Marie Procházková", "domkář ve Svučicích čp. 33 (1928)", "postavení: chudší – služebný na panském dvoře, později domkář"],
-             r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "pohori_snatek_jan_ceska_ruzena_balikova_1928"],
-             note="Otec Jana Češky ze Svučic (č. 14). Při sňatku 1889 mu bylo 24 let; sloužil na panském dvoře "
-                  "Ostrov (okres Blatná) jako jeho otec Jan, který měl domovské právo ve Svučicích čp. 40 – v domě "
-                  "Josefa Češky (č. 48) z druhé větve. Za svědka mu šel Tomáš Češka z Vejšic, syn tohoto Josefa. "
-                  "Obě větve Češků jsou tedy nejspíš příbuzné (viz otevřené otázky). Po svatbě se usadil "
-                  "v nevěstině domě čp. 33. Křestní list mu vydala fara v Černíšku (?)."),
+             r=["cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "pohori_snatek_jan_ceska_ruzena_balikova_1928"],
+             note="Otec Jana Češky ze Svučic (č. 14). Narodil se 29. 4. 1865 v Uzeničkách (fara Černívsko, okres "
+                  "Březnice), kde jeho otec Jan sloužil; matka Marie byla dcerou ševce Matěje Maňásky z Uzeniček čp. 19. "
+                  "Při sňatku 1889 mu bylo 24 let; sloužil na panském dvoře Ostrov (okres Blatná) jako jeho otec Jan, "
+                  "který měl domovské právo ve Svučicích čp. 40 – v domě Josefa Češky (č. 48) z druhé větve. Za svědka "
+                  "mu šel Tomáš Češka z Vejšic, syn tohoto Josefa. Podle křtu 1865 byl Jan synem Josefa Češky, domkáře "
+                  "ze Svučic, a Doroty roz. Sedláčkové z Černívska – obě větve Češků jsou tedy nejspíš příbuzné (viz "
+                  "otevřené otázky). Po svatbě se usadil v nevěstině domě čp. 33."),
     29: dict(n="Marie Procházková", y="* asi 1863", st="doc",
              f=["ze Svučic čp. 33", "× 28. 10. 1889 Pohoří, Václav Češka"],
              r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "pohori_snatek_jan_ceska_ruzena_balikova_1928"],
              note="Matka Jana Češky (č. 14). Dcera domkáře Josefa Procházky ze Svučic čp. 33 a Marie roz. "
                   "Šatavové (?) z Rástel, která v roce 1889 už nežila. Při sňatku jí bylo 26 let (čteno nejistě); "
-                  "křestní list jí vydala fara v Kraštících (?)."),
+                  "křestní list jí vydala fara v Hrašticích (?) – název fary čteme nejistě."),
     56: dict(n="Jan Češka", y="", st="doc",
-             f=["služebný ve dvoře Ostrov čp. 5 (1889), domovské právo ve Svučicích čp. 40", "postavení: chudší – služebný na panském dvoře"],
-             r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
-             note="Otec Václava Češky (č. 28); podle jeho sňatku 1889. Domovské právo ve Svučicích čp. 40 – stejný "
-                  "dům jako Josef Češka (č. 48), takže je nejspíš jeho syn a bratr prapradědečka Václava (č. 24). "
-                  "Jeho sňatek s Marií Maňáskovou v Pohoří 1858–1901 podle rejstříku není."),
+             f=["služebný v Uzeničkách čp. 6 (1865)", "služebný ve dvoře Ostrov čp. 5 (1889), domovské právo ve Svučicích čp. 40",
+                "syn Josefa Češky, domkáře ze Svučic, a Doroty roz. Sedláčkové z Černívska čp. 4 (podle křtu syna 1865)",
+                "postavení: chudší – služebný na panském dvoře"],
+             r=["cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
+             note="Otec Václava Češky (č. 28); podle jeho křtu 1865 a sňatku 1889. Křest syna ho jmenuje synem Josefa "
+                  "Češky, domkáře ze Svučic, a Doroty roz. Sedláčkové z Černívska čp. 4; domovské právo měl ve Svučicích "
+                  "čp. 40 – stejný dům jako Josef Češka (č. 48), jehož žena byla také Sedláčková z Černívska (jiné zápisy "
+                  "ji ale jmenují Anna). Jan je tak nejspíš Josefův syn a bratr prapradědečka Václava (č. 24) – zatím "
+                  "nepotvrzeno, viz otevřené otázky. Jeho sňatek s Marií Maňáskovou není v Pohoří 1858–1901 ani "
+                  "v Černívsku v oddílu Uzenice 6/1858 – 1/1865."),
     57: dict(n="Marie Maňásková", y="", st="doc",
-             f=["z Uzeniček čp. 19"], r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
-             note="Matka Václava Češky (č. 28); podle jeho sňatku 1889."),
+             f=["z Uzeniček čp. 19", "dcera Matěje Maňásky, obuvníka z Uzeniček čp. 19, a Kateřiny roz. Řyno…pa (?) (podle křtu syna 1865)"],
+             r=["cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
+             note="Matka Václava Češky (č. 28); podle jeho křtu 1865 a sňatku 1889. Její otec Matěj Maňásek byl "
+                  "obuvníkem (ševcem) v Uzeničkách čp. 19; rodné příjmení matky Kateřiny se nedá spolehlivě přečíst. "
+                  "Za kmotru synovi šla Anna Maňásková, žena krejčího (?) Vojtěcha Maňásky z Uzeniček čp. 2 – nejspíš příbuzná."),
     58: dict(n="Josef Procházka", y="", st="doc",
              f=["domkář ve Svučicích čp. 33 (1889)", "postavení: chudší – domkář ve Svučicích čp. 33"], r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
              note="Otec Marie Procházkové (č. 29); podle jejího sňatku 1889. Z jeho domu čp. 33 pak byli Češkové "
                   "(Václav 1928, Jan * 1903)."),
     59: dict(n="Marie Šatavová (?)", y="", st="doc",
              f=["selská dcera z Rástel čp. 10"], r=["pohori_snatek_vaclav_ceska_marie_prochazkova_1889"],
-             note="Matka Marie Procházkové (č. 29); v roce 1889 už nežila. Příjmení („rodem Šatava“) čteme nejistě."),
+             note="Matka Marie Procházkové (č. 29); v roce 1889 už nežila. Příjmení („rodem Šatava“) čteme nejistě. "
+                  "„Rástely“ jsou snad Ráztely u Mirovic – nejisté, viz otevřené otázky."),
     30: dict(n="Petr Balík", y="1868 – 1941", st="doc",
              f=["* 29. 6. 1868 Svučice čp. 24", "× 7. 2. 1898 Čimelice, Anna Varhaníková; ženichovi 29 let",
                 "chalupník ve Svučicích čp. 24 (1898, 1901, 1928)", "rolník ve Svučicích čp. 24 (1941)",
@@ -1089,6 +1100,15 @@ P = {
     111: dict(n="Marie Málková (?)", y="", st="doc",
               f=["z Mirovic (?)"], r=["mirovice_krest_vojtech_vojcek_1856"],
               note="Matka Anny Kulasové (č. 55); podle křtu vnuků 1856, příjmení i obec čteny nejistě."),
+    114: dict(n="Matěj Maňásek", y="", st="doc",
+              f=["obuvník v Uzeničkách čp. 19 (1865)"], r=["cernivsko_krest_vaclav_ceska_1865"],
+              note="Otec Marie Maňáskové (č. 57) a pradědeček Václava Češky (č. 28); podle křtu vnuka 1865. "
+                   "Švec v Uzeničkách (fara Černívsko). V Uzeničkách čp. 2 žil tehdy krejčí (?) Vojtěch Maňásek, "
+                   "v Uzenicích čp. 18 František Maňásek – příbuzenství nezjištěno."),
+    115: dict(n="Kateřina", y="", st="doc",
+              f=["z Uzeniček"], r=["cernivsko_krest_vaclav_ceska_1865"],
+              note="Matka Marie Maňáskové (č. 57); podle křtu vnuka Václava 1865. Rodné příjmení je v zápisu "
+                   "nečitelné (začíná asi „Řyno…“)."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
@@ -1548,8 +1568,18 @@ ISSUES = [
      "Hypotéza: nejspíš ano, vzdáleně. Prapraděda Václav Češka ze Svučic čp. 33 (č. 28) byl podle sňatku 1889 syn "
      "Jana Češky s domovským právem ve Svučicích čp. 40 – v domě Josefa Češky (č. 48), děda pradědečka Josefa "
      "(č. 12). Svědkem mu byl Tomáš Češka z Vejšic, Josefův syn. Jan (č. 56) by tak byl Josefův syn a Jiří s Martou "
-     "by měli společného praprapradědečka Josefa. Rodina o příbuzenství nevěděla. Potvrdí to Janův křest nebo sňatek "
-     "(s Marií Maňáskovou z Uzeniček, v Pohoří 1858–1901 není – zkusit faru Uzeniček / Černíšku (?))."),
+     "by měli společného praprapradědečka Josefa. Rodina o příbuzenství nevěděla. Silná opora: křest Václava "
+     "1865 v Uzeničkách (fara Černívsko) jmenuje Jana synem Josefa Češky, domkáře ze Svučic, a Doroty roz. "
+     "Sedláčkové z Černívska – Josefova žena (č. 49) je v jiných zápisech Anna Sedláčková, také z Černívska "
+     "(„Černíšek“ 1871). Rozdíl jen ve jméně Dorota × Anna; spojení čeká na Tomášovo rozhodnutí. Janův sňatek "
+     "s Marií Maňáskovou zatím nenalezen (Pohoří 1858–1901 není, Černívsko oddíl Uzenice 6/1858 – 1/1865 není)."),
+    ("Je Dorota Sedláčková (matka Jana Češky podle křtu 1865) táž osoba jako Anna Sedláčková (č. 49)?",
+     "Otevřené (sporná identita): obě jsou Sedláčkové z Černívska a obě ženy Josefa Češky, domkáře ze Svučic. "
+     "Buď se písař spletl ve jméně, nebo měl Josef dvě ženy ze stejného rodu. Pomůže Janův sňatek nebo jeho "
+     "křest (asi 20.–40. léta 19. století, fara Pohoří nebo Černívsko)."),
+    ("Kde jsou „Rástely“, odkud byla Marie Šatavová (?) (č. 59)?",
+     "Hypotéza: Ráztely u Mirovic (fara Mirovice) – ale sňatek 1889 píše „vše politický okres Blatná“, kdežto "
+     "Ráztely patřily asi k Písku. V knize oddaných Mirovice 1836–1879 jsme oddíl Ráztely zatím nenašli (deník ř. 91)."),
     ("Kdo byli rodiče dědy Stanislava Peterky (* 1927)?",
      "Vyřešeno (podle rodiny): Josef Peterka narozený 2. 11. 1899 v Úsilném (tehdy Oselno) čp. 21 Josefu "
      "Peterkovi a Rozálii roz. Kubalové a Anna Viktorová z Oselna (* 1901), oddaní 1. 3. 1924. Prameny je spojily "
