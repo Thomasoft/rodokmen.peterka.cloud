@@ -100,7 +100,12 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 113 osob, 115 zápisů, 28 svazků, deník ř. 1–80;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 113 osob, 119 zápisů, 28 svazků, deník ř. 1–81;
+  - **Hotovo 3. 12. (deník ř. 81) – Zajíčkovi z Mišovic čp. 12:** děti Františka a Marie **Terezie * 21. 2. 1824**
+    a **Jakub * 2. 5. 1826** (N kn. 6 sn. 85, 97; SIDE); v letech 1827–1832 žádné další. Rodiče Františka:
+    **Jan Zajíček † 1/1834, 73 let** (Z kn. 13 sn. 40) a **Marie † 30. 3. 1834, 68 let** (sn. 41) – č. 244, 245.
+    Č. 247 přejmenována na „Eleonora L…ová (?)“, obec spíš Drahenice. Další krok tady: křest Františka Zajíčka
+    asi 1797–1800 (N kn. 5 před 1808 – index kn. 17 ho nemá); sňatek Jana Zajíčka × Marie asi 1785–1797.
   - **Hotovo 3. 12. (deník ř. 80) – sňatek Františka Zajíčka (č. 122) × Marie Škvárové (?) (č. 123) 15. 10. 1822**
     (O kn. 10 sn. 21, fol. 18; rejstřík oddaných Z index kn. 17 sn. 89): ženich z Mišovic čp. 12, 22 let; nevěsta
     ze Svučic čp. 10, **16 let**, otec Jan Škvára (?) už †. Jméno matky nevěsty nezřetelné (L… z Dra…nic).

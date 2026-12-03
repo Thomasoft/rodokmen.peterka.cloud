@@ -785,14 +785,18 @@ P = {
                  "syn Jana Zajíčka, sedláka z Mišovic",
                  "× 15. 10. 1822 Pohoří, Marie Škvárová (?); ženichovi 22 let",
                  "† 14. 12. 1841 Mišovice, 44 let, příčina: mrtvice (?)",
-                 "význam: zemřel šest týdnů před narozením syna Františka; statek zůstal vdově s dcerami"],
+                 "význam: zemřel šest týdnů před narozením syna Františka; statek zůstal vdově s malými dětmi"],
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_krest_marie_zajickova_1833",
                  "pohori_krest_augustin_zajicek_1837", "pohori_krest_terezie_zajickova_1839",
                  "pohori_krest_frantisek_zajicek_1842", "pohori_umrti_frantisek_zajicek_1841",
-                 "pohori_umrti_frantisek_zajicek_1843", "pohori_snatek_frantisek_zajicek_marie_skvarova_1822"],
+                 "pohori_umrti_frantisek_zajicek_1843", "pohori_snatek_frantisek_zajicek_marie_skvarova_1822",
+                 "pohori_krest_terezie_zajickova_1824", "pohori_krest_jakub_zajicek_1826",
+                 "pohori_umrti_jan_zajicek_1834", "pohori_umrti_marie_zajickova_1834"],
               note="Otec Marie Zajíčkové (č. 61) – sedlák, tedy majitel celého statku Mišovice čp. 12. Křty dětí "
-                   "jmenují jeho rodiče Jana Zajíčka a Marii roz. Hrůzovou (?). Děti v Pohoří: Marie 1833, Augustin "
-                   "1837 (zemřel), Terezie 1839, František 27. 1. 1842 († 4. 3. 1843). Zemřel 14. 12. 1841 ve 44 "
+                   "jmenují jeho rodiče Jana Zajíčka a Marii roz. Hrůzovou (?); oba zemřeli roku 1834 (leden a "
+                   "30. 3.), pak statek převzal František. Děti v Pohoří: Terezie 21. 2. 1824, Jakub 2. 5. 1826, "
+                   "Marie 1833, Augustin 1837 (zemřel), Terezie 1839, František 27. 1. 1842 († 4. 3. 1843); "
+                   "v letech 1827–1832 podle rejstříku žádné. Zemřel 14. 12. 1841 ve 44 "
                    "letech (Pohoří Z kn. 13, sn. 53, pag. 102) – v zápisu úmrtí je dům čp. 11, jinde všude čp. 12. "
                    "Oženil se 15. 10. 1822 (O kn. 10, sn. 21) ve 22 letech – podle toho narozen asi 1800, podle věku "
                    "při úmrtí asi 1797. "
@@ -801,35 +805,47 @@ P = {
               f=["ze Svučic čp. 10", "dcera sedláka Jana Škváry (?) ze Svučic",
                  "× 15. 10. 1822 Pohoří, František Zajíček; nevěstě 16 let", "† před 7. 2. 1853"],
               r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_krest_marie_zajickova_1833",
-                 "pohori_krest_augustin_zajicek_1837", "pohori_snatek_frantisek_zajicek_marie_skvarova_1822"],
-              note="Matka Marie Zajíčkové (č. 61). Rodné příjmení čteme ve čtyřech zápisech (1822, 1833, 1837, 1853) "
-                   "shodně, ale v kurentu nejistě – Škvárová; otec byl sedlák ve Svučicích a při její svatbě 1822 už "
-                   "nežil. Vdávala se v 16 letech; první známé dítě (Marie) se narodilo až 1833 – děti z let "
-                   "1823–1832 zatím nehledány."),
-    244: dict(n="Jan Zajíček", y="† 1833–1837", st="doc",
-              f=["sedlák v Mišovicích", "postavení: zámožný – sedlák v Mišovicích", "† mezi 2/1833 a 1/1837"],
+                 "pohori_krest_augustin_zajicek_1837", "pohori_snatek_frantisek_zajicek_marie_skvarova_1822",
+                 "pohori_krest_terezie_zajickova_1824", "pohori_krest_jakub_zajicek_1826"],
+              note="Matka Marie Zajíčkové (č. 61). Rodné příjmení čteme v šesti zápisech (1822, 1824, 1826, 1833, 1837, "
+                   "1853) shodně, ale v kurentu nejistě – Škvárová, v křtu 1826 spíš „Šwárowi“ (tedy možná Švárová); "
+                   "otec byl sedlák ve Svučicích a při její svatbě 1822 už nežil. Vdávala se v 16 letech; děti: "
+                   "Terezie 1824, Jakub 1826, Marie 1833, Augustin 1837, Terezie 1839, František 1842 (v letech "
+                   "1827–1832 podle rejstříku narozených žádné). Úmrtí v rejstříku zemřelých Z 1847–1855 není."),
+    244: dict(n="Jan Zajíček", y="asi 1761 – 1834", st="doc",
+              f=["sedlák v Mišovicích čp. 12", "postavení: zámožný – sedlák v Mišovicích",
+                 "† 1/1834 Mišovice čp. 12, 73 let, příčina: stáří"],
               r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837", "pohori_krest_terezie_zajickova_1839", "pohori_krest_frantisek_zajicek_1842",
-                 "pohori_snatek_frantisek_zajicek_marie_skvarova_1822"],
-              note="Otec Františka Zajíčka (č. 122) podle sňatku syna 1822 a křtů vnoučat: v únoru 1833 bez křížku, "
-                   "v lednu 1837 už „† Jan Zajíček, sedlák z Myšowic“."),
-    245: dict(n="Marie Hrůzová (?)", y="† 1833–1837", st="doc",
-              f=["† mezi 2/1833 a 1/1837"],
-              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837", "pohori_krest_terezie_zajickova_1839", "pohori_krest_frantisek_zajicek_1842"],
-              note="Matka Františka Zajíčka (č. 122) podle křtů vnoučat 1833 a 1837; rodné příjmení i obec („z L…ů“ ?) "
-                   "čteme v kurentu nejistě."),
+                 "pohori_snatek_frantisek_zajicek_marie_skvarova_1822", "pohori_krest_jakub_zajicek_1826",
+                 "pohori_umrti_jan_zajicek_1834"],
+              note="Otec Františka Zajíčka (č. 122) podle sňatku syna 1822 a křtů vnoučat 1826–1842. Zemřel v lednu "
+                   "1834 (Pohoří Z kn. 13, sn. 40, pag. 76; den je skrytý ve hřbetu knihy) ve věku 73 let, "
+                   "manželka Marie ho přežila jen o necelé tři měsíce. V křtu 1824 kmotrem vnuka Tomáše Balíka "
+                   "(č. 60) byl „Jan Zajíček, sedlák z Mišovic“ – nejspíš on."),
+    245: dict(n="Marie Hrůzová (?)", y="asi 1766 – 1834", st="doc",
+              f=["selka v Mišovicích čp. 12", "† 30. 3. 1834 Mišovice čp. 12, 68 let, příčina: stáří"],
+              r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837", "pohori_krest_terezie_zajickova_1839", "pohori_krest_frantisek_zajicek_1842",
+                 "pohori_krest_jakub_zajicek_1826", "pohori_umrti_marie_zajickova_1834"],
+              note="Matka Františka Zajíčka (č. 122) podle křtů vnoučat 1826, 1833 a 1837; rodné příjmení i obec "
+                   "(„z L…ů“ ?) čteme v kurentu nejistě. Zemřela 30. 3. 1834 jako selka z Mišovic čp. 12, 68 let "
+                   "(Pohoří Z kn. 13, sn. 41, pag. 77; zápis úmrtí rodné příjmení neuvádí)."),
     246: dict(n="Jan Škvára (?)", y="† před 1822", st="doc",
               f=["sedlák ve Svučicích", "postavení: zámožný – sedlák ve Svučicích", "† před 15. 10. 1822"],
               r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837",
-                 "pohori_snatek_frantisek_zajicek_marie_skvarova_1822"],
-              note="Otec Marie Škvárové (č. 123) podle jejího sňatku 1822 a křtů vnoučat 1833 a 1837 („po † Janu "
-                   "Škwárowi (?), sedláku ze Swůdčic“). Dům podle sňatku dcery 1822 Svučice čp. 10."),
-    247: dict(n="Eleonora (?) Lam…ová (?)", y="", st="doc",
-              f=["z Drahonic (?)"],
+                 "pohori_snatek_frantisek_zajicek_marie_skvarova_1822", "pohori_krest_terezie_zajickova_1824",
+                 "pohori_krest_jakub_zajicek_1826"],
+              note="Otec Marie Škvárové (č. 123) podle jejího sňatku 1822 a křtů vnoučat 1824–1837 („po † Janu "
+                   "Škwárowi (?), sedláku ze Swůdčic“; v křtu 1826 spíš „Šwárowi“ – příjmení tedy Škvára, nebo "
+                   "Švára). Dům podle sňatku dcery 1822 Svučice čp. 10."),
+    247: dict(n="Eleonora L…ová (?)", y="", st="doc",
+              f=["z Drahenic (?)"],
               r=["pohori_krest_marie_zajickova_1833", "pohori_krest_augustin_zajicek_1837",
-                 "pohori_snatek_frantisek_zajicek_marie_skvarova_1822"],
-              note="Matka Marie Škvárové (č. 123) podle křtů vnoučat 1833 a 1837 a sňatku dcery 1822; křestní jméno, "
-                   "rodné příjmení i obec čteme nejistě. Ve sňatku 1822 je křestní jméno psané nezřetelně (začíná "
-                   "snad E…) a obec „Dra…nic“ – může jít o Drahonice i o blízké Drahenice u Březnice."),
+                 "pohori_snatek_frantisek_zajicek_marie_skvarova_1822", "pohori_krest_terezie_zajickova_1824",
+                 "pohori_krest_jakub_zajicek_1826"],
+              note="Matka Marie Škvárové (č. 123) podle sňatku dcery 1822 a křtů vnoučat 1824–1837. Křestní jméno "
+                   "Eleonora je nejzřetelnější v křtu Jakuba 1826; rodné příjmení začíná L… (dříve čteno Lam…ová, "
+                   "v letech 1824 a 1826 spíš L…ková – Lenková / Lanková ?). Obec „Drahe-nic“ (1824, 1826) – "
+                   "nejspíš Drahenice u Březnice, ne Drahonice."),
     52: dict(n="Petr Krákora", y="? – před 1892", st="doc",
              f=["knížecí hlídač na Smíchově (?)", "† před 1892"], r=["mirovice_krest_anna_krakorova_1892"],
              note="Děd Anny Krákorové; podle jejího křtu 1892 už zesnulý."),
@@ -1093,6 +1109,15 @@ SIDE = [
            "Štěpána, dcera domkáře Martina Hevery a Marie Štěpánové. Z jejího křtu víme, že Heverové pocházeli "
            "z Drahenic u Březnice.",
          r=["pohori_krest_frantiska_heverova_1852"]),
+    dict(k=61, n="Terezie Zajíčková (* 1824)",
+         t="Nejstarší sestra prapraprababičky Marie Zajíčkové – narozena 21. 2. 1824 na statku v Mišovicích čp. 12, "
+           "první známé dítě Františka a Marie Zajíčkových. Další dcera dostala roku 1839 opět jméno Terezie, takže "
+           "tahle nejspíš zemřela jako dítě.",
+         r=["pohori_krest_terezie_zajickova_1824"]),
+    dict(k=61, n="Jakub Zajíček (* 1826)",
+         t="Starší bratr prapraprababičky Marie Zajíčkové – narozen 2. 5. 1826 na statku v Mišovicích čp. 12. "
+           "Jeho další osud zatím neznáme.",
+         r=["pohori_krest_jakub_zajicek_1826"]),
     dict(k=61, n="Augustin Zajíček (1837)",
          t="Mladší bratr prapraprababičky Marie Zajíčkové – narozen v lednu 1837 na statku v Mišovicích čp. 12. Křížek "
            "u jména v křestní knize znamená, že zemřel, nejspíš jako malé dítě.",

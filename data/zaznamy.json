@@ -1148,5 +1148,45 @@
   "nazev": "Sňatek Františka Zajíčka a Marie Škvárové (?), Mišovice a Svučice",
   "shrnuti": "Oddáni 15. 10. 1822 v Pohoří: František, syn Jana Zajíčka, sedláka, bytem Mišovice čp. 12, svobodný, 22 let, a Marie, dcera † Jana Škváry (?), sedláka, a … (křestní jméno matky nečtené) roz. L… (?) z Drahonic / Drahenic (?), bytem Svučice čp. 10, katolička, svobodná, 16 let. Svědci Matěj (?) Mráz (?), sedlák z Mišovic, a Jakub Holub (?).",
   "odkaz": "https://digi.ceskearchivy.cz/6555/21/2000/1530/50/0"
+ },
+ {
+  "klic": "pohori_krest_terezie_zajickova_1824",
+  "svazek": "trebon_6551",
+  "snimek": 85,
+  "druh": "N",
+  "datum": "21. 2. 1824",
+  "nazev": "Křest Terezie Zajíčkové, Mišovice čp. 12",
+  "shrnuti": "Narozena 21. 2. 1824 v Mišovicích čp. 12: Terezie, manželská dcera Františka Zajíčka, sedláka (v zápisu nejdřív napsáno a škrtnuto „Jan“), a Marie, dcery † Jana Škváry (?), sedláka ze Svučic, a Eleonory (?) roz. L…ové (?) z Drahenic (?). Kmotři Marie R…ová (?), selka z Minic, a Josef Kossa (?), chalupník z … (?) (oba křížky). Rejstřík narozených Z (index kn. 17, sn. 34): „Zagjček Theresia, pag. 82“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6551/85/2300/1150/50/0"
+ },
+ {
+  "klic": "pohori_krest_jakub_zajicek_1826",
+  "svazek": "trebon_6551",
+  "snimek": 97,
+  "druh": "N",
+  "datum": "2. 5. 1826",
+  "nazev": "Křest Jakuba Zajíčka, Mišovice čp. 12",
+  "shrnuti": "Narozen 2. 5. 1826 v Mišovicích čp. 12: Jakub, manželský syn Františka Zajíčka, sedláka, syna Jana Zajíčka, sedláka z Mišovic, a Marie roz. Hrůzové (?); matka Marie, dcera † Jana Škváry (?) (zde spíš „Šwárowi“), sedláka ze Svučic, a Eleonory roz. L…ové (?) z Drahenic (?). Kmotři Josef Kossa (?), chalupník z … (?), a Kateřina V… (?), selka ze Svučic (oba křížky). Rejstřík narozených Z (index kn. 17, sn. 34): „Zagjček Jacobus, pag. 94“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6551/97/2300/1460/50/0"
+ },
+ {
+  "klic": "pohori_umrti_jan_zajicek_1834",
+  "svazek": "trebon_6558",
+  "snimek": 40,
+  "druh": "Z",
+  "datum": "1. 1834",
+  "nazev": "Úmrtí Jana Zajíčka, sedláka v Mišovicích",
+  "shrnuti": "Jan Zajíček, sedlák, Mišovice čp. 12, katolík, muž, zemřel v lednu 1834 (den skrytý ve hřbetu knihy) ve věku 73 let, příčina „wěk“ (stáří); pohřbil farář Jan Štěpán. První zápis roku 1834 (pag. 76). V rejstříku zemřelých Z (index kn. 17, sn. 66) „Zagjček Jan, 76, 1834“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6558/40/2400/400/60/0"
+ },
+ {
+  "klic": "pohori_umrti_marie_zajickova_1834",
+  "svazek": "trebon_6558",
+  "snimek": 41,
+  "druh": "Z",
+  "datum": "30. 3. 1834",
+  "nazev": "Úmrtí Marie Zajíčkové, selky v Mišovicích",
+  "shrnuti": "Marie Zajíčková, selka, Mišovice čp. 12, katolička, žena, zemřela 30. 3. 1834 (měsíc podle předchozího zápisu „25 Března“) ve věku 68 let, příčina „wěk“ (stáří); pohřbil farář Jan Štěpán. Rodné příjmení zápis neuvádí. V rejstříku zemřelých Z (index kn. 17, sn. 66) „Zagjčkowa Marye, 77, 1834“.",
+  "odkaz": "https://digi.ceskearchivy.cz/6558/41/950/580/60/0"
  }
 ]
