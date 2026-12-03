@@ -141,3 +141,24 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   otce (1 načtení na ~9 křtů) – tak se s dokladem ukázalo, že na statku čp. 15 se 1848–1861 narodilo jediné dítě.
   Návrh do `matriky.md`: když je znám dům, hledat po čísle domu v oddílu obce, ne po jménu v rejstříku. Záložka
   „Rejstříky“ v DigiArchivu u knihy obsahuje jen známé osobnosti (u Mirotic Mikoláš Aleš), ne jmenný rejstřík.
+- **Osada patří k jiné faře než zbytek obce (3. 12. 2026):** Střížovice jsou dnes část obce Myštice, ale matričně
+  patřily k faře Blatná, zatímco ostatní Myštice k Pohoří. Hledání podle dnešní obce by vedlo do špatné fary.
+  Pomohl přístupový bod (místo) v DigiArchivu – u osady ukazuje přímo její faru. Návrh do `portaly.md`: faru vždy
+  ověřit podle osady, ne podle dnešní obce.
+- **DigiArchiv – dosnímaná stránka na konci knihy (3. 12. 2026):** v Blatná N kn. 11 (id 2278) je strana 216
+  dosnímaná až na konec (adresa /393) a od strany 217 je číslo v adrese o 1 nižší než strana. Prohlížeč přitom
+  na /216 ukáže stranu 217. Přišel jsem na to tlačítkem „další“ ze strany 215. Návrh: u knih s posunem vždy ověřit
+  stranu v obraze a do `odkaz` dát číslo z adresy, kde zápis skutečně je.
+- **Rejstřík se mýlí o stranu (3. 12. 2026):** Mirotice index kn. 22 píše u Marie Bočkové 1844 str. 192, zápis je
+  na str. 193. Návrh: když na udané straně zápis není, podívat se i o stranu vedle, než se napíše „není“.
+- **Claude in Chrome – `wait 10` v dávce `browser_batch` shazuje spojení (3. 12. 2026):** spolehlivé byly dva
+  samostatné kroky `computer wait 5` před dávkou s načtením stránky. Návrh do `portaly.md` → tempo v prohlížeči.
+- **Ochrana webu DigiArchivu (3. 12. 2026):** stránka „Ochrana webu“ se po chvíli sama odklikla a načetla knihu –
+  nic se nevyplňovalo ani neobcházelo. Jen počkat, nezkoušet hned znovu.
+- **Počet „pra-“ ve vztazích (3. 12. 2026):** v textech jsem dvě kola psal „prababička Marie Bočková“, ale pro
+  výchozí osobu je to praprapraprababička (č. 63, 6. generace). Opraveno na „babička Růženy Balíkové“. Návrh: ve
+  skillu doporučit u předků od 5. generace psát vztah přes známou osobu („babička Růženy“) a nástroj, který z čísla
+  osoby vztah vypíše (`relation()` v `export_web.py` to umí – zpřístupnit jako `tools/vztah.py 63`).
+- **Adresa osoby se mění, když se doplní rok narození (3. 12. 2026):** `/osoba/marie-bockova/` se po doplnění
+  `y="* 1844"` změnila na `/osoba/marie-bockova-1844/` a odkazy v `zajimavosti.md` by se rozbily (kontrola webu
+  to hlídá). Návrh: v `kontrola.py` hlásit odkazy na neexistující adresy už při kontrole dat, nejen při sestavení.

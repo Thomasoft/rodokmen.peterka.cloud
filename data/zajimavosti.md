@@ -282,8 +282,19 @@ Svučic čp. 10. Za kmotry chodili k Balíkům Štvánovi ze Svučic čp. 29, kd
 (Štvánová)“ – obě podoby jména tedy patří jedné rodině.
 
 ## Sestry Šimsovy ze Střížovic
-Prababička [Marie Bočková](/osoba/marie-bockova/) pocházela ze selského statku v Boudách čp. 15 u Mirotic.
-Její matka [Marie Šimsová](/osoba/marie-simsova/) se tam přivdala ze Střížovic na Blatensku a rodina na sebe
+[Marie Bočková](/osoba/marie-bockova-1844/), babička prababičky Růženy Balíkové, pocházela ze selského statku
+v Boudách čp. 15 u Mirotic. Její matka [Marie Šimsová](/osoba/marie-simsova-1827/) se tam přivdala ze Střížovic na Blatensku a rodina na sebe
 nezapomínala ani přes vzdálenost: když se v prosinci 1857 v Boudách narodil Mariin bratr František, přišli mu
 za kmotry Šimsovi – babička Kateřina, selka ze Střížovic, a Jan Šimsa, chalupník z Dobšic. O dva roky později
 zase stála Marie, „selka z Bud“, za kmotru synovi své sestry Anny, provdané Zemanové do Vejšic.
+
+## Nevěsta ve čtrnácti a mlynářova vnučka
+Rodiče [Marie Bočkové](/osoba/marie-bockova-1844/) se brali 26. dubna 1842 v Blatné, ve farnosti nevěsty. Ženichovi
+[Františku Bočkovi](/osoba/frantisek-bocek-1816/) ze statku v Boudách čp. 15 bylo 26 let. Nevěstu
+[Marii Šimsovou](/osoba/marie-simsova-1827/), dceru sedláka ze Střížovic čp. 3, zapsal kaplan jako šestnáctiletou –
+podle křestní matriky jí ale bylo teprve 14 let a 10 měsíců. První dcera Marie se jim narodila v dubnu 1844, kdy
+bylo mamince necelých 17 let, a za kmotry jí šli dědeček a babička Šimsovi ze Střížovic.
+Křest nevěsty z roku 1827 prozradil i to, odkud byla její matka [Kateřina](/osoba/katerina-antonova/): byla dcerou
+[Jana Antoní](/osoba/jan-antoni/), mlynáře z Blatné. Tím se maminčina strana dostala do deváté generace.
+V křtech z let 1845–1847 jsou oba Františkové Bočkové, otec i syn, zapsáni jako „dominikalisté“ – drželi tedy
+nejspíš kromě selského gruntu i půdu, která původně patřila vrchnosti.

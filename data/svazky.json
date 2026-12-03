@@ -213,7 +213,28 @@
   "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Mirotice",
   "portal": "digi.ceskearchivy.cz",
   "svazek": "N Mirotice 1845–1870, kniha 10",
-  "popis": "Kniha narozených fary Mirotice rozdělená po obcích (Mirotice, Boudy = „Buda“, Lučkovice, Lom, Míreč, Varvažov …), tištěný formulář na dvoustranu (vlevo datum, dům, dítě, otec s rodiči; vpravo matka s rodiči, kmotři, kněz, bába), snímek = stránka („p.“ vlevo nahoře). Boudy: sn. 167 = 10/1848, sn. 170 = 8/1849, sn. 176 = 9/1852, sn. 187 = 9–12/1857, sn. 194 = 11/1860–1/1861 (asi 9 křtů na stránku). Jmenný rejstřík je v indexu NOZ kn. 22 (id 5602, kurent).",
+  "popis": "Kniha narozených fary Mirotice rozdělená po obcích (Mirotice, Boudy = „Buda“, Lučkovice, Lom, Míreč, Varvažov …), tištěný formulář na dvoustranu (vlevo datum, dům, dítě, otec s rodiči; vpravo matka s rodiči, kmotři, kněz, bába), snímek = stránka („p.“ vlevo nahoře). Boudy: sn. 159–166 = 1845 – 9/1848, sn. 167 = 10/1848, sn. 170 = 8/1849, sn. 176 = 9/1852, sn. 187 = 9–12/1857, sn. 194 = 11/1860–1/1861 (asi 9 křtů na stránku). Jmenný rejstřík je v indexu NOZ kn. 22 (id 5602, kurent).",
   "url": "https://digi.ceskearchivy.cz/5590/1"
+ },
+ "trebon_2278": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Blatná",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "N Blatná (vesnice) 1813–1834, kniha 11",
+  "popis": "Kniha narozených fary Blatná pro přifařené vesnice (v rejstříku „litt. G“; město Blatná má vlastní knihu „litt. F“), tištěný formulář na dvoustranu, snímek = strana (393 snímků). POZOR na adresy: strana 216 je dosnímaná na konec knihy – adresa /2278/393; od strany 217 je číslo v adrese o 1 nižší než strana a roletka „Snímek“ (/216 = str. 217, /238 = str. 239). Rejstřík: index NOZ kn. 31 (id 2298), narození S/Š vesnice od fol. 189 (sn. 96), 1827–1828 = fol. 212–213 (sn. 108).",
+  "url": "https://digi.ceskearchivy.cz/2278/1"
+ },
+ "trebon_2288": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Blatná",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "O Blatná 1824–1860, kniha 21",
+  "popis": "Kniha oddaných fary Blatná (město i vesnice: Střížovice, Dobšice, Lažánky …), tištěný formulář na dvoustranu (vlevo ženich s domem, věkem a stavem, vpravo nevěsta s rodiči, svědci, oddávající), snímek = folio (sn. 82 = fol. 82, 1842). Rejstřík oddaných je v indexu NOZ kn. 32 (id 2299, sn. 112 a dál po písmenech; ve sloupcích ženich, místo, nevěsta, místo, strana, rok, kniha K = město / L = vesnice).",
+  "url": "https://digi.ceskearchivy.cz/2288/1"
+ },
+ "trebon_5589": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Mirotice",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "N Mirotice 1833–1844, kniha 9",
+  "popis": "Kniha narozených fary Mirotice rozdělená po obcích, tištěný německý formulář „Geburts-Buch“ na dvoustranu (vlevo datum, dům, dítě, otec s rodiči; vpravo matka s rodiči, kmotři, bába), zápisy česky kurentem. Strana („p.“ vlevo nahoře) = snímek + 10: Boudy („Buda“) p. 189 = sn. 179 (8–12/1842), p. 190–193 = sn. 180–183 (1843 – 4/1844), p. 194–196 = sn. 184–186 (4–12/1844). Jmenný rejstřík je v indexu NOZ kn. 22 (id 5602, sn. 6 = písmeno B 1842–1849, „Tomus IX“; strany v rejstříku mohou být o 1 vedle).",
+  "url": "https://digi.ceskearchivy.cz/5589/1"
  }
 }

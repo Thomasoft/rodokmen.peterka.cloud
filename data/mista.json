@@ -247,5 +247,19 @@
   "lat": 49.4726,
   "lon": 14.0919,
   "osm": "Čimelice, okres Písek, Jihočeský kraj, 398 04, Česko"
+ },
+ "Střížovice": {
+  "re": "Stříž",
+  "dotaz": "Střížovice, Myštice",
+  "lat": 49.4535,
+  "lon": 13.9421,
+  "osm": "Střížovice, Vahlovice, Myštice, okres Strakonice, Jihočeský kraj, 388 01, Česko"
+ },
+ "Blatná": {
+  "re": "Blatn",
+  "dotaz": "Blatná, Česko",
+  "lat": 49.424,
+  "lon": 13.8841,
+  "osm": "Blatná, okres Strakonice, Jihočeský kraj, 388 01, Česko"
  }
 }

@@ -119,9 +119,23 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 5. kolo):** 123 osob, 169 zápisů, 31 svazků, deník ř. 1–88;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 125 osob, 176 zápisů, 34 svazků, deník ř. 1–89;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
+  - **Další kolo:** ostatní větve maminčiny strany 6. gen. – **Krákorovi/Vojčkovi (Mirovice), Češka/Maňásková,
+    Procházka/Šatavová**. U Bočků/Šimsů zbývá (nižší priorita): sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822
+    (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823 (Blatná N kn. 11 str. 163); úmrtí Františka
+    Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 3. 12. (deník ř. 89) – sňatek Boček × Šimsová a křty obou Marií:** Střížovice patří k faře **Blatná**
+    (zbytek obce Myštice k Pohoří). **Sňatek 26. 4. 1842 v Blatné** (O kn. 21, id 2288, fol. 82) – ženich 26 let,
+    nevěsta zapsána 16 let. **Marie Šimsová (č. 127) * 24. 6. 1827 Střížovice čp. 3** (Blatná N kn. 11, id 2278,
+    str. 216 = adresa /393) → při svatbě jí bylo 14 let a 10 měsíců; matka Kateřina byla dcerou **Jana Antoní,
+    mlynáře z Blatné** → nová 9. generace č. 510 Jan Antoní a 511 Kateřina Augustinová (?). **Marie Bočková (č. 63)
+    * 11. 4. 1844 Boudy čp. 15** (Mirotice N kn. 9, id 5589, sn. 183), kmotry prarodiče Šimsovi. Sourozenci (SIDE
+    k=63): František Xaver 1845, Václav 1847. Sourozenci č. 126 (SIDE k=126): Václav, chalupník čp. 29, a Barbora
+    × Vojtěch Uhlíř (čp. 27). Č. 252 v letech 1845–1847 „dominikalista“. Mirotice N kn. 9: strana = snímek + 10,
+    Boudy sn. 179–186 (8/1842 – 12/1844); N kn. 10 Boudy sn. 159–166 (1845 – 9/1848). Na čp. 15 je tedy v Boudách
+    pokryto 8/1842 – 1/1861.
   - **Hotovo 3. 12. (deník ř. 88) – Bočkovi z Boud čp. 15 a Šimsovi ze Střížovic:** Boudy („Buda“) patří k faře
     **Mirotice** (ne Pohoří). Křest **Františka Bočka 17. 12. 1857** (Mirotice N kn. 10, id 5590, sn. 187; SIDE k=63)
     dokládá **č. 127 Marie Šimsová** (dcera **Jana Šimsy, sedláka ze Střížovic**, okres Blatná, × **Kateřiny roz.
