@@ -4,7 +4,8 @@ import PersonLink from '../../components/PersonLink.astro';
 import Record from '../../components/Record.astro';
 import AncestorTree from '../../components/AncestorTree.astro';
 import { residences, potomci } from '../../lib/mista.js';
-import { people, families, lineByK, records, dateKey, href, statusClass, deathInfo, standing, lifeFacts } from '../../lib/data.js';
+import Jistota from '../../components/Jistota.astro';
+import { people, families, lineByK, records, dateKey, href, deathInfo, standing, lifeFacts, jistota, pocetZapisu } from '../../lib/data.js';
 
 export function getStaticPaths() {
   return Object.keys(people).map((slug) => ({ params: { slug } }));
@@ -42,6 +43,7 @@ const wedParts = (w) => {
 };
 const ona = p.sex === 'F';
 const sideKids = kids.filter((c) => !c.slug);
+const jist = jistota(p);
 ---
 <Base title={p.name} description={`${p.name} ${p.years} – ${p.rel}`}>
   <div class="crumbs">
@@ -52,7 +54,7 @@ const sideKids = kids.filter((c) => !c.slug);
     {p.years && <span class="chip">{p.years}</span>}
     <span class="chip">{p.rel}</span>
     {line && <a class="chip" href={href.line(line.slug)}><span class="dot" style={`background:${line.color}`}></span>rod {line.name}</a>}
-    <span class={`chip ${statusClass(p.st)}`}>{p.status}</span>
+    <Jistota p={p} />
   </div>
 
   {p.also.length > 0 && (
@@ -99,6 +101,27 @@ const sideKids = kids.filter((c) => !c.slug);
     {died.length > 0 && <><dt>{ona ? 'Zemřela' : 'Zemřel'}</dt><dd>{died.map((x) => <div>{x}</div>)}</dd></>}
     {death?.cause && <><dt>Příčina smrti</dt><dd>{death.cause} <a class="chip" href="/statistiky/#umrti">{death.cat}</a></dd></>}
     {recs.length > 0 && <><dt>Zápisy</dt><dd><a href="#zapisy">{recs.length} {recs.length === 1 ? 'zápis' : recs.length < 5 ? 'zápisy' : 'zápisů'} z matrik a sčítání ↓</a></dd></>}
+    {jist && (
+      <><dt>Jak jisté to je</dt>
+      <dd>
+        <Jistota p={p} />
+        <div class="jist-detail">
+          {jist.l === 'f' && <div>Údaj od rodiny nebo z rodinných dokumentů{jist.n > 0 && `, k tomu ${pocetZapisu(jist.n)} z matrik a sčítání`}.</div>}
+          {jist.l === 0 && <div>Údaje do sebe zapadají, ale přímý doklad zatím chybí – proto jen „pravděpodobné“.{jist.n > 0 && ` Počet zápisů z matrik a sčítání: ${jist.n}.`}</div>}
+          {jist.l !== 'f' && jist.l !== 0 && <div>Počet zápisů z matrik a sčítání: {jist.n}{jist.n === 1 && ' – každý další nalezený zápis jistotu zvedne'}.</div>}
+          {jist.vazby.map((v) => (
+            <div>
+              {people[v.dite].sex === 'F' ? 'Dcera' : 'Syn'} <PersonLink slug={v.dite} />
+              {v.jak === 'zapis' && <> – vazbu uvádí přímo zápis <a href={href.record(v.zapis)}>{records[v.zapis].title} ({records[v.zapis].date})</a>.</>}
+              {v.jak === 'rodina' && <> – vazbu potvrdila rodina.</>}
+              {v.jak === 'odvozena' && <> – vazba je odvozená ze shody údajů (jméno, místo, věk), přímý zápis zatím chybí.</>}
+            </div>
+          ))}
+          {jist.nejiste && <div>Jméno je v zápisu špatně čitelné – části označené (?) nebo … jsou nejisté.</div>}
+          <div class="small"><a href="/statistiky/#jistota">Jak jistotu počítáme →</a></div>
+        </div>
+      </dd></>
+    )}
   </dl>
   {p.k >= 4 && p.st !== 'unk' && (
     <div class="flag-box" data-slug={p.slug} data-on={potomci[p.slug] ? '1' : ''} data-pozn={potomci[p.slug]?.pozn ?? ''} data-od={potomci[p.slug]?.od ?? ''}>

@@ -4,7 +4,7 @@
 // Jen přímá linie – sourozenci, vedlejší větve ani hledaní potomci (data/vetve.json) se nepočítají.
 import Base from '../layouts/Base.astro';
 import PersonLink from '../components/PersonLink.astro';
-import { people, CAUSES, deathInfo, standing } from '../lib/data.js';
+import { people, byK, CAUSES, deathInfo, standing, jistota, JISTOTA } from '../lib/data.js';
 
 const list = Object.values(people).filter((p) => p.k > 1).sort((a, b) => a.k - b.k);
 const deaths = list.map((p) => ({ p, d: deathInfo(p) })).filter((x) => x.d);
@@ -31,10 +31,57 @@ const levels = ['zámožný', 'střední', 'chudší'].map((l) => ({ l, xs: st.f
 const statusOther = st.filter((x) => x.s.status.length && !x.s.level);
 const notable = st.filter((x) => x.s.notable.length);
 const yrs = (n) => `${n} ${n === 1 ? 'rok' : n < 5 ? 'roky' : 'let'}`;
+
+// míra jistoty (data.js → jistota): celkem a po generacích podle Kekulého čísel (i předci v rodokmenu podruhé)
+const LV = [3, 2, 1, 0, 'f'];
+const jAll = list.map(jistota).filter(Boolean);
+const jCount = Object.fromEntries(LV.map((l) => [l, jAll.filter((j) => j.l === l).length]));
+const ks = Object.keys(byK).map(Number).filter((k) => k > 1);
+const maxG = Math.max(1, ...ks.map((k) => Math.floor(Math.log2(k))));
+const jGen = Array.from({ length: maxG }, (_, i) => i + 1).map((g) => {
+  const js = ks.filter((k) => k >= 2 ** g && k < 2 ** (g + 1)).map((k) => jistota(byK[k])).filter(Boolean);
+  return { g, all: 2 ** g, known: js.length, c: Object.fromEntries(LV.map((l) => [l, js.filter((j) => j.l === l).length])) };
+});
+const genLabel = (g) => (g === 1 ? 'rodiče' : g === 2 ? 'prarodiče' : `${g}. generace`);
+const slabe = list.map((p) => ({ p, j: jistota(p) })).filter((x) => x.j && (x.j.l === 1 || x.j.l === 0));
+const dots = (l) => (l === 'f' ? [] : [1, 2, 3].map((i) => i <= l));
 ---
 <Base title="Statistiky">
   <h1>Statistiky rodokmenu</h1>
   <p class="lead">Co se dá spočítat z toho, co o přímých předcích zatím víme (sourozenci a vedlejší větve se nepočítají). Čísla porostou s každým dalším dohledaným zápisem – zatím je to malý vzorek, berte ho jako zajímavost, ne vědu.</p>
+
+  <h2 id="jistota">Jak jistý je rodokmen</h2>
+  <p>Na sto procent to není nikdy: matriky samy chybují (věk při úmrtí bývá odhadnutý, jména se píšou různě) a otec v matrice je manžel matky. Osobu ale nikdy nepřiřazujeme jen podle jména – musí sedět i číslo domu, manžel nebo manželka, rodiče či věk; když na jedno místo pasují dva lidé, zůstane to otevřenou otázkou. U každé osoby ukazujeme, jak pevně je doložená, a každý další nalezený zápis jistotu zvedá – když se osoba objeví v dalším zápisu (sňatek dítěte, sčítání, úmrtí), přibude jí tečka.</p>
+  <ul class="jist-legend">
+    {LV.map((l) => (
+      <li>
+        <span class={`chip jist j${l}`}>{dots(l).length > 0 && <span class="jd" aria-hidden="true">{dots(l).map((on) => <i class={on ? 'on' : ''}></i>)}</span>}{JISTOTA[l].label}</span>
+        <span class="small">{JISTOTA[l].popis} <span class="muted">– {jCount[l]} {jCount[l] === 1 ? 'osoba' : jCount[l] > 1 && jCount[l] < 5 ? 'osoby' : 'osob'}</span></span>
+      </li>
+    ))}
+  </ul>
+  <h3>Po generacích</h3>
+  <p class="small muted">Celá šířka pruhu = všichni možní předci té generace (2, 4, 8, 16…), šedá část = předci, které zatím neznáme.</p>
+  <div class="jist-keys">
+    {LV.map((l) => <span><i class={`s${l}`} style={`background:${{ 3: '#3f7d4a', 2: '#8cbf8f', 1: '#e0b45c', 0: '#f1d9a6', f: '#8fb0d0' }[l]}`}></i>{JISTOTA[l].label}</span>)}
+    <span><i style="background:#ece6dc"></i>zatím neznámí</span>
+  </div>
+  <div class="jist-gen">
+    {jGen.map((x) => (
+      <>
+        <div class="small">{genLabel(x.g)} <span class="muted">({x.known} z {x.all})</span></div>
+        <div class="jist-bar" title={LV.filter((l) => x.c[l]).map((l) => `${JISTOTA[l].label}: ${x.c[l]}`).concat(`zatím neznámí: ${x.all - x.known}`).join(' · ')}>
+          {LV.filter((l) => x.c[l]).map((l) => <span class={`s${l}`} style={`width:${(x.c[l] / x.all) * 100}%`}></span>)}
+        </div>
+      </>
+    ))}
+  </div>
+  {slabe.length > 0 && (
+    <details class="small">
+      <summary>Kde je to zatím nejslabší – {slabe.length} {slabe.length < 5 ? 'osoby' : 'osob'} s jediným zápisem nebo jen pravděpodobných</summary>
+      <ul class="facts">{slabe.map((x) => <li><PersonLink slug={x.p.slug} /> <span class="muted">– {x.j.text.replace(/^Jistota: /, '')}</span></li>)}</ul>
+    </details>
+  )}
 
   <h2 id="umrti">Na co umírali</h2>
   {cats.length ? (

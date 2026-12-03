@@ -109,3 +109,42 @@ export function standing(p) {
 }
 /** Fakta, která patří do „Práce a bydliště“ (bez značek * × † a bez postavení/významu). */
 export const lifeFacts = (p) => p.facts.filter((f) => !/^[*×†]/.test(f) && !/^(postavení|význam)\s*:/i.test(f));
+
+// ---- míra jistoty: kolika zápisy je osoba doložená a jestli vazbu na dítě v přímé linii uvádí přímo zápis ----
+// Úrovně 3–0 jen pro „doloženo matrikou“ / „pravděpodobné“; údaje od rodiny mají vlastní úroveň 'f'.
+// Vazba „přímo v zápisu“ = jeden zápis uvádí osobu i její dítě (křest dítěte s rodiči, sňatek, sčítání, křest vnuka s prarodiči).
+export const JISTOTA = {
+  3: { label: 'pevně doloženo', popis: 'tři a víc zápisů z matrik nebo sčítání a vazbu na dítě uvádí přímo zápis' },
+  2: { label: 'doloženo', popis: 'dva zápisy, nebo víc zápisů s vazbou na dítě jen od rodiny, nebo nejistě přečtené jméno' },
+  1: { label: 'slabě doloženo', popis: 'jediný zápis (osobu známe jen ze zmínky v zápisu dítěte či vnuka), nebo vazba na dítě jen odvozená' },
+  0: { label: 'pravděpodobné', popis: 'údaje do sebe zapadají, ale přímý doklad zatím chybí' },
+  f: { label: 'od rodiny', popis: 'údaj od rodiny nebo z rodinných dokumentů' },
+};
+export const pocetZapisu = (n) => `${n} ${n === 1 ? 'zápis' : n < 5 ? 'zápisy' : 'zápisů'}`;
+/** { l: 3|2|1|0|'f', label, n (počet zápisů), vazby: [{ dite, zapis, jak: 'zapis'|'rodina'|'odvozena' }], nejiste, text } */
+export function jistota(p) {
+  if (!p || p.st === 'unk') return null;
+  const recs = [...new Set(p.records)].filter((r) => records[r]).sort((a, b) => dateKey(records[a].date) - dateKey(records[b].date));
+  const n = recs.length;
+  const deti = (p.children?.length ? p.children : [p.child]).filter((c) => c && people[c]);
+  const vazby = deti.map((c) => {
+    const zapis = recs.find((r) => records[r].people.includes(c)) || null;
+    return { dite: c, zapis, jak: zapis ? 'zapis' : people[c].st === 'fam' ? 'rodina' : 'odvozena' };
+  });
+  const nejiste = /\(\?\)|…/.test(p.name);
+  let l;
+  if (p.st === 'fam') l = 'f';
+  else if (p.st !== 'doc') l = 0;
+  else {
+    l = Math.max(1, Math.min(3, n));
+    if (vazby.length && !vazby.some((v) => v.jak === 'zapis')) l = Math.min(l, vazby.some((v) => v.jak === 'rodina') ? 2 : 1);
+    if (nejiste) l = Math.min(l, 2);
+  }
+  const casti = [n ? pocetZapisu(n) : 'bez připojeného zápisu'];
+  if (vazby.some((v) => v.jak === 'zapis')) casti.push('vazba na dítě přímo v zápisu');
+  else if (vazby.some((v) => v.jak === 'rodina')) casti.push('vazba na dítě od rodiny');
+  else if (vazby.length) casti.push('vazba na dítě odvozená');
+  if (nejiste) casti.push('jméno čtené nejistě');
+  const label = JISTOTA[l].label;
+  return { l, label, n, vazby, nejiste, text: `Jistota: ${label} (${casti.join(', ')})` };
+}

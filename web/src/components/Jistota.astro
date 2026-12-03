@@ -1,0 +1,14 @@
+---
+// Štítek míry jistoty osoby: tečky (●●● pevně doloženo … ○○○ pravděpodobné) a slovo; vysvětlení v title.
+import { jistota } from '../lib/data.js';
+const { p } = Astro.props;
+const j = jistota(p);
+const dots = j && j.l !== 'f' ? [1, 2, 3].map((i) => i <= j.l) : [];
+---
+{!j && p?.status && <span class="chip st-unk">{p.status}</span>}
+{j && (
+  <span class={`chip jist j${j.l}`} title={j.text}>
+    {dots.length > 0 && <span class="jd" aria-hidden="true">{dots.map((on) => <i class={on ? 'on' : ''}></i>)}</span>}
+    {j.label}
+  </span>
+)}

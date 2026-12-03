@@ -282,3 +282,30 @@ li.flag-mark { margin-left: 0; }
 .vetev, .vetev ul { list-style: none; padding-left: 1.1rem; border-left: 2px solid var(--line); margin: 0.3rem 0; }
 .vetev li { margin: 0.45rem 0; }
 .flag-box:not(.on) .flag-link { display: none; }
+
+/* míra jistoty osoby – tečky a štítek (Jistota.astro, strom, statistiky) */
+.jist.j3, .jist.j2 { background: #e3f0e3; color: var(--doc); }
+.jist.j2 { background: #edf4ea; }
+.jist.j1 { background: #f8ecd2; color: #8a5f12; }
+.jist.j0 { background: #fbf1df; color: var(--prob); font-style: italic; }
+.jist.jf { background: #e6eef6; color: #3e6488; }
+.jd { display: inline-flex; gap: 2px; align-items: center; }
+.jd i { width: 0.5rem; height: 0.5rem; border-radius: 50%; border: 1.5px solid currentColor; box-sizing: border-box; }
+.jd i.on { background: currentColor; }
+.jist-detail { margin-top: 0.3rem; font-size: 0.9rem; }
+.jist-detail div + div { margin-top: 0.15rem; }
+.atree-box .jd { position: absolute; right: 7px; bottom: 6px; color: var(--doc); gap: 1px; }
+.atree-box .jd i { width: 0.42rem; height: 0.42rem; border-width: 1.2px; }
+.atree-box .jd.j1, .atree-box .jd.j0 { color: var(--prob); }
+.atree-box.root .jd { color: #e8dccb; }
+.atree-box .y { padding-right: 1.9rem; }
+.jist-legend { list-style: none; padding: 0; margin: 0.5rem 0 1rem; display: grid; gap: 0.35rem; }
+.jist-legend li { display: flex; gap: 0.6rem; align-items: baseline; flex-wrap: wrap; }
+.jist-legend .chip { flex: none; }
+.jist-gen { display: grid; grid-template-columns: minmax(7rem, 10rem) minmax(0, 1fr); gap: 0.35rem 0.8rem; align-items: center; margin: 0.6rem 0 0.4rem; }
+.jist-bar { display: flex; height: 1.1rem; border-radius: 4px; overflow: hidden; background: #ece6dc; }
+.jist-bar span { display: block; height: 100%; }
+.jist-bar .s3 { background: #3f7d4a; } .jist-bar .s2 { background: #8cbf8f; } .jist-bar .s1 { background: #e0b45c; }
+.jist-bar .s0 { background: #f1d9a6; } .jist-bar .sf { background: #8fb0d0; }
+.jist-keys { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-size: 0.85rem; color: var(--muted); }
+.jist-keys i { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; margin-right: 0.3rem; vertical-align: -1px; }

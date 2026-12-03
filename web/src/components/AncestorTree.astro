@@ -3,18 +3,20 @@
 // Na začátku je rozbalený na OPEN úrovní (osoba + 4 generace); větve, za kterými jsou další předci, mají tlačítko
 // „+ N“ – rozbalí o generaci dál jen tu větev, „−“ ji zase sbalí. Posun tažením myší, kolečkem nebo prsty,
 // přiblížení Ctrl/⌘ + kolečkem, štípnutím na touchpadu nebo tlačítky. Rozložení počítá skript v prohlížeči.
-import { byK, lineByK, href, standing } from '../lib/data.js';
+import { byK, lineByK, href, standing, jistota } from '../lib/data.js';
 const { k = 1, height = '72vh', full = false } = Astro.props;
 
 // strom jako data: { s slug, n jméno, y roky, st stav, c barva rodu, r vztah, a = předek podruhé, u = „otec neuveden“,
-// q = neznámý rodič (otazník), p = [otec, matka] }
+// q = neznámý rodič (otazník), j = míra jistoty 0–3 (u údajů od rodiny nic), jt = její popis, p = [otec, matka] }
 function build(kk, d) {
   const p = byK[kk];
   if (!p) return { q: 1 };
   if (p.st === 'unk' && /neuveden/.test(p.name)) return { u: p.name };
   const sd = standing(p);
+  const ji = jistota(p);
   const node = { s: p.slug, n: p.name, y: p.years || '', st: p.st, c: p.line ? lineByK[p.line]?.color : undefined, r: p.rel, h: href.person(p.slug),
-    v: sd.notable.length ? 1 : undefined, l: sd.level || undefined };
+    v: sd.notable.length ? 1 : undefined, l: sd.level || undefined,
+    j: ji && ji.l !== 'f' ? ji.l : undefined, jt: ji ? ji.text : undefined };
   if (p.k !== kk) return { ...node, a: 1 };   // předek v rodokmenu podruhé – větev je nakreslená jinde
   if (byK[2 * kk] || byK[2 * kk + 1]) node.p = [build(2 * kk, d + 1), build(2 * kk + 1, d + 1)];
   return node;
@@ -39,7 +41,7 @@ const maxD = depth(tree);
       <button type="button" data-a="all">Rozbalit vše</button>
       <button type="button" data-a="reset">Sbalit</button>
     </span>
-    <span class="small muted atree-hint">Větve rozbalíte tlačítkem + u jména. Posouvejte tažením nebo kolečkem, přibližujte Ctrl/⌘ + kolečkem.</span>
+    <span class="small muted atree-hint">Větve rozbalíte tlačítkem + u jména. Posouvejte tažením nebo kolečkem, přibližujte Ctrl/⌘ + kolečkem. Tečky v rohu = <a href="/statistiky/#jistota">jak jistá je osoba</a>.</span>
   </div>
   <div class="atree-vp" style={full ? undefined : `height:${height}`}>
     <div class="atree-sizer"><div class="atree-in"></div></div>
@@ -49,7 +51,7 @@ const maxD = depth(tree);
 
 <script>
   type N = {
-    s?: string; n?: string; y?: string; st?: string; c?: string; r?: string; h?: string; v?: 1; l?: string;
+    s?: string; n?: string; y?: string; st?: string; c?: string; r?: string; h?: string; v?: 1; l?: string; j?: number; jt?: string;
     a?: 1; u?: string; q?: 1; p?: N[];
     d: number; open: boolean; up?: N; row: number;
   };
@@ -116,8 +118,9 @@ const maxD = depth(tree);
           return;
         }
         const cls = `atree-box st-${n.st}${n.d === 0 ? ' root' : ''}${n.a ? ' alias' : ''}`;
-        html += `<a class="${cls}" href="${esc(n.h)}" ${n.a ? '' : `data-slug="${esc(n.s)}"`} style="${pos}${n.c ? `;border-left-color:${esc(n.c)}` : ''}" title="${esc(`${n.n}${n.y ? `, ${n.y}` : ''} – ${n.r}${n.l ? ` · ${n.l}` : ''}`)}">` +
-          `<span class="nm">${n.v ? '★ ' : ''}${esc(n.n)}</span><span class="y">${n.a ? `${esc(n.y)} · předci viz výše` : esc(n.y) || '&nbsp;'}</span></a>`;
+        html += `<a class="${cls}" href="${esc(n.h)}" ${n.a ? '' : `data-slug="${esc(n.s)}"`} style="${pos}${n.c ? `;border-left-color:${esc(n.c)}` : ''}" title="${esc(`${n.n}${n.y ? `, ${n.y}` : ''} – ${n.r}${n.l ? ` · ${n.l}` : ''}${n.jt ? `\n${n.jt}` : ''}`)}">` +
+          `<span class="nm">${n.v ? '★ ' : ''}${esc(n.n)}</span><span class="y">${n.a ? `${esc(n.y)} · předci viz výše` : esc(n.y) || '&nbsp;'}</span>` +
+          (n.j !== undefined ? `<span class="jd j${n.j}" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= n.j! ? ' class="on"' : ''}></i>`).join('')}</span>` : '') + `</a>`;
         // rozbalovací tlačítko: u sbalené větve „+ počet předků“, u rozbalené za výchozí hloubkou „−“
         if (n.p && !n.a && (!n.open || n.d >= OPEN)) {
           const cnt = hidden(n);

@@ -2,7 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import PersonLink from '../../components/PersonLink.astro';
 import Record from '../../components/Record.astro';
-import { lines, people, hypotheses, href, genName, statusClass, lineByK } from '../../lib/data.js';
+import Jistota from '../../components/Jistota.astro';
+import { lines, people, hypotheses, href, genName, lineByK } from '../../lib/data.js';
 
 export function getStaticPaths() {
   return Object.keys(lines).map((slug) => ({ params: { slug } }));
@@ -28,14 +29,14 @@ const partnerLine = lineByK[l.k ^ 1];
     <>
       <h2>{genName(g)}</h2>
       <div class="table-box"><table>
-        <thead><tr><th>Jméno</th><th>Život</th><th>Údaje</th><th>Stav</th></tr></thead>
+        <thead><tr><th>Jméno</th><th>Život</th><th>Údaje</th><th>Jistota</th></tr></thead>
         <tbody>
           {members.filter((p) => p.gen === g).map((p) => (
             <tr>
               <td><PersonLink slug={p.slug} showYears={false} /></td>
               <td class="small">{p.years}</td>
               <td class="small">{p.facts.slice(0, 2).join(' · ')}</td>
-              <td><span class={`chip ${statusClass(p.st)}`}>{p.status}</span></td>
+              <td><Jistota p={p} /></td>
             </tr>
           ))}
         </tbody>
