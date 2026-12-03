@@ -100,7 +100,13 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 113 osob, 119 zápisů, 28 svazků, deník ř. 1–81;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 113 osob, 121 zápisů, 28 svazků, deník ř. 1–82;
+  - **Hotovo 3. 12. (deník ř. 82) – úmrtí Balíků ze Svučic čp. 24:** **Tomáš Balík st. (č. 120) † 19. 1. 1854**,
+    63 let, zápal plic (Z kn. 13 sn. 75) – 12 dní před svatbou dcery Kateřiny; **Kateřina roz. Sýkorová (č. 121)
+    † 7. 3. 1846**, 52 let, „úbytě“ (?) (sn. 60). Stopa: Marie, dcera Kateřiny Balíkové (?), † 1/1846 čp. 14,
+    2½ měs. – nezapsáno k osobám. **Další krok tady:** rejstřík zemřelých B 1808–1836 (index kn. 17 asi sn. 37)
+    kvůli Janu Balíkovi (svědek 1812, možná otec č. 120); křest Kateřiny Sýkorové asi 1793 a Tomáše asi 1790
+    (N kn. před 1808 – bez rejstříku).
   - **Hotovo 3. 12. (deník ř. 81) – Zajíčkovi z Mišovic čp. 12:** děti Františka a Marie **Terezie * 21. 2. 1824**
     a **Jakub * 2. 5. 1826** (N kn. 6 sn. 85, 97; SIDE); v letech 1827–1832 žádné další. Rodiče Františka:
     **Jan Zajíček † 1/1834, 73 let** (Z kn. 13 sn. 40) a **Marie † 30. 3. 1834, 68 let** (sn. 41) – č. 244, 245.

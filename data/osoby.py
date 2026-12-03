@@ -751,24 +751,31 @@ P = {
               r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
               note="Matka Marie Štěpánové (č. 51). Sňatek 1837 (kurent) čteme „Jozefy (?) roz. Kubákowy (?) z Bezdědic "
                    "(?)“, křest vnučky 1852 „Josefy roz. Kubátové z Vohar-ně (?)“ – příjmení i obec zůstávají nejisté."),
-    120: dict(n="Tomáš Balík", y="* asi 1791 – † 1853/1854", st="doc",
+    120: dict(n="Tomáš Balík", y="asi 1790 – 1854", st="doc",
               f=["× 10. 5. 1812 Pohoří, Kateřina Sýkorová; ženichovi 21 let",
                  "chalupník ve Svučicích čp. 4 (1812)", "chalupník ve Svučicích čp. 24 (1824, 1853)",
                  "postavení: střední – chalupník ve Svučicích čp. 24",
-                 "† mezi 7. 2. 1853 a 31. 1. 1854"],
-              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812"],
+                 "† 19. 1. 1854 Svučice čp. 24, 63 let, příčina: zápal plic"],
+              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812",
+                 "pohori_umrti_tomas_balik_1854"],
               note="Otec Tomáše Balíka (č. 60). Oženil se 10. 5. 1812 v Pohoří, už jako chalupník ze Svučic (zapsán "
                    "dům čp. 4; svědkem Jan Balík, chalupník ze Svučic – nejspíš příbuzný, možná otec). Chalupník ve "
-                   "Svučicích čp. 24 při synově křtu 1824. Při synově sňatku 7. 2. 1853 žil (bez křížku), při sňatku "
-                   "dcery Kateřiny 31. 1. 1854 už ne. Chalupa Svučice čp. 24 zůstala Balíkům do 20. století."),
-    121: dict(n="Kateřina Sýkorová", y="* asi 1793 – † před 1853", st="doc",
+                   "Svučicích čp. 24 při synově křtu 1824. Při synově sňatku 7. 2. 1853 žil (bez křížku); zemřel "
+                   "19. 1. 1854 na zápal plic, 63 let (Pohoří Z kn. 13, sn. 75, pag. 145) – dvanáct dní před svatbou "
+                   "dcery Kateřiny. Chalupa Svučice čp. 24 zůstala Balíkům do 20. století."),
+    121: dict(n="Kateřina Sýkorová", y="asi 1793 – 1846", st="doc",
               f=["ze Svučic", "dcera Matěje Sýkory, sedláka ze Svučic, a Marie Zajíčkové z Minic",
-                 "× 10. 5. 1812 Pohoří, Tomáš Balík; nevěstě 19 let", "† před 7. 2. 1853"],
-              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812"],
+                 "× 10. 5. 1812 Pohoří, Tomáš Balík; nevěstě 19 let",
+                 "chalupnice ve Svučicích čp. 24",
+                 "† 7. 3. 1846 Svučice čp. 24, 52 let, příčina: úbytě (?)"],
+              r=["pohori_snatek_tomas_balik_marie_zajickova_1853", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812",
+                 "pohori_umrti_katerina_balikova_1846"],
               note="Matka Tomáše Balíka (č. 60) a Kateřiny Balíkové. Příjmení ve čtyřech zápisech: vlastní sňatek "
                    "1812 „Kateřina Sykorowa, wlastní dcera Matěge Sykory, sedláka z Swudic“, křest syna 1824, sňatky "
                    "dětí 1853 a 1854 („Šýko-rowé“). Dřív jsme ho v kurentu mylně četli jako Šimonová (opraveno "
-                   "3. 12. 2026). Sedlácká dcera ze Svučic, vdala se na chalupu."),
+                   "po přečtení jejího sňatku). Sedlácká dcera ze Svučic, vdala se na chalupu. Zemřela 7. 3. 1846 jako chalupnice "
+                   "ve Svučicích čp. 24, 52 let, nejspíš na souchotiny („úbytě“ ?) – Pohoří Z kn. 13, sn. 60, pag. 116; "
+                   "věk sedí se sňatkem 1812. Manžel Tomáš ji přežil o osm let."),
     242: dict(n="Matěj Sýkora", y="† 1812–1824", st="doc",
               f=["sedlák ve Svučicích", "postavení: zámožný – sedlák ve Svučicích", "† mezi 5/1812 a 12/1824"],
               r=["pohori_krest_tomas_balik_1824", "pohori_snatek_tomas_balik_katerina_sykorova_1812"],
