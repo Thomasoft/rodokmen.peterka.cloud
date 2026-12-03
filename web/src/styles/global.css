@@ -309,3 +309,10 @@ li.flag-mark { margin-left: 0; }
 .jist-bar .s0 { background: #f1d9a6; } .jist-bar .sf { background: #8fb0d0; }
 .jist-keys { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-size: 0.85rem; color: var(--muted); }
 .jist-keys i { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; margin-right: 0.3rem; vertical-align: -1px; }
+
+/* společný předek – ve stromu víckrát (SAME v datech): značka 2×, přerušovaná spojnice k šedému okénku, zvýraznění všech míst */
+.atree-in path.tw { stroke: #b4532a; stroke-width: 2; stroke-dasharray: 6 4; }
+.atree-box .twb { position: absolute; right: 6px; top: 4px; font: 700 0.68rem/1 var(--sans); color: #b4532a; }
+.atree-box.has-tw .nm { padding-right: 1.4rem; }
+.atree-box.twin { outline: 2px dashed #b4532a; outline-offset: 2px; }
+.atree-box.alias .y { font-style: italic; }

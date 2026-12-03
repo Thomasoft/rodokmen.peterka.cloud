@@ -17,7 +17,8 @@ function build(kk, d) {
   const node = { s: p.slug, n: p.name, y: p.years || '', st: p.st, c: p.line ? lineByK[p.line]?.color : undefined, r: p.rel, h: href.person(p.slug),
     v: sd.notable.length ? 1 : undefined, l: sd.level || undefined,
     j: ji && ji.l !== 'f' ? ji.l : undefined, jt: ji ? ji.text : undefined };
-  if (p.k !== kk) return { ...node, a: 1 };   // předek v rodokmenu podruhé – větev je nakreslená jinde
+  // předek v rodokmenu podruhé (SAME v datech) – větev je nakreslená u jeho hlavního čísla, tady jen šedé okénko
+  if (p.k !== kk) return { ...node, r: p.also?.find((a) => a.k === kk)?.rel ?? node.r, a: 1 };
   if (byK[2 * kk] || byK[2 * kk + 1]) node.p = [build(2 * kk, d + 1), build(2 * kk + 1, d + 1)];
   return node;
 }
@@ -26,6 +27,7 @@ const count = (n) => (n.p ? n.p.reduce((a, x) => a + (x.s && !x.a ? 1 + count(x)
 const depth = (n) => (n.p ? 1 + Math.max(...n.p.map(depth)) : 0);
 const known = count(tree);
 const maxD = depth(tree);
+const hasAlias = (n) => !!n.a || !!n.p?.some(hasAlias);   // je ve stromu některý předek dvakrát?
 ---
 {maxD === 0 && !full ? (
   <p class="muted">Rodiče {byK[k]?.sex === 'F' ? 'této předkyně' : 'tohoto předka'} zatím neznáme. <slot /></p>
@@ -41,7 +43,7 @@ const maxD = depth(tree);
       <button type="button" data-a="all">Rozbalit vše</button>
       <button type="button" data-a="reset">Sbalit</button>
     </span>
-    <span class="small muted atree-hint">Větve rozbalíte tlačítkem + u jména. Posouvejte tažením nebo kolečkem, přibližujte Ctrl/⌘ + kolečkem. Tečky v rohu = <a href="/statistiky/#jistota">jak jistá je osoba</a>.</span>
+    <span class="small muted atree-hint">Větve rozbalíte tlačítkem + u jména. Posouvejte tažením nebo kolečkem, přibližujte Ctrl/⌘ + kolečkem. Tečky v rohu = <a href="/statistiky/#jistota">jak jistá je osoba</a>.{hasAlias(tree) && ' Značka 2× = společný předek, který je ve stromu dvakrát; klepnutím na jeho šedé okénko se ukáže první místo i s předky.'}</span>
   </div>
   <div class="atree-vp" style={full ? undefined : `height:${height}`}>
     <div class="atree-sizer"><div class="atree-in"></div></div>
@@ -72,7 +74,12 @@ const maxD = depth(tree);
       n.p?.forEach((x) => init(x, d + 1, n));
     };
     init(tree, 0);
-    const hidden = (n: N): number => (n.p ? n.p.reduce((a, x) => a + (x.s && !x.a ? 1 + hidden(x) : 0), 0) : 0);
+    // společný předek: kolikrát je osoba ve stromu (hlavní místo s předky + šedá okénka)
+    const twinN = new Map<string, number>();
+    all.forEach((n) => { if (n.s) twinN.set(n.s, (twinN.get(n.s) ?? 0) + 1); });
+    const twin = (n: N) => { const c = n.s ? twinN.get(n.s) ?? 0 : 0; return c > 1 ? c : 0; };
+    // kolik okének rozbalení ukáže (šedé okénko společného předka se počítá, jeho předci ne – jsou nakreslení jinde)
+    const hidden = (n: N): number => (n.p ? n.p.reduce((a, x) => a + (x.s ? 1 + (x.a ? 0 : hidden(x)) : 0), 0) : 0);
 
     let W = 0, H = 0, z = 1;
     const X = (d: number) => PAD + d * COLW;
@@ -110,6 +117,16 @@ const maxD = depth(tree);
         const x1 = X(n.d) + BW, y1 = Y(n.row) + BH / 2, xm = x1 + (COLW - BW) / 2;
         for (const u of n.p) paths += `<path class="${u.s ? '' : 'q'}" d="M${x1} ${y1}H${xm}V${Y(u.row) + BH / 2}H${X(u.d)}"/>`;
       }
+      // přerušovaná spojnice od hlavního místa společného předka k jeho šedému okénku (když jsou vidět obě);
+      // vede mezerou před sloupcem okénka, každá další o kousek vedle, ať se nepřekrývají
+      const gaps = new Map<number, number>();
+      for (const a of vis) {
+        const m = a.a ? vis.find((x) => x.s === a.s && !x.a) : undefined;
+        if (!m) continue;
+        const g = gaps.get(a.d) ?? 0; gaps.set(a.d, g + 1);
+        const gx = X(a.d) - 8 - 5 * (g % 3), y1 = Y(m.row) + BH * 0.75, y2 = Y(a.row) + BH * 0.75;
+        paths += `<path class="tw" d="M${m.d < a.d ? X(m.d) + BW : X(m.d)} ${y1}H${gx}V${y2}H${X(a.d)}"/>`;
+      }
       html += `<svg width="${W}" height="${H}" aria-hidden="true">${paths}</svg>`;
       vis.forEach((n, i) => {
         const pos = `left:${X(n.d)}px;top:${Y(n.row)}px;width:${BW}px;height:${BH}px`;
@@ -117,9 +134,14 @@ const maxD = depth(tree);
           html += `<span class="atree-box empty" style="left:${X(n.d)}px;top:${Y(n.row) + (BH - QH) / 2}px;width:${BW}px;height:${QH}px">${n.u ? esc(n.u) : '?'}</span>`;
           return;
         }
-        const cls = `atree-box st-${n.st}${n.d === 0 ? ' root' : ''}${n.a ? ' alias' : ''}`;
-        html += `<a class="${cls}" href="${esc(n.h)}" ${n.a ? '' : `data-slug="${esc(n.s)}"`} style="${pos}${n.c ? `;border-left-color:${esc(n.c)}` : ''}" title="${esc(`${n.n}${n.y ? `, ${n.y}` : ''} – ${n.r}${n.l ? ` · ${n.l}` : ''}${n.jt ? `\n${n.jt}` : ''}`)}">` +
-          `<span class="nm">${n.v ? '★ ' : ''}${esc(n.n)}</span><span class="y">${n.a ? `${esc(n.y)} · předci viz výše` : esc(n.y) || '&nbsp;'}</span>` +
+        const tw = twin(n);
+        const cls = `atree-box st-${n.st}${n.d === 0 ? ' root' : ''}${n.a ? ' alias' : ''}${tw ? ' has-tw' : ''}`;
+        const twt = !tw ? '' : n.a
+          ? `\nStejná osoba je ve stromu ${tw}× (společný předek) – klepnutím ukážete její první místo i s předky.`
+          : `\nSpolečný předek – ve stromu je ${tw}×, další místo je šedé okénko spojené přerušovanou čarou.`;
+        html += `<a class="${cls}" href="${esc(n.h)}" ${n.a ? '' : `data-slug="${esc(n.s)}"`}${tw ? ` data-tw="${esc(n.s)}"` : ''} style="${pos}${n.c ? `;border-left-color:${esc(n.c)}` : ''}" title="${esc(`${n.n}${n.y ? `, ${n.y}` : ''} – ${n.r}${n.l ? ` · ${n.l}` : ''}${n.jt ? `\n${n.jt}` : ''}${twt}`)}">` +
+          `<span class="nm">${n.v ? '★ ' : ''}${esc(n.n)}</span><span class="y">${n.a ? `${esc(n.y)}${n.y ? ' · ' : ''}podruhé` : esc(n.y) || '&nbsp;'}</span>` +
+          (tw ? `<span class="twb" aria-hidden="true">${tw}×</span>` : '') +
           (n.j !== undefined ? `<span class="jd j${n.j}" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= n.j! ? ' class="on"' : ''}></i>`).join('')}</span>` : '') + `</a>`;
         // rozbalovací tlačítko: u sbalené větve „+ počet předků“, u rozbalené za výchozí hloubkou „−“
         if (n.p && !n.a && (!n.open || n.d >= OPEN)) {
@@ -140,6 +162,13 @@ const maxD = depth(tree);
         const n = vis[Number(b.dataset.i)];
         keep(n, () => { n.open = !n.open; });
       }));
+      // společný předek: najetí myší zvýrazní všechna jeho místa, klepnutí na šedé okénko ukáže hlavní místo s předky
+      inner.querySelectorAll<HTMLElement>('[data-tw]').forEach((b) => {
+        const same = () => inner.querySelectorAll(`[data-tw="${CSS.escape(b.dataset.tw!)}"]`);
+        b.addEventListener('mouseenter', () => same().forEach((x) => x.classList.add('twin')));
+        b.addEventListener('mouseleave', () => same().forEach((x) => x.classList.remove('twin')));
+        if (b.classList.contains('alias')) b.addEventListener('click', (e) => { e.preventDefault(); show(b.dataset.tw!, true); });
+      });
     };
     // změna stromu tak, aby uzel n zůstal na obrazovce na stejném místě
     const keep = (n: N, change: () => void) => {
@@ -200,13 +229,14 @@ const maxD = depth(tree);
     vp.addEventListener('click', (e) => { if (moved > 4) { e.preventDefault(); e.stopPropagation(); moved = 0; } }, true);
 
     // najít osobu: rozbalit cestu k ní, zvýraznit ji a posunout se na ni (hledání posílá událost atree-focus)
-    const show = (slug: string | null) => {
+    const show = (slug: string | null, twins = false) => {
       const n = slug ? all.find((x) => x.s === slug && !x.a) : undefined;
       if (!n) return false;
       for (let u = n.up; u; u = u.up) u.open = true;
       if (z < 0.7) z = 1;
       render();
       inner.querySelector(`.atree-box[data-slug="${CSS.escape(n.s!)}"]`)?.classList.add('focus');
+      if (twins) inner.querySelectorAll(`[data-tw="${CSS.escape(n.s!)}"]`).forEach((x) => x.classList.add('twin'));
       center(n);
       return true;
     };
