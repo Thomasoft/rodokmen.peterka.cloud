@@ -60,18 +60,22 @@ narodili jako nemanželské děti. Annina maminka Marie Lišáková ji měla v s
 a dělníci, kteří bydleli v cizích domech. František přišel do Oselna sloužit jako čeledín odjinud a v srpnu 1889
 si tu vzal dvacetiletou Annu.
 
-## Češkové a Češkové: nejspíš přece jen příbuzní
-Dědeček Jiří Češka a babička Marta Češková byli oba Češkové. Rodina tvrdila, že spolu příbuzní nebyli. Sňatek
-pradědečkova otce [Václava Češky](/osoba/vaclav-ceska-1865/) z roku 1889 ale ukazuje, že jeho otec Jan měl
-domovské právo ve Svučicích čp. 40. V tom domě žil Josef Češka, dědečkův pradědeček. Na svatbě šel Václavovi
-za svědka Tomáš Češka z Vejšic, Josefův syn. Nejspíš tedy byl Josef pro dědečka pradědeček a pro babičku
-prapradědeček. Byli by vzdálení příbuzní, o čemž už nikdo nevěděl.
-Další doklad přinesl Václavův křest. Narodil se 29. dubna 1865 v Uzeničkách u Blatné, kde jeho otec
-[Jan](/osoba/jan-ceska/) tehdy sloužil. Farář k Janovi připsal, že je synem Josefa Češky, domkáře ze Svučic,
-a Doroty rozené Sedláčkové z Černívska. Žena dědečkova pradědečka Josefa byla také Sedláčková z Černívska,
-jen ji jiné zápisy jmenují Anna. Skoro jistě jde o tytéž lidi. Václavova maminka
-[Marie Maňásková](/osoba/marie-manaskova/) byla dcera ševce [Matěje Maňáska](/osoba/matej-manasek/)
-z Uzeniček čp. 19.
+## Češkové a Češkové: přece jen příbuzní
+Dědeček [Jiří Češka](/osoba/jiri-ceska-1928/) a babička [Marta](/osoba/marta-ceskova-1933/) byli oba Češkové.
+Rodina tvrdila, že spolu příbuzní nebyli – matriky ale ukázaly, že měli společné předky. Rozhodl zápis
+ze 3. listopadu 1838. Toho dne se ve Svučicích v domku čp. 40 narodil [Jan Češka](/osoba/jan-ceska-1838/),
+Martin pradědeček. Jeho rodiče [Josef Češka](/osoba/josef-ceska/) a [Anna Sedláčková](/osoba/anna-sedlackova/)
+z Černívska jsou titíž, kterým se narodil i [Václav Češka](/osoba/vaclav-ceska/), dědeček Jiřího. Jiřího dědeček
+a Martin pradědeček tedy byli bratři. Jiřího tatínek Josef a Martin dědeček Václav byli bratranci a Jiří
+s Martiným tatínkem bratranci z druhého kolene. Josef s Annou jsou proto v rodokmenu dvakrát – jednou za
+dědečka, jednou za babičku. Jan měl ještě v roce 1889 domovské právo v rodném čp. 40. Na svatbě jeho syna
+Václava šel tehdy za svědka Tomáš Češka z Vejšic, další z Josefových synů. Společnými předky jsou i Josefovi
+rodiče, domkář [Martin Češka](/osoba/martin-ceska/) a jeho žena Anna ze Svučic.
+Cestou se vyjasnila i malá záhada. Když se v roce 1865 v Uzeničkách u Blatné narodil Janův syn
+[Václav](/osoba/vaclav-ceska-1865/), farář zapsal jako Janovu matku „Dorotu Sedláčkovou“. Janův vlastní křest
+ale říká, že jeho maminka Anna byla dcerou [Doroty Sedláčkové](/osoba/dorota-sedlackova/) z Černívska – farář
+tedy jen zaměnil matku s babičkou. Václavova maminka [Marie Maňásková](/osoba/marie-manaskova/) byla dcera ševce
+[Matěje Maňáska](/osoba/matej-manasek/) z Uzeniček čp. 19.
 
 ## Dvě rodiny Češků ze sousedních vsí
 Babička [Marta](/osoba/marta-ceskova-1933/) se narodila jako Češková ve Svučicích a vdala se za
@@ -83,7 +87,8 @@ společného předka, ukážou starší matriky. Stopa se zúžila: pradědeček
 dědy Jiřího, se narodil ve **Slavkovicích** – a ty jsou od Svučic jen asi 2,5 km a patřily ke stejné faře v Pohoří.
 A jeho křest z roku 1888 prozradil víc: Josefův dědeček, také Josef Češka, byl **domkářem přímo ve Svučicích**
 (čp. 40) a Josefova matka Marie Heverová pocházela ze Svučic čp. 23. Babiččini Češkové žili ve Svučicích v čp. 33.
-Oba rody tedy vycházejí ze stejné malé vsi – jestli jde o jednu rodinu, ukážou ještě starší zápisy.
+Oba rody tedy vycházejí ze stejné malé vsi – a jak ukázal křest Jana Češky z roku 1838, jde opravdu o jednu
+rodinu (viz „Češkové a Češkové: přece jen příbuzní“).
 
 ## Svatba se soudním „povolením dospělosti“
 Pradědeček [Josef Češka](/osoba/josef-ceska-1888/), švec ze Slavkovic, se 15. února 1912 v Mirovicích oženil

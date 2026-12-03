@@ -119,14 +119,16 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 131 osob, 179 zápisů, 38 svazků, deník ř. 1–91;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 134 osob, 180 zápisů, 38 svazků, deník ř. 1–92;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
-  - **Čeká na Tomáše:** je Dorota Sedláčková (matka Jana Češky č. 56 podle křtu 1865) táž jako Anna Sedláčková
-    (č. 49)? Při „ano“ nezakládat 112/113, ale zapsat Jana jako syna č. 48 × 49 (implex – obě větve Češků příbuzné).
-  - **Další kolo:** Janův křest v Pohoří (rejstřík N C/Č v indexu kn. 17, id 6562; Jan * asi 1825–1845, Svučice
-    čp. 40) – rozhodne Dorota × Anna; sňatek Jan Češka × Marie Maňásková (Černívsko O kn. 7 oddíl Uzeničky po 1830
-    nenalezen – zkusit O Černívsko od 1866 nebo index fary); Procházka × Šatavová (?) – Mirovice O kn. 12 neprošlé
+  - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
+    `SAME = {112: 48, 113: 49}`; jejich synové Václav (č. 24) a Jan (č. 56) jsou předci dědy Jiřího i babičky Marty.
+    Strom na webu dvojí výskyt zobrazuje (úprava AncestorTree.astro / global.css z jiné session – needitovat).
+  - **Další kolo:** sňatek Jan Češka × Marie Maňásková (asi 1860–1864; Černívsko O kn. 7 oddíl Uzeničky po 1830
+    nenalezen – zkusit O Černívsko od 1866 nebo index fary); křest Václava Češky (č. 24) – rejstřík Pohoří Pars I
+    „Češka Václav fol. 107, 1828“ (N kn. 6, id 6551, sn. ≈ 110); sňatek Josefa Češky × Anny Sedláčkové (asi 1815–1822,
+    fara Černívsko, O kn. 7 oddíl Černívsko/Hošovice); Procházka × Šatavová (?) – Mirovice O kn. 12 neprošlé
     mezery fol. 1–12, ~50–55, 126–144, 154–159, 166–194, 196–209, nebo index kn. 23 S (sn. ~165–175) „Šatava“;
     ověřit faru „Hraštice (?)“ (křestní list Marie Procházkové 1881). Krákorovi/
     Vojčkovi zbývá: křty dětí 26 × 27 podle rejstříku (Jan 2. 5. 1880 čp. 4 fol. 198, František 4/1881, Josef Matěj
@@ -136,6 +138,12 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822 (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823
     (Blatná N kn. 11 str. 163); úmrtí Františka Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové
     (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 3. 12. (deník ř. 92) – křest Jana Češky (č. 56) 3. 11. 1838 Svučice čp. 40** (Pohoří N kn. 7, id 6552,
+    fol. = sn. 50; rejstřík kn. 17 sn. 5): otec Josef Češka, domkář, syn † **Martina Češky** (nový **č. 96**) a † **Anny**
+    (**č. 97**, příjmení nečitelné); matka **Anna, dcera † Doroty Sedláčkové z Černívska** (nová **č. 99**). Jan je bratr
+    Václava (č. 24) → obě větve Češků jsou příbuzné, spojeno SAME 112 → 48, 113 → 49 (Tomášův souhlas „spoj to,
+    pokud to bude pravda“). Křest 1865 jména zaměnil (Dorota místo Anny). Vojtěch Češka ze Svučic čp. 38 (syn
+    Jan * 1834) je Josefův bratr – SIDE k=48. Zajímavost „Češkové a Češkové: přece jen příbuzní“ přepsána.
   - **Hotovo 3. 12. (deník ř. 91) – křest Václava Češky (č. 28) 29. 4. 1865 Uzeničky čp. 12** (fara Černívsko,
     N kn. 3, id 2612, sn. 202): otec Jan Češka, služebný Uzeničky čp. 6, **syn Josefa Češky, domkáře ze Svučic,
     a Doroty roz. Sedláčkové z Černívska čp. 4** (→ skoro jistě č. 48 × 49, sporné jméno Dorota × Anna); matka

@@ -185,3 +185,10 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - **Zamítnutý skript pro geokódování (3. 12. 2026):** smyčka v Bashi, která přes `slusne.py curl` volala Nominatim
   pro víc obcí a výstup zpracovávala vnořeným `python3`, byla zamítnuta automatickým hlídačem oprávnění. Neobcházel
   jsem to; `tools/mista.py pridej` po jedné obci prošel. Návrh: v návodu rovnou psát „obce přidávej jen přes mista.py“.
+- **Znak „〃“ v rejstřících psaných kurentem (3. 12. 2026):** v rejstříku fary Pohoří (index kn. 17) stál ve sloupci
+  folia u „Češka Jan“ opakovací znak „〃“ (= stejné folio jako řádek nad ním), který jsem v přehledu četl jako „4“ a
+  „54“ → zbytečně dva snímky navíc. Návrh do `matriky.md` → Čtení písma: ve sloupcích folia a roku počítat s „〃“
+  / „ih“ (idem) a číslo, které nesedí do pořadí, ověřit ve zvětšení dřív, než se otevře kniha.
+- **Předek v rodokmenu dvakrát (implex, 3. 12. 2026):** `SAME = {112: 48, 113: 49}` funguje bez zakládání osob 112/113;
+  u kanonických osob jsem do poznámky napsal, pod jakým dalším číslem se objevují. Návrh: v `data.md` doporučit
+  zapsat to i do faktu/poznámky, ať to čtenář webu vidí i bez stromu, a v `kontrola.py` hlásit, když alias v `P` existuje.
