@@ -97,3 +97,12 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   na snímku. Poznámky uživatelů u knihy (panel vpravo) často říkají, kde písmeno začíná.
 - Index NOZ Pohoří kn. 17 (id 6562) má oddané po písmenech na jedné straně (sloupec pag. = folio knihy O); u knihy
   O kn. 10 (id 6555) je snímek = folio + 3. Do `portaly.md` by šla tabulka „kniha → posun folio/snímek“ – u každé knihy jiný.
+
+## 3. 12. 2026 – DigiArchiv, Pohoří Z kn. 13 (id 6558): číslování stran vs. snímek
+- Rejstřík (index NOZ kn. 17) odkazuje na „pag.“, ale v knize je na stránkách vidět hlavně průběžné archivní číslo
+  vpravo dole (sn. 50 = 277), ne pagina. Správný vztah (snímek n = pag. 2n−5 vlevo / 2n−4 vpravo) šel ověřit až
+  podle zápisu, který je v rejstříku jménem (Markéta Zemanová pag. 108 = sn. 56 vpravo). Napřed jsem omylem bral
+  levou stranu jako sudou a zápis předka „nebyl v rejstříku“. Návrh do `matriky.md`: u knih se dvěma stranami na
+  snímek vždy ověřit mapu pag → snímek na jednom zápisu z rejstříku, než se uzavře „v rejstříku není“.
+- Malá nehoda: na jednořádkovou úpravu STAV.md jsem použil `sed -i` (zakázané pravidlem); výsledek v pořádku,
+  ale správně má být nástroj Edit.
