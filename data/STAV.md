@@ -100,7 +100,15 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 113 osob, 121 zápisů, 28 svazků, deník ř. 1–82;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne, 3. kolo):** 115 osob, 126 zápisů, 28 svazků, deník ř. 1–83;
+  - **Hotovo 3. 12. (deník ř. 83) – rodiče Tomáše Balíka st.:** křest dcery Kateřiny 29. 1. 1830 (N kn. 6 sn. 119)
+    jmenuje **† Jana Balíka, chalupníka ze Svučic (č. 240), a † Lidmilu roz. Šálkovou / Myškovou (?) (č. 241)**;
+    Jan nejspíš **† 14. 4. 1811 Svučice čp. 24, asi 60 let** (Z kn. 13 sn. 8). Bratr Josef Balík, vysloužilý voják
+    (čp. 48/50) → SIDE. Děti č. 120: Kateřina † 17. 9. 1829 (2 roky), Kateřina * 29. 1. 1830 (= nevěsta 1854).
+    Zajíčkovi: navíc **Josef * 2. 11. 1829** (sn. 118). **Další krok tady:** ostatní Balíkové z rejstříku
+    narozených B (seznam v deníku ř. 83 a `pracovni/kolo_balik_deti/rejstrik_B.md`) – zjistit, které děti jsou
+    Tomášovy (N kn. 6 sn. 31, 40, 50, 63, 77, 92, 104, 105, 126, 139; N kn. 7 1833–1836); sňatek Jana Balíka
+    × Lidmily asi 1780–1790 (O kn. před 1808, bez rejstříku) by rozhodl její příjmení.
   - **Hotovo 3. 12. (deník ř. 82) – úmrtí Balíků ze Svučic čp. 24:** **Tomáš Balík st. (č. 120) † 19. 1. 1854**,
     63 let, zápal plic (Z kn. 13 sn. 75) – 12 dní před svatbou dcery Kateřiny; **Kateřina roz. Sýkorová (č. 121)
     † 7. 3. 1846**, 52 let, „úbytě“ (?) (sn. 60). Stopa: Marie, dcera Kateřiny Balíkové (?), † 1/1846 čp. 14,
@@ -108,7 +116,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     kvůli Janu Balíkovi (svědek 1812, možná otec č. 120); křest Kateřiny Sýkorové asi 1793 a Tomáše asi 1790
     (N kn. před 1808 – bez rejstříku).
   - **Hotovo 3. 12. (deník ř. 81) – Zajíčkovi z Mišovic čp. 12:** děti Františka a Marie **Terezie * 21. 2. 1824**
-    a **Jakub * 2. 5. 1826** (N kn. 6 sn. 85, 97; SIDE); v letech 1827–1832 žádné další. Rodiče Františka:
+    a **Jakub * 2. 5. 1826** (N kn. 6 sn. 85, 97; SIDE); **oprava (ř. 83): navíc Josef * 2. 11. 1829** (sn. 118) – v rejstříku přehlédnut. Rodiče Františka:
     **Jan Zajíček † 1/1834, 73 let** (Z kn. 13 sn. 40) a **Marie † 30. 3. 1834, 68 let** (sn. 41) – č. 244, 245.
     Č. 247 přejmenována na „Eleonora L…ová (?)“, obec spíš Drahenice. Další krok tady: křest Františka Zajíčka
     asi 1797–1800 (N kn. 5 před 1808 – index kn. 17 ho nemá); sňatek Jana Zajíčka × Marie asi 1785–1797.
