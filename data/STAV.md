@@ -100,7 +100,21 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 odpoledne):** 99 osob, 99 zápisů, 24 svazků, deník ř. 1–68;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 dopoledne, 2. kolo):** 107 osob, 102 zápisů, 25 svazků, deník ř. 1–70;
+  - **Hotovo 3. 12. (deník ř. 69–70) – matčina strana do šířky, 6. → 7. generace:** Pohoří O kn. 10 (1808–1858,
+    id 6555, snímek = folio + 3; rejstřík v indexu kn. 17 id 6562: C/Č sn. 69, H sn. 74, P sn. 81): **Martin Hevera
+    × Marie Štěpánová 9. 2. 1837** (sn. 45) → č. 100–103 (Matěj ? Hevera, Anna …, Jan Štěpán domkář Svučice, Josefa ?
+    Kubáková ?); **Tomáš Balík × Marie Zajíčková 7. 2. 1853** (sn. 79) → č. 120–123 (Tomáš Balík chalupník Svučice 24
+    † 1853/54, Kateřina Šimonová, **František Zajíček sedlák Mišovice 12**, Marie Škvárová ?); **Josef Češka (voják,
+    bratr č. 24) × Kateřina Balíková (sestra č. 60) 31. 1. 1854** (sn. 80) – č. 48 v 1/1854 žil. Opraveny č. 36/37
+    (Anna Viktorová = 37, rodiče 74, 75); příčiny smrti, postavení a význam doplněny u přímých předků.
+  - **Matčina strana – zbývá z č. 48–63:** sňatek č. 48 × 49 (Josef Češka × Anna Sedláčková) v Pohoří 1812–1857 není →
+    fara Hošovic / „Černíšek“ (Černívsko ?) nebo Pohoří O kn. 9 (1784–1807, id asi 6554); č. 58 × 59 (Procházka ×
+    Šatavová ?) v Pohoří 1844–1866 není → fara Rástel; č. 52–55 (Krákora × Neužilová, Vojček × Kulasová) – Mirovice
+    index kn. 23 (id 5626) jen orientačně, viz deník ř. 70; č. 56 × 57 (Jan Češka × Maňásková, Uzeničky), č. 62 × 63
+    (Varhaník × Bočková ?, Rakovice). Rychlá stopa: Pohoří O kn. 10 fol. 58 (sn. 61) **Václav Češka 1846** = asi
+    č. 24 × Barbora Tuháčková (dá věk č. 24).
+- **Předchozí stav (3. 12. 2026 odpoledne):** 99 osob, 99 zápisů, 24 svazků, deník ř. 1–68;
   web sestavený a nasazený na NUC (401 bez hesla). Od 3. 12. commituje Claude po každém kroku (viz Git nahoře).
   Tomáš chce dál hlavně **roky úmrtí a další děti** předků; Příběh rodu zatím **nepsat** („ještě to nepiš“).
   - **Schválené pořadí dalšího hledání (Tomáš 3. 12. 2026: „Ano, pošli“).** Stav: g6 13/64, g7 13/128, g8 7/256;

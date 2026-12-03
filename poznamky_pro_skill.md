@@ -89,3 +89,11 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   Kateřiny) – zápis vždy otevřít.
 - Výpis řádků tabulky přes `javascript_tool` s celými odkazy blokuje rozšíření („Cookie/query string data“); stačí
   z odkazů vytáhnout jen čísla (`match(/\b\d{4}\b/)`).
+
+## DigiArchiv (SOA Třeboň) – rejstříky NOZ po písmenech (3. 12. 2026)
+- Index NOZ Mirovice kn. 23 (id 5626) je po písmenech a uvnitř písmene **chronologicky**; každý řádek je osoba se sloupci
+  N / O / Z (odkaz „Tom. folio“). Záložka **Rejstříky** v prohlížeči tu nemá jména, jen **písmeno → seznam snímků**
+  zvlášť pro narozené, oddané a zemřelé (např. oddaní V = sn. 188–197) – hodí se k rychlému skoku, jména se pak čtou
+  na snímku. Poznámky uživatelů u knihy (panel vpravo) často říkají, kde písmeno začíná.
+- Index NOZ Pohoří kn. 17 (id 6562) má oddané po písmenech na jedné straně (sloupec pag. = folio knihy O); u knihy
+  O kn. 10 (id 6555) je snímek = folio + 3. Do `portaly.md` by šla tabulka „kniha → posun folio/snímek“ – u každé knihy jiný.
