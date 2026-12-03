@@ -119,13 +119,25 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 125 osob, 176 zápisů, 34 svazků, deník ř. 1–89;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 3. 12. 2026 večer, 6. kolo):** 129 osob, 178 zápisů, 36 svazků, deník ř. 1–90;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
-  - **Další kolo:** ostatní větve maminčiny strany 6. gen. – **Krákorovi/Vojčkovi (Mirovice), Češka/Maňásková,
-    Procházka/Šatavová**. U Bočků/Šimsů zbývá (nižší priorita): sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822
-    (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823 (Blatná N kn. 11 str. 163); úmrtí Františka
-    Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Další kolo:** **Češka/Maňásková a Procházka/Šatavová** (maminčina strana 6. gen., zatím nezačato). Krákorovi/
+    Vojčkovi zbývá: křty dětí 26 × 27 podle rejstříku (Jan 2. 5. 1880 čp. 4 fol. 198, František 4/1881, Josef Matěj
+    19. 2. 1885 fol. 201 – zjistit, která kniha N Mirovice je 1875–1890 po obcích); sňatek Vojček × Kulasová (O kn. 12
+    fol. 43 ? podle poznámky na fol. 16, nebo jiná fara); „Voslov“ = Oslov? (najít faru Oslova a křest Anny * asi 1859);
+    křest Václava Krákory * asi 1847 (ne Mirovice 1845–48; Kosova Hora?). U Bočků/Šimsů zbývá (nižší priorita):
+    sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822 (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823
+    (Blatná N kn. 11 str. 163); úmrtí Františka Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové
+    (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 3. 12. (deník ř. 90) – Krákorovi a Vojčkovi z Dolních Nerestec:** **sňatek č. 26 × 27 4. 3. 1878
+    v Mirovicích** (O kn. 12, id 5615, fol. 147 = sn. 152): Václavovi 31 let (→ * asi 1847), nádeník čp. 20, otec Petr
+    „invalida na Smíchově u Prahy“; Anně 18 let (→ * asi 1859), čp. 4, otec † Vojtěch Vojček „pobřežný ve Voslově“.
+    **Křest dvojčat Vojčkových 7. 12. 1856 Dolní Nerestce čp. 24** (N kn. 8, id 5611, fol. 295 = sn. 297; SIDE k=27)
+    → nová 7. generace **č. 108 Josef Vojček** (domkář čp. 24), **109 Josefa Hývová (?)**, **110 Matěj Kulas**
+    (chalupník Horosedly čp. 18), **111 Marie Málková (?)**. Děti Krákorových podle rejstříku (SIDE k=13, křty nečteny).
+    Rejstřík kn. 23 (id 5626): K starý formát sn. 80–81 = 1845–1848, sn. 85 = 1857–59; od sn. 92 nový formát
+    chronologicky (sn. 92 ≈ 1878, 93 = 12/1879 – 2/1881, 94 = 8/1882 – 5/1884, 95 = 7/1884 – 1885); V sn. 188 = 1856–57.
   - **Hotovo 3. 12. (deník ř. 89) – sňatek Boček × Šimsová a křty obou Marií:** Střížovice patří k faře **Blatná**
     (zbytek obce Myštice k Pohoří). **Sňatek 26. 4. 1842 v Blatné** (O kn. 21, id 2288, fol. 82) – ženich 26 let,
     nevěsta zapsána 16 let. **Marie Šimsová (č. 127) * 24. 6. 1827 Střížovice čp. 3** (Blatná N kn. 11, id 2278,

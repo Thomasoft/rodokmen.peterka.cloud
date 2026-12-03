@@ -545,15 +545,25 @@ P = {
                   "1912 nejdřív čteno „Srudláč“). Dcera Martina Hevery a Marie Štěpánové (sňatek 1837). V rejstříku "
                   "narozených fary Pohoří 1836–1872 není (je tam jen sestra Františka 1852) – narodila se nejspíš "
                   "jinde, snad v Drahenicích odkud byl otec (SOA Praha), nebo ji rejstřík vynechal."),
-    26: dict(n="Václav Krákora", y="", st="doc",
-             f=["dělník v Dolních Nerestcích čp. 24 (1892)", "domkář v Dolních Nerestcích čp. 21 (1912)", "postavení: chudší – dělník, později domkář"],
-             r=["mirovice_krest_anna_krakorova_1892", "mirovice_snatek_josef_ceska_anna_krakorova_1912"],
-             note="Otec Anny Krákorové; údaje z jejího křtu 1892 a sňatku 1912 (k sňatku nezletilé dcery připsal "
-                  "vlastnoruční souhlas)."),
-    27: dict(n="Anna Vojčková", y="", st="doc",
-             f=["z Voslova čp. 1 (1912)", "dcera Vojtěcha Vojčka z Voslova"], r=["mirovice_krest_anna_krakorova_1892", "mirovice_snatek_josef_ceska_anna_krakorova_1912"],
+    26: dict(n="Václav Krákora", y="* asi 1847", st="doc",
+             f=["× 4. 3. 1878 Mirovice, Anna Vojčková", "31 let při sňatku 1878",
+                "nádeník v Dolních Nerestcích čp. 20 (1878)",
+                "dělník v Dolních Nerestcích čp. 24 (1892)", "domkář v Dolních Nerestcích čp. 21 (1912)", "postavení: chudší – nádeník, dělník, později domkář"],
+             r=["mirovice_snatek_vaclav_krakora_anna_vojckova_1878", "mirovice_krest_anna_krakorova_1892", "mirovice_snatek_josef_ceska_anna_krakorova_1912"],
+             note="Otec Anny Krákorové; údaje z jeho sňatku 1878, jejího křtu 1892 a sňatku 1912 (k sňatku nezletilé "
+                  "dcery připsal vlastnoruční souhlas). Podle rejstříku fary Mirovice (kn. 23) se v Dolních "
+                  "Nerestcích narodili 1880 Jan Krákora (čp. 4 – dům, odkud byla nevěsta), 1881 František a 1885 "
+                  "Josef Matěj (oba čp. 24) – nejspíš Annini sourozenci, křty zatím nečteny. Křest samotného Václava "
+                  "v rejstříku Mirovic 1845–1848 není (orientačně) – narodil se asi jinde, snad v okolí Kosové "
+                  "Hory, odkud byla matka."),
+    27: dict(n="Anna Vojčková", y="* asi 1859", st="doc",
+             f=["× 4. 3. 1878 Mirovice, Václav Krákora", "18 let při sňatku 1878, bydlela v Dolních Nerestcích čp. 4",
+                "dcera † Vojtěcha Vojčka, pobřežného ve Voslově", "z Voslova čp. 1 (1912)"],
+             r=["mirovice_snatek_vaclav_krakora_anna_vojckova_1878", "mirovice_krest_anna_krakorova_1892", "mirovice_snatek_josef_ceska_anna_krakorova_1912"],
              note="Matka Anny Krákorové; příjmení a obec potvrdil zápis sňatku dcery 1912 („Anny, rozené Vojčkové "
-                  "z Voslova č. 1“). Křest 1892 uvádí u jejího otce Voslov čp. 4 (?)."),
+                  "z Voslova č. 1“) i její vlastní sňatek 1878. Křest 1892 uvádí u jejího otce Voslov čp. 4 (?). "
+                  "V Dolních Nerestcích 1858 – 6/1861 se nenarodila (s dokladem) – nejspíš ve Voslově, kde otec "
+                  "sloužil jako pobřežný. Voslov je asi Oslov u Vltavy (okres Písek) – zatím neověřeno."),
     28: dict(n="Václav Češka", y="* asi 1865", st="doc",
              f=["služebný ve dvoře Ostrov čp. 5, záložník 11. pěšího pluku (1889)",
                 "× 28. 10. 1889 Pohoří, Marie Procházková", "domkář ve Svučicích čp. 33 (1928)", "postavení: chudší – služebný na panském dvoře, později domkář"],
@@ -1044,19 +1054,41 @@ P = {
                    "Obec „Drahe-nic“ (1824, 1826, 1829) – "
                    "nejspíš Drahenice u Březnice, ne Drahonice."),
     52: dict(n="Petr Krákora", y="? – před 1892", st="doc",
-             f=["knížecí hlídač na Smíchově (?)", "† před 1892"], r=["mirovice_krest_anna_krakorova_1892"],
-             note="Děd Anny Krákorové; podle jejího křtu 1892 už zesnulý."),
+             f=["invalida na Smíchově u Prahy (1878)", "knížecí hlídač na Smíchově (?) (1892)", "† mezi 1878 a 1892"],
+             r=["mirovice_snatek_vaclav_krakora_anna_vojckova_1878", "mirovice_krest_anna_krakorova_1892"],
+             note="Děd Anny Krákorové; při sňatku syna Václava 1878 žil jako invalida (vysloužilec) na Smíchově "
+                  "u Prahy, podle křtu vnučky 1892 už zesnulý."),
     53: dict(n="Magdalena Neužilová", y="? – před 1892", st="doc",
-             f=["z Kosové Hory (okres Sedlčany)", "† před 1892"], r=["mirovice_krest_anna_krakorova_1892"],
-             note="Babička Anny Krákorové; podle jejího křtu 1892 už zesnulá."),
-    54: dict(n="Vojtěch Vojček", y="? – před 1892", st="doc",
-             f=["knížecí zaměstnanec (?) z Voslova čp. 4 (?), okres Písek", "† před 1892"],
-             r=["mirovice_krest_anna_krakorova_1892"],
-             note="Děd Anny Krákorové z matčiny strany; příjmení a obec potvrdil sňatek vnučky 1912, povolání "
-                  "a číslo domu čteny nejistě."),
+             f=["z Kosové Hory (okres Sedlčany)", "† před 1892"],
+             r=["mirovice_snatek_vaclav_krakora_anna_vojckova_1878", "mirovice_krest_anna_krakorova_1892"],
+             note="Babička Anny Krákorové; rodné příjmení a obec uvádí i sňatek syna Václava 1878 (Neužil…, "
+                  "konec čten nejistě). Podle křtu vnučky 1892 už zesnulá."),
+    54: dict(n="Vojtěch Vojček", y="? – před 1878", st="doc",
+             f=["domkář v Dolních Nerestcích čp. 24 (1856)", "pobřežný (hlídač na řece) ve Voslově",
+                "knížecí zaměstnanec (?) z Voslova čp. 4 (?) (1892)", "† před březnem 1878"],
+             r=["mirovice_krest_vojtech_vojcek_1856", "mirovice_snatek_vaclav_krakora_anna_vojckova_1878", "mirovice_krest_anna_krakorova_1892"],
+             note="Děd Anny Krákorové z matčiny strany. V prosinci 1856 domkář v Dolních Nerestcích čp. 24 "
+                  "(v domě svého otce Josefa), kde se mu narodila dvojčata; později pobřežný ve Voslově (asi Oslov "
+                  "u Vltavy). Při sňatku dcery Anny v březnu 1878 už nežil. Sňatek s Annou Kulasovou v Mirovicích "
+                  "v oddílu Horosedel 1852 – 2/1856 a 10/1857 – 9/1858 není (s dokladem)."),
     55: dict(n="Anna Kulasová", y="", st="doc",
-             f=["z Horosedel čp. 18"], r=["mirovice_krest_anna_krakorova_1892"],
-             note="Babička Anny Krákorové z matčiny strany (křest 1892)."),
+             f=["z Horosedel čp. 18", "dcera chalupníka Matěje Kulase"],
+             r=["mirovice_krest_vojtech_vojcek_1856", "mirovice_snatek_vaclav_krakora_anna_vojckova_1878", "mirovice_krest_anna_krakorova_1892"],
+             note="Babička Anny Krákorové z matčiny strany (křest 1892); rodiče uvádí křest jejích dvojčat 1856."),
+    108: dict(n="Josef Vojček", y="", st="doc",
+              f=["domkář v Dolních Nerestcích čp. 24 (1856)"], r=["mirovice_krest_vojtech_vojcek_1856"],
+              note="Otec Vojtěcha Vojčka (č. 54) a pradědeček Anny Krákorové; podle křtu vnuků-dvojčat 1856. "
+                   "Dům čp. 24 v Dolních Nerestcích, kde pak 1881–1892 bydleli Krákorovi."),
+    109: dict(n="Josefa Hývová (?)", y="† před 1856", st="doc",
+              f=["z Dolních Nerestec čp. 2", "† před prosincem 1856"], r=["mirovice_krest_vojtech_vojcek_1856"],
+              note="Matka Vojtěcha Vojčka (č. 54); podle křtu vnuků 1856 už zesnulá. Příjmení čteno nejistě "
+                   "(Hývová ?)."),
+    110: dict(n="Matěj Kulas", y="", st="doc",
+              f=["chalupník v Horosedlech čp. 18 (1856)"], r=["mirovice_krest_vojtech_vojcek_1856"],
+              note="Otec Anny Kulasové (č. 55); podle křtu vnuků-dvojčat 1856."),
+    111: dict(n="Marie Málková (?)", y="", st="doc",
+              f=["z Mirovic (?)"], r=["mirovice_krest_vojtech_vojcek_1856"],
+              note="Matka Anny Kulasové (č. 55); podle křtu vnuků 1856, příjmení i obec čteny nejistě."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
@@ -1466,12 +1498,30 @@ SIDE = [
            "za Tomáše Zemana do Vejšic čp. 15 (fara Pohoří); při křtu jejího syna Vojtěcha v roce 1859 byla "
            "kmotrou „Marie Boček, sedlka z Bud“ – její sestra.",
          r=["pohori_krest_vojtech_zeman_1859"]),
+    dict(k=27, n="Vojtěch Vojček (* 1856) a jeho dvojče",
+         t="Starší bratři Anny Vojčkové (maminky prababičky Anny Krákorové) – dvojčata narozená 7. 12. 1856 "
+           "v Dolních Nerestcích čp. 24. Vojtěcha pokřtili druhý den, jeho bratr se narodil mrtvý. Rejstřík fary "
+           "Mirovice odkazuje u obou i do knihy zemřelých, Vojtěch tedy nejspíš zemřel jako malý (zápis zatím "
+           "nečten).",
+         r=["mirovice_krest_vojtech_vojcek_1856"]),
+    dict(k=13, n="František Krákora (* 1881)",
+         t="Nejspíš starší bratr prababičky Anny Krákorové – podle rejstříku fary Mirovice narozen v dubnu 1881 "
+           "v Dolních Nerestcích čp. 24, kde Krákorovi bydleli ještě 1892 (zápis křtu zatím nečten).", r=[]),
+    dict(k=13, n="Josef Matěj Krákora (* 1885)",
+         t="Nejspíš starší bratr prababičky Anny Krákorové – podle rejstříku fary Mirovice narozen 19. 2. 1885 "
+           "v Dolních Nerestcích čp. 24 (zápis křtu zatím nečten).", r=[]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte
 # „Vyřešeno: …“ (na webu se skryje), „Hypotéza: …“ nebo „Otevřené: …“. Jde na web – nic citlivého.
 # ("Kdy se narodil Jan Novák?", "Otevřené: rodina říká 1850, v Holicích 1848–1852 nenalezen.")
 ISSUES = [
+    ("Kde ležel „Voslov“, odkud byla Anna Vojčková (maminka prababičky Anny Krákorové)?",
+     "Hypotéza: nejspíš Oslov u Vltavy (okres Písek) – její otec Vojtěch Vojček tam byl „pobřežným“, tedy "
+     "hlídačem na řece, a jinou obec toho jména neznáme. V matrikách zatím neověřeno."),
+    ("Kde se narodil Václav Krákora (asi 1847), otec prababičky Anny Krákorové?",
+     "Otevřené: v rejstříku fary Mirovice 1845–1848 není. Jeho otec Petr byl 1878 invalidou na Smíchově, "
+     "matka Magdalena Neužilová pocházela z Kosové Hory."),
     ("Odkud pocházel pradědeček Josef Češka (nar. 1888)?",
      "Vyřešeno: ze Slavkovic čp. 12 (fara Pohoří) – podle zápisu sňatku 15. 2. 1912 v Mirovicích."),
     ("Kdy se Josef Češka a Anna Krákorová vzali – 13., nebo 15. února 1912?",

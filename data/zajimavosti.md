@@ -298,3 +298,17 @@ Křest nevěsty z roku 1827 prozradil i to, odkud byla její matka [Kateřina](/
 [Jana Antoní](/osoba/jan-antoni/), mlynáře z Blatné. Tím se maminčina strana dostala do deváté generace.
 V křtech z let 1845–1847 jsou oba Františkové Bočkové, otec i syn, zapsáni jako „dominikalisté“ – drželi tedy
 nejspíš kromě selského gruntu i půdu, která původně patřila vrchnosti.
+
+## Pobřežný z Voslova a domek čp. 24
+Rodiče prababičky [Anny Krákorové](/osoba/anna-krakorova-1892/) se brali 4. března 1878 v Mirovicích. Ženichovi
+[Václavu Krákorovi](/osoba/vaclav-krakora-1847/) bylo 31 let a živil se jako nádeník v Dolních Nerestcích. Jeho otec
+[Petr Krákora](/osoba/petr-krakora/) žil tehdy daleko od rodiny – jako invalida (vysloužilec) na Smíchově
+u Prahy. Nevěstě [Anně Vojčkové](/osoba/anna-vojckova-1859/) bylo 18 let a tatínka už neměla:
+[Vojtěch Vojček](/osoba/vojtech-vojcek/) býval „pobřežným“ ve Voslově, tedy hlídačem na řece ve službách
+knížecího panství. Voslov je nejspíš Oslov nad Vltavou.
+Starší zápis ukázal, odkud Vojčkovi byli. V prosinci 1856 se Vojtěchovi a jeho ženě Anně, rozené Kulasové
+z Horosedel, narodila v Dolních Nerestcích v domku čp. 24 dvojčata. Jeden chlapec přišel na svět mrtvý, druhého
+pokřtili Vojtěch; podle rejstříku zemřel nejspíš i on jako malý. Domek čp. 24 tehdy patřil Vojtěchovu otci
+[Josefu Vojčkovi](/osoba/josef-vojcek/). O pětadvacet let později v něm bydleli Krákorovi – podle rejstříku se tu
+narodili Annini starší bratři František (1881) a Josef Matěj (1885) a v roce 1892 i sama Anna. Václav Krákora se
+tedy po svatbě nejspíš usadil v domku po manželčině rodině.

@@ -162,3 +162,15 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - **Adresa osoby se mění, když se doplní rok narození (3. 12. 2026):** `/osoba/marie-bockova/` se po doplnění
   `y="* 1844"` změnila na `/osoba/marie-bockova-1844/` a odkazy v `zajimavosti.md` by se rozbily (kontrola webu
   to hlídá). Návrh: v `kontrola.py` hlásit odkazy na neexistující adresy už při kontrole dat, nejen při sestavení.
+- **Rok v adrese osoby jen z některých tvarů `y` (3. 12. 2026):** `y="* asi 1847"` dá `/osoba/vaclav-krakora-1847/`,
+  ale `y="? – před 1892"` rok do adresy nedá (`/osoba/petr-krakora/`). Odkazy jsem napsal podle odhadu a `npm run data`
+  je chytil. Návrh: nástroj, který vypíše adresu osoby podle čísla (`tools/vztah.py 52 --adresa`), nebo v návodu
+  „adresu ber ze site.json“.
+- **Rejstřík NOZ fary Mirovice (SOA Třeboň, kn. 23, id 5626) mění uprostřed formát (3. 12. 2026):** do ~1878 jedna
+  řádka na osobu (čp., obec, rok narození a odkazy na N, O, Z), pak chronologicky podle událostí (křty s dnem
+  a foliem, sňatky „ženich a nevěsta … VI. fol.“). Římská čísla jsou svazky každé řady zvlášť (oddaní V = O kn. 12,
+  VI = O kn. 13). U hřbetu jsou začátky jmen schované – starý formát šel hledat podle sloupce oddaných (známé folio).
+  Návrh do `portaly.md`: u rejstříků DigiArchivu napsat, že formát se může změnit a čísla svazků platí pro řadu.
+- **Knihy oddaných po obcích nevěsty (Mirovice O kn. 12, 3. 12. 2026):** sňatek je v oddílu obce, kde bydlela
+  nevěsta, ne ženich; posun snímek ↔ folio se v knize mění (+3 na začátku, +5 od fol. ~145). Návrh do `matriky.md`:
+  u knih po obcích nejdřív zjistit oddíl obce nevěsty a posun ověřit na místě.
