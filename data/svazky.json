@@ -472,7 +472,7 @@
   "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Týn nad Vltavou",
   "portal": "digi.ceskearchivy.cz",
   "svazek": "N Týn nad Vltavou 1814–1819, kniha 8",
-  "popis": "Kniha narozených fary Týn nad Vltavou 1814–1819 (Týn s Malou Stranou a vsi fary – mj. Bohunice, Hněvkovice, Koloděje nad Lužnicí, Netěchovice, Předčice, Smilovice, Třitim, Vesce a Zvěrkovice); zápisy po obcích, v každé obci po letech; tištěný formulář, kurent; jmenný rejstřík na konci není (záložka Rejstříky v DigiArchivu má jen jedno heslo). Orientace: sn. 60 = Týn 1818, sn. 90–92 = Malá Strana 1819, Bohunice sn. 93 (I–VI/1814), 94 (VIII–XI/1814), 95 (XII/1814 – VII/1815), 96 (VIII/1815 – I/1816); sn. 178 = vojenské křty (Militaire). Číslo strany vlevo nahoře je o 1–2 nižší než číslo snímku.",
+  "popis": "Kniha narozených fary Týn nad Vltavou 1814–1819 (Týn s Malou Stranou a vsi fary – mj. Bohunice, Hněvkovice, Koloděje nad Lužnicí, Netěchovice, Předčice, Smilovice, Třitim, Vesce a Zvěrkovice); zápisy po obcích, v každé obci po letech; tištěný formulář, kurent; jmenný rejstřík na konci není (záložka Rejstříky v DigiArchivu má jen jedno heslo). Orientace: sn. 60 = Týn 1818, sn. 90–92 = Malá Strana 1819, Bohunice sn. 93 (I–VI/1814), 94 (VIII–XI/1814), 95 (XII/1814 – VII/1815), 96 (VIII/1815 – I/1816), 97 (I–V/1816), 98 (VII–XI/1816), 99 (XII/1816 – V/1817), 100 (VI–IX/1817), 101 (X/1817 – III/1818); sn. 178 = vojenské křty (Militaire). Číslo strany vlevo nahoře je o 1–2 nižší než číslo snímku.",
   "url": "https://digi.ceskearchivy.cz/8103/1"
  },
  "trebon_8104": {
@@ -509,5 +509,12 @@
   "svazek": "Z Týn nad Vltavou 1817–1846, kniha 32",
   "popis": "Kniha zemřelých fary Týn nad Vltavou 1817–1846 (Týn s Malou Stranou a vsi fary); zápisy po obcích, v každé obci po letech; na snímku dvě strany; formulář: datum úmrtí a pohřbu („mort/sepult“), číslo domu, jméno zemřelého, náboženství, pohlaví, věk, nemoc, pod zápisem kdo zaopatřil a kdo pohřbil; kurent. Letopočet je vepsán pod posledním zápisem předchozího roku. Rejstřík až od roku 1841. Město Týn asi do sn. 217; oddíl **Bohunice** sn. 218 = pag. 434 (I–VII/1817), 219 = 1817–1819, 220 = VI/1819 – XII/1820, 221 = 1821 – V/1823, 222 = VII/1823 – XII/1825, 223 = 1826, 224 = XII/1826 – IX/1827, 225 = X/1827 – 1828, 226 = XI/1828 – III/1830 (pag. 450–451). Celkem 403 snímků.",
   "url": "https://digi.ceskearchivy.cz/8127/1"
+ },
+ "trebon_8100": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Týn nad Vltavou",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "N Týn nad Vltavou 1769–1792, kniha 5",
+  "popis": "Kniha narozených fary Týn nad Vltavou 1769–1792 (207 snímků, bez jmenného rejstříku; na sn. 2 jen roční souhrny). Do dubna 1784 latinsky a chronologicky za celou faru, v každém zápisu sloupec místa (Locus) a čísla domu: sn. 103 = IX–X/1782 (pag. 190–191), 104 = XI–XII/1782, 105 = XII/1782 – I/1783, 106 = I–IV/1783, 107 = IV–VI/1783, 108 = VI–VII/1783 (pag. 200–201), 109 = VIII–IX/1783, 110 = IX–XI/1783 (pag. 204–205), 111 = XI/1783 – I/1784, 112 = I–III/1784, 113 = III–IV/1784, 114 = V/1784 (pag. 212; za ním opis císařského patentu z roku 1784 a vzorové formuláře). Pak po obcích (česky nebo německy): Týn (sn. 125 = 1787, pag. 237), Malá Strana (sn. 140 = 1785–1786, končí sn. 145), **Bohunice sn. 145 (pag. 272, od X/1784) – 148 (pag. 277–278, do 1791)**: 145 = X/1784 – IX/1785, 146 = X/1785 – IV/1787, 147 = V/1787 – II/1789, 148 = II/1789 – 1791; Hněvkovice sn. 150 (pag. 285, od 1785), Třitim sn. 160 (pag. 310), Koloděje sn. 166 (pag. 322, od XI/1784), Netěchovice sn. 175 (pag. 336), vojenské křty sn. 190.",
+  "url": "https://digi.ceskearchivy.cz/8100/1"
  }
 }
