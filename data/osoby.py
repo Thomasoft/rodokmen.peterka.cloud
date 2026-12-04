@@ -427,61 +427,96 @@ P = {
                  "† 2. 8. 1820 Hůry čp. 20, 24 let, zabit bleskem (zapsán jako „Jakub Lokabauer, sedlák“, „recte Ssanda“)"],
               r=["usilne_krest_marie_lisakova_1851", "usilne_snatek_tomas_lisak_terezie_sandova_1837", "hury_krest_terezie_sandova_1816",
                  "hury_krest_jakub_sanda_1797", "hury_snatek_jakub_sanda_rozina_pelantova_1813",
-                 "hury_krest_jan_krtitel_sanda_1814", "hury_umrti_jakub_sanda_1820"],
+                 "hury_krest_jan_krtitel_sanda_1814", "hury_umrti_jakub_sanda_1820",
+                 "hury_krest_anna_sandova_1818", "hury_krest_marie_sandova_1821"],
               note="Otec Terezie Šandové (č. 79). Narodil se 2. 5. 1797 v Hůrách čp. 28 sedlákovi Martinu Šandovi; "
                    "oženil se 1. 3. 1813 jako šestnáctiletý (přesně 15 let a 10 měsíců) s Rozinou Pelantovou z Hůr "
                    "čp. 9, o několik let starší. Nejpozději v červnu 1814 už hospodařil jako sedlák na statku čp. 20, "
                    "kterému se říkalo u Lokabauerů – proto ho farář psal „Jakub Šanda neb Lokabauer“ a při úmrtí jen "
                    "„Jakub Lokabauer“ s poznámkou „recte Ssanda“ (správně Šanda); otec Martin s ním žil jako výminkář "
-                   "a zemřel 1814. Děti: Jan Křtitel (* 5. 6. 1814), Terezie (* 10. 4. 1816) a podle rejstříku nejspíš "
-                   "další. 2. 8. 1820 ho ve 23 letech zabil blesk – týž den a ve stejném domě zahynul bleskem i "
+                   "a zemřel 1814. Děti: Jan Křtitel (* 5. 6. 1814), Terezie (* 10. 4. 1816), Anna (* 25. 7. 1818) "
+                   "a Marie (* 10. 1. 1821, pět měsíců po jeho smrti). 2. 8. 1820 ho ve 23 letech zabil blesk – týž den a ve stejném domě zahynul bleskem i "
                    "šestiletý Jan, syn Marianny Lokabauerové, selky. Měsíc úmrtí je v kurentu nejistý, tužkový "
                    "přípisek u křtu píše 2/VIII."),
     316: dict(n="Martin Šanda", y="asi 1767 – 1814", st="doc",
-              f=["sedlák v Hůrách čp. 28 (1797, 1813)", "× Terezie Kašparová (?) (č. 317)",
+              f=["syn Melichara Šandy z Hůr (č. 632)",
+                 "× 3. 3. 1794 Hůry, Terezie Kašparová (č. 317); ženichovi 25 let, dům čp. 28",
+                 "sedlák v Hůrách čp. 28 (1797, 1813)",
                  "výminkář v Hůrách čp. 20 u syna Jakuba (červen 1814)",
                  "† 19. 6. 1814 Hůry čp. 20, výminkář, 47 let"],
               r=["hury_krest_terezie_sandova_1816", "hury_krest_jakub_sanda_1797", "hury_snatek_jakub_sanda_rozina_pelantova_1813",
-                 "hury_krest_jan_krtitel_sanda_1814", "hury_umrti_martin_sanda_1814"],
-              note="Otec Jakuba Šandy (č. 158). V roce 1797 sedlák v Hůrách čp. 28, kde se mu narodil syn Jakub; "
+                 "hury_krest_jan_krtitel_sanda_1814", "hury_umrti_martin_sanda_1814",
+                 "hury_snatek_martin_sanda_terezie_kasparova_1794", "hury_krest_anna_sandova_1818"],
+              note="Otec Jakuba Šandy (č. 158). Oženil se 3. 3. 1794 v Hůrách jako „syn Melichara Šandy z Hůry“ "
+                   "(25 let) s dvacetiletou Terezií, dcerou Františka Kašpara; svědkem byl mj. Jakub Lokabauer. "
+                   "V roce 1797 sedlák v Hůrách čp. 28, kde se mu narodil syn Jakub; "
                    "ještě při Jakubově sňatku 1. 3. 1813 „sedlák ze vsi Hůr“. V červnu 1814 už žil jako výminkář "
                    "u syna na statku čp. 20 („u Lokabauerů“) a 19. 6. 1814 tam zemřel, 47 let (→ * asi 1767); nemoc "
                    "čteme nejistě. Na statku čp. 20 zemřel 9. 2. 1814 „Jakub Lokabauer (?), sedlák“, 56 let – "
                    "snad předchozí hospodář, po němž statek převzali Šandovi (stopa)."),
-    317: dict(n="Terezie Kašparová (?)", y="", st="doc",
-              f=["dcera Františka (?) Kašpara z Hůr čp. 7, panství Hlubocké (křest syna Jakuba 1797)",
+    317: dict(n="Terezie Kašparová", y="* asi 1774", st="doc",
+              f=["dcera Františka Kašpara z Hůr čp. 7, panství Hlubocké (sňatek 1794, křest syna Jakuba 1797)",
+                 "× 3. 3. 1794 Hůry, Martin Šanda; nevěstě 20 let",
                  "manželka sedláka Martina Šandy (č. 316)"],
-              r=["hury_krest_jakub_sanda_1797", "hury_snatek_jakub_sanda_rozina_pelantova_1813"],
-              note="Matka Jakuba Šandy (č. 158). Křest 1797: „Terezie, dcera Fran-tiška (?) Kašpara z Hůr N. 7“; "
-                   "sňatek syna 1813: „matky Terezie rozené Kašparové (?) ze vsi Hůr“. Jméno otce i příjmení čteme "
-                   "z kurentu nejistě, obě čtení se ale shodují."),
+              r=["hury_krest_jakub_sanda_1797", "hury_snatek_jakub_sanda_rozina_pelantova_1813",
+                 "hury_snatek_martin_sanda_terezie_kasparova_1794", "hury_krest_anna_sandova_1818"],
+              note="Matka Jakuba Šandy (č. 158). Sňatek 3. 3. 1794: „Terezie, dcera Františka Kašpara z Hůry“, "
+                   "20 let; křest syna 1797: „Terezie, dcera Františka Kašpara z Hůr N. 7“; sňatek syna 1813: „matky "
+                   "Terezie rozené Kašparové ze vsi Hůr“. Křest vnučky Anny 1818 píše „Terezie rozené Za…rové (?) "
+                   "z Hůr No. 7“ – dům sedí, příjmení nejspíš špatně čtené nebo zapsané. Kdy zemřela, zatím nevíme."),
+    632: dict(n="Melichar Šanda", y="", st="doc",
+              f=["z Hůr (fara Libníč), panství Hlubocké", "otec Martina Šandy (sňatek 1794)"],
+              r=["hury_snatek_martin_sanda_terezie_kasparova_1794"],
+              note="Otec Martina Šandy (č. 316); známe ho zatím jen ze sňatku syna 3. 3. 1794 („Martin, syn Melychara "
+                   "Šandy z Hůry“). Rejstřík zemřelých Hůr má „Ssanda Melichar 1817“ – mohl by to být on (Martin by "
+                   "pak zemřel dřív než jeho otec); zápis zatím nečten."),
+    634: dict(n="František Kašpar", y="", st="doc",
+              f=["z Hůr čp. 7, panství Hlubocké (1797)", "otec Terezie Kašparové (sňatek 1794)"],
+              r=["hury_snatek_martin_sanda_terezie_kasparova_1794", "hury_krest_jakub_sanda_1797"],
+              note="Otec Terezie Kašparové (č. 317); ze sňatku dcery 1794 („dcera Františka Kašpara z Hůry“) a křtu "
+                   "vnuka Jakuba 1797 („z Hůr N. 7“)."),
     318: dict(n="Matouš Pelanta (?)", y="", st="doc",
-              f=["z Hůr, s přízviskem statku „…bauer“ (?)", "dcera Rozina se 1813 vdávala z Hůr čp. 9"],
+              f=["sedlák z Hůr, s přízviskem statku „Langen…bauer“ (?)", "dcera Rozina se 1813 vdávala z Hůr čp. 9",
+                 "sedlák z Hůr čp. 3 (sňatek dcery 1836, už nežil)"],
               r=["hury_krest_terezie_sandova_1816", "hury_snatek_jakub_sanda_rozina_pelantova_1813",
-                 "hury_krest_jan_krtitel_sanda_1814"],
-              note="Otec Rosiny Pelantové (č. 159). Sňatek 1813 i křest vnuka 1814 píší „Matauše“ – starým pravopisem "
-                   "Matouše (dřív z křtu 1816 čteno „Matěje“); příjmení „Pe-lanty“ a přízvisko statku (…bauer) čteme "
-                   "nejistě."),
+                 "hury_krest_jan_krtitel_sanda_1814", "hury_krest_anna_sandova_1818", "hury_krest_marie_sandova_1821",
+                 "hury_snatek_antonin_simonek_rozina_sandova_1836"],
+              note="Otec Rosiny Pelantové (č. 159). Křestní jméno je jisté – „Matauš“, starým pravopisem Matouš (všechny "
+                   "zápisy kromě křtu 1816, kde stojí Matěj). Příjmení se v zápisech liší: sňatek 1813 (znovu čteno ve "
+                   "zvětšení) „Matauše Pe-lanty Langen…bauera (?)“, křty 1814 a 1816 „Pelanty (?)“, křest 1818 "
+                   "„Matauše Fau-zara (?), sedláka z Hůr No. 1 (?)“, křest 1821 přeškrtnuté slovo a „…bauer“, sňatek "
+                   "1836 „† Mattauše Pubaly (?) Welanty (?), sedláka z Hůr No. 3“. V hůrském rejstříku křtů 1785–1829 "
+                   "žádný Pelanta není, zato velká rodina Pauzarů (= Fauzar). Možná měl rod dvě jména (příjmení "
+                   "a jméno statku), jako Šandovi „neb Lokabauer“ – viz nejasnosti."),
     319: dict(n="Marianna Novotná (?)", y="", st="doc",
-              f=["z Libníče (?) („ze vsi Libnice“), panství Hlubocké"],
+              f=["z Libníče (?) („ze vsi Libnice“), panství Hlubocké (1813, 1814)", "zemřela před listopadem 1836"],
               r=["hury_krest_terezie_sandova_1816", "hury_snatek_jakub_sanda_rozina_pelantova_1813",
-                 "hury_krest_jan_krtitel_sanda_1814"],
-              note="Matka Rosiny Pelantové (č. 159). Sňatek dcery 1813 „Marianny Anny rozené Novotné (?) ze vsi "
-                   "Libnice“, křest vnuka 1814 „Mariany rozené Novotny ze vsi Libnice“; dřívější čtení „Ulow…ová“ "
-                   "z křtu 1816 bylo nejspíš chybné. „Libnice“ je nejspíš Libníč."),
-    159: dict(n="Rosina Pelantová", y="", st="doc",
-              f=["z Hůr čp. 9 (1813), později čp. 3 (1848, 1851)", "dcera Matouše (?) Pelanty z Hůr a Marianny Novotné (?)",
-                 "× 1. 3. 1813 Hůry, Jakub Šanda; nevěstě 22 let (tužkou * 19. 1. 1788)",
+                 "hury_krest_jan_krtitel_sanda_1814", "hury_krest_anna_sandova_1818", "hury_krest_marie_sandova_1821",
+                 "hury_snatek_antonin_simonek_rozina_sandova_1836"],
+              note="Matka Rosiny Pelantové (č. 159). Sňatek dcery 1813 „Marianny Anny rozené Novotné ze vsi Libnice“ "
+                   "(znovu čteno ve zvětšení), křest vnuka 1814 „Mariany rozené Novotny ze vsi Libnice“ – „Libnice“ "
+                   "je nejspíš Libníč. Jiné zápisy ji jmenují jinak: 1816 „Ulow…ová (?)“, 1818 „Marie rozená "
+                   "Walentová (?) z Hůr No. 3“, 1821 „L…ová (?)“, 1836 „† Marianna rozená Zelenka (?) z Hůr No. 3 (?)“. "
+                   "Novotná stojí ve dvou nejpodrobnějších zápisech, proto ji vedeme; jisté to není (viz nejasnosti)."),
+    159: dict(n="Rosina Pelantová", y="* asi 1791", st="doc",
+              f=["z Hůr čp. 9 (1813); rodný dům otce Hůry čp. 3 (1836, 1848, 1851)",
+                 "dcera Matouše (?) Pelanty z Hůr a Marianny Novotné (?)",
+                 "× 1. 3. 1813 Hůry, Jakub Šanda; nevěstě 22 let (tužkou * 19. 1. 1788 – v hůrské knize křtů ten den nikdo takový není)",
                  "postavení: zámožný – selka, žena sedláka Jakuba Šandy (Hůry čp. 20)",
-                 "ovdověla 2. 8. 1820 (muže zabil blesk)"],
+                 "ovdověla 2. 8. 1820 (muže zabil blesk), dcera Marie se narodila 10. 1. 1821 po otcově smrti",
+                 "× 2) 7. 11. 1836 Hůry, Antonín Šimonek (?), vdovec z Lipí čp. 23, 53 let; nevěstě 45 let"],
               r=["usilne_krest_marie_lisakova_1851", "usilne_krest_jakub_lisak_1848", "hury_krest_terezie_sandova_1816",
-                 "hury_snatek_jakub_sanda_rozina_pelantova_1813", "hury_krest_jan_krtitel_sanda_1814", "hury_umrti_jakub_sanda_1820"],
+                 "hury_snatek_jakub_sanda_rozina_pelantova_1813", "hury_krest_jan_krtitel_sanda_1814", "hury_umrti_jakub_sanda_1820",
+                 "hury_krest_anna_sandova_1818", "hury_krest_marie_sandova_1821", "hury_snatek_antonin_simonek_rozina_sandova_1836"],
               note="Matka Terezie Šandové (č. 79). Vdávala se 1. 3. 1813 z Hůr čp. 9 za šestnáctiletého Jakuba Šandu; "
-                   "zapsáno 22 let, tužkou doplněno narození 19. 1. 1788 (pak by jí bylo 25). Křty dětí 1814 a 1816 ji "
-                   "jmenují „Rozina, dcera Matouše (?) Pelanty“, křty vnoučat 1848 a 1851 „Rosina Pelantová z Hůr "
-                   "čp. 3“. 2. 8. 1820 jí blesk zabil muže; zůstala s malými dětmi. Sňatek Terezie 1837 jmenuje jako "
-                   "matku Kateřinu – protože Jakub zemřel už 1820 jako Rozinin muž, nejde o jeho druhou ženu; spíš "
-                   "chyba písaře (viz nejasnosti)."),
+                   "zapsáno 22 let, při druhém sňatku 1836 45 let → narozena asi 1790/91 (tužkové datum 19. 1. 1788 "
+                   "v knize křtů Hůr nesedí). S Jakubem měla nejméně čtyři děti na statku čp. 20 „u Lokabauerů“: Jana "
+                   "Křtitele (1814), Terezii (1816), Annu (1818) a Marii (1821). 2. 8. 1820 jí blesk zabil muže; "
+                   "nejmladší dcera Marie se narodila až pět měsíců po jeho smrti. Hospodařila jako vdova a 7. 11. 1836 "
+                   "se ve 45 letech znovu vdala za třiapadesátiletého vdovce Antonína Šimonka (?) z Lipí, který přišel "
+                   "na její statek čp. 20. Křty vnoučat 1848 a 1851 ji jmenují „Rosina Pelantová z Hůr čp. 3“. "
+                   "Příjmení jejích rodičů se v zápisech liší (Pelanta / Fauzar, Novotná / Walentová / Zelenka) – viz "
+                   "nejasnosti. Sňatek Terezie 1837 jmenuje jako matku Kateřinu – nejspíš chyba písaře."),
     10: dict(n="Tomáš Bouda", y="* 1905", st="doc",
              f=["* 12. 12. 1905 Velice čp. 39", "pokřtěn 18. 12. 1905 v Nákří", "zedník ve Velici čp. 39 (1928)",
                 "× 29. 10. 1928 Zahájí, Anna Ježková",
@@ -1696,6 +1731,13 @@ SIDE = [
          t="Starší bratr Terezie Šandové – narozen a pokřtěn 5. 6. 1814 na statku Hůry čp. 20 („u Lokabauerů“), "
            "dva týdny před smrtí dědečka Martina. 21. 11. 1838 si vyzvedl křestní list k sňatku; s kým a kde se "
            "oženil, zatím nevíme.", r=["hury_krest_jan_krtitel_sanda_1814"]),
+    dict(k=79, n="Anna Šandová (* 1818)",
+         t="Mladší sestra Terezie – narozena 25. 7. 1818 na statku Hůry čp. 20, kmotry jí byli sedlák Matěj Fauzar "
+           "(Pauzar) s manželkou Františkou. Podle přípisku se 24. (?) 10. 1853 vdala za Mat. K… (?) z Hůr čp. 36.",
+         r=["hury_krest_anna_sandova_1818"]),
+    dict(k=79, n="Marie Šandová (* 1821)",
+         t="Nejmladší sestra Terezie – narodila se 10. 1. 1821 v Hůrách čp. 20, pět měsíců po smrti otce Jakuba, "
+           "kterého zabil blesk.", r=["hury_krest_marie_sandova_1821"]),
     dict(k=156, n="Marianna Lišáková (sestra Šimona ?)",
          t="Dcera Martina Lišáka, podruha z Hrdějic – nejspíš sestra Šimona Lišáka, tedy teta Tomáše. 21. 2. 1800 se jí "
            "v Hrdějovicích čp. 9 narodil nemanželský syn Matěj.",
@@ -2202,8 +2244,20 @@ ISSUES = [
      "Matěje Pelanty z Hůr“) i křty jejích dětí 1848 a 1851. Sňatek 7. 11. 1837 jmenuje „Kateřinu rozenou "
      "Frau…erovou (?) neb Nýdovou (?) z Hůr“ (ověřeno znovu ve zvětšení – opravdu Kateřina). Jakub Šanda se ale "
      "oženil s Rozinou 1. 3. 1813 a zemřel 2. 8. 1820 jako její muž (kolo 107), takže macecha – druhá žena "
-     "Jakuba – to být nemůže; nejspíš chyba písaře, nebo jde o ženu, za kterou se Rozina po ovdovění znovu vdala "
-     "(nový hospodář statku) – neověřeno."),
+     "Jakuba – to být nemůže. Rozina žila a 7. 11. 1836 se podruhé vdala za Antonína Šimonka (?) (kolo 108), "
+     "jméno Nýdová tomu neodpovídá. Nejspíš chyba písaře; „Frau…erová“ může být zkomolené Fauzarová/Pauzarová – "
+     "tak křest Anny 1818 jmenuje Rozinina otce (viz další nejasnost)."),
+    ("Jak se jmenovali rodiče Rosiny Pelantové (č. 318, 319)?",
+     "Otec je ve všech zápisech Matouš („Matauš“), sedlák z Hůr, matka Marianna (Marie, Marianna Anna). Příjmení "
+     "se ale liší podle písaře: sňatek 1813 „Matauše Pe-lanty Langen…bauera (?)“ a „Marianny Anny rozené Novotné "
+     "ze vsi Libnice“; křest 1814 „Pelanty (?)“ a „Novotny ze vsi Libnice“; křest 1816 „Matěje Pelanty (?) "
+     "[…]bauera (?)“ a „Ulow…ové (?) z Libnice (?)“; křest 1818 „Matauše Fau-zara (?), sedláka z Hůr No. 1 (?)“ "
+     "a „Marie rozené Walentové (?) z Hůr No. 3“; křest 1821 přeškrtnuté příjmení a „…bauer“, matka „L…ová (?)“; "
+     "sňatek 1836 „† Mattauše Pubaly (?) Welanty (?), sedláka z Hůr No. 3“ a „† Marianny rozené Zelenka (?)“; "
+     "křty vnoučat 1848 a 1851 „Rosina Pelantová z Hůr čp. 3“. V hůrské knize křtů 1785–1829 (rejstřík P) není "
+     "žádný Pelanta, zato velká rodina Pauzarů (Fauzar = kmotr Rosininých dětí). Vedeme Pelantu a Novotnou "
+     "(nejvíc a nejpodrobnějších zápisů); rozhodl by Rosinin křest kolem 1790/91 – v Hůrách pod P ani v lednu "
+     "1788 není, zkusit Libníč N kn. 1 (id 5218, bez rejstříku) a úmrtí Matouše a Marianny v Hůrách (Z kn. 12)."),
 ]
 
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):

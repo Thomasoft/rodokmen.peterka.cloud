@@ -434,3 +434,14 @@ v domku čp. 44, kde se 24. listopadu 1811 narodila a kde v březnu 1852 zemřel
 [Jan Štěpán](/osoba/jan-stepan-1782/). K jejímu křestnímu zápisu farář v listopadu 1891 připsal, že dostala
 10 zlatých z nadace pro slepé – na stáří tedy nejspíš přišla o zrak. Zemřela 18. dubna 1892 v 81 letech
 a v knize zemřelých stojí u jejího jména slovo „žebračka“.
+
+## Blesk nad Hůrami
+Na statku čp. 20 v Hůrách, kterému se říkalo „u Lokabauerů“, hospodařil [Jakub Šanda](/osoba/jakub-sanda-1797/).
+Oženil se 1. března 1813, když mu bylo patnáct let a deset měsíců – matrika ho zapsala jako šestnáctiletého –
+s [Rozinou Pelantovou](/osoba/rosina-pelantova-1791/), o šest let starší. Statek převzal hned po svatbě a jeho otec
+[Martin](/osoba/martin-sanda-1767/) u něj dožil na výměnku. 2. srpna 1820 Jakuba zabil blesk; bylo mu teprve
+23 let. Farář k jeho jménu připsal „od blesku zabit“ a hned pod něj zapsal šestiletého Jana, syna selky Marianny
+Lokabauerové z téhož domu, který zahynul týž den stejně. Rozina zůstala se třemi malými dětmi, mezi nimi
+čtyřletou [Terezií](/osoba/terezie-sandova-1816/), a v lednu 1821 porodila ještě dceru Marii, která otce nikdy
+nepoznala. Statek pak vedla jako vdova šestnáct let; teprve v listopadu 1836 se ve 45 letech znovu vdala za
+vdovce Antonína Šimonka (?) z Lipí.
