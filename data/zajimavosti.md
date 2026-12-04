@@ -455,7 +455,7 @@ lidí se tehdy jen odhadoval; i tak se dožil úctyhodného stáří a přežil 
 [František Peterka](/osoba/frantisek-peterka-1831/), syn chalupníka [Jana Peterky](/osoba/jan-peterka/) z Přestavlk
 čp. 20 u Sedlce-Prčice, sloužil v roce 1856 jako čeledín u koní na panském dvoře v Přestavlkách. 11. listopadu 1856
 se v Chyškách u Milevska – tehdy se vsi říkalo Malá Chyška – oženil s [Barborou](/osoba/barbora-peskova-1832/),
-dcerou zesnulého sedláka [Jana Peška](/osoba/jan-pesek/) z čp. 12. Nevěstě bylo teprve třiadvacet a půl roku,
+dcerou zesnulého sedláka [Jana Peška](/osoba/jan-pesek-1783/) z čp. 12. Nevěstě bylo teprve třiadvacet a půl roku,
 a přesto už byla vdovou – první muž Jan Davídek jí zemřel v březnu 1854. Svatbu museli ohlásit na dvou okresních
 úřadech, v Sedlci a v Milevsku, a Barbora jako nezletilá potřebovala i svolení poručenského úřadu. O dva roky
 později se jim v Přestavlkách narodil syn [Josef](/osoba/josef-peterka-1858/), který se roku 1883 přiženil do

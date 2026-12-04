@@ -4,6 +4,13 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 111 (4. 12. dopoledne) – svatba Peškových 1824:**
+  - **3. 2. 1824** se v Malé Chyšce oženil **Jan Pešek** (č. 66), sedlák z čp. 12, **vdovec, 41 let** (→ * asi 1783),
+    s **Annou Jirsovou** (č. 67) z čp. 6, 26 let (→ * asi 1798). Barbora (č. 33) je tedy z Janova druhého manželství.
+  - Matka Anny **Kateřina Kaucká (?)** přibyla jako č. 135. Otce Anny jmenuje písař 1824 nejspíš „Jan (?) Jirsa,
+    domkář a kostelník (?)“, při křtu 1832 „Šimon“ – rozpor v „Co hledáme“.
+  - Úmrtí Jana Peška se ve faře Chyšky 1832–1856 nenašlo; statek čp. 12 držel 1852 už **Matěj Pešek** (snad Janův
+    syn z prvního manželství).
 - **Kolo 110 (4. 12. dopoledne) – Peterkové o generaci dál:**
   - „Malá Chyška“ = **Chyšky u Milevska**. Tam se **11. 11. 1856** oženil **František Peterka** (č. 32), 25 let,
     čeledín u koní na panském dvoře v Přestavlkách, s **Barborou Davídkovou roz. Peškovou** (č. 33), 23½ roku,
@@ -267,7 +274,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 154 osob, 264 zápisů, 52 svazků, deník ř. 1–110;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 155 osob, 265 zápisů, 53 svazků, deník ř. 1–111;
   Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
