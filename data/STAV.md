@@ -101,23 +101,9 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     vůbec není. (Vojtěch Řeznoha, v kole 96 ještě „Mikuláš“, se v kole 97 našel: † 1852.)
 
 ## Ráno pro Tomáše (co čeká na tvoje rozhodnutí)
-- Na webu jsou teď u prapraprababičky Marie Maňáskové (č. 57) její **dvě nemanželské děti z let 1862 a 1863**
-  (zemřely jako kojenci, otec nezapsán) a zajímavost „Pět týdnů před svatbou“. Je to 160 let staré a z veřejné
-  matriky, podobně jako „Dcera z levého lože“ – kdybys to tam ale nechtěl, stačí říct a skryju to.
-- Podobně u **Kateřiny Řeznohové** (č. 115, Mariina matka): narodila se 1805 jako nemanželská, otec Vojtěch se
-  k ní přihlásil a rodiče se 5. 2. 1805 vzali – je to v jejím profilu a v zajímavosti „Dvě Marie ze ševcovského
-  domku“. Stejné pravidlo: řekni, kdybys to nechtěl ukazovat.
-- **Kateřina Maňásková † 1869** je v knize zemřelých zapsaná jako „rozená Havlíčková“. Podle sňatku 1828 (Matěj ×
-  Kateřina Řeznohová), věku 64 a „vdaná 40 let“ jsem ji přiřadil Kateřině Řeznohové (č. 115) a „Havlíčkovou“
-  vzal jako chybu faráře. Kdybys to chtěl ponechat jako nejisté, stačí říct.
-- **Č. 457 Barbora Prokopcová (?)** je ve stromu jako matka Josefa Maňáska jen „pravděpodobně“: doložená je jako
-  žena jeho otce Prokopa v roce 1779 a nejspíš je to 96letá vdova † 1832. Kdybys raději nechal místo matky prázdné,
-  stačí říct.
-- **Č. 198 Václav Sedláček a č. 199 Dorota Kochová** (rodiče Doroty Sedláčkové, č. 99) jsou ve stromu jako
-  „pravděpodobní“: Dorotin úmrtní zápis 1829 uvádí otce Martina, křest 1771 Václava – Martin je podle křtu 1766
-  Václavův syn, tedy nejspíš Dorotin bratr. Kolo 102 přidalo silný doklad: Dorota porodila 1801 dceru Annu ve mlýně
-  čp. 1, kde Václav 1800 a jeho vdova 1810 zemřeli. Já bych je už klidně vedl jako jisté (`doc`) – stačí říct; jinak
-  zůstanou „pravděpodobní“.
+- Zatím nic. (Pět bodů z noci 3.–4. 12. Tomáš 4. 12. ráno schválil tak, jak byly navržené: nemanželské děti
+  Marie Maňáskové a narození Kateřiny Řeznohové na webu zůstávají, Kateřina † 1869 je č. 115, č. 457 zůstává
+  „pravděpodobná“, č. 198 a 199 jsou jisté (`doc`).)
 
 ## Pro koho
 - Výchozí osoba: Tomáš Peterka, * 12. 6. 1990 České Budějovice (rodokmen je jeho vlastní; žijící – na web jen jméno a rok).
@@ -155,14 +141,20 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   že web bez hesla vrací 401. Ne Cloudflare/Netlify/Docker.
 - **Nasazovat automaticky** (Tomáš 2. 12. 2026: „nasazuj automaticky prosím a pokračuj v hledání :)“): po každém
   dokončeném kole s novými ověřenými osobami nebo zápisy spustit `./nasadit_nuc.sh` bez ptaní (předtím `kontrola.py`).
-  Když skript selže nebo kontrola na konci nevrátí 401, znovu naslepo nenasazovat – nahlásit Tomášovi. Citlivé
-  údaje (hlášky `CITLIVÉ`) dál schvaluje Tomáš přes `web.json` → `citlive_schvaleno`; heslo neměnit. Před nasazením
-  commit (viz Git výše).
+  Když skript selže nebo kontrola na konci nevrátí 401, znovu naslepo nenasazovat – nahlásit Tomášovi. Heslo
+  neměnit. Před nasazením commit (viz Git výše).
+- **Citlivé údaje – obecné pravidlo (Tomáš 4. 12. 2026):** „jo, ať tam zobrazuje ty fakta, vůbec neřešíme jestli
+  to bylo nemanželské, nebo že se někdo sám zabil atd, prostě pokud to je ověřený fakt dáme to tam :-)“.
+  U **zemřelých** předků i příbuzných se **ověřený fakt** (nemanželské narození, sebevražda, příčina smrti, chudoba,
+  žebrota apod.) **zobrazuje na webu i na kartě bez ptaní**, i když zemřeli před méně než 100 lety. Nejisté věci dál
+  označovat „(?)“ / „nejspíš“. Pravidla pro **žijící** osoby se nemění (jen jméno a rok). Hlášky `CITLIVÉ`
+  z `kontrola.py` u zemřelých tedy nejsou otázka pro Tomáše – stačí ověřit, že fakt je doložený, a úryvek přidat
+  do `web.json` → `citlive_schvaleno`.
 - **Rozhodnuto (Tomáš 3. 12. 2026: „Ano, ponechat“):** zmínka o sebevraždě Jana Balíka († 31. 8. 1896, SIDE k=30)
   na webu **zůstává** ve stávající ohleduplné formě. Znovu se na to neptat; text nezostřovat ani nerozvádět.
 - **Rozhodnuto (Tomáš 3. 12. 2026: „Ano, ukázat“):** příčina úmrtí **Petra Balíka (č. 30, † 21. 8. 1941)** – kornatění
-  tepen a stáří – je na webu i na jeho kartě (`web.json` → `citlive_schvaleno`). Platí **jen pro něj**; u dalších
-  úmrtí mladších než 100 let příčinu na kartu nedávat a ptát se, dokud Tomáš neřekne obecné pravidlo.
+  tepen a stáří – je na webu i na jeho kartě (`web.json` → `citlive_schvaleno`). Od 4. 12. 2026 platí obecné
+  pravidlo výše (ověřené příčiny smrti zemřelých se zobrazují i u úmrtí mladších než 100 let).
 - `./nasadit_nuc.sh` si před sestavením stáhne z NUCu **`data/potomci.json`** (příznak „🔎 Hledat potomky“, který
   rodina zapíná na stránce osoby; na NUCu `/var/www/rodokmen.peterka.cloud/stav/potomci.json`, API `nuc/potomci.php`,
   v `nuc-nginx.conf` `location = /api/potomci`). Aktuální stav: `ssh nuc cat /var/www/rodokmen.peterka.cloud/stav/potomci.json`.
