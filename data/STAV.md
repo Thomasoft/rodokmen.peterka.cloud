@@ -4,6 +4,13 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 119 (4. 12. odpoledne) – křest Jakuba Valhody 1801 v Radkově:**
+  - Jakub Valhoda (č. 94) se narodil **18. 7. 1801 v Radkově čp. 16** u Tábora. Datum sedí přesně se sňatkem
+    1853 i s věkem při úmrtí. Otec **Jan Valhoda byl sluha**, matka **Magdalena rozená Falatová** (č. 188, 189).
+  - Radkov patřil k panství Chotoviny, ale do **fary Borotín**. Proto se v Dubu psalo „z Chotovin“, a proto jsme
+    ho v chotovinských matrikách nenašli.
+  - Matku Magdalenu jsme dřív četli jako „Lavičková (?)“ (křest 1848). Dva zápisy ji ale shodně mají jako
+    **Falatovou**, opraveno. Radkov přibyl na mapě.
 - **Kolo 118 (4. 12. odpoledne) – Jakub Valhoda z Chotovin: celý život v datech:**
   - **Jakub Valhoda** (č. 94) se narodil **18. 7. 1801** v **Chotovinách** a zemřel **5. 12. 1869** v Dubu čp. 13
     sešlostí věkem (68 let). Jeho žena **Marie Květoňová** (č. 95) zemřela **9. 3. 1852** v Dubu čp. 30 **na tyfus**
@@ -340,11 +347,13 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 169 osob, 294 zápisů, 63 svazků, deník ř. 1–119;
-  - **Kadlecovi/Valhodovi z Dubu (kola 117–118, ř. 118–119) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 169 osob, 295 zápisů, 64 svazků, deník ř. 1–120;
+  - **Kadlecovi/Valhodovi z Dubu (kola 117–119, ř. 118–120) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
     (v Dubu není; zkusit Týn nad Vltavou ~1870–1872, ženich z „Vltavo-Týna“ čp. 17); **první** sňatek Jakuba Valhody
-    × Marie Květoňové (asi 1834–1835; v Dubu není – rejstřík O díl V ani O kn. 4 V/1834 – II/1838) → fara Chotoviny,
-    tam i jeho křest 18. 7. 1801 (rodiče Jan × Magdalena Lavičková/Falatová ?); křty sourozenců Terezie (rejstřík
+    × Marie Květoňové (asi 1834–1835; v Dubu není – rejstřík O díl V ani O kn. 4 V/1834 – II/1838) → fara Borotín
+    nebo Chotoviny; Jakubův křest 1801 je nalezen (Borotín kn. 13 = opisy, id 2368, sn. 26) – dál sourozenci
+    a sňatek Jan Valhoda × Magdalena Falatová před 1801 (Borotín: rejstřík N 1771–1949 kn. 3, N 1760–1806 kn. 17,
+    N 1800–1856 kn. 14; fara Chotoviny rejstřík N 1800–1832 = id 4090, N kn. 7 = id 4073); křty sourozenců Terezie (rejstřík
     N kn. 13 sn. 63: Jan Křtitel 1836, Rozálie 1838, František 1846 – Dub čp. 30; Josefa 1841, Martin 1850, Václav 1852
     a 1859 – N Dub kn. 1 a kn. 2 id 3368); stopa Kateřina rozená Valhodová „z Dubu čp. 30“, matka dítěte † VII/1852
     v Dubu čp. 41 (Z Dub kn. 6 sn. 51). Rejstřík N kn. 13: K = sn. 31–34, T = sn. 58, V = sn. 61–63, Z = sn. 64–66;

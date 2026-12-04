@@ -355,5 +355,12 @@
   "lat": 49.1079,
   "lon": 13.964,
   "osm": "Újezdec, okres Prachatice, Jihočeský kraj, Česko"
+ },
+ "Radkov": {
+  "re": "Radkov",
+  "dotaz": "Radkov, okres Tábor",
+  "lat": 49.4653,
+  "lon": 14.6107,
+  "osm": "Radkov, okres Tábor, Jihočeský kraj, Česko"
  }
 }

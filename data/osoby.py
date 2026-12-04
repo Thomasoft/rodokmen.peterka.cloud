@@ -982,24 +982,27 @@ P = {
              r=["dub_krest_marie_kadlecova_1878"],
              note="Matka Vojtěcha Kadlece (č. 46), žena Jakuba Kadlece (č. 92); podle křtu vnučky Marie 1878."),
     94: dict(n="Jakub Valhoda", y="1801 – 1869", st="doc",
-             f=["* 18. 7. 1801 Chotoviny (datum podle sňatku 1853, místo podle úmrtí 1869 „roz. z Chotovin“)",
+             f=["* 18. 7. 1801 Radkov čp. 16 (panství Chotoviny, fara Borotín)", "pokřtěn týž den",
                 "zedník (?) v Dubu čp. 30 (1848), domkář v Dubu čp. 30, od 1853 v Dubu čp. 13",
                 "postavení: chudší – domkář",
-                "syn Jana Valhody z Chotovin čp. 20 a Magdaleny Lavičkové (?) z Moravče čp. 13 (panství Chotoviny)",
+                "syn Jana Valhody, sluhy v Radkově čp. 16 (1801), a Magdaleny rozené Falatové",
                 "× 12. 4. 1853 Dub, Marianna Kroupová (?) (ženich vdovec, 2. sňatek)",
                 "† 5. 12. 1869 Dub čp. 13, 68 let, příčina: sešlost věkem (marasmus senilis)"],
-             r=["dub_krest_terezie_valhodova_1848", "dub_umrti_marie_valhodova_1852",
+             r=["borotin_krest_jakub_valhoda_1801", "dub_krest_terezie_valhodova_1848", "dub_umrti_marie_valhodova_1852",
                 "dub_snatek_jakub_valhoda_marianna_kroupova_1853", "dub_umrti_josef_valhoda_1869",
                 "dub_umrti_jakub_valhoda_1869", "dub_krest_josef_kadlec_1873", "dub_krest_marie_kadlecova_1878"],
-             note="Otec Terezie Valhodové (č. 47). Narodil se 18. 7. 1801 v Chotovinách u Tábora (asi 70 km od Dubu); "
-                  "do Dubu se přiženil do domku čp. 30, který patřil otci jeho ženy, domkáři Štěpánovi (?) Květoňovi. "
+             note="Otec Terezie Valhodové (č. 47). Narodil se 18. 7. 1801 v Radkově čp. 16 u Tábora, synem sluhy "
+                  "Jana Valhody; Radkov patřil k panství Chotoviny, ale do fary Borotín – proto ho pozdější zápisy "
+                  "uvádějí jako rodáka „z Chotovin“ (asi 70 km od Dubu). Do Dubu se přiženil do domku čp. 30, "
+                  "který patřil otci jeho ženy, domkáři Štěpánovi (?) Květoňovi. "
                   "Při křtu dcery 1848 zapsán jako zedník (?). Žena Marie zemřela 9. 3. 1852 na tyfus; 12. 4. 1853 "
                   "se jako 52letý vdovec znovu oženil s 50letou Mariannou, dcerou zemřelého sedláka Matěje Kroupy (?) "
                   "z Dubu čp. 5, a bydlel pak v domku čp. 13. Tam zemřel 5. 12. 1869 sešlostí věkem; v témže domě se "
-                  "1873 a 1875 narodila vnoučata Josef a Josefa Kadlecovi. Ve sňatku 1853 jsou místa u jeho rodičů "
-                  "zapsána jinak než 1848 – otec Jan „sluha (?) z Radkova (?) čp. 16“, matka Magdalena „rozená "
-                  "Falatová (?) z Červeného Záhoří (?) čp. 15“ (čteno nejistě); obě místa by mohla ležet u Chotovin. "
-                  "Jeho první svatbu (asi 1834–1835) jsme v Dubu nenašli – nejspíš byla v Chotovinách. Stopa: "
+                  "1873 a 1875 narodila vnoučata Josef a Josefa Kadlecovi. Ve sňatku 1853 jsou jeho rodiče zapsáni "
+                  "stejně jako v jeho křtu 1801 – otec Jan, sluha z Radkova čp. 16, matka Magdalena rozená Falatová "
+                  "(tam „z Červeného Záhoří (?) čp. 15“); při křtu dcery 1848 byl otec zapsán „z Chotovin čp. 20“ "
+                  "a matka „Lavičková (?) z Moravče“ (čteno nejistě). Jeho první svatbu (asi 1834–1835) jsme v Dubu "
+                  "nenašli – mohla být v Borotíně nebo v Chotovinách. Stopa: "
                   "v červenci 1852 zemřelo v Dubu čp. 41 dítě Kateřiny rozené Valhodové „z Dubu čp. 30“ – snad "
                   "Jakubova příbuzná, zatím nevíme."),
     95: dict(n="Marie Květoňová", y="asi 1802 – 1852", st="doc",
@@ -1017,15 +1020,20 @@ P = {
                   "ji písař zapsal jako „Marii rozenou Výšatovou (?) z Oujezdce“ – nejspíš zaměnil příjmení její "
                   "matky (Vypatová ?)."),
     188: dict(n="Jan Valhoda", y="", st="doc",
-              f=["z Chotovin čp. 20 (panství Chotoviny, u Tábora)"],
-              r=["dub_krest_terezie_valhodova_1848"],
-              note="Otec Jakuba Valhody (č. 94); podle křtu vnučky Terezie v Dubu 1848 („syn Jana Walhody […] "
-                   "z Chotowin N 20 pstwj Chotowin“). Slovo za jménem (povolání) je nečitelné."),
-    189: dict(n="Magdalena Lavičková (?)", y="", st="doc",
-              f=["z Moravče čp. 13 (panství Chotoviny)"],
-              r=["dub_krest_terezie_valhodova_1848"],
-              note="Matka Jakuba Valhody (č. 94), žena Jana Valhody (č. 188); podle křtu vnučky Terezie 1848 "
-                   "(„matky Magdaleny rozené Lawičkowé z Morawec N 13 téhož panství“). Rodné příjmení čteno nejistě."),
+              f=["sluha v Radkově čp. 16 (panství Chotoviny, fara Borotín) (1801)", "postavení: chudší – sluha",
+                 "v Chotovinách čp. 20 (podle křtu vnučky 1848)"],
+              r=["borotin_krest_jakub_valhoda_1801", "dub_krest_terezie_valhodova_1848",
+                 "dub_snatek_jakub_valhoda_marianna_kroupova_1853"],
+              note="Otec Jakuba Valhody (č. 94). Při křtu syna 18. 7. 1801 v Radkově čp. 16 zapsán jako sluha "
+                   "(„Joannes Walhoda Slouha“); stejně i ve sňatku syna 1853. Při křtu vnučky Terezie v Dubu 1848 "
+                   "uveden „z Chotowin N 20 pstwj Chotowin“ – Radkov i Chotoviny patřily k témuž panství."),
+    189: dict(n="Magdalena Falatová", y="", st="doc",
+              f=["z Červeného Záhoří (?) čp. 15 (podle sňatku syna 1853)"],
+              r=["borotin_krest_jakub_valhoda_1801", "dub_krest_terezie_valhodova_1848",
+                 "dub_snatek_jakub_valhoda_marianna_kroupova_1853"],
+              note="Matka Jakuba Valhody (č. 94), žena Jana Valhody (č. 188). Rodné příjmení Falatová je ve křtu syna "
+                   "1801 („Magdalena Rozen. Falatowa“) i ve sňatku syna 1853. Při křtu vnučky Terezie 1848 bylo "
+                   "čteno nejistě „Lawičkowé z Morawec N 13“ – nejspíš špatné čtení nebo omyl písaře."),
     190: dict(n="Štěpán (?) Květoň", y="", st="doc",
               f=["domkář v Dubu čp. 30 (statek Dub)", "postavení: chudší – domkář"],
               r=["dub_krest_terezie_valhodova_1848"],
