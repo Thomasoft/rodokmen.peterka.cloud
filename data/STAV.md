@@ -629,7 +629,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Fáze 1 – rozhovor s rodinou běží od 2. 12. 2026. Známe 11 osob (detaily v `udaje_od_rodiny.md`):
   - Otcova strana: děda Stanislav Peterka (č. 4, 1927–2026, pocházel z **Úsilného u Č. Budějovic**), babička Marie
     Boudová (č. 5, 1929/30–2024, parte v `dokumenty/`; odkud byla, nevíme). Pradědečky (8–11) neznáme.
-  - Matčina strana (z rodinného zápisu mámy Jany): děda Jiří Češka (č. 6, * 1928 Sochovice, † 2001 Mirovice),
+  - Matčina strana (z rodinného zápisu mámy Jany): děda Jiří Češka (č. 6, * 1928 Sochovice, † 2002 Mirovice),
     babička Marta roz. Češková (č. 7, * 1933 Svučice, † 2021 Volyně); pradědečci Josef Češka * 1888 × Anna
     Krákorová (?) * 1892 (Sochovice, č. 12, 13) a Jan Češka * 1903 × Růžena Balíková * 1901 (Svučice, č. 14, 15).
 - Otevřené otázky na rodinu: babička č. 7 Marie, nebo Marta? (Tomáš řekl Marie, zápis rodiny Marta); nadpis „Pra ..

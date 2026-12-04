@@ -601,11 +601,11 @@ P = {
                   "25 let, z Olešníku čp. 30, narozená 27. 2. 1903 v Olešníku čp. 23, dcera dělníka Františka Ježka "
                   "a Marie Kadlecové. Vlastní křest je v knize narozených fary Zahájí od roku 1903 (MÚ Zliv). Věk "
                   "při úmrtí jen podle rodiny."),
-    6: dict(n="Jiří Češka", y="1928–2001", st="fam",
+    6: dict(n="Jiří Češka", y="1928–2002", st="fam",
             f=["* 17. 5. 1928 Sochovice", "bydlel ve Svučicích, pak v Sochovicích, nakonec v Mirovicích",
-               "† 7. 8. 2001 Mirovice"], r=[],
-            note="Údaje z rodinného zápisu „Jana Peterková – rodová linie“ (dokumenty/eae25d99-….JPG); "
-                 "datum úmrtí shodně řekl i vnuk Tomáš."),
+               "† 7. 8. 2002 Mirovice"], r=[],
+            note="Údaje z rodinného zápisu „Jana Peterková – rodová linie“ (dokumenty/eae25d99-….JPG). "
+                 "Rok úmrtí opravil vnuk Tomáš (4. 12. 2026) na 2002 – rodinný zápis má 2001."),
     7: dict(n="Marta Češková", y="1933–2021", st="fam",
             f=["* 15. 12. 1933 Svučice", "† 13. 7. 2021 Volyně"], r=[],
             note="Za svobodna i po sňatku Češková – manžel byl také Češka; podle vnuka Tomáše spolu nebyli příbuzní. "

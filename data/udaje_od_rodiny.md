@@ -14,7 +14,7 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Tomáš (2. 12. 2026), doslova: „Mamka od babičky byla i za svobodna Češková (nebyly příbuzní)“ – k matčině straně. Na doptání upřesnil: „Mamky mamka“ → jde o babičku **Marii (č. 7)**: rozená **Češková**, provdaná za Češku
   (č. 6), spolu nebyli příbuzní.
 - Děda **Stanislav Peterka** (č. 4) zemřel **24. 7. 2026** (Tomáš, 2. 12. 2026). Místo úmrtí zatím nezjištěno.
-- Děda z matčiny strany **Češka** (č. 6) zemřel **7. 8. 2001**; babička **Marie Češková** (č. 7) zemřela **23. 7.**
+- Děda z matčiny strany **Češka** (č. 6) zemřel **7. 8. 2002** (rok opravil Tomáš 4. 12. 2026: „umřel v roce 2002 ne 2001“); babička **Marie Češková** (č. 7) zemřela **23. 7.**
   („myslím“), rok Tomáš neví – zjistí, až bude potřeba (Tomáš, 2. 12. 2026).
 - Děda **Stanislav Peterka** (č. 4) „pocházel z Úsilného tady u Českých Budějovic“; odkud byla babička Marie
   Boudová (č. 5), Tomáš neví (Tomáš, 2. 12. 2026).
@@ -34,7 +34,7 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   - „Rodiče mamky: Svučice – **Jan Češka**, nar. 30. 4. 1903, zemřel 1975 v Mirovicích; **Růžena Češková,
     roz. Balíková** 1901 – 1970“ → č. 14, 15.
   - „Moji rodiče: Mirovice (napřed bydleli ve Svučicích, pak v Sochovicích). Táta: **Jiří Češka**, nar. 17. 5. 1928
-    v Sochovicích – 7. 8. 2001 Mirovice. Mamka: **Marta Češková, roz. Češková**, nar. 15. 12. 1933 Svučice –
+    v Sochovicích – 7. 8. 2001 Mirovice [rok úmrtí podle Tomáše 2002]. Mamka: **Marta Češková, roz. Češková**, nar. 15. 12. 1933 Svučice –
     13. 7. 2021 Volyně“ → č. 6, 7.
   - **Rozpor:** Tomáš v rozhovoru řekl „Marie“ a úmrtí 23. 7. („myslím“); zápis rodiny: Marta, † 13. 7. 2021.
     V datech zatím podle zápisu (Marta), doptat se Tomáše.
