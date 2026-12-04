@@ -2585,8 +2585,28 @@
   "snimek": 18,
   "druh": "O",
   "datum": "7. 11. 1836",
-  "nazev": "Druhý sňatek Rosiny Šandové, vdovy, Hůry",
-  "shrnuti": "Oddáni 7. 11. 1836 v Hůrách (O kn. 11, adresa sn. 18 = str. 38–39, poslední zápis): ženich Antonín Šimonek (?), vdovec po † Anně Müllerové (?) z Ranovic (?) čp. 7, syn † Jakuba Šimonka (?), sedláka, a † Rozálie (?), bytem v Lipí čp. 23, katolík, 53 let, nově bydliště Hůry čp. 20; nevěsta Rozina, „vdova po † Jakobovi Šandovi, sedláku z Hůr č. 28 (?), dcera † Mattauše Pubaly (?) Welanty (?), sedláka z Hůr č. 3, a manželky jeho † Marianny rozené Zelenka (?) z Hůr č. 3 (?)“, 45 let (→ * asi 1791); svědci Václav Šustr (?), sedlák z Hůr, a Štěpán (?) …, chalupník z Hůr; oddával P. Bartoloměj Sládek, lokalista. Vdova Rosina se tak po šestnácti letech znovu vdala a nový muž přišel na její statek čp. 20. Její rodiče jsou zapsáni jako zemřelí; příjmení otce („Welanty“ = Pelanty ?) a matky („Zelenka“ ?) čteme nejistě a liší se od sňatku 1813 – viz nejasnosti.",
+  "nazev": "Druhý sňatek Rosiny Šandové, vdovy, s Řehořem Šimečkem, Hůry",
+  "shrnuti": "Oddáni 7. 11. 1836 v Hůrách (O kn. 11, adresa sn. 18 = str. 38–39, poslední zápis): ženich Řehoř Šimeček (?) (zprvu čteno „Antonín Šimonek“; jméno potvrzuje úmrtí vdovy 1868 – „vdova po † Řehořovi Šimečkovi“), vdovec po † Anně Müllerové (?) z Ranovic (?) čp. 7, syn † Jakuba Šimečka (?), sedláka, a † Rozálie (?), bytem v Lipí čp. 23, katolík, 53 let, nově bydliště Hůry čp. 20; nevěsta Rozina, „vdova po † Jakobovi Šandovi, sedláku z Hůr č. 28 (?), dcera † Mattauše Pubaly (?) Welanty (?), sedláka z Hůr č. 3, a manželky jeho † Marianny rozené Zelenka (?) z Hůr č. 3 (?)“, 45 let (→ * asi 1791); svědci Václav Šustr (?), sedlák z Hůr, a Štěpán (?) …, chalupník z Hůr; oddával P. Bartoloměj Sládek, lokalista. Vdova Rosina se tak po šestnácti letech znovu vdala a nový muž přišel na její statek čp. 20. Její rodiče jsou zapsáni jako zemřelí; příjmení otce („Welanty“ = Pelanty ?) a matky („Zelenka“ ?) čteme nejistě a liší se od sňatku 1813 – viz nejasnosti. Rozina zemřela jako vdova po Řehořovi Šimečkovi 7. 9. 1868 v Hůrách čp. 6.",
   "odkaz": "https://digi.ceskearchivy.cz/5228/18/2514/2594/150/0"
+ },
+ {
+  "klic": "hury_umrti_melichar_sanda_1817",
+  "svazek": "trebon_5229",
+  "snimek": 23,
+  "druh": "Z",
+  "datum": "27. 8. 1817",
+  "nazev": "Úmrtí Melichara Šandy, Hůry čp. 28",
+  "shrnuti": "Zemřel 27. 8. 1817, pohřben 29. 8., v Hůrách čp. 28 (Z kn. 12, adresa sn. 23 = str. 47, druhý zápis strany): „Melichar Šanda, výminkář ze vsi Hůr“, katolík, muž, 105 let (→ * asi 1712; u velmi starých lidí farář věk často jen odhadoval a nadsazoval); nemoc „…sucht“ (?) čteme nejistě; zaopatřil a pohřbil kaplan Augustin … (?), pohřben v Libníči. Je to otec Martina Šandy (č. 316, sňatek 1794 „syn Melichara Šandy z Hůry“) – zemřel tři roky po synovi, na výměnku v rodném domě čp. 28. Na levé straně téže dvoustrany (10. 4. 1817, čp. 28): Marie Anna, dcera Antonína (?) Šandy, sedláka z Hůr – čp. 28 tedy dál držel jiný Šanda (stopa).",
+  "odkaz": "https://digi.ceskearchivy.cz/5229/23/3086/924/100/0"
+ },
+ {
+  "klic": "hury_umrti_rozalie_simeckova_1868",
+  "svazek": "trebon_5229",
+  "snimek": 60,
+  "druh": "Z",
+  "datum": "7. 9. 1868",
+  "nazev": "Úmrtí Rozálie (Rosiny) Šimečkové, vdovy po Jakubu Šandovi, Hůry čp. 6",
+  "shrnuti": "Zemřela 7. 9. 1868, pohřbena 9. 9., v Hůrách čp. 6, okres Lišovský (Z kn. 12, adresa sn. 60 = str. 120–121, druhý zápis): „Rozálie, výminkářka v Hůrách na chalupě Šandově, vdova po † Řehořovi Šimečkovi, podruhu v Hůrách čp. 31“, katolička, žena, 76 let (→ * asi 1792); souchotiny (podle úmrtního listu č. 24); pohřbena na hřbitově v Libníči, pohřbil farář Ferdinand Ritter; zaopatřena 27. 4. 1868. Je to Rosina Pelantová (č. 159): Rozina je domácí podoba jména Rozálie, věk sedí (1813 22 let, 1836 45 let) a 7. 11. 1836 se jako vdova po Jakubu Šandovi vdala za vdovce Řehoře Šimečka z Lipí; doživotně bydlela na výměnku u Šandů. O dva zápisy níž: 18. 11. 1868 Veronika Pouzarová, „vdova po † Martinovi Pouzarovi vulgo Valentovi, rolníku v Hůrách čp. 43“ – Pouzarovi měli přízvisko Valenta (k nejasnosti o Rosininých rodičích).",
+  "odkaz": "https://digi.ceskearchivy.cz/5229/60/1727/958/100/0"
  }
 ]

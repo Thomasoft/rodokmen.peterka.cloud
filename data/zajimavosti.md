@@ -444,4 +444,9 @@ s [Rozinou Pelantovou](/osoba/rosina-pelantova-1791/), o šest let starší. Sta
 Lokabauerové z téhož domu, který zahynul týž den stejně. Rozina zůstala se třemi malými dětmi, mezi nimi
 čtyřletou [Terezií](/osoba/terezie-sandova-1816/), a v lednu 1821 porodila ještě dceru Marii, která otce nikdy
 nepoznala. Statek pak vedla jako vdova šestnáct let; teprve v listopadu 1836 se ve 45 letech znovu vdala za
-vdovce Antonína Šimonka (?) z Lipí.
+vdovce Řehoře Šimečka z Lipí. Přežila i jeho a zemřela 7. září 1868 v 76 letech jako výminkářka „na chalupě
+Šandově“ – dožila u svých dětí.
+
+Jakubův dědeček [Melichar Šanda](/osoba/melichar-sanda/) zemřel tři roky před ním, v srpnu 1817, na výměnku
+v rodném domě čp. 28 – a farář mu do knihy zemřelých zapsal 105 let. Tolik mu nejspíš nebylo, věk velmi starých
+lidí se tehdy jen odhadoval; i tak se dožil úctyhodného stáří a přežil vlastního syna Martina.

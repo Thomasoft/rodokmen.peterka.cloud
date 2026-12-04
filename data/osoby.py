@@ -464,12 +464,14 @@ P = {
                    "20 let; křest syna 1797: „Terezie, dcera Františka Kašpara z Hůr N. 7“; sňatek syna 1813: „matky "
                    "Terezie rozené Kašparové ze vsi Hůr“. Křest vnučky Anny 1818 píše „Terezie rozené Za…rové (?) "
                    "z Hůr No. 7“ – dům sedí, příjmení nejspíš špatně čtené nebo zapsané. Kdy zemřela, zatím nevíme."),
-    632: dict(n="Melichar Šanda", y="", st="doc",
-              f=["z Hůr (fara Libníč), panství Hlubocké", "otec Martina Šandy (sňatek 1794)"],
-              r=["hury_snatek_martin_sanda_terezie_kasparova_1794"],
-              note="Otec Martina Šandy (č. 316); známe ho zatím jen ze sňatku syna 3. 3. 1794 („Martin, syn Melychara "
-                   "Šandy z Hůry“). Rejstřík zemřelých Hůr má „Ssanda Melichar 1817“ – mohl by to být on (Martin by "
-                   "pak zemřel dřív než jeho otec); zápis zatím nečten."),
+    632: dict(n="Melichar Šanda", y="† 1817", st="doc",
+              f=["z Hůr (fara Libníč), panství Hlubocké", "otec Martina Šandy (sňatek 1794)",
+                 "† 27. 8. 1817 Hůry čp. 28, výminkář; zapsáno 105 let (→ * asi 1712, věk nejspíš nadsazený)"],
+              r=["hury_snatek_martin_sanda_terezie_kasparova_1794", "hury_umrti_melichar_sanda_1817"],
+              note="Otec Martina Šandy (č. 316) – sňatek syna 3. 3. 1794: „Martin, syn Melychara Šandy z Hůry“. Zemřel "
+                   "27. 8. 1817 na výměnku v Hůrách čp. 28, v domě, kde hospodařil syn Martin a kde se 1797 narodil "
+                   "vnuk Jakub. Syna Martina († 1814) přežil o tři roky. Farář mu zapsal 105 let; u velmi starých lidí "
+                   "se věk často jen odhadoval, ale i tak se dožil vysokého věku."),
     634: dict(n="František Kašpar", y="", st="doc",
               f=["z Hůr čp. 7, panství Hlubocké (1797)", "otec Terezie Kašparové (sňatek 1794)"],
               r=["hury_snatek_martin_sanda_terezie_kasparova_1794", "hury_krest_jakub_sanda_1797"],
@@ -486,8 +488,10 @@ P = {
                    "zvětšení) „Matauše Pe-lanty Langen…bauera (?)“, křty 1814 a 1816 „Pelanty (?)“, křest 1818 "
                    "„Matauše Fau-zara (?), sedláka z Hůr No. 1 (?)“, křest 1821 přeškrtnuté slovo a „…bauer“, sňatek "
                    "1836 „† Mattauše Pubaly (?) Welanty (?), sedláka z Hůr No. 3“. V hůrském rejstříku křtů 1785–1829 "
-                   "žádný Pelanta není, zato velká rodina Pauzarů (= Fauzar). Možná měl rod dvě jména (příjmení "
-                   "a jméno statku), jako Šandovi „neb Lokabauer“ – viz nejasnosti."),
+                   "žádný Pelanta není, zato velká rodina Pauzarů (= Fauzar) a Walentů; 1868 zemřela vdova po „Martinu "
+                   "Pouzarovi vulgo Valentovi“. Nejspíš tedy Matouš Pouzar řečený Valenta (dvě jména – příjmení a jméno "
+                   "statku, jako Šandovi „neb Lokabauer“) a „Pelanta“ je špatně čtené „Walenta“ – zatím neověřeno, "
+                   "viz nejasnosti."),
     319: dict(n="Marianna Novotná (?)", y="", st="doc",
               f=["z Libníče (?) („ze vsi Libnice“), panství Hlubocké (1813, 1814)", "zemřela před listopadem 1836"],
               r=["hury_krest_terezie_sandova_1816", "hury_snatek_jakub_sanda_rozina_pelantova_1813",
@@ -498,23 +502,29 @@ P = {
                    "je nejspíš Libníč. Jiné zápisy ji jmenují jinak: 1816 „Ulow…ová (?)“, 1818 „Marie rozená "
                    "Walentová (?) z Hůr No. 3“, 1821 „L…ová (?)“, 1836 „† Marianna rozená Zelenka (?) z Hůr No. 3 (?)“. "
                    "Novotná stojí ve dvou nejpodrobnějších zápisech, proto ji vedeme; jisté to není (viz nejasnosti)."),
-    159: dict(n="Rosina Pelantová", y="* asi 1791", st="doc",
+    159: dict(n="Rosina Pelantová", y="asi 1791 – 1868", st="doc",
               f=["z Hůr čp. 9 (1813); rodný dům otce Hůry čp. 3 (1836, 1848, 1851)",
                  "dcera Matouše (?) Pelanty z Hůr a Marianny Novotné (?)",
                  "× 1. 3. 1813 Hůry, Jakub Šanda; nevěstě 22 let (tužkou * 19. 1. 1788 – v hůrské knize křtů ten den nikdo takový není)",
                  "postavení: zámožný – selka, žena sedláka Jakuba Šandy (Hůry čp. 20)",
                  "ovdověla 2. 8. 1820 (muže zabil blesk), dcera Marie se narodila 10. 1. 1821 po otcově smrti",
-                 "× 2) 7. 11. 1836 Hůry, Antonín Šimonek (?), vdovec z Lipí čp. 23, 53 let; nevěstě 45 let"],
+                 "× 2) 7. 11. 1836 Hůry, Řehoř Šimeček, vdovec z Lipí čp. 23, 53 let; nevěstě 45 let",
+                 "† 7. 9. 1868 Hůry, čp. 6, jako „Rozálie, výminkářka na chalupě Šandově, vdova po Řehořovi Šimečkovi“, "
+                 "76 let, souchotiny; pohřbena v Libníči"],
               r=["usilne_krest_marie_lisakova_1851", "usilne_krest_jakub_lisak_1848", "hury_krest_terezie_sandova_1816",
                  "hury_snatek_jakub_sanda_rozina_pelantova_1813", "hury_krest_jan_krtitel_sanda_1814", "hury_umrti_jakub_sanda_1820",
-                 "hury_krest_anna_sandova_1818", "hury_krest_marie_sandova_1821", "hury_snatek_antonin_simonek_rozina_sandova_1836"],
+                 "hury_krest_anna_sandova_1818", "hury_krest_marie_sandova_1821", "hury_snatek_antonin_simonek_rozina_sandova_1836",
+                 "hury_umrti_rozalie_simeckova_1868"],
               note="Matka Terezie Šandové (č. 79). Vdávala se 1. 3. 1813 z Hůr čp. 9 za šestnáctiletého Jakuba Šandu; "
                    "zapsáno 22 let, při druhém sňatku 1836 45 let → narozena asi 1790/91 (tužkové datum 19. 1. 1788 "
                    "v knize křtů Hůr nesedí). S Jakubem měla nejméně čtyři děti na statku čp. 20 „u Lokabauerů“: Jana "
                    "Křtitele (1814), Terezii (1816), Annu (1818) a Marii (1821). 2. 8. 1820 jí blesk zabil muže; "
                    "nejmladší dcera Marie se narodila až pět měsíců po jeho smrti. Hospodařila jako vdova a 7. 11. 1836 "
-                   "se ve 45 letech znovu vdala za třiapadesátiletého vdovce Antonína Šimonka (?) z Lipí, který přišel "
-                   "na její statek čp. 20. Křty vnoučat 1848 a 1851 ji jmenují „Rosina Pelantová z Hůr čp. 3“. "
+                   "se ve 45 letech znovu vdala za třiapadesátiletého vdovce Řehoře Šimečka z Lipí (jméno zprvu čteno "
+                   "„Antonín Šimonek“), který přišel na její statek čp. 20 a později žil jako podruh v čp. 31. Křty "
+                   "vnoučat 1848 a 1851 ji jmenují „Rosina Pelantová z Hůr čp. 3“. Zemřela jako vdova po Řehořovi "
+                   "7. 9. 1868 v Hůrách čp. 6 na souchotiny, 76 let – „výminkářka na chalupě Šandově“, tedy dožila "
+                   "u někoho ze svých dětí Šandových. Zápis ji jmenuje Rozálie; Rozina je domácí podoba téhož jména. "
                    "Příjmení jejích rodičů se v zápisech liší (Pelanta / Fauzar, Novotná / Walentová / Zelenka) – viz "
                    "nejasnosti. Sňatek Terezie 1837 jmenuje jako matku Kateřinu – nejspíš chyba písaře."),
     10: dict(n="Tomáš Bouda", y="* 1905", st="doc",
@@ -2244,7 +2254,7 @@ ISSUES = [
      "Matěje Pelanty z Hůr“) i křty jejích dětí 1848 a 1851. Sňatek 7. 11. 1837 jmenuje „Kateřinu rozenou "
      "Frau…erovou (?) neb Nýdovou (?) z Hůr“ (ověřeno znovu ve zvětšení – opravdu Kateřina). Jakub Šanda se ale "
      "oženil s Rozinou 1. 3. 1813 a zemřel 2. 8. 1820 jako její muž (kolo 107), takže macecha – druhá žena "
-     "Jakuba – to být nemůže. Rozina žila a 7. 11. 1836 se podruhé vdala za Antonína Šimonka (?) (kolo 108), "
+     "Jakuba – to být nemůže. Rozina žila a 7. 11. 1836 se podruhé vdala za Řehoře Šimečka (kola 108–109), "
      "jméno Nýdová tomu neodpovídá. Nejspíš chyba písaře; „Frau…erová“ může být zkomolené Fauzarová/Pauzarová – "
      "tak křest Anny 1818 jmenuje Rozinina otce (viz další nejasnost)."),
     ("Jak se jmenovali rodiče Rosiny Pelantové (č. 318, 319)?",
@@ -2255,7 +2265,10 @@ ISSUES = [
      "a „Marie rozené Walentové (?) z Hůr No. 3“; křest 1821 přeškrtnuté příjmení a „…bauer“, matka „L…ová (?)“; "
      "sňatek 1836 „† Mattauše Pubaly (?) Welanty (?), sedláka z Hůr No. 3“ a „† Marianny rozené Zelenka (?)“; "
      "křty vnoučat 1848 a 1851 „Rosina Pelantová z Hůr čp. 3“. V hůrské knize křtů 1785–1829 (rejstřík P) není "
-     "žádný Pelanta, zato velká rodina Pauzarů (Fauzar = kmotr Rosininých dětí). Vedeme Pelantu a Novotnou "
+     "žádný Pelanta, zato velká rodina Pauzarů (Fauzar = kmotr Rosininých dětí) a rodina Walentů (pod W, 1787–1826). "
+     "Úmrtí 1868 (kolo 109) jmenuje „Martina Pouzara vulgo Valentu, rolníka v Hůrách čp. 43“ – Pouzarovi tedy měli "
+     "přízvisko Valenta. „Pelanta“ tak může být špatně čtené „Walenta/Welanta“ (kurentové W a P) a Rosinin otec "
+     "Matouš Pouzar řečený Valenta – to by vysvětlilo Fauzar 1818 i „…Welanty“ 1836; ověřit. Vedeme Pelantu a Novotnou "
      "(nejvíc a nejpodrobnějších zápisů); rozhodl by Rosinin křest kolem 1790/91 – v Hůrách pod P ani v lednu "
      "1788 není, zkusit Libníč N kn. 1 (id 5218, bez rejstříku) a úmrtí Matouše a Marianny v Hůrách (Z kn. 12)."),
 ]

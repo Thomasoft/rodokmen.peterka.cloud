@@ -4,13 +4,20 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 109 – dvě úmrtí z Hůr:**
+  - **Melichar Šanda** (č. 632, 10. generace) zemřel **27. 8. 1817** na výměnku v Hůrách čp. 28; farář mu zapsal
+    **105 let** (nejspíš nadsazeno). Přežil syna Martina o tři roky.
+  - Vdova **Rosina** zemřela **7. 9. 1868** v Hůrách čp. 6 na souchotiny, 76 let, jako „Rozálie, výminkářka na
+    chalupě Šandově, vdova po Řehořovi Šimečkovi“. Jejího druhého muže jsem v kole 108 četl špatně jako „Antonína
+    Šimonka“ – správně **Řehoř Šimeček**.
+  - Stopa k rodičům Rosiny: v Hůrách žili „Pouzarovi vulgo Valentovi“ – „Pelanta“ může být špatně čtené „Walenta“.
 - **Kolo 108 – Šandovi o generaci dál a vdova Rosina:**
   - Sňatek **3. 3. 1794**: Martin Šanda (č. 316), „syn **Melichara Šandy** z Hůry“, 25 let, a Terezie, „dcera
     **Františka Kašpara** z Hůry“, 20 let → dva noví předci v 10. generaci (č. 632, 634).
   - Terezie (č. 79) měla ještě sestry **Annu** (* 25. 7. 1818, vdaná 1853) a **Marii** (* 10. 1. 1821) – Marie se
     narodila pět měsíců po otcově smrti.
   - Vdova **Rosina** hospodařila na statku šestnáct let a **7. 11. 1836** se ve 45 letech znovu vdala za vdovce
-    Antonína Šimonka (?) z Lipí.
+    z Lipí (jméno opraveno v kole 109: Řehoř Šimeček).
   - **Nejasné:** příjmení Rosininých rodičů se v zápisech liší (Pelanta / Fauzar, Novotná / Walentová / Zelenka);
     vedeme Pelantu a Novotnou, rozpor je v nejasnostech. Nová zajímavost „Blesk nad Hůrami“.
 - **Kolo 107 – taťkova strana: Jakuba Šandu zabil blesk.**
@@ -249,7 +256,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 148 osob, 259 zápisů, 49 svazků, deník ř. 1–108;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 148 osob, 261 zápisů, 49 svazků, deník ř. 1–109;
   Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
@@ -590,10 +597,13 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
      děti Rosiny z druhého manželství (hledat sňatek vdovy Rosiny po 1820 v O kn. 11). Úmrtí Rosiny nehledáno.
      **Hotovo ř. 108:** Anna * 25. 7. 1818 a Marie * 10. 1. 1821 (pohrobek) jsou Jakubovy; Josef 1821 je z čp. 28
      (jiná rodina „Viktol (?) neb Šanda“). Sňatek Martina × Terezie Kašparové 3. 3. 1794 (O kn. 11 sn. 4; otcové
-     Melichar Šanda č. 632, František Kašpar č. 634). Rosina × 2) Antonín Šimonek (?) z Lipí 7. 11. 1836 (sn. 18).
-     **Dál:** úmrtí Melichara Šandy (rejstřík Z „Ssanda Melichar 1817“), Rosiny a Antonína Šimonka (Z kn. 12 po
-     1836), Terezie Kašparové (rejstřík Z – pod K nebo „Ssandová“); Rosinin křest kolem 1790/91 (Libníč N kn. 1,
-     id 5218) – rozhodl by spor Pelanta / Pauzar.
+     Melichar Šanda č. 632, František Kašpar č. 634). Rosina × 2) Řehoř Šimeček z Lipí 7. 11. 1836 (sn. 18; zprvu
+     čteno „Antonín Šimonek“). **Hotovo ř. 109:** † 27. 8. 1817 Melichar Šanda čp. 28 („105 let“; Z kn. 12 sn. 23);
+     † 7. 9. 1868 Rosina jako „Rozálie, výminkářka na chalupě Šandově, vdova po Řehořovi Šimečkovi“, čp. 6, 76 let
+     (sn. 60). Rejstřík Z (S, Š) nemá Terezii Kašparovou ani Šandovou Terezii – zemřela jinde, po 1877, nebo se
+     znovu vdala. **Dál:** Rosinin křest kolem 1790/91 (Libníč N kn. 1, id 5218, nebo Hůry pod Pouzar/Walenta) –
+     rozhodl by spor Pelanta / Pouzar řečený Valenta; úmrtí Řehoře Šimečka (1836–1868, rejstřík Š v Z kn. 12 ho
+     nemá – zkusit S/Sch); úmrtí Františka Kašpara (rejstřík K); chalupa Šandova čp. 6 – Jan Křtitel Šanda?
   4. Rejstřík K Z kn. 21 1825–1847 (sn. 235, 236, 237 levá) nečten – stopy Kukačků, jen když bude čas.
   5. Další větve (Boudové, Ježkovi, Češkové).
   - **Web (2. 12. večer):** stránka rodiče má nový seznam **„Děti“** (dítě v linii + sourozenci ze `SIDE`). Nevlastní
