@@ -4,6 +4,16 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 125 (5. 12. v noci) – rozpor o Jakubově matce je vyřešený: byla to Anna Michalová († 1829):**
+  - V týnských knihách zemřelých (Z kn. 31 a 32, oddíl Bohunice 1813–1830) jsem našel sedm úmrtí z domu čp. 19:
+    - **Anna, „manželka Vojtěcha Kadlce“, zemřela 5. 9. 1829 ve 40 letech** (sn. 226). Půl roku předtím zemřela
+      dcera Anna (2½ roku) a v zápisu je matka výslovně „Anna Michalová, rozená z Bohunic“. Marie Petrůšková ze
+      svatby 1838 byla tedy až Vojtěchova druhá žena. **Anna (č. 185) i její rodiče (č. 370–371) jsou teď doložení.**
+    - **Prapředek Jakub Kadlec (č. 368) zemřel 16. 12. 1814 jako výminkář, 80 let** – narodil se asi 1734, je to
+      zatím nejstarší známý Kadlec v rodokmenu.
+    - **Jeho vdova „Marie“ (č. 369, ve křtech Marianna) zemřela 29. 10. 1822 jako výminkářka, 80 let** (* asi 1742).
+    - Čtyři Jakubovi sourozenci zemřeli malí: Tomáš 1814 (½ roku), Matěj 1815 (4 roky, necelý týden po Jakubově
+      narození), **nově objevená Marie Anna** 1819 (10 měsíců) a Anna 1828 (2½ roku).
 - **Kolo 124 (5. 12. po půlnoci) – svatba Kadlecových z Bohunic 1808 a dva starší bratři Jakuba:**
   - **Vojtěch Kadlec (č. 184) a Anna Michalová (č. 185) se vzali 7. 6. 1808 v Týně nad Vltavou** (O Týn kn. 24,
     sn. 39): ženich 24 let, chalupník z Bohunic čp. 19, syn Jakuba z Bohunic a Marianny „rozené Lodákové (?)“ ze
@@ -404,11 +414,13 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 177 osob, 311 zápisů, 71 svazků, deník ř. 1–125;
-  - **Kadlecovi z Bohunic (kolo 124, ř. 125):** sňatek Vojtěcha × Anny Michalové 7. 6. 1808 a křty Matěje 1811
-    a Tomáše 1813 nalezeny. Dál: úmrtí Jakuba Kadlece (č. 368) 1815–1820 a malého Matěje (1811–1820) v Týně Z
-    (kniha do 1816 a Z kn. 32 od 1817, id 8127); Vojtěchův křest asi 1784 (Týn N kniha před 1805, oddíl Bohunice);
-    sňatek Jakuba Kadlece × Marianny Bodlákové/Lodákové (?) asi 1775–1784 (Týn O, nebo fara Smilovic).
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 177 osob, 318 zápisů, 73 svazků, deník ř. 1–126;
+  - **Kadlecovi z Bohunic (kola 124–125, ř. 125–126):** sňatek Vojtěcha × Anny Michalové 1808, křty Matěje 1811
+    a Tomáše 1813, úmrtí Jakuba st. 1814, Marianny 1822, Anny 1829 a čtyř dětí nalezeny; ISSUE matky Jakuba
+    vyřešen (Anna). Dál: křest Marie Anny asi IV/1818 (N Týn kn. 8 = trebon_8103, Bohunice od sn. 96); druhý
+    sňatek Vojtěcha s Marií Petrůškovou (?) IX/1829 – 1838 (fara Temelín ?); Vojtěchovo úmrtí po 1844 (Z Týn
+    kn. 32 do 1846, pak další kniha); Vojtěchův křest asi 1784 (Týn N kniha před 1805, oddíl Bohunice); sňatek
+    Jakuba Kadlece × Marianny Bodlákové/Lodákové (?) asi 1770–1784 (Týn O, nebo fara Smilovic).
   - **Lišákovi (kolo 123, ř. 124):** křest Tomáše 21. 12. 1803 nalezen; Martin Lišák † asi 1816–1818 mimo
     Hrdějovice („bývalý podruh ze vsi K…ic (?)“ – ztotožnit ves: Komařice ? Křenovice ? – a hledat tam jeho úmrtí
     a Šimonův křest asi 1775); sňatek Šimon × Marianna Pistrová před 1802 (ne v Hosíně) → fara nevěsty (Lipnice ?).
@@ -416,10 +428,8 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     asi 26. 7. 1871 (poznámka u křtu; není v Dubu XI/1869 – II/1873 ani v Týně O kn. 27 – str. 29 je Václav Kadlec
     ze Smilovic × Marie Volfová) → zkusit fary okolo Dubu (Volyně, Strunkovice, Vlachovo Březí, Prachatice) nebo
     místo, kde Terezie sloužila; **matka Jakuba Kadlece** – kolo 122: Bohunice 1819–1831 (Týn N kn. 9 id 8104,
-    sn. 202–221) prošlé, všechny děti Vojtěcha 1815–1827 mají matku Annu Michalovou → č. 185 = Anna (prob),
-    Marie Petrůšková (?) = nejspíš 2. žena (SIDE). Potvrdit: úmrtí Anny Kadlecové v Bohunicích 1827–1838 (Týn
-    Z kn. 32 id 8127, bez rejstříku pro ty roky – po obcích ?) nebo sňatek Vojtěcha s Marií (fara Temelín, asi
-    1828–1838); starší děti Vojtěcha a Anny před 1814 (Týn N kn. 7, po obcích) a 1816–1819 (N kn. 8, Bohunice
+    sn. 202–221) prošlé, všechny děti Vojtěcha 1815–1827 mají matku Annu Michalovou → č. 185 = Anna (od kola 125
+    doc – † 5. 9. 1829, Z Týn kn. 32 sn. 226), Marie Petrůšková (?) = 2. žena (SIDE); starší děti Vojtěcha a Anny před 1814 (Týn N kn. 7, po obcích) a 1816–1819 (N kn. 8, Bohunice
     sn. 96–?); Kadlecovi a Bodlákovi ze Smilovic (kde ves leží ?); Kadlecovi v Bohunicích čp. 19 (Martin, 50. léta
     – snad syn Vojtěcha z let 1816–1819); křest Kateřiny Maršíkové (asi 1814,
     Zvěrkovice – Týn N kn. 7/8, po obcích);
