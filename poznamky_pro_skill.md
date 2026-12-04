@@ -309,3 +309,11 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - **Adresa osoby bez roku narození:** s `y="† 1817"` vznikne adresa bez roku (`melichar-sanda`), ne
   `melichar-sanda-1817` – rok se bere jen z narození. `kontrola.py` to při psaní odkazu v zajímavostech odhalí až
   jako nefunkční odkaz; pomohl by výpis adres nových osob po `npm run data`.
+- **Seznamy ztrát 1. světové války (Verlustliste) v ANNO – co fungovalo (4. 12. 2026):** obce jsou tam německy
+  podle tehdejšího úředního tvaru (Oselno = „Woselno“, ne „Oselno“), formát řádku „Příjmení Jméno, hodnost, pluk,
+  Böhmen, okres (Budweis), obec, rok narození; verw./kriegsgef./tot“. Hledání: `anno-suche/simple?query=Woselno`
+  a filtr titulu `&selectedFilters=title:vll`. Stránky se zásahem jsou v náhledu vydání `img.treffer` a text OCR
+  stránky vrací `/cgi-content/annoshow?text=vll|RRRRMMDD|strana` (surové HTML; DOMParser.innerText část textu
+  ztrácí). Fráze v uvozovkách ANNO nevynucuje – hledání podle běžného jména vrací desítky nesouvisejících seznamů,
+  proto je lepší hledat podle vzácné obce. Seznamy z roku 1914 jsou otočené tabulky, OCR je nepoužitelné – číst
+  ze snímku. Javascript v prohlížeči má limit 45 s, dávky proto po jednom vydání.
