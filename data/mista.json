@@ -334,5 +334,26 @@
   "lat": 49.0372,
   "lon": 14.476,
   "osm": "Hosín, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Chotoviny": {
+  "re": "Chotovin",
+  "dotaz": "Chotoviny, okres Tábor",
+  "lat": 49.478,
+  "lon": 14.6769,
+  "osm": "Chotoviny, okres Tábor, Jihočeský kraj, 391 37, Česko"
+ },
+ "Moraveč": {
+  "re": "Morav(eč|č|ec)",
+  "dotaz": "Moraveč, Chotoviny",
+  "lat": 49.4831,
+  "lon": 14.6526,
+  "osm": "Moraveč, Chotoviny, okres Tábor, Jihočeský kraj, 391 36, Česko"
+ },
+ "Újezdec": {
+  "re": "Újezd(ec|ce)|Oujezd(ec|ce)",
+  "dotaz": "Újezdec, okres Prachatice",
+  "lat": 49.1079,
+  "lon": 13.964,
+  "osm": "Újezdec, okres Prachatice, Jihočeský kraj, Česko"
  }
 }
