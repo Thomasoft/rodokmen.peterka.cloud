@@ -194,17 +194,17 @@ P = {
     67: dict(n="Anna Jirsová", y="* 1797", st="doc",
              f=["* 22. 9. 1797 Chyšky čp. 30 (Malá Chyška)", "bydlela v Malé Chyšce čp. 6 (1824)",
                 "× 3. 2. 1824 Chyšky, Jan Pešek, vdovec, sedlák z čp. 12"],
-             r=["chysky_krest_anna_jirsova_1797", "chysky_umrti_anna_jirsova_1812",
+             r=["chysky_krest_anna_jirsova_1797",
                 "chysky_snatek_jan_pesek_anna_jirsova_1824",
                 "chysky_krest_barbora_peskova_1832", "chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
              note="Matka Barbory Peškové (č. 33). Pokřtěna 22. 9. 1797 jako dcera Jana Jirsy, krejčího (?) z Chyšky, "
                   "a Kateřiny; při sňatku 1824 26 let, „vlastní dcera Jana (?) Jirsy, domkáře a kostelníka (?) z Chyšky, "
                   "a Kateřiny rozené Kraucké (?)“. Při křtu dcery 1832 ji písař uvádí jako „dceru † Šimona Jirsy“ a při "
                   "sňatku dcery 1856 jako „Rosalii, rozenou Jirsovou (?) z Malé Chyšky č. d. 6“ – příjmení a dům čp. 6 "
-                  "se shodují, křestní jména písaři popletli (častá chyba). 18. 4. 1812 zemřela v čp. 3 asi pětidenní "
-                  "Anna, „dcera Anny Jirsové, dcery Jana Jirsy, krejčího“ – nemanželské dítě. Nevíme jistě, jestli "
-                  "byla matkou naše Anna (tehdy čtrnáctiletá), nebo její starší sestra stejného jména (?); rozhodl "
-                  "by křest dítěte v dubnu 1812."),
+                  "se shodují, křestní jména písaři popletli (častá chyba). Sourozenci: starší sestra Kateřina, "
+                  "bratři Prokop (* 1800), Jan (1805–1809) a Matěj (* 1808). Pětidenní holčička Anna, která zemřela "
+                  "18. 4. 1812 v čp. 3, byla podle křtu nemanželská dcera sestry Kateřiny (v zápisu úmrtí písař "
+                  "matku omylem nazval Annou)."),
     68: dict(n="Vojtěch Kubal", y="asi 1776–1849", st="doc",
              f=["vysloužilý voják (kapitulant), podruh v Oselně čp. 11 (1825)", "× 10. 1. 1825 Libníč, Kateřina Nídlová",
                 "podruh v Oselně čp. 11 (1847)", "† 16. 6. 1849 Oselno čp. 11, 73 let, příčina: rakem (?) (rakovina; čteno nejistě)",
@@ -339,12 +339,15 @@ P = {
     134: dict(n="Jan Jirsa", y="asi 1768–1831", st="doc",
               f=["* asi 1768 Vilasova Lhota (při sňatku 1788 20 let, při úmrtí 1831 65 let)", "zvaný též Kaubík (1788)",
                  "× 3. 2. 1788 Chyšky, Kateřina Mau…ová (?)",
-                 "krejčí v Malé Chyšce (Chyšky u Milevska) čp. 30 (1788, 1797)",
-                 "krejčí v Malé Chyšce čp. 3 (1809, 1812)",
+                 "krejčí v Malé Chyšce (Chyšky u Milevska) čp. 30 (1788, 1797, 1800, 1805)",
+                 "krejčí, domkář v Malé Chyšce čp. 3 (1808, 1809, 1812)",
+                 "děti: Kateřina (* před 1797), Anna (* 1797), Prokop (* 1800), Jan (1805–1809), Matěj (* 1808)",
                  "domkář, krejčí a kostelník v Malé Chyšce čp. 6 (1824, 1830, 1831)",
                  "† 24. 9. 1831 Chyšky (Malá Chyška) čp. 6, 65 let, příčina: otok (?) (čteno nejistě)",
                  "postavení: chudší – vesnický krejčí, domkář a kostelník"],
               r=["chysky_snatek_jan_jirsa_katerina_1788", "chysky_krest_anna_jirsova_1797",
+                 "chysky_krest_prokop_jirsa_1800", "chysky_krest_jan_jirsa_1805", "chysky_krest_matej_jirsa_1808",
+                 "chysky_krest_anna_novakova_1812",
                  "chysky_umrti_jan_jirsa_1809", "chysky_umrti_anna_jirsova_1812",
                  "chysky_snatek_jan_pesek_anna_jirsova_1824", "chysky_umrti_katerina_jirsova_1830",
                  "chysky_umrti_jan_jirsa_1831", "chysky_krest_barbora_peskova_1832"],
@@ -360,12 +363,14 @@ P = {
                  "× 3. 2. 1788 Chyšky, Jan Jirsa, krejčí",
                  "† 17. 12. 1830 Chyšky (Malá Chyška) čp. 6, 63 let, příčina čtena nejistě (snad vodnatelnost)"],
               r=["chysky_snatek_jan_jirsa_katerina_1788", "chysky_krest_anna_jirsova_1797",
+                 "chysky_krest_prokop_jirsa_1800", "chysky_krest_jan_jirsa_1805", "chysky_krest_matej_jirsa_1808",
                  "chysky_snatek_jan_pesek_anna_jirsova_1824", "chysky_umrti_katerina_jirsova_1830",
                  "chysky_krest_barbora_peskova_1832"],
               note="Matka Anny Jirsové (č. 67), žena Jana Jirsy (č. 134). Rodné příjmení čteme pokaždé trochu jinak: při "
                    "sňatku 1788 „Katerzina Mau[ž]owka (?)“, při křtu dcery 1797 „Catharyna Mauč[k]a (?)“, při sňatku "
-                   "dcery 1824 „Kateřiny rozený Krau[c]ký (?)“, při křtu vnučky 1832 „Kateřiny Kaucký (?)“ – nejspíš "
-                   "tedy Maucká nebo Maušková."),
+                   "dcery 1824 „Kateřiny rozený Krau[c]ký (?)“, při křtu vnučky 1832 „Kateřiny Kaucký (?)“, při "
+                   "křtech synů 1800, 1805 a 1808 „Naüzrzka / Naüzrtka (?)“ – nejspíš tedy Maucká, Maušková nebo "
+                   "podobně; jisté to není."),
     136: dict(n="Josef Kubal", y="", st="doc",
               f=["chalupník v Oselně čp. 11 (1825)", "postavení: střední – chalupník v Oselně čp. 11"],
               r=["usilne_snatek_vojtech_kubal_katerina_nidlova_1825", "usilne_krest_jakub_kubal_1825",
@@ -1732,10 +1737,25 @@ SIDE = [
            "Budějovicích (církev československá) oženil s Kateřinou Kantorovou z Borku a v roce 1924 bydlel "
            "v Nemanicích čp. 50; sestře Anně šel za svědka na svatbu.",
          r=["budejovice_snatek_jan_viktora_katerina_kantorova_1922", "budejovice_snatek_josef_peterka_anna_viktorova_1924"]),
-    dict(k=67, n="Jan Jirsa (asi 1805–1809)",
-         t="Mladší bratr Anny – syn krejčího Jana Jirsy; zemřel 12. 5. 1809 v Malé Chyšce čp. 3 ve věku asi tří "
+    dict(k=67, n="Kateřina Jirsová (* před 1797)",
+         t="Starší sestra Anny (narozená mezi svatbou rodičů 1788 a rokem 1797, její křest jsme zatím nehledali). "
+           "13. 4. 1812 se jí v domku rodičů v Malé Chyšce čp. 3 narodila nemanželská dcera Anna; za otce je zapsán "
+           "Jan Novák, voják (pluk čten nejistě). Holčička zemřela po pěti dnech, 18. 4. 1812, na psotník; v zápisu "
+           "úmrtí písař matku omylem jmenuje Anna.",
+         r=["chysky_krest_anna_novakova_1812", "chysky_umrti_anna_jirsova_1812"]),
+    dict(k=67, n="Prokop Jirsa (* 1800)",
+         t="Mladší bratr Anny – narozen 24. 8. 1800 v Malé Chyšce čp. 30, syn krejčího Jana Jirsy a Kateřiny. Kmotry "
+           "byli hajný Matěj Novák a Ludmila Žalanská (?) z Chyšky. V chyšských knihách zemřelých do roku 1838 není – "
+           "nejspíš se dožil dospělosti, další osud zatím neznáme.",
+         r=["chysky_krest_prokop_jirsa_1800"]),
+    dict(k=67, n="Jan Jirsa (1805–1809)",
+         t="Mladší bratr Anny – narozen 25. 11. 1805 v Malé Chyšce čp. 30, zemřel 12. 5. 1809 v čp. 3 ve věku tří "
            "a půl roku (příčina čtena nejistě, snad kašel).",
-         r=["chysky_umrti_jan_jirsa_1809"]),
+         r=["chysky_krest_jan_jirsa_1805", "chysky_umrti_jan_jirsa_1809"]),
+    dict(k=67, n="Matěj Jirsa (* 1808)",
+         t="Nejmladší známý bratr Anny – narozen 21. 5. 1808 v Malé Chyšce čp. 3 a druhý den pokřtěn. Kmotry byli "
+           "hajný Matěj Novák a Anna Randlová (?) z Branišova (?). V chyšských knihách zemřelých do roku 1838 není.",
+         r=["chysky_krest_matej_jirsa_1808"]),
     dict(k=33, n="Magdalena Pešková (* asi 1808)", sourozenec="otec",
          t="Nevlastní sestra Barbory – dcera Jana Peška z prvního manželství s Rozárií Hrubalovou (?), narozená asi "
            "1808. 16. 5. 1831 se z otcova statku v Malé Chyšce čp. 12 vdala za Františka Ry…(?) ze Kvašťova; otec dal "

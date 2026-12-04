@@ -2716,7 +2716,7 @@
   "druh": "Z",
   "datum": "12. 5. 1809",
   "nazev": "Úmrtí malého Jana Jirsy, syna krejčího, Chyšky (Malá Chyška)",
-  "shrnuti": "Zemřel 12. 5. 1809 v Malé Chyšce čp. 3 (Z kn. 18, str. 24 = sn. 13 vlevo, předposlední zápis). „Jan, syn Jana Girsy (Jirsy), krejčího“, katolík, 3 roky a 6 měsíců (?) (→ * asi listopad 1805). Příčina „na kašel“ (?). Mladší bratr Anny Jirsové (č. 67). V indexu zemřelých kn. 26 pod G „Girsa Jan, Chyška, str. 24“.",
+  "shrnuti": "Zemřel 12. 5. 1809 v Malé Chyšce čp. 3 (Z kn. 18, str. 24 = sn. 13 vlevo, předposlední zápis). „Jan, syn Jana Girsy (Jirsy), krejčího“, katolík, 3 roky a 6 měsíců (?). Narodil se 25. 11. 1805 v čp. 30 (křest chysky_krest_jan_jirsa_1805) – věk souhlasí. Příčina „na kašel“ (?). Mladší bratr Anny Jirsové (č. 67). V indexu zemřelých kn. 26 pod G „Girsa Jan, Chyška, str. 24“.",
   "odkaz": "https://digi.ceskearchivy.cz/4267/13/1709/2287/100/0"
  },
  {
@@ -2726,7 +2726,7 @@
   "druh": "Z",
   "datum": "18. 4. 1812",
   "nazev": "Úmrtí novorozené Anny, vnučky krejčího Jana Jirsy, Chyšky (Malá Chyška)",
-  "shrnuti": "Zemřela 18. 4. 1812 v Malé Chyšce čp. 3 (Z kn. 18, str. 30 = sn. 16 vlevo). „Anna, dcera Anny Girsové (Jirsové), dcery Jana Girsy, krejčího“, katolička, 5 dní (?). Příčina „na psotník“ (křeče malých dětí). Nemanželské dítě (otec neuveden). Matka Anna je buď Anna Jirsová (č. 67, * 22. 9. 1797 – tehdy jí bylo čtrnáct a půl roku), nebo její starší sestra stejného jména; rozhodne křest dítěte kolem 13. 4. 1812 (Chyšky N kn. 6). V indexu zemřelých kn. 26 pod G „G…a Anna z Chyšky, str. 30“.",
+  "shrnuti": "Zemřela 18. 4. 1812 v Malé Chyšce čp. 3 (Z kn. 18, str. 30 = sn. 16 vlevo). „Anna, dcera Anny Girsové (Jirsové), dcery Jana Girsy, krejčího“, katolička, 5 dní (?). Příčina „na psotník“ (křeče malých dětí). Nemanželské dítě. Křest 13. 4. 1812 (N kn. 6, sn. 23, klíč chysky_krest_anna_novakova_1812) ale jako matku uvádí Kateřinu, dceru Jana Jirsy, a otce Jana Nováka, vojáka – matkou tedy byla Kateřina, starší sestra Anny Jirsové (č. 67); písař zápisu úmrtí jméno matky spletl. V indexu zemřelých kn. 26 pod G „G…a Anna z Chyšky, str. 30“.",
   "odkaz": "https://digi.ceskearchivy.cz/4267/16/1786/1943/100/0"
  },
  {
@@ -2788,5 +2788,45 @@
   "shrnuti": "Zemřel 19. 3. 1906, pohřben 21. 3. 1906 v Zahájí; Olešník čp. 15 (Z kn. 13, str. 171 = sn. 175, třetí zápis). „František Ježek, narozen v Olešníku č. 15, manželský syn Antonína Ježka, čeledína v Olešníku č. 15, a Anny rozené Ježkové z Olešníka č. 4 (?)“; 1 rok, 1 měsíc a 18 dní (→ * asi 1. 2. 1905). Příčina psotník (podle ohledacího listu č. 9). Anna je starší sestra Františka Ježka (č. 22), malý František tedy bratranec prababičky Anny (č. 11).",
   "odkaz": "https://digi.ceskearchivy.cz/8705/175/2168/1436/50/0",
   "klic": "zahaji_umrti_frantisek_jezek_1906"
+ },
+ {
+  "klic": "chysky_krest_prokop_jirsa_1800",
+  "svazek": "trebon_4255",
+  "snimek": 5,
+  "druh": "N",
+  "datum": "24. 8. 1800",
+  "nazev": "Křest Prokopa Jirsy, Chyšky (Malá Chyška) čp. 30",
+  "shrnuti": "Narozen 24. 8. 1800 v Malé Chyšce čp. 30 (N kn. 6, oddíl Chyška, sn. 5, levá strana, předposlední zápis): Prokop, katolík, mužského pohlaví, manželský („pořádný“), syn Jana Jirsy (Girsa), krejčího, Chyšťana, a Kateřiny Nauzrtky (?) (příjmení čteno nejistě). Kmotři Matěj Novák, hajný z Ro… (?), a Ludmila Žalanská (?) z Chyšky; křtil administrátor P. Josef Krejzáček (?), bába Rozálie Fintová (?) z Chyšky. Mladší bratr Anny Jirsové (č. 67) – stejný dům čp. 30 jako při jejím křtu 1797.",
+  "odkaz": "https://digi.ceskearchivy.cz/4255/5/1389/2413/100/0"
+ },
+ {
+  "klic": "chysky_krest_jan_jirsa_1805",
+  "svazek": "trebon_4255",
+  "snimek": 12,
+  "druh": "N",
+  "datum": "25. 11. 1805",
+  "nazev": "Křest Jana Jirsy, Chyšky (Malá Chyška) čp. 30",
+  "shrnuti": "Narozen 25. 11. 1805, pokřtěn 26. 11. v Malé Chyšce čp. 30 (N kn. 6, sn. 12, levá strana, pátý zápis): Jan, manželský syn Jana Jirsy (Girsa), krejčího, poddaného k Chyškám, a Kateřiny Nauzrtky (?). Kmotři Matěj Novák, hajný z Ro… (?), a Rozálie, manželka Matěje Žalanského (?) z Chyšky. Je to malý Jan, který zemřel 12. 5. 1809 v čp. 3 ve věku tří a půl roku (Z kn. 18) – věk souhlasí.",
+  "odkaz": "https://digi.ceskearchivy.cz/4255/12/2070/1648/100/0"
+ },
+ {
+  "klic": "chysky_krest_matej_jirsa_1808",
+  "svazek": "trebon_4255",
+  "snimek": 17,
+  "druh": "N",
+  "datum": "21. 5. 1808",
+  "nazev": "Křest Matěje Jirsy, Chyšky (Malá Chyška) čp. 3",
+  "shrnuti": "Narozen 21. 5. 1808, pokřtěn 22. 5. v Malé Chyšce čp. 3 (N kn. 6, oddíl „Wes Malá Chyška“, sn. 17, levá strana, druhý zápis): Matěj, manželský syn Jana Jirsy (Girsa), krejčího, poddaného k Chyškám, a Kateřiny Nauzrtly (?) z Chyšky. Kmotři Matěj Novák, hajný z Ro… (?), a Anna, manželka Jana Randla (?) … z Branišova (?); bába Magdalena Kolumbová (?) z Chyšky. Jmenný rejstřík narozených 1807–1842 (kn. 22, id 4271, sn. 6) ho má pod G: „Girsa Matěj, Jan – krejčí, Chyška N. 6 (?), 21. květen 1808, kn. VI str. 32“.",
+  "odkaz": "https://digi.ceskearchivy.cz/4255/17/2070/1180/100/0"
+ },
+ {
+  "klic": "chysky_krest_anna_novakova_1812",
+  "svazek": "trebon_4255",
+  "snimek": 23,
+  "druh": "N",
+  "datum": "13. 4. 1812",
+  "nazev": "Křest Anny, nemanželské dcery Kateřiny Jirsové, Chyšky (Malá Chyška) čp. 3",
+  "shrnuti": "Narozena a pokřtěna 13. 4. 1812 v Malé Chyšce čp. 3 (N kn. 6, sn. 23, levá strana, šestý zápis): Anna (příjmení „Nowakowa“ připsáno po otci, přeškrtnuté „G…“ = Girsowa; nad jménem křížek – zemřela), katolička, nemanželská. Otec zapsán „Jan Novák, voják od … regimentu (?) … infanterie (?)“ (název pluku čten nejistě), matka „Kateřina, dcera Jana Jirsy (Gerse ?), domkáře z Chyšky“. Kmotři Marjana Bachorová (?), farská hospodyně, a Matěj Žalanský (?), rychtář, oba z Chyšky. Je to tatáž holčička, která zemřela 18. 4. 1812 v čp. 3 ve stáří pěti dnů (Z kn. 18) – tam je matka zapsána jako „Anna Jirsová“. Křest je přímý zápis s otcem i matkou, proto platí, že matkou byla Kateřina, starší sestra Anny Jirsové (č. 67), ne Anna sama.",
+  "odkaz": "https://digi.ceskearchivy.cz/4255/23/1730/2583/100/0"
  }
 ]

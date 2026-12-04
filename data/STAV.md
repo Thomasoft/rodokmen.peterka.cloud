@@ -4,6 +4,11 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 115 (4. 12. odpoledne) – sourozenci Anny Jirsové z Malé Chyšky:**
+  - Kniha narozených Chyšky 1796–1815 prošlá pro Malou Chyšku 1798–1812: Anna (č. 67) měla bratry **Prokopa**
+    (* 24. 8. 1800, čp. 30), **Jana** (* 25. 11. 1805, † 1809) a **Matěje** (* 21. 5. 1808, čp. 3).
+  - Holčička Anna z dubna 1812 byla podle křtu nemanželská dcera **Kateřiny**, Anniny starší sestry; otec zapsán
+    Jan Novák, voják. Zápis úmrtí jméno matky spletl – sporná otázka je tím vyřešená.
 - **Kolo 114 (4. 12. dopoledne) – Ježkovi z Olešníka (babiččina linie):**
   - **Johanna Ježková** (č. 91), svobodná podruhyně, zemřela **19. 11. 1876** v Olešníku čp. 36, 56 let (→ * asi 1820).
   - Její dcera **Terezie** (č. 45) měla tři děti: **Annu** (* 1873), **Václava** (1875, zemřel jako miminko)
@@ -14,8 +19,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     (č. 133) – předci v 8. generaci. Potvrzuje je sňatek Janova bratra **Martina**, vysloužilého vojáka (14. 2. 1831).
   - Janova **první žena Rozárie Hrubalová (?)**, dcera **Magdalena** (* asi 1808) se vdala 16. 5. 1831 – otec Jan se
     podepsal třemi křížky. Barbořin nevlastní bratr je nejspíš **Matěj Pešek** (1852 na statku čp. 12).
-  - Děti Jirsových: **Jan † 1809** (3½ roku) a 1812 zemřela novorozená **Anna, nemanželská dcera Anny Jirsové** –
-    nevíme jistě, jestli naší Anny (tehdy 14 let), nebo starší sestry stejného jména.
+  - Děti Jirsových: **Jan † 1809** (3½ roku) a 1812 zemřela novorozená **Anna** – podle křtu (kolo 115) dcera
+    Anniny starší sestry **Kateřiny**, ne naší Anny.
 - **Kolo 112 (4. 12. dopoledne) – Jirsovi z Malé Chyšky, předci v 8. generaci:**
   - **Oprava:** otec Anny Jirsové (č. 67) se jmenoval **Jan**, ne Šimon (Šimon byl omyl písaře při křtu 1832).
   - **Anna** se narodila **22. 9. 1797** v Malé Chyšce čp. 30.
@@ -292,7 +297,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 157 osob, 279 zápisů, 59 svazků, deník ř. 1–114;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 157 osob, 283 zápisů, 59 svazků, deník ř. 1–115;
   Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
