@@ -1071,8 +1071,8 @@ P = {
                   "čp. 30 na tyfus, bylo jí 50 let; dceři Terezii byly čtyři roky. V zápisu o úmrtí vnuka Josefa 1869 "
                   "ji písař zapsal jako „Marii rozenou Výšatovou (?) z Oujezdce“ – nejspíš zaměnil příjmení její "
                   "matky (Vypatová ?)."),
-    184: dict(n="Vojtěch Kadlec", y="* před 1782", st="doc",
-              f=["* před zářím 1782 (při sňatku 1808 uvedeno 24 let, ale v Bohunicích IX/1782 – 1791 jeho křest není)",
+    184: dict(n="Vojtěch Kadlec", y="* 1781", st="doc",
+              f=["* 13. 4. 1781 Bohunice čp. 19 (fara Týn nad Vltavou; při sňatku 1808 zapsáno 24 let, ve skutečnosti 27)",
                  "sourozenci Anna (* 1784) a Matěj (* 1787), oba Bohunice čp. 19",
                  "∞ 7. 6. 1808 Týn nad Vltavou (Bohunice čp. 19) – Anna Michalová, 20 let",
                  "chalupník v Bohunicích čp. 19 u Týna nad Vltavou (1808–1827)",
@@ -1085,7 +1085,7 @@ P = {
               r=["tyn_snatek_vojtech_kadlec_anna_michalova_1808", "tyn_krest_matej_kadlec_1811", "tyn_krest_tomas_kadlec_1813",
                  "tyn_krest_jan_kadlec_1844", "tyn_krest_vojtech_kadlec_1839", "tyn_snatek_jakub_kadlec_katerina_marsikova_1838", "tyn_krest_jakub_kadlec_1815",
                  "tyn_krest_matej_kadlec_1820", "tyn_krest_marianna_kadlecova_1822", "tyn_krest_anna_kadlecova_1825",
-                 "tyn_krest_vaclav_kadlec_1827", "tyn_umrti_anna_kadlecova_1829", "tyn_umrti_anna_kadlecova_1828", "tyn_umrti_marie_anna_kadlecova_1819", "tyn_umrti_tomas_kadlec_1814", "tyn_umrti_matej_kadlec_1815", "tyn_umrti_jakub_kadlec_1814", "tyn_umrti_marianna_kadlecova_1822", "tyn_krest_marianna_kadlecova_1818", "tyn_krest_anna_kadlecova_1784", "tyn_krest_matej_kadlec_1787"],
+                 "tyn_krest_vaclav_kadlec_1827", "tyn_umrti_anna_kadlecova_1829", "tyn_umrti_anna_kadlecova_1828", "tyn_umrti_marie_anna_kadlecova_1819", "tyn_umrti_tomas_kadlec_1814", "tyn_umrti_matej_kadlec_1815", "tyn_umrti_jakub_kadlec_1814", "tyn_umrti_marianna_kadlecova_1822", "tyn_krest_marianna_kadlecova_1818", "tyn_krest_anna_kadlecova_1784", "tyn_krest_matej_kadlec_1787", "tyn_krest_vojtech_kadlec_1781"],
               note="Otec Jakuba Kadlece (č. 92); podle křtu vnuka Jana 1844 („syn Wojtěcha Kadlece půlsedláka "
                    "z Bohunic“ – název obce čten nejistě). Kmotrem téhož Jana byl „Vojtěch Kadlec, půlsedlák z Bohunic "
                    "čp. 19“ – nejspíš on sám, nebo stejnojmenný syn. Po něm měl jméno vnuk Vojtěch (č. 46); i u jeho "
@@ -1106,9 +1106,10 @@ P = {
                    "ženichů K čten celý) – snad ve faře nevěsty (Temelín). Porodní bábou při křtu 1815 byla Marianna Kadlecová "
                    "z Bohunic. Stopa: matkou Václava Dvořáka z Bohunic čp. 52 (syna † Jana, chalupníka z čp. 10) je "
                    "v zápisech 1823–1830 také „Marianna Bodlák ze Smilovic“ – snad tatáž žena (dvakrát vdaná) nebo "
-                   "příbuzná. Jeho křest jsme hledali v knize narozených Týn 1769–1792: v celé faře IX/1782 – V/1784 "
-                   "a v oddílu Bohunice X/1784 – 1791 není (jsou tu jen sourozenci Anna 1784 a Matěj 1787 z čp. 19). "
-                   "Narodil se tedy nejspíš před zářím 1782 a věk 24 let při sňatku je podhodnocený."),
+                   "příbuzná. Jeho křest je v knize narozených Týn 1769–1792 (sn. 91): narodil se a byl pokřtěn "
+                   "13. 4. 1781 v Bohunicích čp. 19 jako syn Jakuba Kadlece, chalupníka, „(děd Tomáš)“, a Marianny, "
+                   "dcery Vojtěcha Bodláka; svědkem byl rychtář Jiří Kadlec. Při sňatku 1808 mu tedy bylo 27 let, "
+                   "ne 24. Mladší sourozenci Anna (1784) a Matěj (1787) se narodili v témže domě."),
     185: dict(n="Anna Michalová", y="asi 1788 – 1829", st="doc",
               f=["* asi 1788 Bohunice u Týna nad Vltavou (při sňatku 1808 20 let, při úmrtí 1829 40 let)",
                  "dcera Matěje Michala, chalupníka (později výminkáře) z Bohunic čp. 44, a Johanny Dvořákové (?) z Bohunic",
@@ -1146,14 +1147,16 @@ P = {
                    "Ve křtu vnuka Vojtěcha 1839 je zapsána jako „Marie“ s příjmením špatně čitelným (Pau-/Laušků ?)."),
     368: dict(n="Jakub Kadlec", y="asi 1734 – 1814", st="doc",
               f=["* asi 1734 (při úmrtí 1814 80 let)",
+                 "chalupník („gazarius“) v Bohunicích čp. 19 u Týna nad Vltavou (1781)",
                  "půlsedlák („½ rustici“) v Bohunicích čp. 19 u Týna nad Vltavou (1784)",
                  "chalupník v Bohunicích u Týna nad Vltavou (1808), pak výminkář v Bohunicích čp. 19",
                  "postavení: střední – chalupník v Bohunicích",
                  "manželka Marianna Bodláková (zápisy 1784, 1787)",
-                 "děti: Vojtěch (* před zářím 1782), Anna (* 1. 5. 1784 čp. 19), Matěj (* 18. 1. 1787 čp. 19)",
+                 "děti v čp. 19: Vojtěch (* 13. 4. 1781), Anna (* 1. 5. 1784), Matěj (* 18. 1. 1787)",
+                 "syn Tomáše Kadlece (křty 1781 a 1787; křest 1784 uvádí „děda Jiřího“)",
                  "† 16. 12. 1814 Bohunice čp. 19, 80 let, výminkář"],
               r=["tyn_krest_jakub_kadlec_1815", "tyn_krest_matej_kadlec_1820", "tyn_krest_marianna_kadlecova_1822",
-                 "tyn_krest_anna_kadlecova_1825", "tyn_krest_vaclav_kadlec_1827", "tyn_snatek_vojtech_kadlec_anna_michalova_1808", "tyn_krest_matej_kadlec_1811", "tyn_krest_tomas_kadlec_1813", "tyn_umrti_jakub_kadlec_1814", "tyn_umrti_marianna_kadlecova_1822", "tyn_krest_marianna_kadlecova_1818", "tyn_krest_anna_kadlecova_1784", "tyn_krest_matej_kadlec_1787"],
+                 "tyn_krest_anna_kadlecova_1825", "tyn_krest_vaclav_kadlec_1827", "tyn_snatek_vojtech_kadlec_anna_michalova_1808", "tyn_krest_matej_kadlec_1811", "tyn_krest_tomas_kadlec_1813", "tyn_umrti_jakub_kadlec_1814", "tyn_umrti_marianna_kadlecova_1822", "tyn_krest_marianna_kadlecova_1818", "tyn_krest_anna_kadlecova_1784", "tyn_krest_matej_kadlec_1787", "tyn_krest_vojtech_kadlec_1781"],
               note="Otec Vojtěcha Kadlece (č. 184), dědeček Jakuba (č. 92). Známe ho ze sňatku syna Vojtěcha 1808 "
                    "(„syn Jakuba chalupníka z Bohunic“, bez křížku – tehdy žil) a ze křtů vnoučat v Bohunicích čp. 19: "
                    "1811, 1813 a 1815 jako Jakub (bez zmínky o úmrtí), od 1820 vždy „† Jakub, chalupník z Bohunic“. "
@@ -1161,21 +1164,26 @@ P = {
                    "tedy kolem roku 1734 a synovi Vojtěchovi bylo asi 50. V čp. 19 hospodařil před synem Vojtěchem "
                    "a na stáří tu žil na výminku. Porodní bábou u vnoučat 1811–1815 byla Marianna Kadlecová "
                    "z Bohunic – snad jeho žena (č. 369), která v témže domě zemřela 1822 jako vdova a výminkářka. "
-                   "V knize narozených Týn 1769–1792 je už v roce 1784 „půlsedlákem“ v Bohunicích čp. 19: 1. 5. 1784 "
-                   "se mu s manželkou Mariannou Bodlákovou narodila dcera Anna a 18. 1. 1787 syn Matěj. Kdo byl jeho "
-                   "otec, není jisté: ve křtu Anny 1784 je u otce poznámka „(děd Jiří)“ a svědkem je „Jiří Kadlec, "
-                   "děd (?)“, ale ve křtu Matěje 1787 je Jakub zapsán jako „syn Tomáše“ a kmotrem je „Jiří Kadlec, "
-                   "rychtář bohunický (?)“ (viz sporná místa). Jiří Kadlec, sedlák, a jeho žena Rosina jsou v Bohunicích "
-                   "kmotry v letech 1782–1785. Pozor na věk: při úmrtí 1814 „80 let“, ale ještě v letech 1784–1787 "
-                   "mu rodila manželka (asi 42–45 let) – věk při úmrtí bývá nadsazený."),
-    369: dict(n="Marianna Bodláková (?)", y="asi 1742 – 1822", st="doc",
-              f=["ze Smilovic (?) u Týna nad Vltavou",
+                   "V knize narozených Týn 1769–1792 je v Bohunicích čp. 19 už v roce 1781 jako chalupník („gazarius“): "
+                   "13. 4. 1781 se mu s manželkou Mariannou, dcerou Vojtěcha Bodláka, narodil syn Vojtěch (č. 184), "
+                   "1. 5. 1784 (to už „půlsedlák“) dcera Anna a 18. 1. 1787 syn Matěj. Jeho otcem byl nejspíš Tomáš "
+                   "Kadlec (č. 736): ve křtu Vojtěcha 1781 je u Jakuba „(děd Tomáš)“ a ve křtu Matěje 1787 „syn "
+                   "Tomáše“. Jen křest Anny 1784 má „(děd Jiří)“ a svědka „Jiří Kadlec, děd (?)“ (viz sporná místa). "
+                   "Jiří Kadlec byl v těch letech bohunický rychtář („Pagi Judex“ 1781, „Judex“ 1781, „Juratus“ 1781, "
+                   "„Scabinus“ 1782, „Rychtář“ 1787) a se ženou Rosinou častý kmotr v Bohunicích – snad Jakubův strýc "
+                   "nebo bratr. Sám Jakub byl 29. 6. 1781 svědkem při křtu v Bohunicích čp. 12. Pozor na věk: při "
+                   "úmrtí 1814 „80 let“, ale v letech 1781–1787 mu ještě rodila manželka – věk při úmrtí bývá "
+                   "nadsazený a Jakub se nejspíš narodil později než 1734."),
+    369: dict(n="Marianna Bodláková", y="asi 1742 – 1822", st="doc",
+              f=["ze Smilovic u Týna nad Vltavou (ves týnské fary)",
+                 "dcera Vojtěcha Bodláka (křest syna Vojtěcha 1781: „Marianae nata Adalberto Bodlak“)",
                  "* asi 1742 (při úmrtí 1822 80 let)",
                  "† 29. 10. 1822 Bohunice čp. 19, 80 let, vdova a výminkářka, příčina souchotiny (?) – zapsaná "
                  "jako „Marye Kadlčová“, nejspíš ona"],
               r=["tyn_krest_jakub_kadlec_1815", "tyn_krest_matej_kadlec_1820", "tyn_krest_marianna_kadlecova_1822",
-                 "tyn_krest_anna_kadlecova_1825", "tyn_krest_vaclav_kadlec_1827", "tyn_snatek_vojtech_kadlec_anna_michalova_1808", "tyn_krest_tomas_kadlec_1813", "tyn_umrti_marianna_kadlecova_1822", "tyn_umrti_jakub_kadlec_1814", "tyn_krest_marianna_kadlecova_1818", "tyn_krest_anna_kadlecova_1784", "tyn_krest_matej_kadlec_1787"],
-              note="Matka Vojtěcha Kadlece (č. 184), žena Jakuba Kadlece (č. 368). Rodné příjmení je čtené nejistě: "
+                 "tyn_krest_anna_kadlecova_1825", "tyn_krest_vaclav_kadlec_1827", "tyn_snatek_vojtech_kadlec_anna_michalova_1808", "tyn_krest_tomas_kadlec_1813", "tyn_umrti_marianna_kadlecova_1822", "tyn_umrti_jakub_kadlec_1814", "tyn_krest_marianna_kadlecova_1818", "tyn_krest_anna_kadlecova_1784", "tyn_krest_matej_kadlec_1787", "tyn_krest_vojtech_kadlec_1781"],
+              note="Matka Vojtěcha Kadlece (č. 184), žena Jakuba Kadlece (č. 368). Rodné příjmení je v knihách "
+                   "po roce 1800 psané různě a čtené nejistě: "
                    "1808 (sňatek syna) „rozené Lodák (?) ze Smilowic“, 1813 „Bodlák (?) z Smilowic“, "
                    "1815 „Marianny Kadlcových (?) ze Smilowic“, 1820 „Lodakowý (?)“, 1825 a 1827 „Bodlák (?) ze "
                    "Smilowic“; ve křtu 1825 už s křížkem (zemřelá), 1822 snad také. Nejspíš je to „Marye Kadlčová, "
@@ -1184,12 +1192,15 @@ P = {
                    "zapsané jako Marie. Narodila se tedy kolem roku 1742. Stejně („Marianna Bodlák ze "
                    "Smilovic“) je v letech 1823–1830 zapsaná matka Václava Dvořáka, chalupníka v Bohunicích čp. 52, "
                    "syna † Jana Dvořáka z čp. 10 – buď tatáž žena, která byla dvakrát vdaná, nebo příbuzná. "
-                   "Nevíme, kde přesně Smilovice leží (ves s tímto jménem v okolí Týna zatím neztotožněna). "
                    "Rodné příjmení „Bodlak“ je čitelně zapsané ve křtech jejích dětí Anny (1. 5. 1784) a Matěje "
                    "(18. 1. 1787) v Bohunicích čp. 19 („uxoris ejus Mariana Bodlak“, „Mariana Bodlak“). Ve stejném domě "
                    "čp. 19 bydlel tehdy podruh Josef Skopec s manželkou Dorotou, dcerou Vojtěcha Bodláka (křty dětí "
                    "15. 8. 1783 a 29. 12. 1786) – nejspíš Mariannina sestra; tato „Dorota, vdova po Josefu S…“ zemřela "
-                   "v čp. 19 dne 7. 2. 1819 ve věku 68 let. Otec Marianny se tedy možná jmenoval Vojtěch Bodlák."),
+                   "v čp. 19 dne 7. 2. 1819 ve věku 68 let. Otcem Marianny byl Vojtěch Bodlák (č. 738) – výslovně to "
+                   "uvádí křest syna Vojtěcha 13. 4. 1781 („uxoris ejus Marianae nata Adalberto Bodlak“), syn dostal "
+                   "jméno po dědečkovi. Smilovice („Smilowitz“) jsou podle sloupce místa v knize 1769–1792 vsí týnské "
+                   "fary. V Bohunicích čp. 10 žila 1781 další Bodláková – Veronika, manželka Jana Broma (křest dcery "
+                   "Kateřiny 6. 12. 1781)."),
     370: dict(n="Matěj Michal", y="", st="doc",
               f=["chalupník v Bohunicích čp. 44 (1815–1825), později výminkář (1827–1828)",
                  "postavení: střední – chalupník v Bohunicích čp. 44"],
@@ -1205,6 +1216,24 @@ P = {
               note="Matka Anny Michalové (č. 185), žena Matěje Michala (č. 370). Rodné příjmení čteno nejistě "
                    "(1808 při sňatku dcery „Johanny roz. Dworžáky (?)“, 1825 „Dworáky“ ?, jinde nečitelné); kmotrem Kadlecových dětí byl 1827 Matěj Dvořák, chalupník "
                    "z Bohunic čp. 35, a 1825 Anna Dvořáková (?) – snad její příbuzní."),
+    736: dict(n="Tomáš Kadlec", y="", st="prob",
+              f=["otec Jakuba Kadlece, chalupníka v Bohunicích čp. 19 (křty vnuků 1781 a 1787)"],
+              r=["tyn_krest_vojtech_kadlec_1781", "tyn_krest_matej_kadlec_1787"],
+              note="Otec Jakuba Kadlece (č. 368). Známe ho jen ze dvou křtů vnuků v Bohunicích čp. 19: Vojtěch "
+                   "13. 4. 1781 („Kadlecz Jacobi gazarij (: avo Thoma :)“) a Matěj 18. 1. 1787 („Jacobus Kadlec "
+                   "Thomae filius“). Křest vnučky Anny 1784 ale uvádí „(: avo Georgio :)“ – dědečka Jiřího; Jiří "
+                   "Kadlec byl tehdy bohunický rychtář a svědek u křtů Vojtěcha i Anny. Proto je Tomáš jen "
+                   "pravděpodobný (viz sporná místa). Kdy žil a zemřel, zatím nevíme – v letech 1781–1787 už se "
+                   "v Bohunicích jako kmotr ani svědek neobjevuje, nejspíš už nežil."),
+    738: dict(n="Vojtěch Bodlák", y="", st="doc",
+              f=["ze Smilovic (?) u Týna nad Vltavou (dcera Marianna „ze Smilovic“)"],
+              r=["tyn_krest_vojtech_kadlec_1781"],
+              note="Otec Marianny Bodlákové (č. 369). Jmenuje ho křest vnuka Vojtěcha Kadlece 13. 4. 1781 "
+                   "v Bohunicích čp. 19 („uxoris ejus Marianae nata Adalberto Bodlak“) – vnuk dostal jméno po něm. "
+                   "Pozdější zápisy jeho dcery uvádějí původ „ze Smilovic“, ves týnské fary. Nejspíš je to tentýž "
+                   "Vojtěch Bodlák, jehož dcera Dorota byla ženou podruha Josefa Skopce v Bohunicích čp. 19 (křty "
+                   "dětí 15. 8. 1783 a 29. 12. 1786); Dorota zemřela v čp. 19 dne 7. 2. 1819 (68 let). Bodláková byla "
+                   "i Veronika, žena Jana Broma v Bohunicích čp. 10 (1781) – snad další dcera."),
     188: dict(n="Jan Valhoda", y="", st="doc",
               f=["sluha v Radkově čp. 16 (panství Chotoviny, fara Borotín) (1801)", "postavení: chudší – sluha",
                  "v Chotovinách čp. 20 (podle křtu vnučky 1848)"],
@@ -2741,8 +2770,12 @@ ISSUES = [
      "Ve křtu syna Matěje 18. 1. 1787 (sn. 146) je otec zapsán „Jacobus Kadlec Thomae filius (?)“ a kmotrem „Gyřj "
      "Kadlec Rychtář (?) Bohonický“. Buď se jeden z písařů spletl, nebo „avus“ v roce 1784 znamená dědečka dítěte "
      "z jiné strany či jen staršího příbuzného, a Jakubovým otcem byl Tomáš; Jiří Kadlec, sedlák a rychtář (žena "
-     "Rosina, kmotři v Bohunicích 1782–1785), by pak byl strýc nebo bratr. Nové osoby zatím nezakládáme. Rozhodl by "
-     "sňatek Jakuba s Mariannou Bodlákovou (asi 1765–1781, Týn O) nebo Jakubův křest (asi 1734–1750)."),
+     "Rosina, kmotři v Bohunicích 1781–1785), by pak byl strýc nebo bratr. Kolo 127 našlo třetí zápis – křest "
+     "syna Vojtěcha 13. 4. 1781 (sn. 91): „Kadlecz Jacobi gazarij (: avo Thoma :)“, svědek „Georgius Kadlecz "
+     "Judex“. Dva zápisy ze tří tedy jmenují Tomáše a Jiří je v obou křtech (1781, 1784) svědkem jako rychtář – "
+     "„avo Georgio“ v roce 1784 je nejspíš chyba písaře, který znal rychtáře jako staršího Kadlece. Proto je "
+     "Tomáš Kadlec zapsán jako otec Jakuba (č. 736, stav pravděpodobný). Jisté to bude se sňatkem Jakuba "
+     "s Mariannou Bodlákovou (před 1781, Týn O; v knize sňatků bývá jméno ženichova otce) nebo s Jakubovým křtem."),
     ("Kdo byla matka Jakuba Kadlece (č. 92) – Marie Petrůšková z Temelína, nebo Anna Michalová z Bohunic?",
      "Vyřešeno: Anna Michalová. Kolo 125 našlo v týnské knize zemřelých (Z Týn kn. 32, sn. 226) úmrtí „Anny, "
      "manželky Vojtěcha Kadlce“ 5. 9. 1829 v Bohunicích čp. 19 (40 let) a půl roku předtím úmrtí dcery Anny "
