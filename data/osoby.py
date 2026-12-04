@@ -548,7 +548,8 @@ P = {
              note="Matka Josefa Češky; údaje z křtu syna 1888 a jeho sňatku 1912 (v matrikách „Svůdčice“; ve sňatku "
                   "1912 nejdřív čteno „Srudláč“). Dcera Martina Hevery a Marie Štěpánové (sňatek 1837). V rejstříku "
                   "narozených fary Pohoří 1836–1872 není (je tam jen sestra Františka 1852) – narodila se nejspíš "
-                  "jinde, snad v Drahenicích odkud byl otec (SOA Praha), nebo ji rejstřík vynechal."),
+                  "jinde, snad v Drahenicích odkud byl otec (SOA Praha), nebo ji rejstřík vynechal. Otec Martin "
+                  "zemřel 6. 5. 1856 ve Svučicích čp. 44, takže se narodila nejpozději roku 1857."),
     26: dict(n="Václav Krákora", y="* asi 1847", st="doc",
              f=["× 4. 3. 1878 Mirovice, Anna Vojčková", "31 let při sňatku 1878",
                 "nádeník v Dolních Nerestcích čp. 20 (1878)",
@@ -709,7 +710,7 @@ P = {
               f=["z Olešníku čp. 4"],
               r=["zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
               note="Manželka Matouše Ježka (č. 182), matka Johanny (č. 91); podle křtu pravnuka Františka 1877."),
-    48: dict(n="Josef Češka", y="asi 1796 – před 1857", st="doc",
+    48: dict(n="Josef Češka", y="asi 1796 – 1856", st="doc",
              f=["* asi 1796 (29 let při sňatku 1825)",
                 "× 11. 10. 1825 Černívsko, Anna Sedláčková z Hošovic čp. 29 (svatba ve faře nevěsty)",
                 "1821 voják od c. k. pluku (?) – přihlásil se před svědky jako otec nemanželského syna Josefa (* 1. 4. 1821 Hošovice čp. 29)",
@@ -717,15 +718,19 @@ P = {
                 "domkář ve Svučicích čp. 40", "postavení: chudší – domkář ve Svučicích čp. 40",
                 "1826 a 1828 u jména zkratka „… kn. mysliv…“ (?) – snad služba u knížecích myslivců; 1831 a 1838 domkář",
                 "děti: Josef (* 1821, před svatbou), Marie (* 1826), Václav (* 1828), Anna (* 1831), Jan (* 1838), Tomáš",
-                "žil ještě 31. 1. 1854 (sňatek syna Josefa)", "zemřel před 22. 9. 1857"],
+                "žil ještě 31. 1. 1854 (sňatek syna Josefa)",
+                "† 12. 5. 1856 Svučice čp. 40, 60 let, dušnost (šest dní po Martinu Heverovi z čp. 44)"],
              r=["pohori_krest_josef_ceska_1888", "pohori_krest_vaclav_ceska_1857",
                 "pohori_snatek_tomas_ceska_anna_brozakova_1871", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_maria_ceskova_1859", "pohori_krest_jan_ceska_1853",
-                "pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_josef_ceska_1821"],
+                "pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_snatek_vaclav_ceska_marie_prochazkova_1889", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_josef_ceska_1821",
+                "pohori_umrti_josef_ceska_1856"],
              note="Děd Josefa Češky (č. 12) z otcovy strany a zároveň praděd Václava Češky (č. 28) – v rodokmenu je "
                   "dvakrát (také jako č. 112), protože jeho synové Václav (č. 24) a Jan (č. 56, * 1838) jsou předky "
                   "dědečka Jiřího i babičky Marty. Byl synem † Martina Češky, domkáře ze Svučic, a † Anny (křest syna "
-                  "Jana 1838). Při sňatku syna Josefa 31. 1. 1854 ještě žil, při křtu "
-                  "vnuka Václava 22. 9. 1857 už ne (křížek před jménem), stejně ve sňatku syna Tomáše 1871. Synové: "
+                  "Jana 1838). Při sňatku syna Josefa 31. 1. 1854 ještě žil; zemřel "
+                  "12. 5. 1856 ve Svučicích čp. 40, 60 let, na dušnost (Z kn. 13, pag. 157) – šest dní po Martinu Heverovi "
+                  "(č. 50), otci budoucí snachy Marie, a čtyři měsíce po bratru Vojtěchovi. Žena Anna zemřela nejspíš "
+                  "už 9. 5. 1852 (č. 49). Synové: "
                   "Josef (* 1821, voják, × 1854 Kateřina Balíková), Václav (č. 24), Jan (č. 56) a Tomáš (1871 do Vejšic). "
                   "Josef Češka, domkář ve Svučicích čp. 40, se ženou Kateřinou Balíkovou z let 1879–1888 je tedy "
                   "jeho syn Josef (sňatek 1854). Sňatek s Annou Sedláčkovou byl ve faře nevěsty: 11. 10. 1825 v Černívsku "
@@ -735,7 +740,7 @@ P = {
                   "Josef mladší stal manželským synem (N kn. 2 Černívsko, fol. 73; deník ř. 95). "
                   "Stopa k původu: Anna Češková (asi 1794–1856), žena Josefa Balíka ze Svučic, byla dcerou † Antonína "
                   "Češky, sedláka z Drahenic čp. 16 (sňatek jejího syna Matěje 1862) – vztah k Josefovi nezjištěn."),
-    49: dict(n="Anna Sedláčková", y="1801 – před 1854", st="doc",
+    49: dict(n="Anna Sedláčková", y="1801 – asi 1852", st="doc",
              f=["* 4. 11. 1801 Černívsko čp. 1, nemanželská dcera Doroty rozené Sedláčkové (při sňatku 1825 zapsáno 21 let)",
                 "narodila se nejspíš ve mlýně: čp. 1 byl mlýn Sedláčků (dědeček Václav † 1800, strýc Matěj mlynářem 1805–1808)",
                 "× 11. 10. 1825 Černívsko, Josef Češka ze Svučic čp. 40 (nevěsta z Hošovic čp. 29, sňatek povolila matka)",
@@ -744,10 +749,13 @@ P = {
                 "nemanželská dcera Doroty Sedláčkové („dcera z levého lože“, křest dcery Marie 1826); otec v žádném zápisu neuveden, ani při jejím křtu 1801",
                 "1. 4. 1821 se jí v Hošovicích čp. 29 narodil syn Josef (otec voják Josef Češka, sňatek až 1825)",
                 "dcera † Doroty Sedláčkové z Černívska (křest syna Jana 1838)", "zemřela před 31. 1. 1854",
+                "† nejspíš 9. 5. 1852 Svučice čp. 39 – „Anna Češková, domkářka“, 48 let (stejný věk jako 21 let při svatbě 1825); "
+                "manžela zápis neuvádí a dům je o číslo vedle, proto jen pravděpodobné",
                 "jméno: Anna (zápisy 1838, 1853, 1854, 1857, 1859, 1871, 1888), jednou omylem Dorota (křest vnuka Václava 1865)"],
              r=["pohori_krest_josef_ceska_1888", "pohori_krest_vaclav_ceska_1857",
                 "pohori_snatek_tomas_ceska_anna_brozakova_1871", "pohori_snatek_josef_ceska_katerina_balikova_1854", "pohori_krest_maria_ceskova_1859", "pohori_krest_jan_ceska_1853",
-                "pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_josef_ceska_1821", "cernivsko_krest_anna_sedlackova_1801"],
+                "pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_josef_ceska_1821", "cernivsko_krest_anna_sedlackova_1801",
+                "pohori_umrti_anna_ceskova_1852"],
              note="Babička Josefa Češky (č. 12) z otcovy strany a zároveň prababička Václava Češky (č. 28) – v rodokmenu "
                   "je dvakrát (také jako č. 113). Dvě podoby jména: všechny zápisy z fary Pohoří ji jmenují Anna – křest "
                   "syna Jana 1838 („Anna, dcera po † Dorotě Sedláčkové z Černíska, panství Drahenického“), křty vnuků "
@@ -762,27 +770,36 @@ P = {
                   "Dorotou v Černívsku 1795–1807 není (Anny 1805 a 1807 mají jiné matky, Marii a Josefu, a zapsané "
                   "otce Matěje (?) a Martina Sedláčka) a čp. 1 sedí na „Černíšek č. 1“ ze sňatku syna Tomáše 1871 "
                   "(deník ř. 95)."),
-    50: dict(n="Martin Hevera", y="* asi 1801", st="doc",
+    50: dict(n="Martin Hevera", y="asi 1801 – 1856", st="doc",
              f=["rodem z Drahenic u Březnice (syn chalupníka z čp. 4)",
                 "ze Svučic čp. 4 (?) (1837)", "× 9. 2. 1837 Pohoří, Marie Štěpánová; ženichovi 36 let",
-                "domkář ve Svučicích čp. 44 (1852)", "domkář ve Svučicích čp. 23 (1888)",
-                "postavení: chudší – domkář ve Svučicích čp. 23"],
+                "domkář ve Svučicích čp. 44 (1852, 1856) – v domku tchána Jana Štěpána († 1852)",
+                "křest vnuka 1888 ho uvádí jako domkáře ze Svučic čp. 23 (tehdy už 32 let po smrti)",
+                "postavení: chudší – domkář ve Svučicích čp. 44",
+                "† 6. 5. 1856 Svučice čp. 44, 58 let, dušnost"],
              r=["pohori_krest_josef_ceska_1888", "pohori_snatek_martin_hevera_marie_stepanova_1837",
-                "pohori_krest_frantiska_heverova_1852"],
+                "pohori_krest_frantiska_heverova_1852", "pohori_umrti_martin_hevera_1856"],
              note="Děd Josefa Češky (č. 12) z matčiny strany; v křtu 1888 jméno nad řádkem opraveno z „Matěje“ na "
                   "„Martina“. Sňatek 9. 2. 1837 v Pohoří (36 let → * asi 1801). Podle čitelného křtu dcery Františky "
                   "1852 byl synem † Vojtěcha Hevery, chalupníka z Drahenic čp. 4, a † Anny roz. Kudějové (?); "
                   "v roce 1852 bydlel v domku tchána Jana Štěpána, Svučice čp. 44. V rejstříku narozených Pohoří "
                   "1836–1872 je z Heverů jen Františka 1852 (a Josef 1869/70, asi vnuk) – kde se narodily ostatní "
                   "děti včetně prababičky Marie (č. 25), zatím nevíme. V rejstříku oddaných je ještě Matěj Hevera "
-                  "1844 (fol. 55, nečteno) – snad bratr."),
-    51: dict(n="Marie Štěpánová", y="* asi 1812", st="doc",
-             f=["ze Svučic čp. 44 (1837, 1852)", "× 9. 2. 1837 Pohoří, Martin Hevera; nevěstě 24 let", "ze Svučic čp. 42 (1888)"],
+                  "1844 (fol. 55, nečteno) – snad bratr. Zemřel 6. 5. 1856 v čp. 44 na dušnost (58 let); šest dní "
+                  "po něm zemřel v čp. 40 Josef Češka (č. 48), otec Václava, za kterého se Martinova dcera Marie "
+                  "později provdala. Vdova Marie ho přežila o 36 let († 1892)."),
+    51: dict(n="Marie Štěpánová", y="1811–1892", st="doc",
+             f=["* 24. 11. 1811 Svučice čp. 44", "ze Svučic čp. 44 (1837, 1852)",
+                "× 9. 2. 1837 Pohoří, Martin Hevera; nevěstě 24 let", "ze Svučic čp. 42 (1888)",
+                "vdova od 6. 5. 1856", "9. 11. 1891 dostala 10 zl. z nadace pro slepé (přípisek u křtu) – na stáří nejspíš oslepla",
+                "† 18. 4. 1892 Svučice čp. 44, 81 let, stářím – farář ji zapsal jako žebračku, vdovu po Martinu Heverovi"],
              r=["pohori_krest_josef_ceska_1888", "pohori_snatek_martin_hevera_marie_stepanova_1837",
-                "pohori_krest_frantiska_heverova_1852"],
+                "pohori_krest_frantiska_heverova_1852", "pohori_krest_marie_stepanova_1811",
+                "pohori_umrti_marie_heverova_1892"],
              note="Babička Josefa Češky (č. 12) z matčiny strany; v křtu 1888 jméno nad řádkem opraveno z „Anny“ na "
-                  "„Marie“. Dcera domkáře Jana Štěpána ze Svučic; při sňatku 1837 24 let (tužková poznámka v knize: "
-                  "nar. 24. 11. 1811 – čteno nejistě)."),
+                  "„Marie“. Dcera domkáře Jana Štěpána ze Svučic; při sňatku 1837 24 let. Křest nalezen v kole 103: "
+                  "24. 11. 1811 ve Svučicích čp. 44 (N kn. 6, sn. 25) – potvrzuje tužkovou poznámku u sňatku. V témž "
+                  "domku dožila: zemřela 18. 4. 1892 jako „žebračka“ a vdova, 36 let po manželovi."),
     60: dict(n="Tomáš Balík", y="1824 – 1907", st="doc",
              f=["* 7. 12. 1824 Svučice čp. 24",
                 "× 7. 2. 1853 Pohoří, Marie Zajíčková; ženichovi 27 let",
@@ -850,15 +867,21 @@ P = {
               r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
               note="Matka Martina Hevery (č. 50); rodné příjmení a obec podle křtu vnučky 1852 („Anny roz. Kudějove "
                    "z Dožic“ ?), v kurentovém sňatku 1837 nepřečteny."),
-    102: dict(n="Jan Štěpán", y="† před 1852", st="doc",
-              f=["domkář ve Svučicích čp. 44 (1837)", "postavení: chudší – domkář ve Svučicích čp. 44", "† před 10. 8. 1852"],
-              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
-              note="Otec Marie Štěpánové (č. 51) podle jejího sňatku 1837 a křtu vnučky 1852 (už zesnulý). Jmenovec "
+    102: dict(n="Jan Štěpán", y="asi 1782 – 1852", st="doc",
+              f=["domkář ve Svučicích čp. 44 (1811, 1837)", "postavení: chudší – domkář ve Svučicích čp. 44",
+                 "× Josefka Kubátová (?) (křest dcery Marie 1811)",
+                 "† 17. 3. 1852 Svučice čp. 44, 70 let, stářím (měsíc čten z kurentu nejistě)"],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852",
+                 "pohori_krest_marie_stepanova_1811", "pohori_umrti_jan_stepan_1852"],
+              note="Otec Marie Štěpánové (č. 51) podle jejího křtu 1811, sňatku 1837 a křtu vnučky 1852 (už zesnulý). "
+                   "Zemřel 17. 3. 1852 v čp. 44, 70 let (→ * asi 1782); pohřbil ho farář Jan Štěpán. Jmenovec "
                    "farář Jan Štěpán, který v Pohoří křtil (1833, 1852), příbuzný není; „Jan Štěpán“ u sňatku 1854 "
                    "je nejspíš on."),
     103: dict(n="Josefa Kubátová (?)", y="", st="doc",
-              f=["z Vohar…ně (?)"],
-              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
+              f=["z Vohar…ně (?)", "z Vohar… (?), panství orlického (křest dcery Marie 1811: „Josefka roz. Kubátová“)",
+                 "10. 8. 1852 nejspíš ještě žila (ve křtu vnučky jediná z prarodičů bez křížku)"],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852",
+                 "pohori_krest_marie_stepanova_1811"],
               note="Matka Marie Štěpánové (č. 51). Sňatek 1837 (kurent) čteme „Jozefy (?) roz. Kubákowy (?) z Bezdědic "
                    "(?)“, křest vnučky 1852 „Josefy roz. Kubátové z Vohar-ně (?)“ – příjmení i obec zůstávají nejisté."),
     120: dict(n="Tomáš Balík", y="asi 1790 – 1854", st="doc",
@@ -1658,7 +1681,8 @@ SIDE = [
            "ze Svučic čp. 38 (Pohoří N kn. 6, deník ř. 93): Kateřina * 12. 10. (?) 1824 (fol. 85, snímek 89; "
            "rejstřík píše 1826), František Xaver * 1827 (fol. 98, snímek 102; matka tu snad „Eva“, dcera † Jakuba "
            "…mana, domkáře ze Svučic, a Barbory roz. Řížkové (?) z Malkova) a Martin * podzim 1830 (fol. 120, "
-           "snímek 124).", r=[]),
+           "snímek 124). Zemřel 19. 1. 1856 jako „bývalý domkář ze Svučic č. 38“, 56 let, na dušnost (Pohoří Z kn. 13, "
+           "pag. 154, snímek 79 vpravo) – čtyři měsíce před bratrem Josefem.", r=[]),
     dict(k=20, n="Vojtěch Bouda (* 1876)",
          t="Starší bratr Josefa Boudy – podle rejstříku fary Křtěnov narozen 10. 4. 1876 v Kníně čp. 23, otec "
            "Tomáš Bouda (zápis zatím nečten).", r=[]),

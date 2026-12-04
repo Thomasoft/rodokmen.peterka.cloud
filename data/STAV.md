@@ -4,6 +4,18 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 103 – Svučice: kdy zemřeli Heverové, Štěpánovi a Češkové (fara Pohoří, knihy zemřelých 1808–1944):**
+  - **Marie Štěpánová** (č. 51, 6. generace) se narodila **24. 11. 1811** ve Svučicích čp. 44 a zemřela tamtéž
+    **18. 4. 1892** v 81 letech – farář ji zapsal jako „žebračku“, vdovu po Martinovi. U jejího křtu je přípisek
+    z listopadu 1891: dostala **10 zlatých z nadace pro slepé** – na stáří nejspíš oslepla.
+  - Její muž **Martin Hevera** (č. 50) zemřel už **6. 5. 1856** (čp. 44, 58 let, dušnost) – a o šest dní později,
+    **12. 5. 1856**, i **Josef Češka** (č. 48, čp. 40, 60 let, dušnost), otec Václava, který si později vzal
+    Martinovu dceru Marii. Josefův bratr Vojtěch zemřel na dušnost v lednu téhož roku.
+  - **Jan Štěpán** (č. 102, 7. generace), Mariin otec, zemřel **17. 3. 1852** v čp. 44, 70 let (* asi 1782).
+  - **Anna Sedláčková** (č. 49), Josefova žena, zemřela **nejspíš 9. 5. 1852** („Anna Češková, domkářka“, 48 let –
+    jen pravděpodobné: v zápisu je čp. 39 místo 40 a chybí jméno manžela).
+  - Nová zajímavost **„Smutné jaro 1856 ve Svučicích“**.
+  - **Nenašlo se:** sňatek Václava Sedláčka × Doroty Kochové (č. 198 × 199) v Pohoří 1752–1755.
 - **Kolo 102 – mlýn v Černívsku čp. 1: úmrtí Dorotiných rodičů (kniha zemřelých Černívsko 1787–1850):**
   - **Václav Sedláček** (č. 198), mlynář, zemřel **27. 3. 1800** v Černívsku čp. 1, **71 let** (* asi 1729), na souchotiny.
   - Jeho vdova **Dorota** (č. 199, rozená Kochová) dožila ve mlýně a zemřela **2. 11. 1810**, **80 let**, stářím.
@@ -210,7 +222,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 13. kolo):** 145 osob, 241 zápisů, 47 svazků, deník ř. 1–102;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 13. kolo):** 145 osob, 247 zápisů, 47 svazků, deník ř. 1–103;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
   - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
@@ -227,9 +239,9 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     × Josef Hr… 11/1799 (Černívsko O kn. 6 sn. 24, přečíst a zapsat); křest Vojtěcha Řeznohy (* asi 1782–1786, „z Lažan (?)“) a obec jeho otce č. 460; druhý sňatek Josefa
     Maňáska s Annou Karoch (?) z Drahenic (1828–1847, O kn. 7); v rejstříku Z kn. 11 (id 2620) ještě „Kateřina
     Maňásková, Uzeničky 1870“ a další Maňáskovi 1874–1894 (potomci Matějových bratrů?);
-    Sedláčkovi z Černívska (kola 101–102 hotovo, viz níže) – zbývá: sňatek Václava Sedláčka × Doroty Kochové (asi
-    1754, Pohoří kn. 3 NOZ 1721–1770, id asi 6548 – bez rejstříku sňatků, hledat v letech 1750–1755; Václav * asi
-    1729 – jeho křest tamtéž), ověřit Daniela
+    Sedláčkovi z Černívska (kola 101–102 hotovo, viz níže) – zbývá: sňatek Václava Sedláčka × Doroty Kochové (Pohoří
+    kn. 3, id 6548: **9/1752 – 10/1755 není** (ř. 103), zkusit 1748 – 8/1752 s dokladem, nebo fara nevěsty; Václav
+    * asi 1729 – jeho křest tamtéž), ověřit Daniela
     1757 (kn. 4 str. 40), Marii Magdalenu 1759 (str. 64), Barboru 1761 (str. 107 ?); Martin Sedláček ml. × Dorota
     Kůnová (?) – sňatek asi 1790–1793 (Černívsko O kn. 6, id 2615); otec Jana Kiliána 1796 („Josef …“, N kn. 1
     sn. 130 – zkusit přečíst); úmrtí Matěje Sedláčka (* 1769) – v Černívsku 1808 – 4/1850 není (Z kn. 10 sn. 110
@@ -244,6 +256,15 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822 (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823
     (Blatná N kn. 11 str. 163); úmrtí Františka Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové
     (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 4. 12. v noci (deník ř. 103) – Štěpánovi, Heverové a Češkové ze Svučic (Pohoří N kn. 6 sn. 25, Z kn. 13
+    sn. 71, 79–81, Z kn. 14A sn. 4, rejstřík zemřelých kn. 17 C/Č sn. 39–40, H sn. 45–48):** **51 * 24. 11. 1811**
+    čp. 44 a **† 18. 4. 1892** čp. 44 jako „žebračka“, vdova (y „1811–1892“, adresa **marie-stepanova-1811**;
+    přípisek 1891: nadace pro slepé); **50 † 6. 5. 1856** čp. 44 (y „asi 1801 – 1856“); **48 † 12. 5. 1856** čp. 40
+    (y „asi 1796 – 1856“); **102 † 17. 3. 1852** čp. 44 (y „asi 1782 – 1852“, adresa **jan-stepan-1782**); **49 † nejspíš
+    9. 5. 1852** čp. 39 (y „1801 – asi 1852“; ztotožnění pravděpodobné – jiný dům, bez manžela); SIDE Vojtěch Češka
+    † 19. 1. 1856; nová zajímavost „Smutné jaro 1856 ve Svučicích“. Sňatek 198 × 199 v Pohoří O kn. 3 9/1752 –
+    10/1755 není. Zbývá: úmrtí Josefy Štěpánové roz. Kubátové (č. 103, po 8/1852 – rejstřík zemřelých Š, kn. 17);
+    „Češka Josef 131 1850“ (Z kn. 13 sn. 68) a „Hevera Josef 22 1870“ (Z kn. 14) nečteny.
   - **Hotovo 4. 12. v noci (deník ř. 102) – Černívsko Z kn. 9 sn. 74–76 a Z kn. 10 sn. 107–110 (oddíl Černívsko
     1787 – 4/1850):** **198 † 27. 3. 1800** čp. 1 (y „asi 1729–1800“, adresa **vaclav-sedlacek-1729**), **199 † 2. 11.
     1810** čp. 1 (y „asi 1730–1810“, adresa **dorota-kochova-1730**; odkazy v zajímavostech opraveny); nové zápisy

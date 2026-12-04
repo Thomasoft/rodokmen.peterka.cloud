@@ -289,3 +289,10 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   Technicky: DigiArchiv po delší nečinnosti sám znovu načetl stránku (zmizelo skrývací CSS a přiblížení) –
   po každém `navigate` i po pauze vložit CSS znovu. Kniha zemřelých Černívsko od 1839 má první sloupec
   pořadové číslo roku a ve sloupci „den“ dvě čísla (úmrtí.pohřeb) – „13 | April 21. 23.“ = † 21. 4., ne 13. 4.
+- **Kolo 103 (4. 12. 2026):** Když se čte stránka knihy kvůli jedné rodině, snadno se přehlédnou jiní předci na téže
+  stránce – v kole 85 jsme na Z kn. 13 sn. 81 četli jen Balíky a úmrtí praprapradědečků Martina Hevery a Josefa
+  Češky (6. a 12. 5. 1856, oba na stejné stránce) zůstalo bez povšimnutí až do kola 103. Návrh do skillu: mít
+  po ruce seznam všech příjmení předků z dané farnosti a obce (vygenerovat z osoby.py, např. `tools/prijmeni.py
+  <obec>`) a u každé čtené stránky ho projít celý. Rejstříky mají i chybná čísla stran („Hevera Martin 155“, zápis
+  je na 157) – když na odkazované straně zápis není, zkusit ±2 strany. Starší křestní zápisy vnuků (1888)
+  uvádějí prarodiče bez křížku, i když dávno zemřeli – nepoužívat jako doklad, že žili.

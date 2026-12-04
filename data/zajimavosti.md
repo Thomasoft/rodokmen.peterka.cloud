@@ -419,3 +419,18 @@ pokřtili Vojtěch; podle rejstříku zemřel nejspíš i on jako malý. Domek �
 [Josefu Vojčkovi](/osoba/josef-vojcek/). O pětadvacet let později v něm bydleli Krákorovi – podle rejstříku se tu
 narodili Annini starší bratři František (1881) a Josef Matěj (1885) a v roce 1892 i sama Anna. Václav Krákora se
 tedy po svatbě nejspíš usadil v domku po manželčině rodině.
+
+## Smutné jaro 1856 ve Svučicích
+V květnu 1856 zemřeli ve Svučicích během jediného týdne dva praprapradědečkové. Šestého května domkář
+[Martin Hevera](/osoba/martin-hevera-1801/) z čp. 44 (58 let), dvanáctého května domkář
+[Josef Češka](/osoba/josef-ceska-1796/) z čp. 40 (60 let). U obou farář zapsal stejnou příčinu – „dušnost“ – a na
+dušnost zemřel už v lednu i Josefův bratr Vojtěch. Svatby svých dětí se ani jeden nedožil: Josefův syn
+[Václav](/osoba/vaclav-ceska-1828/) si později vzal Martinovu dceru [Marii](/osoba/marie-heverova/) a v roce 1888
+se jim narodil pradědeček [Josef](/osoba/josef-ceska-1888/). Josef Češka byl tou dobou nejspíš už vdovec – jeho
+žena [Anna](/osoba/anna-sedlackova-1801/) zemřela podle všeho v květnu 1852.
+
+Martinova vdova [Marie, rozená Štěpánová](/osoba/marie-stepanova-1811/), přežila manžela o 36 let. Dožila
+v domku čp. 44, kde se 24. listopadu 1811 narodila a kde v březnu 1852 zemřel i její otec
+[Jan Štěpán](/osoba/jan-stepan-1782/). K jejímu křestnímu zápisu farář v listopadu 1891 připsal, že dostala
+10 zlatých z nadace pro slepé – na stáří tedy nejspíš přišla o zrak. Zemřela 18. dubna 1892 v 81 letech
+a v knize zemřelých stojí u jejího jména slovo „žebračka“.
