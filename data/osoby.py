@@ -876,14 +876,19 @@ P = {
               note="Otec Marie Štěpánové (č. 51) podle jejího křtu 1811, sňatku 1837 a křtu vnučky 1852 (už zesnulý). "
                    "Zemřel 17. 3. 1852 v čp. 44, 70 let (→ * asi 1782); pohřbil ho farář Jan Štěpán. Jmenovec "
                    "farář Jan Štěpán, který v Pohoří křtil (1833, 1852), příbuzný není; „Jan Štěpán“ u sňatku 1854 "
-                   "je nejspíš on."),
-    103: dict(n="Josefa Kubátová (?)", y="", st="doc",
+                   "je nejspíš on. Jeho žena Josefa ho přežila jen o necelých sedm měsíců († 8. 10. 1852 v čp. 44). "
+                   "Stopa: v 1856 žil ve Svučicích čp. 14 jiný Jan Štěpán, chalupník (× Marie Krahulcová) – možná syn."),
+    103: dict(n="Josefa Kubátová (?)", y="asi 1792 – 1852", st="doc",
               f=["z Vohar…ně (?)", "z Vohar… (?), panství orlického (křest dcery Marie 1811: „Josefka roz. Kubátová“)",
-                 "10. 8. 1852 nejspíš ještě žila (ve křtu vnučky jediná z prarodičů bez křížku)"],
+                 "domkářka ve Svučicích čp. 44 (1852)",
+                 "† 8. 10. 1852 Svučice čp. 44, 60 let"],
               r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852",
-                 "pohori_krest_marie_stepanova_1811"],
+                 "pohori_krest_marie_stepanova_1811", "pohori_umrti_josefa_stepanova_1852"],
               note="Matka Marie Štěpánové (č. 51). Sňatek 1837 (kurent) čteme „Jozefy (?) roz. Kubákowy (?) z Bezdědic "
-                   "(?)“, křest vnučky 1852 „Josefy roz. Kubátové z Vohar-ně (?)“ – příjmení i obec zůstávají nejisté."),
+                   "(?)“, křest vnučky 1852 „Josefy roz. Kubátové z Vohar-ně (?)“ – příjmení i obec zůstávají nejisté. "
+                   "Zemřela 8. 10. 1852 ve Svučicích čp. 44 jako „Josefa Štěpánová, domkářka“, 60 let (→ * asi 1792), "
+                   "necelých sedm měsíců po muži Janovi; ve křtu vnučky Františky 10. 8. 1852 ještě žila. Ve stejném "
+                   "roce tak v domě čp. 44 zemřeli oba Štěpánovi a narodila se jejich vnučka."),
     120: dict(n="Tomáš Balík", y="asi 1790 – 1854", st="doc",
               f=["× 10. 5. 1812 Pohoří, Kateřina Sýkorová; ženichovi 21 let",
                  "chalupník ve Svučicích čp. 4 (1812)", "chalupník ve Svučicích čp. 24 (1824, 1853)",

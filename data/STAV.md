@@ -4,6 +4,12 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 104 – Josefa Štěpánová přežila muže jen o sedm měsíců:**
+  - Prapraprababička **Josefa Štěpánová, rozená Kubátová (?)** (č. 103, 7. generace) zemřela **8. 10. 1852** ve
+    Svučicích čp. 44 jako domkářka, **60 let** (* asi 1792). Její muž Jan zemřel v témže domě v březnu 1852 a v srpnu
+    se tam narodila vnučka Františka Heverová – v jednom roce dvě úmrtí a jeden křest.
+  - Druhá Josefa Štěpánová v rejstříku (1856) je jiná osoba – miminko Jana Štěpána, chalupníka ze Svučic čp. 14
+    (možná Josefina syna, bratra Marie č. 51 – stopa).
 - **Kolo 103 – Svučice: kdy zemřeli Heverové, Štěpánovi a Češkové (fara Pohoří, knihy zemřelých 1808–1944):**
   - **Marie Štěpánová** (č. 51, 6. generace) se narodila **24. 11. 1811** ve Svučicích čp. 44 a zemřela tamtéž
     **18. 4. 1892** v 81 letech – farář ji zapsal jako „žebračku“, vdovu po Martinovi. U jejího křtu je přípisek
@@ -222,7 +228,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 13. kolo):** 145 osob, 247 zápisů, 47 svazků, deník ř. 1–103;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 13. kolo):** 145 osob, 248 zápisů, 47 svazků, deník ř. 1–104;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
   - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
@@ -263,7 +269,8 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     (y „asi 1796 – 1856“); **102 † 17. 3. 1852** čp. 44 (y „asi 1782 – 1852“, adresa **jan-stepan-1782**); **49 † nejspíš
     9. 5. 1852** čp. 39 (y „1801 – asi 1852“; ztotožnění pravděpodobné – jiný dům, bez manžela); SIDE Vojtěch Češka
     † 19. 1. 1856; nová zajímavost „Smutné jaro 1856 ve Svučicích“. Sňatek 198 × 199 v Pohoří O kn. 3 9/1752 –
-    10/1755 není. Zbývá: úmrtí Josefy Štěpánové roz. Kubátové (č. 103, po 8/1852 – rejstřík zemřelých Š, kn. 17);
+    10/1755 není. **Hotovo ř. 104:** **103 † 8. 10. 1852** čp. 44, 60 let (y „asi 1792 – 1852“, adresa
+    **josefa-kubatova-1792**); stopa Jan Štěpán, chalupník čp. 14 (1856, × Marie Krahulcová). Zbývá:
     „Češka Josef 131 1850“ (Z kn. 13 sn. 68) a „Hevera Josef 22 1870“ (Z kn. 14) nečteny.
   - **Hotovo 4. 12. v noci (deník ř. 102) – Černívsko Z kn. 9 sn. 74–76 a Z kn. 10 sn. 107–110 (oddíl Černívsko
     1787 – 4/1850):** **198 † 27. 3. 1800** čp. 1 (y „asi 1729–1800“, adresa **vaclav-sedlacek-1729**), **199 † 2. 11.
