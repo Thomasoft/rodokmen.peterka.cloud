@@ -296,3 +296,16 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   <obec>`) a u každé čtené stránky ho projít celý. Rejstříky mají i chybná čísla stran („Hevera Martin 155“, zápis
   je na 157) – když na odkazované straně zápis není, zkusit ±2 strany. Starší křestní zápisy vnuků (1888)
   uvádějí prarodiče bez křížku, i když dávno zemřeli – nepoužívat jako doklad, že žili.
+- **Dvojí jména a přízviska statků (kola 107–109, Hůry u Libníče, 4. 12. 2026):** v jihočeských vsích má rod
+  příjmení i jméno statku („Jakub Šanda neb Lokabauer“, „Martin Pouzar vulgo Valenta“) a každý farář píše jiné –
+  jedna žena tak v sedmi zápisech vystupuje jako Pelantová / Fauzarová / Walentová / Zelenková. Návrh do
+  `matriky.md`: než se příjmení přečte jako nové, projít v rejstříku obce rody s podobnými tvary a hledat „neb /
+  vulgo“ u téhož domu; kurentové W a P se snadno zamění (Walenta → „Pelanta“). Výsledek nechat jako nejasnost,
+  ne přejmenovávat osobu po jednom zápisu.
+- **`zapis.py` neumí přejmenovat ani smazat klíč zápisu.** Když se po zápisu ukáže chybné čtení jména v klíči
+  (`hury_snatek_antonin_simonek_…` → ženich je Řehoř Šimeček), zbývá klíč nechat, nebo ručně upravit
+  `zaznamy.json`, `prepisy.json` i `osoby.py`. Návrh: `zapis.py prejmenuj <starý> <nový>` (všechny tři soubory
+  a odkazy v markdownu najednou).
+- **Adresa osoby bez roku narození:** s `y="† 1817"` vznikne adresa bez roku (`melichar-sanda`), ne
+  `melichar-sanda-1817` – rok se bere jen z narození. `kontrola.py` to při psaní odkazu v zajímavostech odhalí až
+  jako nefunkční odkaz; pomohl by výpis adres nových osob po `npm run data`.
