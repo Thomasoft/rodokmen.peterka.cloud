@@ -4,6 +4,17 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 120 (4. 12. odpoledne) – Vojtěch Kadlec ze Zvěrkovic u Temelína, čtyři noví předci v 8. generaci:**
+  - Tesař **Vojtěch Kadlec** (č. 46, otec praprababičky Marie Kadlecové č. 23) se narodil **20. 4. 1839 ve
+    Zvěrkovicích čp. 17** (dnes část Temelína), fara Týn nad Vltavou.
+  - Jeho otec **Jakub Kadlec** (č. 92) byl také **tesař**; bydlel v domě tchána, tesaře **Václava Maršíka**
+    (č. 186), ve Zvěrkovicích čp. 17. „Jarkovice čp. 17“ v dubských křtech jsou tytéž Zvěrkovice.
+  - Ze křtu Vojtěchova bratra Jana (1844) jsou noví předci: **Vojtěch Kadlec**, půlsedlák z Bohunic u Týna,
+    × **Marie Petrýšková (?)** z Temelína (?) (č. 184, 185) a **Václav Maršík** × **Marianna Lambušková (?)**
+    z Hněvkovic (č. 186, 187). Tři generace tesařů za sebou: Maršík – Kadlec – Kadlec.
+  - Sourozenci podle rejstříků: Anna 1842, Jan 1844, Kateřina 1846, František 1849, Matěj 1852.
+  - Svatba Vojtěcha s Terezií Valhodovou v Týně 1869–1873 není. Na okraji Vojtěchova křtu je pozdější poznámka
+    (snad o sňatku) – dočíst. Na mapě přibyly Zvěrkovice, Bohunice, Hněvkovice a Temelín.
 - **Kolo 119 (4. 12. odpoledne) – křest Jakuba Valhody 1801 v Radkově:**
   - Jakub Valhoda (č. 94) se narodil **18. 7. 1801 v Radkově čp. 16** u Tábora. Datum sedí přesně se sňatkem
     1853 i s věkem při úmrtí. Otec **Jan Valhoda byl sluha**, matka **Magdalena rozená Falatová** (č. 188, 189).
@@ -41,7 +52,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     z Malešic čp. 17, × **Marie Ouhledá (?)** (č. 84, 85); **Václav Soucha**, kovář v Dívčicích čp. 10, × **Anna
     Lakynová (?)** z Radomilic (č. 86, 87). Sourozenci Jakub (* 1881) a Anna (* 1883).
   - Shoda čísla domu 17 u obou dědečků Kadlecových (Malešice čp. 17, okres Týn – Týn čp. 17) je zatím jen náhoda
-    k ověření, ne doklad příbuzenství.
+    k ověření, ne doklad příbuzenství. (Kolo 120: Kadlecovi „z Týna čp. 17“ jsou ve skutečnosti ze Zvěrkovic čp. 17
+    u Temelína, rod z Bohunic – s Malešicemi souvislost není doložená.)
 - **Kolo 115 (4. 12. odpoledne) – sourozenci Anny Jirsové z Malé Chyšky:**
   - Kniha narozených Chyšky 1796–1815 prošlá pro Malou Chyšku 1798–1812: Anna (č. 67) měla bratry **Prokopa**
     (* 24. 8. 1800, čp. 30), **Jana** (* 25. 11. 1805, † 1809) a **Matěje** (* 21. 5. 1808, čp. 3).
@@ -347,9 +359,14 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 169 osob, 295 zápisů, 64 svazků, deník ř. 1–120;
-  - **Kadlecovi/Valhodovi z Dubu (kola 117–119, ř. 118–120) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
-    (v Dubu není; zkusit Týn nad Vltavou ~1870–1872, ženich z „Vltavo-Týna“ čp. 17); **první** sňatek Jakuba Valhody
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 173 osob, 297 zápisů, 66 svazků, deník ř. 1–121;
+  - **Kadlecovi/Valhodovi z Dubu (kola 117–120, ř. 118–121) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
+    (v Dubu není ani v Týně – rejstřík O kn. 27 K 1869–1873, id 8122 sn. 309; přečíst okrajovou poznámku u jeho
+    křtu, Týn N kn. 10 id 8105 sn. 343, a podle ní hledat; jinak fara Temelín nebo Dub 1866–1869); sňatek Jakuba
+    Kadlece × Kateřiny Maršíkové asi 1836–1839 (Týn O; Vojtěch * 1839 je nejstarší známé dítě); křest Jakuba (asi
+    1805–1815, Bohunice – Týn N kn. 8/9, rejstříky na konci knih); Kadlecovi v Bohunicích čp. 19 (Martin, 50. léta);
+    rejstříky N Týn: kn. 10 (1832–39) K = sn. 365–366, kn. 11 (1840–49) K = sn. 370–373, kn. 12 (1850–58, id 8107)
+    K = sn. 358–361; **první** sňatek Jakuba Valhody
     × Marie Květoňové (asi 1834–1835; v Dubu není – rejstřík O díl V ani O kn. 4 V/1834 – II/1838) → fara Borotín
     nebo Chotoviny; Jakubův křest 1801 je nalezen (Borotín kn. 13 = opisy, id 2368, sn. 26) – dál sourozenci
     a sňatek Jan Valhoda × Magdalena Falatová před 1801 (Borotín: rejstřík N 1771–1949 kn. 3, N 1760–1806 kn. 17,

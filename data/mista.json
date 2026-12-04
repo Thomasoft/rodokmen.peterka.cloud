@@ -362,5 +362,33 @@
   "lat": 49.4653,
   "lon": 14.6107,
   "osm": "Radkov, okres Tábor, Jihočeský kraj, Česko"
+ },
+ "Zvěrkovice": {
+  "re": "Zvěrkovic",
+  "dotaz": "Zvěrkovice, Temelín",
+  "lat": 49.1974,
+  "lon": 14.407,
+  "osm": "Zvěrkovice, Temelín, okres České Budějovice, Jihočeský kraj, 375 03, Česko"
+ },
+ "Bohunice": {
+  "re": "Bohunic",
+  "dotaz": "Bohunice, Týn nad Vltavou",
+  "lat": 49.2134,
+  "lon": 14.3921,
+  "osm": "Bohunice, Bohunická zastávka, Červený vrch, Týn nad Vltavou, okres České Budějovice, Jihočeský kraj, 373 02, Česko"
+ },
+ "Hněvkovice": {
+  "re": "Hněvkovic",
+  "dotaz": "Hněvkovice, Týn nad Vltavou",
+  "lat": 49.1942,
+  "lon": 14.4427,
+  "osm": "Hněvkovice, Týn nad Vltavou, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Temelín": {
+  "re": "Temelín",
+  "dotaz": "Temelín, okres České Budějovice",
+  "lat": 49.1928,
+  "lon": 14.3487,
+  "osm": "Temelín, okres České Budějovice, Jihočeský kraj, Česko"
  }
 }

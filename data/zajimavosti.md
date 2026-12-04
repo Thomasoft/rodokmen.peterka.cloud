@@ -230,6 +230,14 @@ Otcova maminka [Marie Kadlecová](/osoba/marie-kadlecova-1879/) byla dcerou obec
 maminčina maminka [Marie Kadlecová](/osoba/marie-kadlecova-1878/) dcerou tesaře z Dubu u Volyně, asi 22 km dál
 na západ. Narodily se jen rok po sobě, ale podle zápisů šlo o dvě různé rodiny.
 
+## Tři generace tesařů ze Zvěrkovic
+Tatínek praprababičky [Marie Kadlecové](/osoba/marie-kadlecova-1878/), tesař [Vojtěch Kadlec](/osoba/vojtech-kadlec-1839/),
+nepřišel do Dubu u Volyně z Týna nad Vltavou, jak to vypadalo podle zápisů v Dubu, ale ze **Zvěrkovic** – vesničky
+u Temelína, která tehdy patřila k týnské faře. Narodil se tam 20. dubna 1839 v domě čp. 17. Ten dům patřil jeho
+dědečkovi z maminčiny strany, tesaři Václavu Maršíkovi; tesařem byl i Vojtěchův otec Jakub, syn půlsedláka
+z Bohunic. Řemeslo se tak v rodině dědilo nejméně tři generace: Maršík – Kadlec – Kadlec. Písař v Dubu o třicet
+let později napsal místo Zvěrkovic „Jarkovice“ – číslo domu 17 ale prozradilo, že jde o tentýž dům.
+
 ## Ježkovi: podruzi z Olešníku
 Prababička Anna dostala příjmení po tatínkovi [Františkovi Ježkovi](/osoba/frantisek-jezek-1877/) – a ten ho měl po
 mamince [Terezii](/osoba/terezie-jezkova/): narodil se v roce 1877 v Olešníku jako nemanželský syn a otce matrika
