@@ -306,5 +306,12 @@
   "lat": 49.5126,
   "lon": 14.4437,
   "osm": "Kvašťov, Květuš, Chyšky, okres Písek, Jihočeský kraj, 398 53, Česko"
+ },
+ "Zliv": {
+  "re": "Zliv",
+  "dotaz": "Zliv, okres České Budějovice",
+  "lat": 49.0663,
+  "lon": 14.3661,
+  "osm": "Zliv, okres České Budějovice, Jihočeský kraj, 373 44, Česko"
  }
 }

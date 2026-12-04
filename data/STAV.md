@@ -4,6 +4,11 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 114 (4. 12. dopoledne) – Ježkovi z Olešníka (babiččina linie):**
+  - **Johanna Ježková** (č. 91), svobodná podruhyně, zemřela **19. 11. 1876** v Olešníku čp. 36, 56 let (→ * asi 1820).
+  - Její dcera **Terezie** (č. 45) měla tři děti: **Annu** (* 1873), **Václava** (1875, zemřel jako miminko)
+    a **Františka** (* 1877, č. 22 – děda babičky Marie). Johanna měla ještě dceru Annu (syn Matěj 1874).
+  - Na mapě přibyla **Zliv** (Matouš Ježek „podruh ze Zlivě“).
 - **Kolo 113 (4. 12. dopoledne) – Peškovi: šafář z Kvašťova a Janova první rodina:**
   - Rodiče Jana Peška (č. 66): **Václav Pešek, šafář panského dvora v Kvašťově** (č. 132) a **Dorota Kolumbová (?)**
     (č. 133) – předci v 8. generaci. Potvrzuje je sňatek Janova bratra **Martina**, vysloužilého vojáka (14. 2. 1831).
@@ -287,7 +292,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 157 osob, 273 zápisů, 58 svazků, deník ř. 1–113;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 157 osob, 279 zápisů, 59 svazků, deník ř. 1–114;
   Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).

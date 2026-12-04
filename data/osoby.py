@@ -867,11 +867,16 @@ P = {
              note="Matka Marie Kadlecové (č. 21); v matrikách „Marie rozená Soucha z Dívčic č. 10“."),
     45: dict(n="Terezie Ježková", y="", st="doc",
              f=["z Olešníku čp. 4", "dcera Johanny Ježkové, podruhyně v Olešníku čp. 4",
-                "1877 se jí v Olešníku čp. 4 narodil syn František"],
-             r=["zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
-             note="Matka Františka Ježka (č. 22). Za Františkova otce (č. 44) se v zápisu křtu nikdo neuvádí. Měla "
-                  "i dceru Annu, která se 1897 v Zahájí vdala za Antonína Ježka (viz příbuzní u č. 22). Kdy se "
-                  "narodila a zemřela, zatím nevíme."),
+                "služka v Olešníku čp. 4 (1875)",
+                "děti: Anna (* 1873), Václav (1875), František (* 1877) – všechny v Olešníku čp. 4"],
+             r=["zahaji_krest_anna_jezkova_1873", "zahaji_krest_vaclav_jezek_1875", "zahaji_umrti_vaclav_jezek_1875",
+                "zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
+             note="Matka Františka Ježka (č. 22). Byla svobodná služka a otce jejích dětí matrika neuvádí. V domku "
+                  "čp. 4 se jí narodily tři děti: Anna 21. 6. 1873 (1897 se vdala za Antonína Ježka), Václav 4. 10. 1875 "
+                  "(zemřel jako tříměsíční na psotník) a František 10. 2. 1877. Kmotrou i porodní bábou byla pokaždé "
+                  "Terezie Svobodová, vdova po učiteli ze Zahájí. Kdy se Terezie narodila (asi 1845–1855) a kdy "
+                  "zemřela, zatím nevíme – v rejstříku zemřelých fary Zahájí 1860–1922 pod jménem Ježková není "
+                  "(snad se později vdala nebo odešla jinam)."),
     46: dict(n="Vojtěch Kadlec", y="", st="doc",
              f=["tesař v Dubu (1900)"], r=["zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
              note="Otec Marie Kadlecové (č. 23); podle jejího sňatku 1900 – nezletilé dceři dal k sňatku svolení."),
@@ -894,14 +899,22 @@ P = {
              f=["z Malého Zablatí"], r=["krtenov_krest_josef_bouda_1877"],
              note="Matka Kateřiny Marhounové (č. 41); podle křtu vnuka Josefa 1877 („Marie rozená Trnková "
                   "z Malého Zablatí“)."),
-    91: dict(n="Johanna Ježková", y="", st="doc",
-             f=["podruhyně v Olešníku čp. 4 (1877)", "postavení: chudší – podruhyně", "dcera Matouše Ježka, podruha v Olešníku"],
-             r=["zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
-             note="Matka Terezie Ježkové (č. 45); podle křtu vnuka Františka 1877 a jeho sňatku 1900. V rejstříku "
-                  "zemřelých fary Zahájí je „Johana Ježková, Olešník, 1876“ – jestli je to ona, zatím nečteno."),
+    91: dict(n="Johanna Ježková", y="asi 1820–1876", st="doc",
+             f=["* asi 1820 (při úmrtí 1876 56 let)", "svobodná, podruhyně v Olešníku čp. 4 (1873, 1875) a čp. 32 (1874)",
+                "postavení: chudší – podruhyně", "dcera Matouše Ježka, podruha v Olešníku",
+                "† 19. 11. 1876 Olešník čp. 36, 56 let, příčina: dušnost"],
+             r=["zahaji_krest_anna_jezkova_1873", "zahaji_krest_matej_jezek_1874", "zahaji_krest_vaclav_jezek_1875",
+                "zahaji_umrti_vaclav_jezek_1875", "zahaji_umrti_johanna_jezkova_1876",
+                "zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
+             note="Matka Terezie Ježkové (č. 45) a ještě jedné dcery Anny. Byla svobodná podruhyně – bydlela "
+                  "v podnájmu v různých domcích Olešníka (čp. 4, 32, 36). Zemřela 19. 11. 1876 ve věku 56 let na "
+                  "dušnost, tři měsíce před narozením vnuka Františka (č. 22); den před smrtí ji zaopatřil kaplan "
+                  "Josef Bartoš. Úmrtní zápis uvádí jejího otce Matouše jako „podruha ze Zlivě“."),
     182: dict(n="Matouš Ježek", y="", st="doc",
-              f=["podruh v Olešníku (1877: čp. 32)", "postavení: chudší – podruh, bez vlastního domu"],
-              r=["zahaji_krest_frantisek_jezek_1877", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
+              f=["podruh v Olešníku (1873–1877: čp. 32)", "„podruh ze Zlivě“ (1876)",
+                 "postavení: chudší – podruh, bez vlastního domu"],
+              r=["zahaji_krest_frantisek_jezek_1877", "zahaji_umrti_johanna_jezkova_1876",
+                 "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
               note="Otec Johanny Ježkové (č. 91) – podle něj nese rod Ježků příjmení. Podruh = člověk bez vlastního "
                    "domu, bydlel u někoho v podnájmu a pracoval za mzdu. Údaje z křtu pravnuka Františka 1877."),
     183: dict(n="Anna Hovorková", y="", st="doc",
@@ -1933,11 +1946,21 @@ SIDE = [
     dict(k=11, n="František Ježek († 1910)",
          t="Bratr prababičky Anny – syn Františka Ježka, dělníka v Olešníku čp. 17, a Marie roz. Kadlecové z Dubu "
            "čp. 47; zemřel v roce 1910 v Olešníku (kniha zemřelých Zahájí kn. 13, sn. 181; věk zatím nečten).", r=[]),
-    dict(k=22, n="Anna Ježková (provdaná Ježková)",
-         t="Sestra Františka Ježka – také dcera Terezie Ježkové. 15. 11. 1897 se v Zahájí vdala za Antonína Ježka "
-           "(podle rejstříku oddaných), syna zedníka ze Sudoměřic v okrese Týn nad Vltavou. Jejich dcera, "
-           "sestřenice prababičky Anny, se jmenovala také Anna (* 18. 6. 1900 Olešník čp. 19, kniha narozených "
-           "Zahájí kn. 6, sn. 184).", r=[]),
+    dict(k=22, n="Anna Ježková, provdaná Ježková (* 1873)",
+         t="Starší sestra Františka Ježka – narozena 21. 6. 1873 v Olešníku čp. 4, také nemanželská dcera Terezie "
+           "Ježkové. 15. 11. 1897 se v Zahájí vdala za Antonína Ježka (podle rejstříku oddaných), syna zedníka ze "
+           "Sudoměřic v okrese Týn nad Vltavou; Antonín byl čeledínem v Olešníku. Jejich dcera, sestřenice "
+           "prababičky Anny, se jmenovala také Anna (* 18. 6. 1900 Olešník čp. 19, kniha narozených Zahájí kn. 6, "
+           "sn. 184); syn František (* asi 1. 2. 1905) zemřel 19. 3. 1906 v Olešníku čp. 15 na psotník.",
+         r=["zahaji_krest_anna_jezkova_1873", "zahaji_umrti_frantisek_jezek_1906"]),
+    dict(k=22, n="Václav Ježek (1875)",
+         t="Starší bratr Františka Ježka – narozen 4. 10. 1875 v Olešníku čp. 4, zemřel 19. 12. 1875 ve věku necelých "
+           "tří měsíců na psotník (křeče).",
+         r=["zahaji_krest_vaclav_jezek_1875", "zahaji_umrti_vaclav_jezek_1875"]),
+    dict(k=45, n="Anna Ježková (dcera Johanny)",
+         t="Sestra Terezie – také dcera svobodné podruhyně Johanny Ježkové. 8. 2. 1874 se jí v Olešníku čp. 32 narodil "
+           "syn Matěj, který zemřel 11. 2. 1874, tři dny po narození.",
+         r=["zahaji_krest_matej_jezek_1874"]),
     dict(k=24, n="Marie Češková (* 1826)",
          t="Sestra prapradědečka Václava – narozená na jaře 1826 (7. dne, nejspíš v dubnu) ve Svučicích čp. 40, "
            "dcera Josefa Češky a Anny Sedláčkové. Její křest prozradil, že maminka Anna byla „dcera z levého lože“ "
