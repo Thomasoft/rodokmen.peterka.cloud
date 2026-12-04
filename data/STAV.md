@@ -267,6 +267,18 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - **Význam** (jen s oporou v pramenech): `"význam: rychtář v Oselně (1820–1830)"` – purkmistr, starosta, konšel,
   mlynář, učitel, vysloužilý voják…
 - Do `SIDE` (sourozenci) `příčina:` kvůli statistice nepsat – statistiky počítají jen přímou linii.
+- **Narození** vždy jako fakt začínající `*` a datum hned na začátku: `"* 2. 3. 1930 Dříteň"`, `"* v lednu 1805 …"`,
+  `"* asi 1771 (při úmrtí 1847 76 let)"`. Rodiště je obec hned za datem, před první čárkou nebo závorkou – nejistotu
+  a faru piš až za ni („* 19. 12. 1825 Oselno čp. 11 (den nejistý)“, ne „* 19. 12. 1825 (?) Oselno“). Odhad z věku
+  při sňatku nebo úmrtí taky zapiš jako `* asi …` (Statistiky z něj počítají věk při svatbě).
+- **Sňatek** `"× d. m. rrrr obec, jméno partnera"` (bez „1)“, „2)“). Druhý sňatek vdovce/vdovy označ slovem
+  „vdovec“ / „vdova“ – **jen u toho, kdo ovdověl**; u jeho partnera napiš „ženich se ženil podruhé“ / „nevěsta se
+  vdávala podruhé“ (slovo „vdov…“ by ho vyřadilo z věku při prvním sňatku).
+- **Vojna** samostatný fakt: `"vojna: záložník 11. pěšího pluku (1889)"`, `"vojna: vysloužilý voják (kapitulant)"`,
+  `"vojna: padl 1915 …"`. U mužů narozených 1865–1900 zkusit Verlustlisten (Kramerius, ANNO) a databáze VÚA.
+- **Gramotnost** samostatný fakt: `"gramotnost: podpis – vlastní rukou svolil k sňatku dcery 1883"` nebo
+  `"gramotnost: křížky – podepsal třemi křížky 1831"`; když to nejde rozhodnout, `"gramotnost: nejisté – …"` (bez
+  slov „podpis“ a „uměl“). Hledat u sňatků po 1870 a ve sčítání 1880–1910 (kolonka „umí číst a psát“).
 
 ## Vedlejší větve (potomci označených předků) – odděleně od hlavního rodokmenu
 - Pracuje se na nich **jen u předků, které Tomáš (rodina) na webu označí** příznakem „🔎 Hledat potomky“

@@ -327,5 +327,12 @@
   "lat": 49.1233,
   "lon": 14.2588,
   "osm": "Radomilice, Dříteň, okres České Budějovice, Jihočeský kraj, 387 71, Česko"
+ },
+ "Hosín": {
+  "re": "Hosín",
+  "dotaz": "Hosín, Česko",
+  "lat": 49.0372,
+  "lon": 14.476,
+  "osm": "Hosín, okres České Budějovice, Jihočeský kraj, Česko"
  }
 }
