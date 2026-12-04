@@ -96,15 +96,21 @@ z Černívska, jehož příjmení se nedá přečíst.
 ## Mlynářova dcera
 Odkud byla sama Dorota? Když 26. října 1829 v Hošovicích zemřela, farář ji zapsal jako „dceru Martina Sedláčka,
 mlynáře z Černíska“. V rejstříku křtů fary Pohoří, kam Černívsko tehdy patřilo, je ale jediná Dorota Sedláčková
-z Černívska – pokřtěná 26. února 1771 jako dcera mlynáře [Václava Sedláčka](/osoba/vaclav-sedlacek/) a jeho ženy
-[Doroty](/osoba/dorota-kochova/). A Martin? Tomu se narodil syn Martin v listopadu 1766 – Dorotin starší bratr,
-který po otci nejspíš převzal mlýn. Farář v roce 1829 tak zřejmě zapsal toho mlynáře Sedláčka, kterého znal.
+z Černívska – pokřtěná 26. února 1771 jako dcera mlynáře [Václava Sedláčka](/osoba/vaclav-sedlacek-1729/) a jeho ženy
+[Doroty](/osoba/dorota-kochova-1730/). A Martin? Tomu se narodil syn Martin v listopadu 1766 – Dorotin starší bratr.
+Mlýn po otci ale nepřevzal on, nýbrž mladší bratr Matěj: v letech 1805 a 1808 tam zemřely malé děti
+„Matěje Sedláčka, mlynáře z Černiska“. Farář v roce 1829 tak nejspíš spletl otce s bratrem.
 Václav a Dorota měli dětí nejméně šest, spíš devět, zhruba po dvou letech: Kateřinu (1755),
 Alžbětu (1763), Martina (1766), Matěje (1769), Dorotu (1771) a Ludmilu (1773), podle rejstříku nejspíš i
 Daniela, Marii Magdalenu a Barboru. Za kmotry si brali stále tytéž sousedy – Magdalenu Zajíčkovou z Uzenic,
 Prokopcovy z Nového Mlýna a mlynáře Jiřího Pattu (?) z Pohoří. Teprve při křtu nejmladší Ludmily zapsal farář
 i číslo domu, Černívsko čp. 7, a to, že se maminka za svobodna jmenovala Kochová. Dorota tedy vyrostla ve mlýně,
 ale dožila jako domkářka v sousední vsi, kde sama, bez manžela, vychovala své dvě děti.
+
+Ve mlýně ale ještě bydlela jako mladá máma: dceru Annu porodila 4. listopadu 1801 v Černívsku čp. 1 – a právě
+v čp. 1 zemřel o rok a půl dřív, 27. března 1800, „Václav Sedláček, mlynář“, ve věku 71 let na souchotiny.
+Jeho vdova Dorota dožila ve mlýně u syna Matěje a zemřela tam 2. listopadu 1810, osmdesátiletá, „věkem“.
+Malá Anna tak možná první léta vyrůstala u babičky ve mlýně; dědečka už nepoznala.
 
 ## Svatba s povolením pluku
 Kde se [Josef Češka](/osoba/josef-ceska-1796/) a [Anna Sedláčková](/osoba/anna-sedlackova-1801/) vzali, dlouho

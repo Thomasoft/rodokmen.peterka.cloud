@@ -280,3 +280,12 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   čísla stran (o 1 vyšší než nová), jinde na nová – před závěrem „na stránce není“ zkontrolovat i sousední stranu
   (tady 1768 „str. 210“ = nová 209 na předchozím snímku). Při prohlížení DigiArchivu navigace na `/6549/110`
   zobrazila stejný obraz jako `/6549/109` – číslo snímku ověřovat podle razítka v rohu skenu.
+- **Kolo 102 (4. 12. 2026) – „domněnku z kola N ověřit hned v dalším kole“:** v kole 101 jsem z úmrtního zápisu
+  („dcera Martina Sedláčka, mlynáře“) a křtu bratra Martina vyvodil, že Martin „po otci nejspíš převzal mlýn“, a
+  zapsal to do pěti textů. Kniha zemřelých téže vsi to hned vyvrátila (mlynářem byl bratr Matěj). Pro skill:
+  domněnky o tom, kdo převzal statek/řemeslo, psát do dat až po ověření číslem domu v pozdějších zápisech, nebo
+  aspoň jen do poznámky, ne do faktů a zajímavostí – oprava pak znamená projít zápisy, osoby, SIDE, zajímavosti
+  i STAV. Užitečné: dům, kde se rodí nemanželské dítě (čp. 1 = mlýn), často prozradí rodinu matky.
+  Technicky: DigiArchiv po delší nečinnosti sám znovu načetl stránku (zmizelo skrývací CSS a přiblížení) –
+  po každém `navigate` i po pauze vložit CSS znovu. Kniha zemřelých Černívsko od 1839 má první sloupec
+  pořadové číslo roku a ve sloupci „den“ dvě čísla (úmrtí.pohřeb) – „13 | April 21. 23.“ = † 21. 4., ne 13. 4.
