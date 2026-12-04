@@ -336,9 +336,10 @@ mimořádně dlouhý život – narodil se ještě za vlády Josefa II.
 ## Tři křížky za dceru
 
 Když se v listopadu 1858 vdávala osmnáctiletá Anna Lišáková, byla podle tehdejších zákonů nezletilá a potřebovala
-souhlas otce. Její otec [Tomáš Lišák](/osoba/tomas-lisak-1800/), podruh z Úsilného (tehdy Oselna), ho dal přímo
+souhlas otce. Její otec [Tomáš Lišák](/osoba/tomas-lisak-1803/), podruh z Úsilného (tehdy Oselna), ho dal přímo
 do matriky: „Já níže psaný otec nezletilé nevěsty v to manželstvo svoluji.“ Psát neuměl, a tak připojil tři křížky
-a jeho jméno za něj napsal sedlák Jakub Šimek. Tomáš se sám ženil o jednadvacet let dřív, v roce 1837, ve 37 letech.
+a jeho jméno za něj napsal sedlák Jakub Šimek. Tomáš se sám ženil o jednadvacet let dřív, v roce 1837 – písař mu
+zapsal 37 let, podle křtu (21. 12. 1803 v Hrdějovicích) mu ale bylo necelých 34.
 Jeho nevěsta [Terezie Šandová](/osoba/terezie-sandova-1816/) byla selská dcera ze statku čp. 20 v sousedních
 Hůrách. Statku se říkalo „u Lokabauerů“ a v křestní matrice je proto zapsaná jako „Terezie Šandová neb
 Lokabauerová“. I ona tehdy potřebovala povolení, protože jí bylo teprve jednadvacet a otec už nežil.

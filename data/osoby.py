@@ -295,19 +295,20 @@ P = {
                 "usilne_snatek_frantisek_viktora_anna_lisakova_1889"],
              note="Matka Anny Lišákové (č. 19), svobodná matka – dceru měla v 17 letech. Narodila se v rodině podruha "
                   "Tomáše Lišáka v Oselně čp. 5. Datum narození 18. 8. 1851 je připsané tužkou i u křtu dcery."),
-    78: dict(n="Tomáš Lišák", y="* asi 1800", st="doc",
-             f=["* asi 1800 (37 let při sňatku 1837)", "podruh v Oselně čp. 2 (1837)", "× 7. 11. 1837 Oselno (fara Libníč), Terezie Šandová; ženichovi 37 let",
+    78: dict(n="Tomáš Lišák", y="* 1803", st="doc",
+             f=["* 21. 12. 1803 Hrdějovice čp. 9 (fara Hosín), pokřtěn týž den", "podruh v Oselně čp. 2 (1837)", "× 7. 11. 1837 Oselno (fara Libníč), Terezie Šandová; ženichovi zapsáno 37 let (podle křtu mu bylo necelých 34)",
                 "podruh v Oselně čp. 5 (1851, 1858, 1869)", "postavení: chudší – podruh v Oselně, bez vlastního domu",
                 "9. 11. 1858 svolil k sňatku dcery Anny",
                 "gramotnost: křížky – 9. 11. 1858 podepsal souhlas se sňatkem dcery Anny třemi křížky"],
              r=["usilne_krest_marie_lisakova_1851", "usilne_krest_anna_lisakova_1869",
-                "usilne_snatek_frantisek_viktora_anna_lisakova_1889", "usilne_snatek_tomas_lisak_terezie_sandova_1837", "usilne_snatek_matej_nimbursky_anna_lisakova_1858"],
+                "usilne_snatek_frantisek_viktora_anna_lisakova_1889", "usilne_snatek_tomas_lisak_terezie_sandova_1837", "usilne_snatek_matej_nimbursky_anna_lisakova_1858",
+                "hosin_krest_tomas_lisak_1803"],
              note="Otec Marie Lišákové (č. 39); podruh – bez vlastního domu, bydlel a pracoval u sedláků. Syn Šimona "
-                  "Lišáka, podruha z Hrdějic, a Marie Pistrové z Lipnice (?). Při sňatku 7. 11. 1837 v Oselně mu bylo "
-                  "37 let – narodil se tedy kolem roku 1800, asi sedm let před nejstarším sourozencem, kterého známe "
-                  "z Hrdějovic (Josef 1807). Křest v Hrdějovicích 1805–1820 není (prošlé s dokladem); hledat ho je "
-                  "třeba v Hrdějovicích kolem 1799–1801 (kniha Hosín N kn. 9 před snímkem 114), případně v rodišti "
-                  "matky (Lipnice ?)."),
+                  "Lišáka, podruha z Hrdějic, a Marie Pistrové z Lipnice (?). Narodil se 21. 12. 1803 v Hrdějovicích "
+                  "čp. 9, kde rodiče bydleli jako podruzi; kmotry mu byli sedlák Jiří Novotný a jeho žena Kateřina, "
+                  "stejně jako o rok a půl staršímu bratru Janovi, který zemřel jako kojenec. Při sňatku 7. 11. 1837 "
+                  "v Oselně mu písař zapsal 37 let, ve skutečnosti mu bylo necelých 34 – proto jsme křest dlouho hledali "
+                  "kolem roku 1800."),
     79: dict(n="Terezie Šandová", y="* 1816", st="doc",
              f=["* 10. 4. 1816 Hůry čp. 20, pokřtěna týž den (fara Libníč)", "bytem v Oselně čp. 5 (1837)", "postavení: chudší – žena podruha (sama ze selského statku Hůry čp. 20)",
                 "× 7. 11. 1837 Oselno, Tomáš Lišák; nevěstě zapsáno 22 let"],
@@ -484,57 +485,73 @@ P = {
               note="Matka Veroniky Nídlové (č. 139), manželka sedláka Jiřího Nídla; „Magdalena N. z Hluboké“ – písař "
                    "příjmení nevěděl (N. = neznámé). V roce 1827 už nežila."),
     156: dict(n="Šimon Lišák", y="asi 1775–1825", st="doc",
-              f=["* asi 1775 (při úmrtí 1825 50 let)", "podruh v Hrdějovicích čp. 13 (1807–1809)", "podruh v Hrdějovicích čp. 17 (1812)",
+              f=["* asi 1775 (při úmrtí 1825 50 let)", "podruh v Hrdějovicích čp. 9 (1802–1803)", "podruh v Hrdějovicích čp. 13 (1807–1809)", "podruh v Hrdějovicích čp. 17 (1812)",
                  "podruh v Hrdějovicích čp. 31 (1815–1818)", "„podruh z Hrdějic čp. 34“ (křest vnučky 1851)",
                  "† 8. 1. 1825 Hrdějovice čp. 33 (?), 50 let, příčina: nervová horečka – „Nervenfieber“ (tyfus)",
                 "postavení: chudší – podruh, bez vlastního domu (stěhoval se po Hrdějovicích)"],
               r=["usilne_krest_marie_lisakova_1851", "hosin_krest_josef_lisak_1807", "hosin_krest_marianna_lisakova_1809",
                  "hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_anna_lisakova_1818",
-                 "hosin_umrti_simon_lisak_1825", "hosin_umrti_marianna_lisakova_1832", "hosin_umrti_martin_lisak_1851", "usilne_snatek_tomas_lisak_terezie_sandova_1837"],
+                 "hosin_umrti_simon_lisak_1825", "hosin_umrti_marianna_lisakova_1832", "hosin_umrti_martin_lisak_1851", "usilne_snatek_tomas_lisak_terezie_sandova_1837",
+                 "hosin_krest_jan_lisak_1802", "hosin_umrti_jan_lisak_1802", "hosin_krest_tomas_lisak_1803"],
               note="Otec Tomáše Lišáka (č. 78); celý život podruh v Hrdějovicích (Hrdějice, fara Hosín) – bez vlastního "
-                   "domu, bydlel u sedláků a stěhoval se: 1807–1809 na Kukačkově statku čp. 13 (o generace dřív, než se "
+                   "domu, bydlel u sedláků a stěhoval se: 1802–1803 v čp. 9 (tam se narodil Tomáš), 1807–1809 na Kukačkově statku čp. 13 (o generace dřív, než se "
                    "Lišákové a Kukačkové spojili sňatkem pravnoučat), 1812 v čp. 17, 1815–1818 v čp. 31. Zemřel "
                    "8. 1. 1825 v padesáti letech na „Nervenfieber“ (tyfus). Příjmení psali kurentem „Lißák“, rejstřík "
                    "knihy zemřelých ho proto opisuje jako „Lipšák“. Číslo domu 34 v křtu vnučky 1851 je jen údaj "
                    "o původu rodiny – Šimon tehdy už 26 let nežil (úmrtí vnuka Martina 1851: „dcery † Šimona Lišáka“). "
                    "Syn Martina Lišáka, podruha z Křenovic (?) na Krumlovském panství, a Marianny Pandlové (?). "
-                   "V Hrdějovicích se mu narodili Josef (1807), Marianna (1809), Václav (1812), Kateřina (1815) a Anna "
-                   "(1818); syn Tomáš, náš předek, mezi nimi není (Hrdějovice 1805–1820 prošlé s dokladem)."),
+                   "V Hrdějovicích se mu narodili Jan Křtitel (21. 6. 1802, † 2. 9. 1802), Tomáš, náš předek "
+                   "(21. 12. 1803), Josef (1807), Marianna (1809), Václav (1812), Kateřina (1815) a Anna (1818). "
+                   "Sňatek s Mariannou Pistrovou byl tedy nejpozději 1801 – v Hosíně 1785–1824 není."),
     157: dict(n="Marie Pistrová", y="† 1832", st="doc",
               f=["z Lipnice (?) čp. 8", "† 23. 11. 1832 Hrdějovice čp. 7, vdova po podruhovi, příčina: zapálení střev (?) (zánět střev)",
                 "postavení: chudší – žena podruha, bez vlastního domu"],
               r=["usilne_krest_marie_lisakova_1851", "hosin_krest_josef_lisak_1807", "hosin_krest_marianna_lisakova_1809",
                  "hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_anna_lisakova_1818",
-                 "hosin_umrti_marianna_lisakova_1832", "usilne_snatek_tomas_lisak_terezie_sandova_1837"],
-              note="Matka Tomáše Lišáka (č. 78); v Hrdějovicích „Marianna, dcera Vojtěcha Pistra“ (1807–1818), 1851 "
+                 "hosin_umrti_marianna_lisakova_1832", "usilne_snatek_tomas_lisak_terezie_sandova_1837",
+                 "hosin_krest_jan_lisak_1802", "hosin_krest_tomas_lisak_1803"],
+              note="Matka Tomáše Lišáka (č. 78); v Hrdějovicích „Marianna, dcera Vojtěcha Pistra“ (1802–1818), 1851 "
                    "„Marye Pistrů z Lipnice (?)“. Příjmení Pistr je teď jisté, ves Lipnice čteme pořád nejistě. "
                    "Dcera Vojtěcha Pistra, bývalého sedláka z čp. 8, a Doroty Wilhelmové (?). Ovdověla v lednu 1825 "
                    "a zemřela 23. 11. 1832 v Hrdějovicích čp. 7 jako „vdova po † Šimonu Lišákovi, bývalém podruhu“; "
                    "věk je zapsán „20“, což je zjevně chyba – bylo jí asi kolem padesáti."),
-    312: dict(n="Martin Lišák", y="", st="doc",
+    312: dict(n="Martin Lišák", y="† před 1819", st="doc",
               f=["podruh v Hrdějovicích (1800)", "postavení: chudší – podruh, bez vlastního domu",
+                 "1. žena Marianna † 11. 10. 1806 Hrdějovice, 69 let",
                  "× 7. 7. 1807 Hosín, Marianna Zoubková, dcera † Václava Zoubka, podruha z Hrdějovic čp. 7; ženich vdovec (2. sňatek), podruh v Hrdějovicích čp. 21",
-                 "podruh z Křenovic (?), Krumlovské panství (1812)"],
+                 "podruh z Křenovic (?), Krumlovské panství (1812)",
+                 "† asi 1816–1818, ne v Hrdějovicích – 20. 1. 1819 „† Martin Lišák, bývalý podruh ze vsi K…ic (?)“"],
               r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_matej_lisak_1800",
-                 "hosin_snatek_martin_lisak_marianna_zoubkova_1807"],
+                 "hosin_snatek_martin_lisak_marianna_zoubkova_1807", "hosin_umrti_marianna_lisakova_1806",
+                 "hosin_umrti_katerina_lisakova_1819"],
               note="Otec Šimona Lišáka (č. 156); známe ho z křtů vnoučat v Hrdějovicích od roku 1812 (farář tehdy "
                    "začal psát prarodiče) a z křtu nemanželského vnuka Matěje 1800, kde je „podruh z Hrdějic“ – v "
-                   "Hrdějovicích tedy žil už roku 1800. 7. 7. 1807 se tam jako vdovec, podruh z čp. 21, znovu oženil "
-                   "s osmadvacetiletou Mariannou Zoubkovou; jeho věk čteme 45 (?), ale první číslice je nejistá – "
-                   "k otci Šimona (* asi 1775) by líp sedělo 65 (* asi 1742). Původ čteme jako Křenovice (Krumlovské "
-                   "panství), ale v knize narozených Křenovic 1784–1819 (fara Dubné) Lišákové nejsou – ves může být jiná."),
-    313: dict(n="Marianna Pandlová (?)", y="", st="doc",
-              f=["ze Svin… (?), Krumlovské panství"],
-              r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815"],
+                   "Hrdějovicích tedy žil už roku 1800. Jeho první žena Marianna zemřela 11. 10. 1806 v 69 letech. "
+                   "7. 7. 1807 se jako vdovec, podruh z čp. 21, znovu oženil s osmadvacetiletou Mariannou Zoubkovou; "
+                   "jeho věk čteme 45 (?), ale první číslice je nejistá – k otci Šimona (* asi 1775) a k věku první "
+                   "ženy líp sedí 65 (* asi 1742). Z druhého manželství měl dceru Kateřinu (* asi 1816), která zemřela "
+                   "20. 1. 1819 v Hrdějovicích jako „dcera po † Martinovi Lišákovi, bývalém podruhu ze vsi K…ic (?)“ – "
+                   "Martin tedy zemřel mezi asi 1816 a lednem 1819, a to mimo Hrdějovice (kniha zemřelých Hrdějovic "
+                   "1807–1824 ho nemá). Původ: ve křtech vnoučat 1812 a 1815 „podruh z Křenovic (?), panství "
+                   "Krumlovské“, 1819 ves čteme Komařic (?) či Krumanic (?) – v knize narozených Křenovic 1784–1819 "
+                   "(fara Dubné) Lišákové nejsou, ves tedy bude nejspíš jiná."),
+    313: dict(n="Marianna Pandlová (?)", y="asi 1737–1806", st="doc",
+              f=["* asi 1737 (při úmrtí 1806 69 let) – ztotožnění s úmrtím pravděpodobné", "ze Svin… (?), Krumlovské panství",
+                 "† 11. 10. 1806 Hrdějovice čp. 30 (?), 69 let, příčina: krvotok (krvácení) – „Marianna, manželka Martina Lišáka, podruha z Hrdějic“"],
+              r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_umrti_marianna_lisakova_1806"],
               note="Matka Šimona Lišáka (č. 156); „Marianna rozená Pandlová (Pántlová ?)“ – příjmení i ves čteme "
-                   "nejistě (Svin… – možná Svinná, nebo Trhové Sviny). Zemřela nejspíš před červencem 1807 – tehdy se "
-                   "Martin Lišák ženil podruhé jako vdovec (úmrtí v Hosíně zatím nehledáno)."),
+                   "nejistě (Svin… – možná Svinná, nebo Trhové Sviny). 11. 10. 1806 zemřela v Hrdějovicích Marianna, "
+                   "manželka podruha Martina Lišáka, v 69 letech na krvácení; Martin se pak 1807 oženil jako vdovec. "
+                   "Rodné příjmení zápis neuvádí, ale jiná Martinova žena před rokem 1807 známá není, proto ji s ním "
+                   "spojujeme (pravděpodobné)."),
     314: dict(n="Vojtěch Pistr", y="", st="doc",
               f=["bývalý sedlák čp. 8, Lipnice (?) (1812)", "postavení: zámožný – sedlák čp. 8 v Lipnici (?), roku 1812 už „bývalý“"],
               r=["hosin_krest_josef_lisak_1807", "hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815",
-                 "hosin_krest_anna_lisakova_1818"],
+                 "hosin_krest_anna_lisakova_1818", "hosin_krest_jan_lisak_1802", "hosin_krest_tomas_lisak_1803"],
               note="Otec Marie Pistrové (č. 157); v roce 1812 „bývalý sedlák“ z čp. 8 – statek už tedy nedržel (předal ho, "
-                   "nebo o něj přišel). Ves čteme jako Lipnice (Lipnin ?), jistá není."),
+                   "nebo o něj přišel). Ve křtech vnuků 1802 a 1803 je u jeho jména značka, kterou čteme jako „†“ (?) – "
+                   "„bývalý“ by pak znamenalo „zesnulý“. Příjmení tam písař psal „Pfistr“ (?). Ves čteme jako Lipnice "
+                   "(Lipnin ?), jistá není."),
     315: dict(n="Dorota Wilhelmová (?)", y="", st="doc",
               f=["ze Zaloge (?), Krumlovské panství"],
               r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815"],
@@ -2185,6 +2202,10 @@ SIDE = [
     dict(k=71, sourozenec="otec", n="Anna Kukačková (* 1811)",
          t="Nevlastní sestra Rosiny – dcera Vavřince a Marie Anny Krejčové, pokřtěna 27. 6. 1811 v Hrdějovicích čp. 13. "
            "Její křest jako první jmenuje Vavřincova otce: Jan Čapek (?).", r=["hosin_krest_anna_kukackova_1811"]),
+    dict(k=78, n="Jan Křtitel Lišák (1802)",
+         t="Starší bratr Tomáše Lišáka – narozen 21. 6. 1802 v Hrdějovicích čp. 9, zemřel tamtéž 2. 9. 1802, čtvrt roku "
+           "starý, na psotník (křeče kojenců). Nejstarší známé dítě Šimona Lišáka a Marianny Pistrové.",
+         r=["hosin_krest_jan_lisak_1802", "hosin_umrti_jan_lisak_1802"]),
     dict(k=78, n="Josef Lišák (* 1807)",
          t="Bratr Tomáše Lišáka – narozen 13. 3. 1807 v Hrdějovicích čp. 13, kde rodiče bydleli jako podruzi "
            "na Kukačkově statku.", r=["hosin_krest_josef_lisak_1807"]),
@@ -2214,6 +2235,11 @@ SIDE = [
          t="Dcera Martina Lišáka, podruha z Hrdějic – nejspíš sestra Šimona Lišáka, tedy teta Tomáše. 21. 2. 1800 se jí "
            "v Hrdějovicích čp. 9 narodil nemanželský syn Matěj.",
          r=["hosin_krest_matej_lisak_1800"]),
+    dict(k=156, n="Kateřina Lišáková (asi 1816–1819), nevlastní sestra Šimona",
+         t="Dcera Martina Lišáka z jeho druhého manželství (s Mariannou Zoubkovou, 1807). Zemřela 20. 1. 1819 "
+           "v Hrdějovicích, dvouletá, na otok po spále; farář ji zapsal jako „dceru po † Martinovi Lišákovi, bývalém "
+           "podruhu ze vsi K…ic (?)“ – otec už tedy nežil.",
+         r=["hosin_umrti_katerina_lisakova_1819"]),
     dict(k=39, n="Anna Lišáková (* 1840)",
          t="Starší sestra Marie Lišákové – narozena 18. 2. (?) 1840. Dne 9. 11. 1858, v osmnácti "
            "letech, se vdala za Matěje Nimburského, podruha z Oselna čp. 2; otec Tomáš k sňatku nezletilé dcery svolil "
@@ -2628,8 +2654,11 @@ ISSUES = [
      "je ve všech zápisech Kateřina; „Šimon“ při křtu vnučky Barbory 1832 je chyba písaře."),
     ("Kolik let bylo Martinu Lišákovi (č. 312) při druhém sňatku 1807 – 45, nebo 65?",
      "V zápisu z 7. 7. 1807 (Hosín O kn. 15, sn. 37) je první číslice věku nejistá. 45 (→ * asi 1762) se špatně "
-     "snáší se synem Šimonem (* asi 1775) a vnukem 1800; 65 (→ * asi 1742) sedí líp. Rozhodne jeho úmrtní zápis "
-     "(Hosín Z kn. 20 oddíl Hrdějovice po 1807, nebo Z kn. 21)."),
+     "snáší se synem Šimonem (* asi 1775) a vnukem 1800; 65 (→ * asi 1742) sedí líp. Kolo 123 (Hosín Z kn. 20, "
+     "Hrdějovice 1799–1824 celé): jeho první žena Marianna zemřela 11. 10. 1806 v 69 letech (→ * asi 1737), což "
+     "podporuje 65. Proti tomu: 20. 1. 1819 zemřela jeho dvouletá dcera Kateřina (* asi 1816, z druhého manželství "
+     "s 37letou ženou) – Martinovi by tehdy bylo asi 74, neobvyklé, ale možné. Jeho vlastní úmrtí v Hrdějovicích "
+     "není (1819 „bývalý podruh ze vsi K…ic“), zemřel asi 1816–1818 jinde. Zatím nerozhodnuto, přikláníme se k 65."),
     ("Kdo byla matka Jakuba Kadlece (č. 92) – Marie Petrůšková z Temelína, nebo Anna Michalová z Bohunic?",
      "Sňatek Jakuba 6. 11. 1838 a křty jeho synů 1839 a 1844 (vše fara Týn nad Vltavou) jmenují jeho matku Marii "
      "Petrůškovou / Petrýškovou (?) z Temelína (?). Jediný Jakub, který se Vojtěchu Kadlecovi v Bohunicích čp. 19 "

@@ -321,7 +321,7 @@
  },
  "hosin_krest_josef_lisak_1807": {
   "orig": "[1807] dne 13. [března] – 13 Hrdějice – Josef – katolický, chlapec, manželský – [Otec] Šimon Lišák, Podruh – [Matka] Marianna, dcera Wogtěcha Pistra [Zapsány jen hlavní údaje, pravopis přibližný; kmotři a porodní bába nepřepsáni.]",
-  "cs": "Nejstarší známé dítě Šimona Lišáka. Rodina bydlela jako podruzi (bez vlastního domu) přímo na Kukačkově statku čp. 13 – o generace dřív, než se obě rodiny spojily sňatkem."
+  "cs": "Třetí známé dítě Šimona Lišáka (po Janu Křtiteli 1802 a Tomášovi 1803, kteří se narodili v čp. 9). Rodina teď bydlela jako podruzi (bez vlastního domu) přímo na Kukačkově statku čp. 13 – o generace dřív, než se obě rodiny spojily sňatkem."
  },
  "hosin_krest_katerina_kukackova_1820": {
   "orig": "[1820] dne 27./28. [září (?)] – 13 Hrdějice – Kateřina – katolická, děvče, manželské – [Otec] Martin Kukačka, Sedlák, syn Wawřince Kukačky a Marianny rozené Lenzowé z Oselna – [Matka] Anna [Zapsány jen hlavní údaje, pravopis přibližný; kmotři a porodní bába nepřepsáni.]",
@@ -361,7 +361,7 @@
  },
  "hosin_umrti_marianna_lisakova_1832": {
   "orig": "[1832] dne 23./25. Nov. – 7 [Hrdějice] – Marianna, Wdowa po † Šimonowi Lißákowi, bývalým podruhu odtud – katolička, ženského pohlaví – 20 (?) Let – Na zapálený střew (?) – [zaopatřil] Bartoloměj […] (?) – [pohřbil] P. Josef […] (?), kapl. – [hřbitov] dto.",
-  "cs": "Marianna Lišáková, rozená Pistrová, vdova po podruhovi Šimonu Lišákovi, zemřela 23. listopadu 1832 v Hrdějovicích v domě čp. 7 a pohřbena byla 25. listopadu. Ovdověla v lednu 1825. Ve sloupci věku stojí „20“ (první číslice nejistá) – to platit nemůže, první známé dítě měla v roce 1807; bylo jí nejspíš kolem padesáti. Příčinu čteme jako „zapálení střev (?)“. Rodné příjmení zápis neuvádí; s Mariannou Pistrovou ji spojuje jméno manžela, ves a podruží. Jmenný rejstřík knihy ji vede jako „Lipšová (?) Marianna“."
+  "cs": "Marianna Lišáková, rozená Pistrová, vdova po podruhovi Šimonu Lišákovi, zemřela 23. listopadu 1832 v Hrdějovicích v domě čp. 7 a pohřbena byla 25. listopadu. Ovdověla v lednu 1825. Ve sloupci věku stojí „20“ (první číslice nejistá) – to platit nemůže, první známé dítě měla v roce 1802; bylo jí nejspíš kolem padesáti. Příčinu čteme jako „zapálení střev (?)“. Rodné příjmení zápis neuvádí; s Mariannou Pistrovou ji spojuje jméno manžela, ves a podruží. Jmenný rejstřík knihy ji vede jako „Lipšová (?) Marianna“."
  },
  "hosin_umrti_marie_kukackova_1859": {
   "orig": "[1859] 17./19. července – Hrdějce Nr. 13 – Marie, veyminkářka a vdova po † Vavřinci Kukačkovi, veyminkáři z Hrdějc Nr. 13 (?) – katolička, ženské – 86 [let] – polámání následkem pádu z vozu, dle úmrt. list. čís. 25 – P. Ferd. Ritter, dne 2. července 1859 – P. Ferd. Ritter, cap. – Hosín",
@@ -1210,5 +1210,25 @@
  "tyn_krest_vaclav_kadlec_1827": {
   "orig": "[1827 September] 14 nat. et 15 bapt. – 19 – Wáclaw Kadlec – kath. – muž. – manž. – [otec] Woytěch Kadlec chalupnjk z Bohunic, syn + Jakuba chalup[njka] z Bohunic a Marianny Bodlák (?) ze Smilowic – [matka] Anna dcera Matěge Michala z Bohunic No. 44 a Johanny […] (?) z Bohunic – [kmotři] Matěg Dwořák (?) chalup. z Bohunic No. 35, Magdalena (?) […] No. 9",
   "cs": "14. září 1827 se v Bohunicích čp. 19 narodil Václav, manželský syn chalupníka Vojtěcha Kadlece a Anny, dcery Matěje Michala z Bohunic čp. 44; pokřtěn byl druhý den."
+ },
+ "hosin_krest_jan_lisak_1802": {
+  "orig": "[1802] den 21. Junij – 9 d[itto] [Hrdějice] – Jan Křtitel – 1 [katol.] – 1 [chlapec] – 1 [manželský] – [Otec] Šimon Lišák, Podruh z Hrdějic – [Matka] Marianna Manž[elka], dcera † (?) Wogtěcha Pfistra (?), Sedláka z Lipnic (?) – [Kmotři] Jiřj Nowotny, Sedlák z Hrdějic, Kateřina Manž[elka] +++ jeho – [kněz] d[itt]o",
+  "cs": "21. června 1802 se v Hrdějovicích v domě čp. 9 narodil Jan Křtitel, manželský syn podruha Šimona Lišáka a Marianny, dcery sedláka Vojtěcha Pistra z Lipnice (?). Kmotry byli sedlák Jiří Novotný z Hrdějovic a jeho žena Kateřina."
+ },
+ "hosin_umrti_jan_lisak_1802": {
+  "orig": "[1802] den 2. Septem. – 9 d[itto] – Jan Syn Šimona Lißáka, Podruha z Hrdějic – 1 [katol.] – 1 [muž.] – ¼ Léta – Na Psotnjk – pochowawal Jan Kratochwjl, Kaplan",
+  "cs": "2. září 1802 zemřel v Hrdějovicích v domě čp. 9 čtvrt roku starý Jan, syn podruha Šimona Lišáka, na psotník (křeče kojenců). Pohřbil ho kaplan Jan Kratochvíl."
+ },
+ "hosin_krest_tomas_lisak_1803": {
+  "orig": "[1803] den 21. Decemb. – 9 d[itto] [Hrdějice] – Tomáš – 1 [katol.] – 1 [chlapec] – 1 [manželský] – [Otec] Šimon Lišák, podruh z Hrdějic – [Matka] [přeškrtnuto: Jiřj N…, Sedlák z Hrdějic] Marianna, dcera † (?) Wogtěcha Pfistra (?) z Lipnic (?), Sedláka – [Kmotři] Jiřj Nowotny, Sedlák z Hrdějic, Kateřina Manž[elka] jeho – [kněz] Jan Krat[ochwjl] – [bába] Weronyka […] (?)",
+  "cs": "21. prosince 1803 se v Hrdějovicích v domě čp. 9 narodil a byl pokřtěn Tomáš, manželský syn podruha Šimona Lišáka a Marianny, dcery sedláka Vojtěcha Pistra z Lipnice (?). Za kmotry mu šli sedlák Jiří Novotný z Hrdějovic a jeho žena Kateřina – titíž jako o rok a půl dřív jeho bratru Janovi."
+ },
+ "hosin_umrti_marianna_lisakova_1806": {
+  "orig": "[1806] den 11. Octobr. – 30 (?) d[itto] – Marianna Manž[elka] Martina Lißáka, Podruha z Hrdějic – 1 [katol.] – 1 [žen.] – 69 Let – Na Krwotok – Jan Strgan (?), Kaplan – d[itt]o",
+  "cs": "11. října 1806 zemřela v Hrdějovicích Marianna, manželka podruha Martina Lišáka, v 69 letech na krvácení („krvotok“). Pohřbil ji kaplan Jan Strgan (?)."
+ },
+ "hosin_umrti_katerina_lisakova_1819": {
+  "orig": "[1819] den 20./22. Januarij – 6 d[itto] [další místní určení čteno nejistě] – Kateřina dcera po † Martinowi Lißákowi, bywalym Podruhu ze wsy K…ic (?) – 1 [katol.] – 1 [žen.] – 2 Léta […] – Na Otok po Spálence – Jan […] (?), Kaplan […], t. č. Administrator (?)",
+  "cs": "20. ledna 1819 zemřela v Hrdějovicích dvouletá Kateřina, dcera zesnulého Martina Lišáka, bývalého podruha ze vsi K…ic (?), na otok po spále; pohřbena byla 22. ledna."
  }
 }

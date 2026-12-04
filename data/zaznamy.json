@@ -2636,7 +2636,7 @@
   "druh": "O",
   "datum": "7. 7. 1807",
   "nazev": "Druhý sňatek Martina Lišáka, vdovce, s Mariannou Zoubkovou, Hrdějovice",
-  "shrnuti": "Oddáni 7. 7. 1807 v Hosíně, oddíl Hrdějovice (O kn. 15, str. 7 = sn. 37, poslední zápis strany), dům čp. 21: ženich Martin Lišák, podruh z Hrdějic (Hrdějovic) čp. 21, katolík, vdovec, věk čteme 45 (?) – první číslice je nejistá, mohlo by to být i 65; nevěsta Marianna, „pozůstalá dcera po † Václavovi Zoubkovi (?), podruhu z Hrdějic čp. 7“, 28 let, svobodná (index kn. 25 ji vede jako „Mariana Zoubková, Václava, podr. z Hrdějic č. 7“). Svědci Pavel Lakmayer, kantor (učitel) v Hosíně, a Jakub Gabl… (?), kostelník. Martin Lišák je v Hrdějovicích jediný toho jména (1800 „podruh z Hrdějic“, otec Šimona Lišáka, č. 312) – byl tedy už vdovec a jeho první žena Marianna Pandlová (?) zemřela před červencem 1807. Věk 45 by znamenal narození asi 1762, což se špatně snáší se synem Šimonem (* asi 1775) i vnukem 1800 – pravděpodobnější je čtení 65 (* asi 1742), nebo písař věk podhodnotil.",
+  "shrnuti": "Oddáni 7. 7. 1807 v Hosíně, oddíl Hrdějovice (O kn. 15, str. 7 = sn. 37, poslední zápis strany), dům čp. 21: ženich Martin Lišák, podruh z Hrdějic (Hrdějovic) čp. 21, katolík, vdovec, věk čteme 45 (?) – první číslice je nejistá, mohlo by to být i 65; nevěsta Marianna, „pozůstalá dcera po † Václavovi Zoubkovi (?), podruhu z Hrdějic čp. 7“, 28 let, svobodná (index kn. 25 ji vede jako „Mariana Zoubková, Václava, podr. z Hrdějic č. 7“). Svědci Pavel Lakmayer, kantor (učitel) v Hosíně, a Jakub Gabl… (?), kostelník. Martin Lišák je v Hrdějovicích jediný toho jména (1800 „podruh z Hrdějic“, otec Šimona Lišáka, č. 312). Jeho první žena Marianna zemřela 11. 10. 1806 v 69 letech (Z kn. 20, sn. 69) – to podporuje čtení věku 65 (* asi 1742); 45 (* asi 1762) se špatně snáší se synem Šimonem (* asi 1775) i vnukem 1800.",
   "odkaz": "https://digi.ceskearchivy.cz/3865/37/1350/2450/100/0"
  },
  {
@@ -3028,5 +3028,55 @@
   "odkaz": "https://digi.ceskearchivy.cz/8104/214/2450/1779/100/0",
   "svazek": "trebon_8104",
   "druh": "N"
+ },
+ {
+  "klic": "hosin_krest_jan_lisak_1802",
+  "svazek": "trebon_3859",
+  "snimek": 112,
+  "druh": "N",
+  "datum": "21. 6. 1802",
+  "nazev": "Křest Jana Křtitele Lišáka, Hrdějovice čp. 9",
+  "shrnuti": "Narozen (pokřtěn) 21. 6. 1802 v Hrdějovicích čp. 9 (fara Hosín; N Hosín kn. 9, sn. 112, oddíl Hrdějovice 1802, str. 23). Jan Křtitel, katolík, chlapec, manželský. Otec Šimon Lišák, podruh z Hrdějic; matka Marianna, dcera † (?) Vojtěcha Pistra (psáno Pfistra ?), sedláka z Lipnice (?). Kmotři Jiří Novotný, sedlák z Hrdějic, a jeho manželka Kateřina (podepsána křížky). Nejstarší známé dítě Šimona Lišáka a Marianny Pistrové, starší bratr Tomáše Lišáka (č. 78); zemřel 2. 9. 1802 ve čtvrt roce.",
+  "odkaz": "https://digi.ceskearchivy.cz/3859/112/2300/1020/75/0"
+ },
+ {
+  "klic": "hosin_umrti_jan_lisak_1802",
+  "svazek": "trebon_3870",
+  "snimek": 65,
+  "druh": "Z",
+  "datum": "2. 9. 1802",
+  "nazev": "Úmrtí Jana Lišáka, syna Šimona, Hrdějovice čp. 9",
+  "shrnuti": "Zemřel 2. 9. 1802 v Hrdějovicích čp. 9 (Z Hosín kn. 20, sn. 65, oddíl Hrdějovice 1802) Jan, syn Šimona Lišáka (psáno „Lißáka“), podruha z Hrdějic; katolík, chlapec, ¼ roku, „na psotník“ (křeče kojenců). Pohřbil Jan Kratochvíl, kaplan. Starší bratr Tomáše Lišáka (č. 78), pokřtěný 21. 6. 1802.",
+  "odkaz": "https://digi.ceskearchivy.cz/3870/65/2300/1621/70/0"
+ },
+ {
+  "klic": "hosin_krest_tomas_lisak_1803",
+  "svazek": "trebon_3859",
+  "snimek": 114,
+  "druh": "N",
+  "datum": "21. 12. 1803",
+  "nazev": "Křest Tomáše Lišáka, Hrdějovice čp. 9",
+  "shrnuti": "Narozen (pokřtěn) 21. 12. 1803 v Hrdějovicích čp. 9 (fara Hosín; N Hosín kn. 9, sn. 114, oddíl Hrdějovice 1803, str. 25, předposlední zápis roku). Tomáš, katolík, chlapec, manželský. Otec Šimon Lišák, podruh z Hrdějic; matka Marianna, dcera † (?) Vojtěcha Pistra (psáno Pfistra ?) z Lipnice (?), sedláka (nad ní přeškrtnutý omylem začatý zápis kmotra). Kmotři Jiří Novotný, sedlák z Hrdějic, a jeho manželka Kateřina – titíž jako u bratra Jana 1802; kněz Jan Krat[ochvíl], kaplan; bába Veronika […] (?). Tomáš Lišák (č. 78): rodiče, ves i podruží sedí se sňatkem 1837 („syn Šimona Lišáka, podruha z Hrdějic, a Marie Pistrové“). Ve sňatku je mu zapsáno 37 let, podle křtu mu bylo necelých 34. Jiný Tomáš se Šimonovi v Hrdějovicích 1799–1820 nenarodil a v knize zemřelých Hrdějovic 1803–1824 Tomáš Lišák není.",
+  "odkaz": "https://digi.ceskearchivy.cz/3859/114/2250/2330/75/0"
+ },
+ {
+  "klic": "hosin_umrti_marianna_lisakova_1806",
+  "svazek": "trebon_3870",
+  "snimek": 69,
+  "druh": "Z",
+  "datum": "11. 10. 1806",
+  "nazev": "Úmrtí Marianny, první ženy Martina Lišáka, Hrdějovice",
+  "shrnuti": "Zemřela 11. 10. 1806 v Hrdějovicích čp. 30 (?) (Z Hosín kn. 20, sn. 69, oddíl Hrdějovice 1806) Marianna, manželka Martina Lišáka (psáno „Lißáka“), podruha z Hrdějic; katolička, ženského pohlaví, 69 let, „na krvotok“ (krvácení). Pohřbil Jan Strgan (?), kaplan. Rodné příjmení ani rodiče zápis neuvádí. Martin Lišák (č. 312) se 7. 7. 1807 oženil podruhé jako vdovec, je to tedy jeho první žena; že jde o Šimonovu matku Mariannu Pandlovou (?) (č. 313) z křtů vnoučat 1812 a 1815, je pravděpodobné – jiná Martinova žena před rokem 1807 známá není. Věk 69 (→ * asi 1737) podporuje čtení, že Martinovi bylo při druhém sňatku 65, ne 45.",
+  "odkaz": "https://digi.ceskearchivy.cz/3870/69/2300/1221/70/0"
+ },
+ {
+  "klic": "hosin_umrti_katerina_lisakova_1819",
+  "svazek": "trebon_3870",
+  "snimek": 80,
+  "druh": "Z",
+  "datum": "20. 1. 1819",
+  "nazev": "Úmrtí Kateřiny, dcery † Martina Lišáka, Hrdějovice",
+  "shrnuti": "Zemřela 20. 1. 1819 (pohřbena 22. 1.) v Hrdějovicích (Z Hosín kn. 20, sn. 80, oddíl Hrdějovice 1819; dům „6“ s dalším místním určením, které čteme nejistě). Kateřina, „dcera po † Martinovi Lišákovi (psáno Lißákowi), bývalém podruhu ze vsi K…ic (?)“; katolička, děvče, 2 roky, „na otok po spálence“ (vodnatelnost po spále). Pohřbil Jan […] (?), kaplan a t. č. administrátor (?). Martin Lišák (č. 312) tedy v lednu 1819 už nežil, dcera se mu narodila asi 1816 – nejspíš z druhého manželství s Mariannou Zoubkovou (1807). Jméno vsi čteme Komařic (?) nebo Krumanic (?); ve křtech vnoučat 1812 a 1815 je Martin „podruh z Křenovic (?), panství Krumlovské“ – může jít o tutéž ves. Martinovo vlastní úmrtí v oddílu Hrdějovice 1807–1824 není.",
+  "odkaz": "https://digi.ceskearchivy.cz/3870/80/2300/1216/70/0"
  }
 ]

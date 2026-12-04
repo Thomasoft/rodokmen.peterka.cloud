@@ -4,6 +4,17 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 123 (4./5. 12. v noci) – našel se křest Tomáše Lišáka (* 21. 12. 1803) a víme, kdy zemřel jeho děda Martin:**
+  - **Tomáš Lišák (č. 78)**, otec Marie Lišákové, se narodil **21. 12. 1803 v Hrdějovicích čp. 9** (Hosín N kn. 9,
+    sn. 114). Hledali jsme ho kolem roku 1800, protože mu při svatbě 1837 písař zapsal 37 let – ve skutečnosti mu
+    bylo necelých 34. Rok a půl před ním se v tomtéž domě narodil **bratr Jan Křtitel (21. 6. 1802)**, který zemřel
+    ve čtvrt roce na psotník. Šimon Lišák a Marianna Pistrová tedy byli svoji už nejpozději 1801.
+  - **Martin Lišák (č. 312), Tomášův děda:** jeho první žena **Marianna zemřela 11. 10. 1806 v 69 letech**
+    (pravděpodobně Šimonova matka, č. 313). V lednu 1819 zemřela Martinova dvouletá dcera Kateřina z druhého
+    manželství a farář ji zapsal jako „dceru po † Martinovi, bývalém podruhu ze vsi K…ic (?)“. **Martin tedy zemřel
+    asi 1816–1818**, ale ne v Hrdějovicích. Ves zatím čteme nejistě (Komařice ? / Křenovice ?).
+  - Prošlo se s dokladem: kniha zemřelých Hrdějovic 1799–1824 celá a kniha narozených Hrdějovic IV/1801 – II/1804.
+    Tím jsou narození v Hrdějovicích 1799–1820 kompletní.
 - **Kolo 122 (4./5. 12. v noci) – matka Jakuba Kadlece: nejspíš Anna Michalová, čtyři noví předci v 9. generaci:**
   - Prošel jsem celé Bohunice v knize narozených Týn 1819–1831. Vojtěchu Kadlecovi se v čp. 19 narodili ještě
     **Matěj (1820), Marianna (1822), Anna (1825) a Václav (1827)**. U všech je matkou **Anna, dcera Matěje
@@ -383,7 +394,10 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci):** 177 osob, 303 zápisů, 69 svazků, deník ř. 1–123;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci):** 177 osob, 308 zápisů, 69 svazků, deník ř. 1–124;
+  - **Lišákovi (kolo 123, ř. 124):** křest Tomáše 21. 12. 1803 nalezen; Martin Lišák † asi 1816–1818 mimo
+    Hrdějovice („bývalý podruh ze vsi K…ic (?)“ – ztotožnit ves: Komařice ? Křenovice ? – a hledat tam jeho úmrtí
+    a Šimonův křest asi 1775); sňatek Šimon × Marianna Pistrová před 1802 (ne v Hosíně) → fara nevěsty (Lipnice ?).
   - **Kadlecovi/Valhodovi z Dubu (kola 117–122, ř. 118–123) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
     asi 26. 7. 1871 (poznámka u křtu; není v Dubu XI/1869 – II/1873 ani v Týně O kn. 27 – str. 29 je Václav Kadlec
     ze Smilovic × Marie Volfová) → zkusit fary okolo Dubu (Volyně, Strunkovice, Vlachovo Březí, Prachatice) nebo
@@ -733,7 +747,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Lišákové (* 1840) × Matěj Nimburský 9. 11. 1858** (Tomáš svolil třemi křížky – v 11/1858 žil); křest 1800
     nemanž. Matěje, vnuka Martina Lišáka, v Hrdějovicích. Libníč má digitalizováno a **s dobrovolnickým rejstříkem**
     i Libníč N kn. 1 (id 5218, bez rejstříku), O kn. 3 (5220), Z kn. 4 (5221), Hůry N kn. 10 (5227), Z kn. 12 (5229).
-  1. **Křest Tomáše Lišáka (asi XI/1799 – XI/1800):** v Hrdějovicích VII/1799 – IV/1801 není (s dokladem), v Lipí
+  1. **Hotovo ř. 124: křest Tomáše 21. 12. 1803 Hrdějovice čp. 9 (Hosín N kn. 9 sn. 114).** Původně: **Křest Tomáše Lišáka (asi XI/1799 – XI/1800):** v Hrdějovicích VII/1799 – IV/1801 není (s dokladem), v Lipí
      a Křenovicích (fara Dubné) Lišákové nejsou. Zbývá: **sňatek Šimon Lišák × Marianna Pistrová** (asi 1799 – 1806;
      Hosín O kniha – zjistit id; nebo fara nevěsty „Lipnice (?) čp. 8, panství Krumlovské“ – ztotožnit ves).
      **Ř. 110:** v Hosíně 1785–1824 se Šimon neoženil (index oddaných kn. 25, L s dokladem; O kn. 15 = id 3865);
