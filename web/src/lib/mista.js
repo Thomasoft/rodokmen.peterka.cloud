@@ -24,6 +24,8 @@ export function residences(p) {
   const out = new Map();
   for (const f of p.facts) {
     if (f.startsWith('×')) continue;
+    // úmrtí v nemocnici není bydliště (děda Stanislav žil v Olešníku, zemřel v budějovické nemocnici)
+    if (f.startsWith('†') && /nemocnic|porodnic/.test(f)) continue;
     // výskyty obcí v textu; „Borku u Českých Budějovic“ – obec za „u …“ je jen upřesnění, ne bydliště
     const hits = [];
     for (const [name, re] of mista) {
