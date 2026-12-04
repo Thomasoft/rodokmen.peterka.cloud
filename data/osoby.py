@@ -1373,25 +1373,59 @@ P = {
                   "je ve všech zápisech špatně čitelné – začíná na „Šr…“ (1828 snad „Šrámovy“); jednou (1827, křest "
                   "vnuka Františka Xavera) snad omylem „Dorota“. Ve sňatku syna Josefa 1825 ji snad jmenuje pozdější "
                   "vpisek přes zápis („a matky … Anny rozené Šr…“ ?) – čtení nejisté."),
-    99: dict(n="Dorota Sedláčková", y="† před 1831", st="doc",
-             f=["rozená Sedláčková z Černívska, panství Drahenice (křest dcery Anny 1801)",
+    99: dict(n="Dorota Sedláčková", y="1771 (?) – 1829", st="doc",
+             f=["nejspíš * 26. 2. 1771 Černívsko (křest v Pohoří), dcera mlynáře Václava Sedláčka a Doroty roz. Kochové (č. 198, 199)",
+                "rozená Sedláčková z Černívska, panství Drahenice (křest dcery Anny 1801)",
                 "domkářka v Hošovicích, nejspíš čp. 29 (1824, 1825, 1826, 1828)",
                 "matka nemanželské dcery Anny (č. 49) – „dcera z levého lože“ (1826)",
                 "děti (obě nemanželské): Jan Kilián (* 9. 12. 1796 Černívsko, otec Josef … ; nejspíš × 26. 10. 1824 Kateřina z Chobotu), Anna (* 4. 11. 1801 Černívsko čp. 1, č. 49)",
                 "1. 4. 1821 se dceři Anně v Hošovicích čp. 29 narodil syn Josef (otec Josef Češka)",
                 "povolila sňatek synu Janovi (1824) i dceři Anně (11. 10. 1825)",
-                "žila ještě 21. 9. 1828 (křest vnuka Václava)", "† před jarem 1831 (křest vnučky Anny)"],
-             r=["pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825", "cernivsko_snatek_jan_sedlacek_1824", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_josef_ceska_1821", "cernivsko_krest_anna_sedlackova_1801", "cernivsko_krest_jan_kilian_1796"],
+                "žila ještě 21. 9. 1828 (křest vnuka Václava)",
+                "† 26. 10. 1829 Hošovice čp. 29, 60 let, dušnost; zapsána jako „dcera Martina Sedláčka, mlynáře z Černíska“ (Martin byl nejspíš její bratr)"],
+             r=["pohori_krest_jan_ceska_1838", "cernivsko_krest_vaclav_ceska_1865", "pohori_krest_marie_ceskova_1826", "pohori_krest_vaclav_ceska_1828", "pohori_krest_anna_ceskova_1831", "cernivsko_snatek_josef_ceska_anna_sedlackova_1825", "cernivsko_snatek_jan_sedlacek_1824", "cernivsko_snatek_jan_ceska_marie_manaskova_1864", "cernivsko_krest_josef_ceska_1821", "cernivsko_krest_anna_sedlackova_1801", "cernivsko_krest_jan_kilian_1796",
+                "cernivsko_umrti_dorota_sedlackova_1829", "pohori_krest_dorota_sedlackova_1771"],
              note="Matka Anny Sedláčkové (č. 49); podle křtu vnuka Jana 1838 („Anna, dcera po † Dorotě Sedláčkové "
                   "z Černíska, panství Drahenického“). Otce Anny žádný zápis neuvádí, protože se Anna narodila mimo "
                   "manželství: křest vnučky Marie 1826 píše „Anna, dcera z levého lože Doroty rozené Sedláčkovy "
                   "z Hošovic“. V letech 1824–1828 žila jako domkářka v Hošovicích (sousední ves Černívska, stejná "
                   "fara), z domku čp. 29 se 1824 ženil syn Jan (otec rovněž neuveden) a 1825 vdávala dcera Anna; "
-                  "oběma dávala svolení jen matka. Na jaře 1831 už nežila. Její jméno se omylem objevilo i při křtu pravnuka Václava 1865, kde "
+                  "oběma dávala svolení jen matka. Zemřela 26. 10. 1829 v Hošovicích čp. 29 v 60 letech na dušnost "
+                  "(Černívsko Z kn. 10, sn. 63). Její jméno se omylem objevilo i při křtu pravnuka Václava 1865, kde "
                   "je zapsána jako Janova matka. Obě děti se narodily v Černívsku: Jan Kilián 9. 12. 1796 (otec zapsán "
                   "Josef … z Černívska, příjmení nečteme) a Anna 4. 11. 1801 v čp. 1 (otec neuveden); kmotry byli "
-                  "u obou nejspíš tíž Jakub a Anna. V Černívsku tehdy žily i rodiny mlynářů Sedláčků (Martin, Matěj) – "
-                  "jestli z nich Dorota pocházela, nevíme (deník ř. 95)."),
+                  "u obou nejspíš tíž Jakub a Anna. Úmrtní zápis 1829 ji nazývá „dcerou Martina Sedláčka, mlynáře "
+                  "z Černíska“. V rejstříku narozených Pohoří 1754–1781 je ale z Černívska jediná Dorota Sedláčková: "
+                  "26. 2. 1771, dcera mlynáře Václava Sedláčka a Doroty (č. 198, 199). Martin Sedláček se týmž rodičům "
+                  "narodil 1766 – byl tedy nejspíš Dorotin starší bratr, pozdější mlynář, a písař roku 1829 zapsal "
+                  "jeho jméno místo otcova. Věk sedí přibližně (při úmrtí zapsáno 60 let, podle křtu 58). Proto je "
+                  "křest 1771 a s ním i rodiče jen pravděpodobný (deník ř. 95, 101)."),
+    198: dict(n="Václav Sedláček", y="? – po 1773", st="prob",
+              f=["mlynář v Černívsku („z Černiska, mlynář“, „Molitor ex Černisko“), poddaný panství Drahenice (křty dětí 1755–1773)",
+                 "mlýn nejspíš Černívsko čp. 7 (křest dcery Ludmily 1773)",
+                 "manželka Dorota roz. Kochová (č. 199)",
+                 "děti (Pohoří kn. 4): Kateřina (* 26. 5. 1755), Alžběta (* 19. 11. 1763), Martin (* 2. 11. 1766), Matěj (* 24. 2. 1769), Dorota (* 26. 2. 1771, č. 99), Ludmila (* 29. 6. 1773); podle rejstříku nejspíš i Daniel (1757), Marie Magdalena (1759) a Barbora (1761) – neověřeno",
+                 "19. 1. 1768 svědkem při křtu v Hošovicích („Václav Sedláček z Černíska“)"],
+              r=["pohori_krest_katerina_sedlackova_1755", "pohori_krest_alzbeta_sedlackova_1763", "pohori_krest_martin_sedlacek_1766",
+                 "pohori_krest_matej_sedlacek_1769", "pohori_krest_dorota_sedlackova_1771", "pohori_krest_ludmila_sedlackova_1773"],
+              note="Nejspíš otec Doroty Sedláčkové (č. 99) – pravděpodobné, ne jisté: Dorotin úmrtní zápis 1829 jmenuje "
+                   "jako otce Martina Sedláčka, mlynáře z Černíska, ale Martin byl podle křtu 1766 Václavův syn. Václav "
+                   "mlel v Černívsku nejméně od roku 1755, kdy se mu narodila dcera Kateřina; kmotry dětí 1763–1773 "
+                   "byli stále tíž sousedé – Magdalena Zajíčková z Uzenic, Prokopcovi z Nového Mlýna a Jiří Patta "
+                   "z Pohoří, sám mlynář. Při křtu Ludmily 1773 farář zapsal i číslo domu (Černívsko čp. 7) a rodné "
+                   "jméno manželky. Narodil se nejspíš kolem roku 1730; sňatek (asi 1754) by byl v knize Pohoří kn. 3 "
+                   "(1721–1770), úmrtí po roce 1773 v Pohoří kn. 4 nebo Černívsku. Mlýn po něm nejspíš převzal syn "
+                   "Martin (deník ř. 95, 101)."),
+    199: dict(n="Dorota Kochová", y="? – po 1773", st="prob",
+              f=["rozená Kochová („Dorothea uxor nata Koch“, křest dcery Ludmily 1773)",
+                 "manželka mlynáře Václava Sedláčka v Černívsku (č. 198), poddaná panství Drahenice",
+                 "děti 1755–1773 (u č. 198), mezi nimi Dorota (č. 99, * 1771)"],
+              r=["pohori_krest_katerina_sedlackova_1755", "pohori_krest_alzbeta_sedlackova_1763", "pohori_krest_martin_sedlacek_1766",
+                 "pohori_krest_matej_sedlacek_1769", "pohori_krest_dorota_sedlackova_1771", "pohori_krest_ludmila_sedlackova_1773"],
+              note="Nejspíš matka Doroty Sedláčkové (č. 99) – pravděpodobné ze stejných důvodů jako u manžela (č. 198). "
+                   "Ve všech křtech je jen „Dorota“, rodné jméno Kochová uvádí jediný zápis (Ludmila 1773). Pokud "
+                   "Kateřina 1755 byla jejím prvním dítětem a Ludmila 1773 posledním, narodila se kolem roku 1730–1735 "
+                   "(deník ř. 101)."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
@@ -1667,6 +1701,30 @@ SIDE = [
            "z Černívska (příjmení nečteme), kmotři tíž jako u Anny 1801. Podle věku 25 let ve sňatku by se ale "
            "narodil až asi 1799 – ztotožnění je pravděpodobné, ne jisté.",
          r=["cernivsko_snatek_jan_sedlacek_1824", "cernivsko_krest_jan_kilian_1796"]),
+    dict(k=99, n="Kateřina Sedláčková (* 1755)",
+         t="Nejstarší známá sestra praprapraprababičky Doroty Sedláčkové – narodila se 26. 5. 1755 v Černívsku "
+           "mlynáři Václavu Sedláčkovi a Dorotě, o 16 let dřív než Dorota. Další osud nezjištěn.",
+         r=["pohori_krest_katerina_sedlackova_1755"]),
+    dict(k=99, n="Alžběta Sedláčková (* 1763)",
+         t="Starší sestra praprapraprababičky Doroty Sedláčkové – narodila se 19. 11. 1763 v Černívsku mlynáři Václavu "
+           "Sedláčkovi a Dorotě. Další osud nezjištěn.",
+         r=["pohori_krest_alzbeta_sedlackova_1763"]),
+    dict(k=99, n="Martin Sedláček (* 1766)",
+         t="Starší bratr praprapraprababičky Doroty Sedláčkové – narodil se 2. 11. 1766 v Černívsku mlynáři Václavu "
+           "Sedláčkovi a Dorotě. Nejspíš je to pozdější mlynář Martin Sedláček z Černívska (syn Jan 1793 s Dorotou "
+           "Kůnovou (?), dcera Anna 1807 s Josefou). Když Dorota 1829 zemřela, farář ji zapsal jako „dceru Martina "
+           "Sedláčka, mlynáře z Černíska“ – nejspíš si spletl bratra s otcem.",
+         r=["pohori_krest_martin_sedlacek_1766"]),
+    dict(k=99, n="Matěj Sedláček (* 1769)",
+         t="Starší bratr praprapraprababičky Doroty Sedláčkové – narodil se 24. 2. 1769 (?) v Černívsku mlynáři "
+           "Václavu Sedláčkovi a Dorotě, pokřtěn 25. 2. v Pohoří. Možná pozdější Matěj Sedláček z Černívska, otec "
+           "Anny (1805) – nedoloženo.",
+         r=["pohori_krest_matej_sedlacek_1769"]),
+    dict(k=99, n="Ludmila Sedláčková (* 1773)",
+         t="Mladší sestra praprapraprababičky Doroty Sedláčkové – narodila se v červnu 1773 v Černívsku čp. 7, "
+           "pokřtěna 29. 6. 1773 v Pohoří. Při jejím křtu farář jako jediný zapsal rodné jméno matky: Dorota rozená "
+           "Kochová. Další osud nezjištěn.",
+         r=["pohori_krest_ludmila_sedlackova_1773"]),
     dict(k=57, n="Marie Maňásková (* 1836)",
          t="Starší sestra prapraprababičky Marie Maňáskové – narodila se 8. 1. 1836 v Uzeničkách čp. 19 ševci "
            "Matěji Maňáskovi a Kateřině. Zemřela už 12. 1. 1836, pět dní stará, na psotník (křeče malých dětí). "

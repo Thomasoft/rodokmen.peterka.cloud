@@ -271,3 +271,12 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   na začátku oddílu vynechali – právě tam bylo hledané úmrtí (1809). Návrh do `metodika.md`: když se úmrtí nenajde,
   zkontroluj v deníku, jestli prošlý úsek opravdu začíná na **začátku oddílu obce** a navazuje na předchozí knihu
   (tady Z kn. 9 končila 1/1807, Z kn. 10 začínala 7/1807 na sn. 29). Zapisovat do deníku i rozsah let, nejen snímky.
+- **Kolo 101 (4. 12. 2026) – „úmrtní zápis zaměnil otce za bratra“:** zápis 1829 uvedl u 60leté ženy jako otce
+  „Martina Sedláčka, mlynáře“, rejstřík křtů měl ale jedinou Dorotu z obce – dceru mlynáře Václava; Martin byl
+  podle křtu její bratr (pozdější mlynář). Návrh do `metodika.md` (spojování záznamů): u starých lidí v úmrtních
+  zápisech kolem 1830 bývá jméno otce odvozené od toho, koho farář znal (dědic usedlosti/řemesla) – ověřit křtem
+  a projít v rejstříku **všechny děti téže rodiny** (stejní kmotři po léta = stejná domácnost, silný doklad);
+  osobu pak vést `prob` s vysvětlením. Technicky: rejstřík kn. 15 v Pohoří kolem 1766–1769 odkazuje na **stará**
+  čísla stran (o 1 vyšší než nová), jinde na nová – před závěrem „na stránce není“ zkontrolovat i sousední stranu
+  (tady 1768 „str. 210“ = nová 209 na předchozím snímku). Při prohlížení DigiArchivu navigace na `/6549/110`
+  zobrazila stejný obraz jako `/6549/109` – číslo snímku ověřovat podle razítka v rohu skenu.

@@ -73,7 +73,7 @@ Václava šel tehdy za svědka Tomáš Češka z Vejšic, další z Josefových 
 rodiče, domkář [Martin Češka](/osoba/martin-ceska/) a jeho žena Anna ze Svučic.
 Cestou se vyjasnila i malá záhada. Když se v roce 1865 v Uzeničkách u Blatné narodil Janův syn
 [Václav](/osoba/vaclav-ceska-1865/), farář zapsal jako Janovu matku „Dorotu Sedláčkovou“. Janův vlastní křest
-ale říká, že jeho maminka Anna byla dcerou [Doroty Sedláčkové](/osoba/dorota-sedlackova/) z Černívska – farář
+ale říká, že jeho maminka Anna byla dcerou [Doroty Sedláčkové](/osoba/dorota-sedlackova-1771/) z Černívska – farář
 tedy jen zaměnil matku s babičkou. Václavova maminka [Marie Maňásková](/osoba/marie-manaskova-1837/) byla dcera ševce
 [Matěje Maňáska](/osoba/matej-manasek-1801/) z Uzeniček čp. 19. Jan si ji vzal 1. února 1864 v Černívsku a týž farář
 tam Janovu matku zapsal také jako Dorotu. Jak obě větve Češků vedou ke stejnému páru, ukáže ve
@@ -83,8 +83,8 @@ tam Janovu matku zapsal také jako Dorotu. Jak obě větve Češků vedou ke ste
 Proč u [Anny Sedláčkové](/osoba/anna-sedlackova-1801/) žádný zápis neuvádí otce? Odpověď dal křest její dcery
 Marie na jaře 1826 ve Svučicích čp. 40. Farář tam o Anně napsal, že je „dcera z levého lože Doroty rozené
 Sedláčkovy z Hošovic“ – tak se tehdy říkalo dítěti narozenému mimo manželství. Její maminka
-[Dorota Sedláčková](/osoba/dorota-sedlackova/) žila ještě v roce 1828 jako domkářka v Hošovicích, sousední vsi
-Černívska, a zemřela před jarem 1831. Křest syna [Václava](/osoba/vaclav-ceska-1828/) z 21. září 1828 ukázal i to,
+[Dorota Sedláčková](/osoba/dorota-sedlackova-1771/) žila jako domkářka v Hošovicích čp. 29, sousední vsi
+Černívska, a tam také 26. října 1829 zemřela. Křest syna [Václava](/osoba/vaclav-ceska-1828/) z 21. září 1828 ukázal i to,
 kdy zemřeli Josefovi rodiče: babička Anna ze Svučic už tehdy nežila, dědeček [Martin](/osoba/martin-ceska/) ano –
 zemřel až během dalších dvou let. Josef a Anna měli nejméně šest dětí: Josefa (1821), Marii (1826),
 Václava (1828), Annu (1831), Jana (1838) a Tomáše. Dcera Anna se podle pozdějšího přípisku u svého křtu
@@ -93,13 +93,26 @@ dožila 87 let. Anna sama se narodila 4. listopadu 1801 v Černívsku čp. 1 –
 v Černívsku v prosinci 1796, přišel na svět „kromě manželství“ – u něj je jako otec zapsán jakýsi Josef
 z Černívska, jehož příjmení se nedá přečíst.
 
+## Mlynářova dcera
+Odkud byla sama Dorota? Když 26. října 1829 v Hošovicích zemřela, farář ji zapsal jako „dceru Martina Sedláčka,
+mlynáře z Černíska“. V rejstříku křtů fary Pohoří, kam Černívsko tehdy patřilo, je ale jediná Dorota Sedláčková
+z Černívska – pokřtěná 26. února 1771 jako dcera mlynáře [Václava Sedláčka](/osoba/vaclav-sedlacek/) a jeho ženy
+[Doroty](/osoba/dorota-kochova/). A Martin? Tomu se narodil syn Martin v listopadu 1766 – Dorotin starší bratr,
+který po otci nejspíš převzal mlýn. Farář v roce 1829 tak zřejmě zapsal toho mlynáře Sedláčka, kterého znal.
+Václav a Dorota měli dětí nejméně šest, spíš devět, zhruba po dvou letech: Kateřinu (1755),
+Alžbětu (1763), Martina (1766), Matěje (1769), Dorotu (1771) a Ludmilu (1773), podle rejstříku nejspíš i
+Daniela, Marii Magdalenu a Barboru. Za kmotry si brali stále tytéž sousedy – Magdalenu Zajíčkovou z Uzenic,
+Prokopcovy z Nového Mlýna a mlynáře Jiřího Pattu (?) z Pohoří. Teprve při křtu nejmladší Ludmily zapsal farář
+i číslo domu, Černívsko čp. 7, a to, že se maminka za svobodna jmenovala Kochová. Dorota tedy vyrostla ve mlýně,
+ale dožila jako domkářka v sousední vsi, kde sama, bez manžela, vychovala své dvě děti.
+
 ## Svatba s povolením pluku
 Kde se [Josef Češka](/osoba/josef-ceska-1796/) a [Anna Sedláčková](/osoba/anna-sedlackova-1801/) vzali, dlouho
 nebylo jasné – v Pohoří, kam patřily Svučice, jejich sňatek není. Našel se ve faře nevěsty v Černívsku:
 11. října 1825. Josefovi bylo 29 let a sloužil u vojska, a tak mu nestačilo svolení otce
 [Martina](/osoba/martin-ceska/) – potřeboval i povolení pluku, vydané 27. července 1825. Za Annu z Hošovic
 čp. 29 (zapsali jí 21 let, ve skutečnosti jí bylo skoro 24) dávala svolení jen maminka
-[Dorota](/osoba/dorota-sedlackova/). Ze stejného domku se o rok dřív, 26. října 1824, ženil Jan, další Dorotin
+[Dorota](/osoba/dorota-sedlackova-1771/). Ze stejného domku se o rok dřív, 26. října 1824, ženil Jan, další Dorotin
 syn – nejspíš Annin starší bratr, také bez zapsaného otce.
 Svatba ale nebyla začátkem rodiny. Už 1. dubna 1821 se Anně v Hošovicích čp. 29 narodil syn Josef. Farář ho
 zapsal jako nemanželského, ale do kolonky otce napsal „Josef Češka“, voják, a připsal latinsky, že se otec

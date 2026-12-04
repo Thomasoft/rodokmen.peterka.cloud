@@ -4,6 +4,16 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 101 – odkud byla Dorota Sedláčková: z mlýna v Černívsku (fara Pohoří, křty 1755–1773):**
+  - Praprapraprababička **Dorota Sedláčková** (č. 99) zemřela **26. 10. 1829** v Hošovicích čp. 29, 60 let,
+    na dušnost. Farář ji zapsal jako „dceru Martina Sedláčka, mlynáře z Černíska“.
+  - V rejstříku křtů je ale z Černívska jediná Dorota Sedláčková: **26. 2. 1771**, dcera mlynáře **Václava
+    Sedláčka** a **Doroty rozené Kochové**. Martin byl jejich syn (* 1766) – Dorotin starší bratr a pozdější mlynář;
+    farář 1829 nejspíš zapsal bratra místo otce.
+  - **Noví předci 8. generace č. 198 Václav Sedláček** (mlynář, Černívsko čp. 7) **a č. 199 Dorota Kochová** – oba
+    jako pravděpodobní (kvůli rozporu Martin × Václav).
+  - **Dorotini sourozenci:** Kateřina 1755, Alžběta 1763, Martin 1766, Matěj 1769, Ludmila 1773 (podle rejstříku
+    nejspíš i Daniel 1757, Marie Magdalena 1759, Barbora 1761). Nová zajímavost „Mlynářova dcera“.
 - **Kolo 100 – úmrtí ševce Prokopa a první dítě v ševcovském domku (Černívsko, kniha zemřelých 1787–1808):**
   - **Prokop Maňásek** (č. 456) zemřel **17. 9. 1809** v Uzeničkách čp. 19, **74 let** (* asi 1735), na dušnost.
   - Josef a Barbora Maňáskovi měli ještě před Matějem dceru **Barboru** (* 15. 11. 1799, necelý rok po svatbě);
@@ -69,6 +79,10 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   vzal jako chybu faráře. Kdybys to chtěl ponechat jako nejisté, stačí říct.
 - **Č. 457 Barbora Prokopcová (?)** je ve stromu jako matka Josefa Maňáska jen „pravděpodobně“: doložená je jako
   žena jeho otce Prokopa v roce 1779 a nejspíš je to 96letá vdova † 1832. Kdybys raději nechal místo matky prázdné,
+  stačí říct.
+- **Č. 198 Václav Sedláček a č. 199 Dorota Kochová** (rodiče Doroty Sedláčkové, č. 99) jsou ve stromu jako
+  „pravděpodobní“: Dorotin úmrtní zápis 1829 uvádí otce Martina, křest 1771 Václava – Martin je podle křtu 1766
+  Václavův syn, tedy nejspíš Dorotin bratr. Kdybys chtěl rodiče vést jako jisté, nebo naopak místo nechat prázdné,
   stačí říct.
 
 ## Pro koho
@@ -187,7 +201,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 11. kolo):** 143 osob, 229 zápisů, 47 svazků, deník ř. 1–100;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 12. kolo):** 145 osob, 236 zápisů, 47 svazků, deník ř. 1–101;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
   - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
@@ -204,8 +218,12 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     × Josef Hr… 11/1799 (Černívsko O kn. 6 sn. 24, přečíst a zapsat); křest Vojtěcha Řeznohy (* asi 1782–1786, „z Lažan (?)“) a obec jeho otce č. 460; druhý sňatek Josefa
     Maňáska s Annou Karoch (?) z Drahenic (1828–1847, O kn. 7); v rejstříku Z kn. 11 (id 2620) ještě „Kateřina
     Maňásková, Uzeničky 1870“ a další Maňáskovi 1874–1894 (potomci Matějových bratrů?);
-    Sedláčkovi z Černívska – původ Doroty (č. 99; rozená Sedláčková, nejspíš z rodiny mlynářů
-    v Černívsku čp. 1?) a otec Jana Kiliána 1796 („Josef …“, N kn. 1 sn. 130 – zkusit přečíst);
+    Sedláčkovi z Černívska (kolo 101 hotovo, viz níže) – zbývá: sňatek Václava Sedláčka × Doroty Kochové (asi
+    1754, Pohoří kn. 3 NOZ 1721–1770, id asi 6548 – bez rejstříku sňatků, hledat v letech 1750–1755), úmrtí obou
+    po 1773 (Pohoří kn. 4 Z 1758–1784, Z kn. 12 1784–1807, Černívsko Z kn. 9 oddíl Černívsko), ověřit Daniela
+    1757 (kn. 4 str. 40), Marii Magdalenu 1759 (str. 64), Barboru 1761 (str. 107 ?); Martin Sedláček ml. × Dorota
+    Kůnová (?) – sňatek asi 1790–1793 (Černívsko O kn. 6, id 2615); otec Jana Kiliána 1796 („Josef …“, N kn. 1
+    sn. 130 – zkusit přečíst);
     Procházka × Šatavová (?) – Mirovice O kn. 12 neprošlé
     mezery fol. 1–12, ~50–55, 126–144, 154–159, 166–194, 196–209, nebo index kn. 23 S (sn. ~165–175) „Šatava“;
     ověřit faru „Hraštice (?)“ (křestní list Marie Procházkové 1881). Krákorovi/
@@ -216,6 +234,12 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     sňatek Jana Šimsy × Kateřiny Antoní asi 1820–1822 (Blatná O kn. 17, 1784–1823, id 2284) a křest Jana Šimsy * 1823
     (Blatná N kn. 11 str. 163); úmrtí Františka Xavera (* 1845) v Mirotice Z; sňatek Jana Varhaníka × Marie Bočkové
     (Mirotice O kn. 15 po 1/1877 nebo jiná fara).
+  - **Hotovo 4. 12. v noci (deník ř. 101) – Černívsko Z kn. 10 sn. 63 (Hošovice), Pohoří rejstřík kn. 15 sn. 21–22
+    (S, oba sloupce), kn. 4 sn. 10, 75, 100, 108–109, 118, 133–134, 142:** **99 † 26. 10. 1829** Hošovice čp. 29
+    (y „1771 (?) – 1829“, adresa **dorota-sedlackova-1771**, odkazy v zajímavostech opraveny); křest **26. 2. 1771**
+    (prob) → **noví č. 198 Václav Sedláček a č. 199 Dorota Kochová** (prob); SIDE k=99: Kateřina 1755, Alžběta
+    1763, Martin 1766, Matěj 1769, Ludmila 1773. Popisy svazků trebon_6549 a trebon_2619 doplněny o mapu
+    snímků. Zajímavost „Mlynářova dcera“, „Dcera z levého lože“ upravena.
   - **Hotovo 4. 12. v noci (deník ř. 100) – Černívsko Z kn. 9 (id 2618, oddíl Uzeničky sn. 51–67, 1787 – 1/1807),
     Z kn. 10 sn. 29–30 (1807–1810), N kn. 1 sn. 105:** **456 † 17. 9. 1809** (y „asi 1735 – 1809“); křest a úmrtí
     **Barbory Maňáskové 1799–1800** (SIDE k=114, první dítě 228 × 229); **Anna Řeznohová (* 1808) † 3. 2. 1809**
