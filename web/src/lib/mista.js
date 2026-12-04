@@ -13,6 +13,8 @@ export const placeId = (name) => name.normalize('NFD').replace(/[\u0300-\u036f]/
 export const placeHref = (name) => `/bydliste/#${placeId(name)}`;
 /** Údaje obce z data/mista.json (okres z popisu OpenStreetMap, hypotéza). */
 const mistaData = read('mista.json', {});
+/** Souřadnice obce { lat, lon }, nebo null. */
+export const placeCoords = (name) => (mistaData[name]?.lat ? { lat: mistaData[name].lat, lon: mistaData[name].lon } : null);
 export function placeInfo(name) {
   const e = mistaData[name] ?? {};
   const okres = e.osm?.match(/okres [^,]+/)?.[0] ?? (/Praha/.test(e.osm ?? '') ? 'Praha' : '');

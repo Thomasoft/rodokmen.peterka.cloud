@@ -5,6 +5,9 @@
 import Base from '../layouts/Base.astro';
 import PersonLink from '../components/PersonLink.astro';
 import { people, byK, CAUSES, deathInfo, standing, jistota, JISTOTA } from '../lib/data.js';
+import { families, href } from '../lib/data.js';
+import { placeHref } from '../lib/mista.js';
+import * as ST from '../lib/statistiky.js';
 
 const list = Object.values(people).filter((p) => p.k > 1).sort((a, b) => a.k - b.k);
 const deaths = list.map((p) => ({ p, d: deathInfo(p) })).filter((x) => x.d);
@@ -45,10 +48,40 @@ const jGen = Array.from({ length: maxG }, (_, i) => i + 1).map((g) => {
 const genLabel = (g) => (g === 1 ? 'rodiče' : g === 2 ? 'prarodiče' : `${g}. generace`);
 const slabe = list.map((p) => ({ p, j: jistota(p) })).filter((x) => x.j && (x.j.l === 1 || x.j.l === 0));
 const dots = (l) => (l === 'f' ? [] : [1, 2, 3].map((i) => i <= l));
+
+// ---- svatby, děti, jména, vzdálenosti, povolání, domy, vojáci, gramotnost (lib/statistiky.js) ----
+const sv = ST.svatby(people, families);
+const vekM = sv.vek.M.map((x) => x.age), vekF = sv.vek.F.map((x) => x.age);
+const nejml = (xs) => [...xs].sort((a, b) => a.age - b.age)[0];
+const MES = ['led', 'úno', 'bře', 'dub', 'kvě', 'čvn', 'čvc', 'srp', 'zář', 'říj', 'lis', 'pro'];
+const maxMes = Math.max(1, ...sv.mesice);
+const starsiNevesta = sv.rozdil.filter((x) => x.diff < 0);
+const nejvetsiRozdil = [...sv.rozdil].sort((a, b) => Math.abs(b.diff) - Math.abs(a.diff))[0];
+const dt = ST.deti(people, families);
+const vsvatbe = dt.vsvatbe.length;
+const maxSkup = Math.max(1, ...dt.skupiny.map((g) => g.xs.length));
+const sourozencu = dt.rodiny.reduce((s, x) => s + x.sib, 0);
+const mladi = dt.rodiny.reduce((s, x) => s + x.mladi, 0);
+const velke = [...dt.rodiny].sort((a, b) => b.n - a.n).slice(0, 3);
+const famName = (f) => [people[f.father]?.name, people[f.mother]?.name].filter(Boolean).join(' a ');
+const jm = ST.jmena(people, families);
+const vz = ST.vzdalenosti(people, families);
+const vzKm = vz.map((x) => x.km);
+const pov = ST.povolani(people);
+const maxPov = Math.max(1, ...pov.map((x) => x.xs.length));
+const dm = ST.domy(people);
+const domyVic = dm.filter((x) => x.gens >= 3);
+const voj = ST.vojaci(people);
+const gr = ST.gramotnost(people);
+const let_ = (n) => `${n} ${n === 1 ? 'rok' : n < 5 ? 'roky' : 'let'}`;
+const km = (n) => `${String(n).replace('.', ',')} km`;
+const cz = (n) => String(n).replace('.', ',');
+const sekce = [['jistota', 'Jistota'], ['umrti', 'Na co umírali'], ['vek', 'Věk'], ['postaveni', 'Postavení'], ['svatby', 'Svatby'], ['deti', 'Děti'], ['jmena', 'Jména'], ['vzdalenosti', 'Za nevěstou'], ['povolani', 'Povolání'], ['domy', 'Rodné domy'], ['vojaci', 'Vojáci'], ['gramotnost', 'Uměli psát?']];
 ---
 <Base title="Statistiky">
   <h1>Statistiky rodokmenu</h1>
   <p class="lead">Co se dá spočítat z toho, co o přímých předcích zatím víme (sourozenci a vedlejší větve se nepočítají). Čísla porostou s každým dalším dohledaným zápisem – zatím je to malý vzorek, berte ho jako zajímavost, ne vědu.</p>
+  <nav class="chips" aria-label="Části stránky">{sekce.map(([id, t]) => <a class="chip" href={`#${id}`}>{t}</a>)}</nav>
 
   <h2 id="jistota">Jak jistý je rodokmen</h2>
   <p>Na sto procent to není nikdy: matriky samy chybují (věk při úmrtí bývá odhadnutý, jména se píšou různě) a otec v matrice je manžel matky. Osobu ale nikdy nepřiřazujeme jen podle jména – musí sedět i číslo domu, manžel nebo manželka, rodiče či věk; když na jedno místo pasují dva lidé, zůstane to otevřenou otázkou. U každé osoby ukazujeme, jak pevně je doložená, a každý další nalezený zápis jistotu zvedá – když se osoba objeví v dalším zápisu (sňatek dítěte, sčítání, úmrtí), přibude jí tečka.</p>
@@ -102,7 +135,7 @@ const dots = (l) => (l === 'f' ? [] : [1, 2, 3].map((i) => i <= l));
   ) : <p class="muted">Příčiny smrti zatím nemáme zapsané.</p>}
   {noCause.length > 0 && <p class="small muted">Úmrtí bez známé příčiny: {noCause.map((x, i) => <>{i > 0 && ', '}<PersonLink slug={x.p.slug} /></>)}.</p>}
 
-  <h2>Kolika let se dožili</h2>
+  <h2 id="vek">Kolika let se dožili</h2>
   {aged.length ? (
     <>
       <div class="stats">
@@ -130,7 +163,7 @@ const dots = (l) => (l === 'f' ? [] : [1, 2, 3].map((i) => i <= l));
     </>
   ) : <p class="muted">Věk při úmrtí zatím neznáme u nikoho.</p>}
 
-  <h2>Postavení a význam</h2>
+  <h2 id="postaveni">Postavení a význam</h2>
   <p class="small muted">Jak na tom předci byli: sedlák s celým statkem patřil ve vsi k zámožným, chalupník a řemeslník ke středu, domkář, podruh, nájemník nebo čeledín k chudším. Odhad stojí na povolání, velikosti hospodářství a dalších údajích ze zápisů.</p>
   {levels.some((l) => l.xs.length) || statusOther.length ? (
     <div class="grid2">
@@ -150,4 +183,107 @@ const dots = (l) => (l === 'f' ? [] : [1, 2, 3].map((i) => i <= l));
       <ul class="facts">{notable.map((x) => <li><PersonLink slug={x.p.slug} /> – {x.s.notable.join('; ')}</li>)}</ul>
     </>
   )}
+
+  <h2 id="svatby">Svatby</h2>
+  <div class="stats">
+    {vekM.length > 0 && <div><strong>{cz(ST.avg(vekM))}</strong>let průměrně ženichovi <span class="small">({vekM.length} sňatků)</span></div>}
+    {vekF.length > 0 && <div><strong>{cz(ST.avg(vekF))}</strong>let průměrně nevěstě <span class="small">({vekF.length} sňatků)</span></div>}
+    {vekF.length > 0 && <div><strong>{nejml(sv.vek.F).age}</strong>nejmladší nevěsta ({nejml(sv.vek.F).p.name}, {nejml(sv.vek.F).y})</div>}
+    {vekM.length > 0 && <div><strong>{nejml(sv.vek.M).age}</strong>nejmladší ženich ({nejml(sv.vek.M).p.name}, {nejml(sv.vek.M).y})</div>}
+  </div>
+  <p class="small muted">Věk při prvním sňatku z data narození a data svatby. Plnoletost začínala ve 24 letech, mladší ženich nebo nevěsta potřebovali svolení otce nebo poručníka.</p>
+  {sv.rozdil.length > 0 && (
+    <p>Muž byl v průměru o <strong>{let_(Math.round(ST.avg(sv.rozdil.map((x) => x.diff))))}</strong> starší než žena ({sv.rozdil.length} párů).
+      {starsiNevesta.length > 0 && <> Starší byla nevěsta v {starsiNevesta.length} {starsiNevesta.length === 1 ? 'případě' : 'případech'}: {starsiNevesta.map((x, i) => <>{i > 0 && ', '}<PersonLink slug={x.m.slug} showYears={false} /> o {let_(-x.diff)}</>)}.</>}
+      {nejvetsiRozdil && nejvetsiRozdil.diff > 0 && <> Největší rozdíl: <PersonLink slug={nejvetsiRozdil.f.slug} showYears={false} /> byl o {let_(nejvetsiRozdil.diff)} starší než <PersonLink slug={nejvetsiRozdil.m.slug} showYears={false} />.</>}
+    </p>
+  )}
+  <h3>V kterém měsíci se brali</h3>
+  <div class="mes-chart" role="img" aria-label={`Svatby podle měsíců: ${sv.mesice.map((n, i) => `${MES[i]} ${n}`).join(', ')}`}>
+    {sv.mesice.map((n, i) => <div><b>{n || ''}</b><span style={`height:${(n / maxMes) * 100}%`}></span><small>{MES[i]}</small></div>)}
+  </div>
+  <p class="small muted">{sv.pocet} svateb se známým datem. Církev svatby nedovolovala v adventu a v postní době před Velikonocemi, na vsi se navíc neženilo v době polních prací. Nejvíc svateb proto bývalo v masopustu (leden a únor) a na podzim po sklizni.</p>
+  {sv.vicekrat.length > 0 && <p>Víckrát se ženili nebo vdávali: {sv.vicekrat.map((x, i) => <>{i > 0 && ', '}<PersonLink slug={x.p.slug} showYears={false} /> ({x.n}×)</>)}. Vdovec s dětmi a hospodářstvím se obvykle znovu ženil do pár měsíců.</p>}
+
+  <h2 id="deti">Děti</h2>
+  {vsvatbe > 0 && (
+    <>
+      <p class="small muted">Kdy se narodil náš přímý předek vzhledem ke svatbě svých rodičů – u {vsvatbe} rodin, kde známe obě data. Předek nemusel být první dítě, proto je „později“ nejčastější.</p>
+      <div class="stat-bars">
+        {dt.skupiny.filter((g) => g.xs.length).map((g, gi) => (
+          <div class="stat-row">
+            <div class="stat-label">{g.t}</div>
+            <div class="stat-bar"><span style={`width:${(g.xs.length / maxSkup) * 100}%`}></span><b>{g.xs.length}</b></div>
+            {g.t !== 'narozené později' && <div class="stat-who small">{g.xs.map((x, i) => <>{i > 0 && ' · '}<PersonLink slug={x.child.slug} /> <span class="muted">{x.m < 0 ? `${cz(Math.abs(Math.round(x.m * 10) / 10))} měs. před svatbou` : `${cz(x.m)} měs. po svatbě`}</span></>)}</div>}
+          </div>
+        ))}
+      </div>
+    </>
+  )}
+  {sourozencu > 0 && (
+    <p>U předků zatím známe <strong>{sourozencu}</strong> sourozenců. Nejvíc dětí měly rodiny {velke.map((x, i) => <>{i > 0 && (i === velke.length - 1 ? ' a ' : ', ')}<a href={href.family(x.fam.id)}>{famName(x.fam)}</a> ({x.n})</>)}. Aspoň <strong>{mladi}</strong> sourozenců zemřelo jako malé děti.</p>
+  )}
+  <p class="small muted">Sourozence nedohledáváme systematicky, takže čísla jsou spíš spodní odhad. Dřív se dospělosti dožila zhruba polovina dětí.</p>
+
+  <h2 id="jmena">Jména</h2>
+  <div class="grid2">
+    {[['Muži', jm.muzi], ['Ženy', jm.zeny]].map(([t, xs]) => (
+      <div class="card"><h3>{t}</h3>
+        <div class="chips">{xs.slice(0, 10).map((x) => <span class="chip" title={x.ps.map((p) => p.name + (p.years ? ` (${p.years})` : '')).join(', ')}>{x.n} <b>{x.ps.length}</b></span>)}</div>
+      </div>
+    ))}
+  </div>
+  <p>Jméno po rodiči: {jm.poOtci} z {jm.synu} synů v přímé linii dostalo jméno po otci, {jm.poMatce} z {jm.dcer} dcer po matce.</p>
+  <p class="small muted">Děti se jmenovaly hlavně po svatém, který měl svátek v den narození nebo křtu, po kmotrovi nebo po rodičích. Marie, Anna, Jan a Josef patřily k nejčastějším jménům v celých Čechách.</p>
+
+  <h2 id="vzdalenosti">Jak daleko si brali nevěstu</h2>
+  {vz.length > 0 && (
+    <>
+      <div class="stats">
+        <div><strong>{vz.filter((x) => x.km === 0).length} z {vz.length}</strong>párů ze stejné vsi</div>
+        <div><strong>{vz.filter((x) => x.km > 0 && x.km <= 5).length}</strong>z vedlejší vsi (do 5 km)</div>
+        <div><strong>{km(ST.median(vzKm))}</strong>medián vzdálenosti</div>
+        <div><strong>{km(vz[0].km)}</strong>nejdál</div>
+      </div>
+      <ul class="facts">
+        {vz.filter((x) => x.km > 5).map((x) => <li><PersonLink slug={x.f.slug} showYears={false} /> (<a href={placeHref(x.a.name)}>{x.a.name}</a>) × <PersonLink slug={x.m.slug} showYears={false} /> (<a href={placeHref(x.b.name)}>{x.b.name}</a>) – {km(x.km)}</li>)}
+      </ul>
+      <p class="small muted">Vzdálenost vzdušnou čarou mezi rodištěm manžela a manželky (když rodiště neznáme, první známé bydliště). Svatba bývala ve farnosti nevěsty.</p>
+    </>
+  )}
+
+  <h2 id="povolani">Povolání</h2>
+  <div class="stat-bars">
+    {pov.map((x) => (
+      <div class="stat-row">
+        <div class="stat-label">{x.t}</div>
+        <div class="stat-bar"><span style={`width:${(x.xs.length / maxPov) * 100}%`}></span><b>{x.xs.length}</b></div>
+        <div class="stat-who small">{x.xs.map((p, i) => <>{i > 0 && ' · '}<PersonLink slug={p.slug} /></>)}</div>
+      </div>
+    ))}
+  </div>
+  <p class="small muted">Jen muži – u žen matriky většinou píšou povolání manžela nebo otce. Jeden člověk mohl za život vystřídat víc povolání (čeledín, pak domkář), proto se může objevit víckrát.</p>
+
+  <h2 id="domy">Domy, kde žilo víc generací</h2>
+  {domyVic.length > 0 ? (
+    <ul class="facts">
+      {domyVic.map((x) => <li><a href={placeHref(x.dum.replace(/ čp\..*/, ''))}>{x.dum}</a> – <strong>{x.gens} {x.gens < 5 ? 'generace' : 'generací'}</strong>: {x.ps.map((p, i) => <>{i > 0 && ', '}<PersonLink slug={p.slug} showYears={false} /></>)}</li>)}
+    </ul>
+  ) : <p class="muted">Zatím žádný dům přes tři generace.</p>}
+  <p class="small muted">Stejná obec a stejné číslo popisné u předků z různých generací{dm.length > domyVic.length && ` (dalších ${dm.length - domyVic.length} domů přes dvě generace)`}. Pozor, domy se občas přečíslovávaly.</p>
+
+  <h2 id="vojaci">Vojáci</h2>
+  {voj.length > 0 ? (
+    <ul class="facts">{voj.map((x) => <li><PersonLink slug={x.p.slug} /> – {x.text}</li>)}</ul>
+  ) : <p class="muted">Zatím o nikom nevíme.</p>}
+  <p class="small muted">Do roku 1802 se u vojska sloužilo doživotně, pak 10–14 let, od 1845 osm let a od 1868 tři roky činné služby a potom záloha. V matrikách se vojna objeví jen náhodou. Víc by řekly vojenské kmenové listy ve Vojenském ústředním archivu (výška, vzdělání, tažení, tresty), ty ale nejsou online.</p>
+
+  <h2 id="gramotnost">Uměli psát?</h2>
+  {gr.podpis.length + gr.krizky.length > 0 ? (
+    <div class="grid2">
+      <div class="card"><h3>Podepsali se sami <span class="small muted">({gr.podpis.length})</span></h3><ul class="facts small">{gr.podpis.map((p) => <li><PersonLink slug={p.slug} /></li>)}</ul></div>
+      <div class="card"><h3>Jen křížky <span class="small muted">({gr.krizky.length})</span></h3><ul class="facts small">{gr.krizky.map((p) => <li><PersonLink slug={p.slug} /></li>)}</ul></div>
+    </div>
+  ) : <p class="muted">Zatím nevíme o nikom.</p>}
+  <p class="small muted">Podle podpisu při sňatku nebo svolení ke sňatku dítěte. Kdo psát neuměl, udělal tři křížky a farář k nim připsal jméno. Povinná školní docházka platí od roku 1774, na vsi se ale dlouho nedodržovala. Od roku 1869 je osmiletá, takže psát uměli hlavně předci narození v 19. století.</p>
 </Base>
