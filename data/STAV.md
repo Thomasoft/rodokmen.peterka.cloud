@@ -4,6 +4,16 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 107 – taťkova strana: Jakuba Šandu zabil blesk.**
+  - Předek v 8. generaci **Jakub Šanda** (č. 158) se narodil **2. 5. 1797** v Hůrách čp. 28 sedlákovi Martinu Šandovi
+    a Terezii Kašparové (?) (nová předkyně č. 317). Oženil se **1. 3. 1813 v necelých šestnácti** s Rozinou
+    Pelantovou z čp. 9 a hned hospodařil na statku čp. 20 „u Lokabauerů“.
+  - **2. 8. 1820 ho ve 23 letech zabil blesk**; týž den a ve stejném domě bleskem zahynul i šestiletý Jan, syn
+    selky Marianny Lokabauerové. Dceři Terezii (č. 79) byly čtyři roky.
+  - Jeho otec **Martin Šanda** (č. 316) zemřel 19. 6. 1814 jako výminkář v čp. 20, 47 let; Tereziin bratr **Jan
+    Křtitel** se narodil 5. 6. 1814.
+  - Opravy: otec Rosiny je **Matouš** Pelanta (?), ne Matěj; její matka **Marianna Novotná (?)** z Libníče, ne
+    „Ulow…ová“. Kateřina jako Tereziina matka (sňatek 1837) nebyla macecha – nejspíš chyba písaře.
 - **Kolo 106 – křest Annina syna:** Josef Hevera se narodil **9. 11. 1869** ve Svučicích čp. 44, otec nezapsán.
   Křest jmenuje matku „Anna, dcera Martina Hevery, domkáře ze Svučic č. 44, a Marie rozené Štěpánové“ – Anna je
   tedy jistě sestra prababičky Marie (č. 25). Zemřel po dvou a půl měsících.
@@ -230,7 +240,8 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 13. kolo):** 145 osob, 250 zápisů, 47 svazků, deník ř. 1–106;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 146 osob, 255 zápisů, 49 svazků, deník ř. 1–107;
+  Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
   - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
@@ -564,7 +575,10 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
   2. **Úmrtí Tomáše († po 11/1858) a Terezie:** Z Oselno kn. 15 (do 1887) je v rejstříku nemá → zemřeli jinde nebo
      po 1887 (matriční úřad ČB). Zkusit Z Hůry kn. 12 (id 5229) a Libníč Z kn. 4 (do 1837 – ne).
   3. Tereziini sourozenci: rejstřík Hůry N kn. 9 (Ssanda – Mariana 1816 2×, Anna 1818, Josef a Marie 1821, František
-     1824 …) a Hůry N kn. 10 (od 1829); sňatek Jakuba Šandy s Rosinou Pelantovou a s Kateřinou (Hůry O kn. 11).
+     1824 …) a Hůry N kn. 10 (od 1829). **Hotovo ř. 107:** sňatek Jakuba × Rosiny 1. 3. 1813 (O kn. 11 sn. 11), křest
+     Jakuba 1797, Jana Křtitele 1814, úmrtí Martina 1814 a Jakuba 2. 8. 1820 (blesk). Jakub zemřel 1820 → Josef
+     a Marie 1821 mohou být pohrobci (ověřit datum), František 1824 a Tomáš 1828 jsou z jiné rodiny Šandů, nebo
+     děti Rosiny z druhého manželství (hledat sňatek vdovy Rosiny po 1820 v O kn. 11). Úmrtí Rosiny nehledáno.
   4. Rejstřík K Z kn. 21 1825–1847 (sn. 235, 236, 237 levá) nečten – stopy Kukačků, jen když bude čas.
   5. Další větve (Boudové, Ježkovi, Češkové).
   - **Web (2. 12. večer):** stránka rodiče má nový seznam **„Děti“** (dítě v linii + sourozenci ze `SIDE`). Nevlastní

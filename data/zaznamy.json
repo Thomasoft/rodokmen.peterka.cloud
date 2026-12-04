@@ -2498,5 +2498,55 @@
   "nazev": "Křest Josefa Hevery, Svučice čp. 44",
   "shrnuti": "Narodil se 9. 11. 1869, pokřtěn 10. 11., ve Svučicích čp. 44 (N kn. 7, pag. 317 = adresa snímku 318, druhý zápis, č. 52): Josef, nemanželský syn Anny Heverové, „dcery Martina Hevery, domkáře ze Svučic č. 44, okres Březnický, kraj Písecký, a matky Marie rozené Štěpán… ze Svučic č. 44“ – tedy vnuk Martina Hevery (č. 50) a Marie Štěpánové (č. 51). Otec nezapsán. Kmotři Jan … (?), kostelník (?) z Pohoří čp. 3, a Marie Vaněčková, domkářka z Minic čp. 11 (podepsáni křížky); křtil děkan Josef Balzar, porodní bába Marie Vaněčková z Minic. U jména přípisek „† 27. ledna 1870“.",
   "odkaz": "https://digi.ceskearchivy.cz/6552/318/3148/813/100/0"
+ },
+ {
+  "klic": "hury_krest_jakub_sanda_1797",
+  "svazek": "trebon_5226",
+  "snimek": 13,
+  "druh": "N",
+  "datum": "2. 5. 1797",
+  "nazev": "Křest Jakuba Šandy, Hůry čp. 28",
+  "shrnuti": "Narodil se 2. 5. 1797 v Hůrách čp. 28 (N kn. 9, sn. 13, levá strana, poslední zápis): Jakub Šanda, manželský syn Martina Šandy, sedláka, a Terezie, dcery Františka (?) Kašpara z Hůr čp. 7, panství Hlubockého; kmotři Augustin Walenda (?), sedlák z Hůr, a Anna, jeho manželka; křtil kaplan Karel Merkl (?). Pozdější přípisky tužkou: „Oddán 16letý 1/III 1813 s Rozinou Pou…arovou (?)“ (podle zápisu sňatku je to Rozina Pelantová) a „† 24 lety 1820 2/VIII“.",
+  "odkaz": "https://digi.ceskearchivy.cz/5226/13/1303/2707/100/0"
+ },
+ {
+  "klic": "hury_snatek_jakub_sanda_rozina_pelantova_1813",
+  "svazek": "trebon_5228",
+  "snimek": 11,
+  "druh": "O",
+  "datum": "1. 3. 1813",
+  "nazev": "Sňatek Jakuba Šandy a Rosiny Pelantové, Hůry",
+  "shrnuti": "Oddáni 1. 3. 1813 v Hůrách (O kn. 11, sn. 11 = str. 24–25, třetí zápis roku – „Eadem“ po 1. březnu): ženich Jakub, „vlastní syn Martina Šandy, sedláka ze vsi Hůr, poddaný panství Hlubockého, a matky Terezie rozené Kašparové (?) ze vsi Hůr“, z domu čp. 28, 16 let (tužkou * 2. 5. 1797); nevěsta Rozina, „vlastní dcera Matauše (= Matouše) Pelanty (?) […]bauera (?) ze vsi Hůr … a matky Marianny Anny rozené Novotné (?) ze vsi Libnice (?)“, z domu čp. 9, 22 let (tužkou * 19. 1. 1788); svědci Matěj (?) Šanda, sedlák z Hůr, a Ludvík (?) Kubal, sedlák z Hůr. Ženichovi bylo teprve 15 let a 10 měsíců – o devět let mladší než nevěsta podle tužkového data. Rejstřík O kn. 11 vede sňatek pod „Ssanda Jakub 1813“ (v kole 64 omylem přečten jen zápis z 9. 5. 1815).",
+  "odkaz": "https://digi.ceskearchivy.cz/5228/11/1260/1434/100/0"
+ },
+ {
+  "klic": "hury_krest_jan_krtitel_sanda_1814",
+  "svazek": "trebon_5226",
+  "snimek": 43,
+  "druh": "N",
+  "datum": "5. 6. 1814",
+  "nazev": "Křest Jana Křtitele Šandy, Hůry čp. 20",
+  "shrnuti": "Narodil se a pokřtěn 5. 6. 1814 v Hůrách čp. 20 (N kn. 9, sn. 43 = str. 85–86, první zápis roku 1814 na straně): Jan Křtitel Šanda, manželský syn Jakuba Šandy, sedláka, „syna Martina Šandy, výminkáře ze vsi Hůr“, a Rozíny, dcery Matauše (= Matouše) Pelanty (?) […] ze vsi Hůr a Marianny rozené Novotné ze vsi Libníče (?), panství Hlubockého; kmotři Matěj Fauzar (?), sedlák z Hůr, a Františka, jeho manželka (podepsáni křížky); bába Marianna Schusterová (?). Přípisek: „Levavit litteras bapt. ad ineundum matrimonium die 21a Novembris 838“ – 21. 11. 1838 si vyzvedl křestní list k sňatku. Starší bratr Terezie Šandové (č. 79); zemřelý Jan (1820) je jiné dítě.",
+  "odkaz": "https://digi.ceskearchivy.cz/5226/43/1388/839/100/0"
+ },
+ {
+  "klic": "hury_umrti_martin_sanda_1814",
+  "svazek": "trebon_5229",
+  "snimek": 22,
+  "druh": "Z",
+  "datum": "19. 6. 1814",
+  "nazev": "Úmrtí Martina Šandy, Hůry čp. 20",
+  "shrnuti": "Zemřel 19. 6. 1814, pohřben 21. 6., v Hůrách čp. 20 (Z kn. 12, sn. 22 = str. 45, čtvrtý zápis): „Martin Šanda, výminkář ze vsi Hůr, panství Hlubockého“, katolík, muž, 47 let (→ * asi 1767); nemoc čteme nejistě („hlavnau horečkau“ ? – tyfus). Dva týdny před smrtí byl výminkářem při křtu vnuka Jana Křtitele v témže domě. V roce 1797 a ještě při sňatku syna 1. 3. 1813 sedlák v čp. 28. Stopa: 9. 2. 1814 zemřel v čp. 20 „Jakub Lokabauer (?), sedlák ze vsi Hůr“, 56 let, na horkou nemoc (str. 44) – snad předchozí hospodář statku „u Lokabauerů“, který pak převzali Šandovi.",
+  "odkaz": "https://digi.ceskearchivy.cz/5229/22/2958/1264/100/0"
+ },
+ {
+  "klic": "hury_umrti_jakub_sanda_1820",
+  "svazek": "trebon_5229",
+  "snimek": 25,
+  "druh": "Z",
+  "datum": "2. 8. 1820",
+  "nazev": "Úmrtí Jakuba Šandy, Hůry čp. 20 (zabit bleskem)",
+  "shrnuti": "Zemřel 2. 8. 1820, pohřben 4. 8., v Hůrách čp. 20 (Z kn. 12, sn. 25 = str. 50, pátý zápis roku): „Jakub Lokabauer, sedlák z Hůr, panství Hlubockého“, u jména ve sloupci „recte Ssanda“, katolík, muž, 24 let, „od blesku zabit“. Hned pod ním týž den a z téhož domu: „Jan, syn Marianny Lokabauerové, selky z Hůr“, 6½ roku, také „od blesku zabit“. Měsíc v kurentu čteme nejistě (pohřeb „4 Srpna“?); tužkový přípisek u Jakubova křtu uvádí „1820 2/VIII“. Rejstřík vede Jakuba dvakrát: „Ssanda Jakub 1820“ i „Lokabauer Jakub 1820“. Jakubovi bylo 23 let; zůstala po něm vdova Rozina a děti, mezi nimi čtyřletá Terezie (č. 79).",
+  "odkaz": "https://digi.ceskearchivy.cz/5229/25/1727/1222/100/0"
  }
 ]
