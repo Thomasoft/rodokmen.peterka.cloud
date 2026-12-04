@@ -278,5 +278,19 @@
   "lat": 49.4595,
   "lon": 13.9736,
   "osm": "Myštice, okres Strakonice, Jihočeský kraj, Česko"
+ },
+ "Chyšky": {
+  "re": "Chyšk|Chyšc|Malé Chyšky|Maléchyšk",
+  "dotaz": "Chyšky, Písek, Česko",
+  "lat": 49.5243,
+  "lon": 14.413,
+  "osm": "Chyšky, okres Písek, Jihočeský kraj, 398 53, Česko"
+ },
+ "Mrákotice": {
+  "re": "Mrákot",
+  "dotaz": "Mrákotice, Sedlec-Prčice, Česko",
+  "lat": 49.6016,
+  "lon": 14.5555,
+  "osm": "Mrákotice, Sedlec-Prčice, okres Příbram, Středočeský kraj, 257 92, Česko"
  }
 }

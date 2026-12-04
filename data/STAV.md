@@ -4,6 +4,17 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 110 (4. 12. dopoledne) – Peterkové o generaci dál:**
+  - „Malá Chyška“ = **Chyšky u Milevska**. Tam se **11. 11. 1856** oženil **František Peterka** (č. 32), 25 let,
+    čeledín u koní na panském dvoře v Přestavlkách, s **Barborou Davídkovou roz. Peškovou** (č. 33), 23½ roku,
+    vdovou od 27. 3. 1854.
+  - Noví předci: **Jan Peterka, chalupník v Přestavlkách čp. 20** (č. 64, 7. generace – nejstarší známý Peterka),
+    **Františka Janouchová** (č. 65) a její otec **Václav Janouch**, výminkář v Mrákoticích čp. 2 (č. 130);
+    **Jan Pešek, sedlák v Chyškách čp. 12** (č. 66), **Anna Jirsová** (č. 67) a její otec **Šimon Jirsa**,
+    domkář (č. 134).
+  - **Křest Barbory 15. 12. 1832** Chyšky čp. 12. Zajímavost „Čeledín od koní a mladá vdova z Chyšek“.
+  - Lišákovi: **Martin Lišák** (č. 312) se 7. 7. 1807 v Hosíně oženil podruhé jako vdovec (Marianna Zoubková);
+    Šimon Lišák se v Hosíně 1785–1824 neoženil.
 - **Kolo 109 – dvě úmrtí z Hůr:**
   - **Melichar Šanda** (č. 632, 10. generace) zemřel **27. 8. 1817** na výměnku v Hůrách čp. 28; farář mu zapsal
     **105 let** (nejspíš nadsazeno). Přežil syna Martina o tři roky.
@@ -256,7 +267,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 148 osob, 261 zápisů, 49 svazků, deník ř. 1–109;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 154 osob, 264 zápisů, 52 svazků, deník ř. 1–110;
   Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
@@ -588,6 +599,9 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
   1. **Křest Tomáše Lišáka (asi XI/1799 – XI/1800):** v Hrdějovicích VII/1799 – IV/1801 není (s dokladem), v Lipí
      a Křenovicích (fara Dubné) Lišákové nejsou. Zbývá: **sňatek Šimon Lišák × Marianna Pistrová** (asi 1799 – 1806;
      Hosín O kniha – zjistit id; nebo fara nevěsty „Lipnice (?) čp. 8, panství Krumlovské“ – ztotožnit ves).
+     **Ř. 110:** v Hosíně 1785–1824 se Šimon neoženil (index oddaných kn. 25, L s dokladem; O kn. 15 = id 3865);
+     našel se jen druhý sňatek jeho otce Martina, vdovce, 7. 7. 1807. Dál: fara nevěsty (Lipnice ?), úmrtí první
+     ženy Martina (Hosín Z kn. 20 Hrdějovice 1800 – VII/1807, sn. 62–69) a Martinovo úmrtí (věk 45/65 – ISSUES).
   2. **Úmrtí Tomáše († po 11/1858) a Terezie:** Z Oselno kn. 15 (do 1887) je v rejstříku nemá → zemřeli jinde nebo
      po 1887 (matriční úřad ČB). Zkusit Z Hůry kn. 12 (id 5229) a Libníč Z kn. 4 (do 1837 – ne).
   3. Tereziini sourozenci: rejstřík Hůry N kn. 9 (Ssanda – Mariana 1816 2×, Anna 1818, Josef a Marie 1821, František
@@ -746,7 +760,10 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - **Další krok – otcova strana:** potvrdit s taťkou jméno Anna Viktorová (maminka dědy Stanislava); křest Anny
   Viktorové 6. 5. 1901 je v N Úsilné 1876–1948 na MÚ ČB (není online, viz archivni_dotazy); původ Františka
   Viktory – „Štěpánov / fara Štěpánovice (?)“, N 1865 (ISSUES); kn. 14 sn. 2 (Josef Kubal 1786 – sňatek č. 136?);
-  křest Josefa Peterky 25. 11. 1858 (fara Prčice – SOA Praha, eBadatelna, nutné přihlášení Tomáše);
+  křest Josefa Peterky 25. 11. 1858 (fara Prčice – SOA Praha, eBadatelna, nutné přihlášení Tomáše; **rodiče
+  i prarodiče už známe ze sňatku 1856 v Chyškách, ř. 110** – Přestavlky čp. 20, Mrákotice čp. 2, Chyšky čp. 12;
+  další Peterkové v Chyškách: index O kn. 24 P – František × Marie Peterková 1855 Kvašťov 5, Jan × Terezie
+  Dvořáková 1856 Květuš 19, nečteno; Peškové/Jirsové: Chyšky N kn. 5–6, O kn. 13–14, rejstřík N kn. 22 id 4271);
   Borek u ČB (fara Hosín) – úmrtí Františka a Barbory Peterkových: Hosín Z 1880–1949 (kn. 21A) není digitalizovaná
   → archivni_dotazy. Sčítání 1890 Úsilné –
   další děti 1887–1898? Kniha oddaných církve čs. 1922–1926 je dál nepročtená (sn. 82–144) – může mít sňatky

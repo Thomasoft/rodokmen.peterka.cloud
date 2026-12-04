@@ -98,19 +98,32 @@ P = {
                   "nezletilá (plnoletost tehdy 24 let), otec Jakub podepsal souhlas. Poznámky na okraji jejího křtu: "
                   "podle oznámení okresní politické správy v Českých Budějovicích z 13. 5. (?) 1922 přestoupila "
                   "k církvi československé a zemřela 21. 9. 1949 v Úsilném čp. 21 (?)."),
-    32: dict(n="František Peterka", y="", st="doc",
-             f=["hospodský (?) v Borku u Českých Budějovic (Bídě) čp. 21 (1883)", "nádeník v Borku čp. 27 (1884)"],
-             r=["usilne_snatek_josef_peterka_rosalie_kubalova_1883", "hosin_krest_marie_peterkova_1884"],
-             note="Otec Josefa Peterky (č. 16); podle sňatku syna 1883 hospodský (?) v Borku čp. 21, podle křtu vnučky "
-                  "Marie 1884 nádeník v Borku čp. 27 – v jednom domě se synovou rodinou. Syn se narodil v Přestavlkách "
-                  "u Sedlce-Prčice, rodina se tedy do Borku u Českých Budějovic přestěhovala (kdy, zatím nevíme). Borek "
-                  "patří k faře Hosín; zápisy o úmrtí tam od roku 1880 zatím nejsou digitalizované."),
-    33: dict(n="Barbora Pešková", y="", st="doc",
-             f=["z Malé Chyšky (?)"],
-             r=["usilne_snatek_josef_peterka_rosalie_kubalova_1883", "hosin_krest_marie_peterkova_1884"],
-             note="Matka Josefa Peterky (č. 16). Sňatek syna 1883: „Barbory rozené Peška (?) z Chýšek (?) čp. 12“; "
-                  "křest vnučky 1884 čitelně „Barbory rodem Pěšek z Malé Chyšky“. Kterou Chyšku písař myslel (Chyšky "
-                  "u Milevska, nebo Malá Chyška u Velké Chyšky na Pelhřimovsku), zatím nevíme."),
+    32: dict(n="František Peterka", y="* asi 1831", st="doc",
+             f=["* asi 1831 (25 let při sňatku), syn Jana Peterky, chalupníka v Přestavlkách čp. 20",
+                "čeledín při koních na panském dvoře v Přestavlkách (1856)",
+                "× 11. 11. 1856 Chyšky, Barbora Davídková roz. Pešková, vdova",
+                "hospodský (?) v Borku u Českých Budějovic (Bídě) čp. 21 (1883)", "nádeník v Borku čp. 27 (1884)",
+                "postavení: chudší – čeledín, později nádeník"],
+             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856",
+                "usilne_snatek_josef_peterka_rosalie_kubalova_1883", "hosin_krest_marie_peterkova_1884"],
+             note="Otec Josefa Peterky (č. 16). Syn chalupníka z Přestavlk u Sedlce-Prčice; v roce 1856 sloužil jako "
+                  "čeledín u koní na panském dvoře v Přestavlkách a 11. 11. 1856 si v Chyškách u Milevska vzal "
+                  "třiadvacetiletou vdovu Barboru Davídkovou, rozenou Peškovou. O dva roky později se jim "
+                  "v Přestavlkách narodil syn Josef. Podle sňatku syna 1883 byl hospodský (?) v Borku čp. 21, podle "
+                  "křtu vnučky Marie 1884 nádeník v Borku čp. 27 – v jednom domě se synovou rodinou; kdy se "
+                  "přestěhovali k Českým Budějovicím, zatím nevíme. Borek patří k faře Hosín; zápisy o úmrtí tam od "
+                  "roku 1880 zatím nejsou digitalizované."),
+    33: dict(n="Barbora Pešková", y="* 1832", st="doc",
+             f=["* 15. 12. 1832 Chyšky čp. 12 (tehdy Malá Chyška, u Milevska), dcera sedláka Jana Peška",
+                "vdova po Janu Davídkovi z Bratřkovic (?) čp. 4, ovdověla 27. 3. 1854",
+                "× 2) 11. 11. 1856 Chyšky, František Peterka",
+                "postavení: ze selské rodiny, vdaná za čeledína"],
+             r=["chysky_krest_barbora_peskova_1832", "chysky_snatek_frantisek_peterka_barbora_davidkova_1856",
+                "usilne_snatek_josef_peterka_rosalie_kubalova_1883", "hosin_krest_marie_peterkova_1884"],
+             note="Matka Josefa Peterky (č. 16). Narodila se v Chyškách u Milevska, kterým se dřív říkalo Malá Chyška "
+                  "(odtud „Barbora rodem Pěšek z Malé Chyšky“ při křtu vnučky 1884), v selském domě čp. 12. Poprvé "
+                  "se vdala za Jana Davídka z Bratřkovic (?) a už ve 21 letech ovdověla; podruhé se vdala 11. 11. 1856 "
+                  "v Chyškách za čeledína Františka Peterku z Přestavlk."),
     34: dict(n="Jakub Kubal", y="* 1825", st="doc",
              f=["* 19. 12. 1825 (?) Oselno čp. 11", "× 1. 2. 1847 Libníč, Marie Trostová",
                 "podruh v Oselně čp. 11 (1848–1856)", "podruh v Oselně čp. 31 (1861)",
@@ -148,6 +161,31 @@ P = {
                   "ze stejného domu čp. 79 – nejspíš strýc. Syn Jan se narodil v roce 1896 v Oselně čp. 20, dcera "
                   "Anna 1901 v čp. 28 – rodina se tedy po vsi stěhovala, nejspíš bydlela v nájmu. Ve sčítání 1921 "
                   "jako majitel bytu v Oselně nefiguruje (čp. 28 tehdy patřilo Matěji Očenáškovi)."),
+    64: dict(n="Jan Peterka", y="", st="doc",
+             f=["chalupník v Přestavlkách čp. 20, panství Mitrovice, okres Sedlec (1856)",
+                "postavení: střední – chalupník s vlastní chalupou"],
+             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
+             note="Otec Františka Peterky (č. 32), nejstarší zatím známý Peterka v přímé linii. Známe ho ze sňatku "
+                  "syna 1856: „Jan Peterka, chalupník z Přestavlk č. d. 20, bývalé panství Mitrovice, okres Sedlec, "
+                  "kraj Tábor“. Přestavlky u Sedlce-Prčice patří k faře Prčice (matriky v SOA Praha, eBadatelna)."),
+    65: dict(n="Františka Janouchová", y="", st="doc",
+             f=["dcera Václava Janoucha, výminkáře v Mrákoticích čp. 2, panství Prčice (1856)"],
+             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
+             note="Matka Františka Peterky (č. 32); ze sňatku syna 1856 („matky Františky, dcery Václava Janoucha, "
+                  "výminkáře z Mrákotic č. d. 2, bývalé panství Prčice“). Mrákotice jsou dnes část Sedlce-Prčice."),
+    66: dict(n="Jan Pešek", y="", st="doc",
+             f=["sedlák (rolník) v Malé Chyšce (Chyšky u Milevska) čp. 12 (1832)",
+                "postavení: zámožný – sedlák v Chyškách čp. 12", "zemřel před listopadem 1856"],
+             r=["chysky_krest_barbora_peskova_1832", "chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
+             note="Otec Barbory Peškové (č. 33). Při jejím křtu 1832 „sedlák z Malé Chyšky“, „syn † Václava (?) Peška, "
+                  "… (?) ze dvora kvašťovského (?), a Doroty … (?)“ – jména jeho rodičů čteme nejistě (kurent), proto "
+                  "je zatím do rodokmenu nepřidáváme. Při druhém sňatku dcery 1856 už nežil."),
+    67: dict(n="Anna Jirsová", y="", st="doc",
+             f=["dcera Šimona Jirsy, domkáře v Malé Chyšce (1832)"],
+             r=["chysky_krest_barbora_peskova_1832", "chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
+             note="Matka Barbory Peškové (č. 33). Při křtu dcery 1832 „Anna, dcera † Šimona Jirsy, domkáře z Malé "
+                  "Chyšky, a Kateřiny Kaucké (?)“; při sňatku dcery 1856 ji písař jmenuje „Rosalie, rozená Jirsová (?) "
+                  "z Malé Chyšky č. d. 6“ – příjmení se shoduje, křestní jméno ne (častá chyba písařů)."),
     68: dict(n="Vojtěch Kubal", y="asi 1776–1849", st="doc",
              f=["vysloužilý voják (kapitulant), podruh v Oselně čp. 11 (1825)", "× 10. 1. 1825 Libníč, Kateřina Nídlová",
                 "podruh v Oselně čp. 11 (1847)", "† 16. 6. 1849 Oselno čp. 11, 73 let, příčina: rakem (?) (rakovina; čteno nejistě)",
@@ -260,6 +298,16 @@ P = {
                   "Nýdovou (?) – nejspíš chyba písaře, viz nejasnosti. Otce Jakuba jí zabil blesk 2. 8. 1820, když "
                   "jí byly čtyři roky. Starší bratr Jan Křtitel (* 1814) si v listopadu 1838 vyzvedl křestní list "
                   "k sňatku."),
+    130: dict(n="Václav Janouch", y="", st="doc",
+              f=["výminkář v Mrákoticích čp. 2, panství Prčice (1856)", "postavení: na výměnku – bývalý hospodář"],
+              r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
+              note="Otec Františky Janouchové (č. 65), děd Františka Peterky; ze sňatku vnuka 1856. Výminkář = "
+                   "hospodář, který už předal statek a žil na výměnku – v Mrákoticích čp. 2 tedy dřív hospodařil."),
+    134: dict(n="Šimon Jirsa", y="", st="doc",
+              f=["domkář v Malé Chyšce (Chyšky u Milevska)", "zemřel před prosincem 1832"],
+              r=["chysky_krest_barbora_peskova_1832"],
+              note="Otec Anny Jirsové (č. 67); ze křtu vnučky Barbory 1832 („dcera po † Šimonovi Jirsovi, domkáři "
+                   "z Malé Chyšky“), tehdy už nežil. Jeho žena se jmenovala Kateřina, příjmení čteme nejistě (Kaucká ?)."),
     136: dict(n="Josef Kubal", y="", st="doc",
               f=["chalupník v Oselně čp. 11 (1825)", "postavení: střední – chalupník v Oselně čp. 11"],
               r=["usilne_snatek_vojtech_kubal_katerina_nidlova_1825", "usilne_krest_jakub_kubal_1825",
@@ -397,17 +445,23 @@ P = {
                    "a zemřela 23. 11. 1832 v Hrdějovicích čp. 7 jako „vdova po † Šimonu Lišákovi, bývalém podruhu“; "
                    "věk je zapsán „20“, což je zjevně chyba – bylo jí asi kolem padesáti."),
     312: dict(n="Martin Lišák", y="", st="doc",
-              f=["podruh v Hrdějovicích (1800)", "postavení: chudší – podruh, bez vlastního domu", "podruh z Křenovic (?), Krumlovské panství (1812)"],
-              r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_matej_lisak_1800"],
+              f=["podruh v Hrdějovicích (1800)", "postavení: chudší – podruh, bez vlastního domu",
+                 "× 2) 7. 7. 1807 Hosín, Marianna Zoubková, dcera † Václava Zoubka, podruha z Hrdějovic čp. 7; ženich vdovec, podruh v Hrdějovicích čp. 21",
+                 "podruh z Křenovic (?), Krumlovské panství (1812)"],
+              r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_matej_lisak_1800",
+                 "hosin_snatek_martin_lisak_marianna_zoubkova_1807"],
               note="Otec Šimona Lišáka (č. 156); známe ho z křtů vnoučat v Hrdějovicích od roku 1812 (farář tehdy "
                    "začal psát prarodiče) a z křtu nemanželského vnuka Matěje 1800, kde je „podruh z Hrdějic“ – v "
-                   "Hrdějovicích tedy žil už roku 1800. Původ čteme jako Křenovice (Krumlovské panství), ale v knize "
-                   "narozených Křenovic 1784–1819 (fara Dubné) Lišákové nejsou – ves může být jiná."),
+                   "Hrdějovicích tedy žil už roku 1800. 7. 7. 1807 se tam jako vdovec, podruh z čp. 21, znovu oženil "
+                   "s osmadvacetiletou Mariannou Zoubkovou; jeho věk čteme 45 (?), ale první číslice je nejistá – "
+                   "k otci Šimona (* asi 1775) by líp sedělo 65 (* asi 1742). Původ čteme jako Křenovice (Krumlovské "
+                   "panství), ale v knize narozených Křenovic 1784–1819 (fara Dubné) Lišákové nejsou – ves může být jiná."),
     313: dict(n="Marianna Pandlová (?)", y="", st="doc",
               f=["ze Svin… (?), Krumlovské panství"],
               r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815"],
               note="Matka Šimona Lišáka (č. 156); „Marianna rozená Pandlová (Pántlová ?)“ – příjmení i ves čteme "
-                   "nejistě (Svin… – možná Svinná, nebo Trhové Sviny)."),
+                   "nejistě (Svin… – možná Svinná, nebo Trhové Sviny). Zemřela nejspíš před červencem 1807 – tehdy se "
+                   "Martin Lišák ženil podruhé jako vdovec (úmrtí v Hosíně zatím nehledáno)."),
     314: dict(n="Vojtěch Pistr", y="", st="doc",
               f=["bývalý sedlák čp. 8, Lipnice (?) (1812)", "postavení: zámožný – sedlák čp. 8 v Lipnici (?), roku 1812 už „bývalý“"],
               r=["hosin_krest_josef_lisak_1807", "hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815",
@@ -1564,7 +1618,9 @@ P = {
 LINES = {
     8: ("Peterkové z Úsilného", "Rod dědečka Stanislava Peterky – Úsilné (do 1924 Oselno) u Českých Budějovic, kam se "
                                 "1883 přiženil Josef Peterka z Přestavlk u Sedlce-Prčice; dělníci a hlídači "
-                                "v budějovických cihelnách, od roku 1910 s vlastním domkem."),
+                                "v budějovických cihelnách, od roku 1910 s vlastním domkem. Starší generace: "
+                                "chalupník Jan Peterka v Přestavlkách čp. 20 a jeho syn František, čeledín u koní, "
+                                "který se 1856 oženil s Barborou Peškovou z Chyšek u Milevska."),
     9: ("Viktorovi z Úsilného", "Rod prababičky Anny Viktorové – čeledíni, dělníci a podruzi v Oselně (dnes Úsilné); "
                                 "děd František Viktora přišel jako čeledín odjinud (Štěpánov ?), babička byla "
                                 "z podruhovské rodiny Lišáků. Anna se 1924 provdala za Josefa Peterku ze sousedství."),
@@ -2145,6 +2201,14 @@ SIDE = [
 # „Vyřešeno: …“ (na webu se skryje), „Hypotéza: …“ nebo „Otevřené: …“. Jde na web – nic citlivého.
 # ("Kdy se narodil Jan Novák?", "Otevřené: rodina říká 1850, v Holicích 1848–1852 nenalezen.")
 ISSUES = [
+    ("Kdo byli rodiče Jana Peška z Malé Chyšky (č. 66)?",
+     "Křest dcery Barbory 1832 je jmenuje, ale kurent čteme jen zčásti: „syn † Václava (?) Peška, … (?) ze dvora "
+     "kvašťovského (?), a Doroty … (?)“. Rozhodne Janův křest (asi 1795–1810) nebo sňatek s Annou Jirsovou "
+     "(Chyšky N kn. 5–6, O kn. 13–14; k N je rejstřík kn. 22 od 1807)."),
+    ("Kolik let bylo Martinu Lišákovi (č. 312) při druhém sňatku 1807 – 45, nebo 65?",
+     "V zápisu z 7. 7. 1807 (Hosín O kn. 15, sn. 37) je první číslice věku nejistá. 45 (→ * asi 1762) se špatně "
+     "snáší se synem Šimonem (* asi 1775) a vnukem 1800; 65 (→ * asi 1742) sedí líp. Rozhodne jeho úmrtní zápis "
+     "(Hosín Z kn. 20 oddíl Hrdějovice po 1807, nebo Z kn. 21)."),
     ("Kde ležel „Voslov“, odkud byla Anna Vojčková (maminka prababičky Anny Krákorové)?",
      "Hypotéza: nejspíš Oslov u Vltavy (okres Písek) – její otec Vojtěch Vojček tam byl „pobřežným“, tedy "
      "hlídačem na řece, a jinou obec toho jména neznáme. V matrikách zatím neověřeno."),

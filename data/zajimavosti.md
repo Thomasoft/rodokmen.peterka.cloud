@@ -450,3 +450,14 @@ vdovce Řehoře Šimečka z Lipí. Přežila i jeho a zemřela 7. září 1868 v
 Jakubův dědeček [Melichar Šanda](/osoba/melichar-sanda/) zemřel tři roky před ním, v srpnu 1817, na výměnku
 v rodném domě čp. 28 – a farář mu do knihy zemřelých zapsal 105 let. Tolik mu nejspíš nebylo, věk velmi starých
 lidí se tehdy jen odhadoval; i tak se dožil úctyhodného stáří a přežil vlastního syna Martina.
+
+## Čeledín od koní a mladá vdova z Chyšek
+[František Peterka](/osoba/frantisek-peterka-1831/), syn chalupníka [Jana Peterky](/osoba/jan-peterka/) z Přestavlk
+čp. 20 u Sedlce-Prčice, sloužil v roce 1856 jako čeledín u koní na panském dvoře v Přestavlkách. 11. listopadu 1856
+se v Chyškách u Milevska – tehdy se vsi říkalo Malá Chyška – oženil s [Barborou](/osoba/barbora-peskova-1832/),
+dcerou zesnulého sedláka [Jana Peška](/osoba/jan-pesek/) z čp. 12. Nevěstě bylo teprve třiadvacet a půl roku,
+a přesto už byla vdovou – první muž Jan Davídek jí zemřel v březnu 1854. Svatbu museli ohlásit na dvou okresních
+úřadech, v Sedlci a v Milevsku, a Barbora jako nezletilá potřebovala i svolení poručenského úřadu. O dva roky
+později se jim v Přestavlkách narodil syn [Josef](/osoba/josef-peterka-1858/), který se roku 1883 přiženil do
+Oselna (dnes Úsilné) a od kterého pochází celý rod Peterků z Úsilného. Jméno Peterka tak v rodokmenu sahá
+o generaci dál – až k chalupníkovi Janovi do Přestavlk.
