@@ -292,5 +292,12 @@
   "lat": 49.6016,
   "lon": 14.5555,
   "osm": "Mrákotice, Sedlec-Prčice, okres Příbram, Středočeský kraj, 257 92, Česko"
+ },
+ "Vilasova Lhota": {
+  "re": "Vilasov[aéy] Lhot",
+  "dotaz": "Vilasova Lhota, Česko",
+  "lat": 49.5572,
+  "lon": 14.3541,
+  "osm": "Vilasova Lhota, Kojetín, Petrovice, okres Příbram, Středočeský kraj, 262 55, Česko"
  }
 }

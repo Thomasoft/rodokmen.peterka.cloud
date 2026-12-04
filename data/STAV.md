@@ -4,6 +4,12 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 112 (4. 12. dopoledne) – Jirsovi z Malé Chyšky, předci v 8. generaci:**
+  - **Oprava:** otec Anny Jirsové (č. 67) se jmenoval **Jan**, ne Šimon (Šimon byl omyl písaře při křtu 1832).
+  - **Anna** se narodila **22. 9. 1797** v Malé Chyšce čp. 30.
+  - **Jan Jirsa** (č. 134) přišel z **Vilasovy Lhoty**, krejčí „zvaný Kaubík“; **× 3. 2. 1788** s **Kateřinou
+    Mau…ovou (?)** (č. 135), oběma bylo 20 let. Později domkář, krejčí a **kostelník** v čp. 6.
+  - **Kateřina † 17. 12. 1830** (63 let), **Jan † 24. 9. 1831** (65 let), oba v Malé Chyšce čp. 6.
 - **Kolo 111 (4. 12. dopoledne) – svatba Peškových 1824:**
   - **3. 2. 1824** se v Malé Chyšce oženil **Jan Pešek** (č. 66), sedlák z čp. 12, **vdovec, 41 let** (→ * asi 1783),
     s **Annou Jirsovou** (č. 67) z čp. 6, 26 let (→ * asi 1798). Barbora (č. 33) je tedy z Janova druhého manželství.
@@ -274,7 +280,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 155 osob, 265 zápisů, 53 svazků, deník ř. 1–111;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 155 osob, 269 zápisů, 56 svazků, deník ř. 1–112;
   Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).

@@ -186,16 +186,16 @@ P = {
                   "nejistě (kurent), proto je zatím do rodokmenu nepřidáváme. Při druhém sňatku dcery 1856 už nežil – "
                   "v rejstřících zemřelých fary Chyšky 1832–1856 ho ale nenacházíme. Statek čp. 12 držel v roce 1852 "
                   "už Matěj Pešek (snad Janův syn z prvního manželství), Jan tedy mohl dožít jinde."),
-    67: dict(n="Anna Jirsová", y="* asi 1798", st="doc",
-             f=["* asi 1798 Malá Chyška (při sňatku 1824 26 let)", "bydlela v Malé Chyšce čp. 6 (1824)",
+    67: dict(n="Anna Jirsová", y="* 1797", st="doc",
+             f=["* 22. 9. 1797 Chyšky čp. 30 (Malá Chyška)", "bydlela v Malé Chyšce čp. 6 (1824)",
                 "× 3. 2. 1824 Chyšky, Jan Pešek, vdovec, sedlák z čp. 12"],
-             r=["chysky_snatek_jan_pesek_anna_jirsova_1824", "chysky_krest_barbora_peskova_1832",
-                "chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
-             note="Matka Barbory Peškové (č. 33). Při sňatku 1824 „Anna, vlastní dcera Jana (?) Jirsy, domkáře "
-                  "a kostelníka (?) z Chyšky, a Kateřiny rozené Kraucké (?)“; při křtu dcery 1832 „dcera † Šimona Jirsy, "
-                  "domkáře z Malé Chyšky, a Kateřiny Kaucké (?)“; při sňatku dcery 1856 ji písař jmenuje „Rosalie, rozená "
-                  "Jirsová (?) z Malé Chyšky č. d. 6“ – příjmení a dům čp. 6 se shodují, křestní jména se v zápisech liší "
-                  "(častá chyba písařů)."),
+             r=["chysky_krest_anna_jirsova_1797", "chysky_snatek_jan_pesek_anna_jirsova_1824",
+                "chysky_krest_barbora_peskova_1832", "chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
+             note="Matka Barbory Peškové (č. 33). Pokřtěna 22. 9. 1797 jako dcera Jana Jirsy, krejčího (?) z Chyšky, "
+                  "a Kateřiny; při sňatku 1824 26 let, „vlastní dcera Jana (?) Jirsy, domkáře a kostelníka (?) z Chyšky, "
+                  "a Kateřiny rozené Kraucké (?)“. Při křtu dcery 1832 ji písař uvádí jako „dceru † Šimona Jirsy“ a při "
+                  "sňatku dcery 1856 jako „Rosalii, rozenou Jirsovou (?) z Malé Chyšky č. d. 6“ – příjmení a dům čp. 6 "
+                  "se shodují, křestní jména písaři popletli (častá chyba)."),
     68: dict(n="Vojtěch Kubal", y="asi 1776–1849", st="doc",
              f=["vysloužilý voják (kapitulant), podruh v Oselně čp. 11 (1825)", "× 10. 1. 1825 Libníč, Kateřina Nídlová",
                 "podruh v Oselně čp. 11 (1847)", "† 16. 6. 1849 Oselno čp. 11, 73 let, příčina: rakem (?) (rakovina; čteno nejistě)",
@@ -313,20 +313,34 @@ P = {
               r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
               note="Otec Františky Janouchové (č. 65), děd Františka Peterky; ze sňatku vnuka 1856. Výminkář = "
                    "hospodář, který už předal statek a žil na výměnku – v Mrákoticích čp. 2 tedy dřív hospodařil."),
-    134: dict(n="Šimon Jirsa", y="", st="doc",
-              f=["domkář v Malé Chyšce (Chyšky u Milevska) čp. 6 (?)", "snad i kostelník (1824, čteno nejistě)",
-                 "zemřel před prosincem 1832"],
-              r=["chysky_snatek_jan_pesek_anna_jirsova_1824", "chysky_krest_barbora_peskova_1832"],
-              note="Otec Anny Jirsové (č. 67); ze křtu vnučky Barbory 1832 („dcera po † Šimonovi Jirsovi, domkáři "
-                   "z Malé Chyšky“), tehdy už nežil. Při sňatku dcery 1824 ho písař jmenuje nejspíš „Jan (?) Jirsa, "
-                   "domkář a kostelník (?) z Chyšky“ – křestní jméno se tedy v zápisech liší a rozhodne až jeho vlastní "
-                   "sňatek nebo úmrtí. Anna bydlela 1824 v čp. 6, snad v jeho domku."),
-    135: dict(n="Kateřina Kaucká (?)", y="", st="doc",
-              f=["z Malé Chyšky (Chyšky u Milevska)"],
-              r=["chysky_snatek_jan_pesek_anna_jirsova_1824", "chysky_krest_barbora_peskova_1832"],
-              note="Matka Anny Jirsové (č. 67), žena Šimona Jirsy (č. 134). Rodné příjmení čteme nejistě: při křtu "
-                   "vnučky 1832 „Kateřiny Kaucký (?)“, při sňatku dcery 1824 „Kateřiny rozený Krau[c]ký (?) z Malé "
-                   "Chyšky“."),
+    134: dict(n="Jan Jirsa", y="asi 1768–1831", st="doc",
+              f=["* asi 1768 Vilasova Lhota (při sňatku 1788 20 let, při úmrtí 1831 65 let)", "zvaný též Kaubík (1788)",
+                 "× 3. 2. 1788 Chyšky, Kateřina Mau…ová (?)",
+                 "krejčí v Malé Chyšce (Chyšky u Milevska) čp. 30 (1788, 1797)",
+                 "domkář, krejčí a kostelník v Malé Chyšce čp. 6 (1824, 1830, 1831)",
+                 "† 24. 9. 1831 Chyšky (Malá Chyška) čp. 6, 65 let, příčina: otok (?) (čteno nejistě)",
+                 "postavení: chudší – vesnický krejčí, domkář a kostelník"],
+              r=["chysky_snatek_jan_jirsa_katerina_1788", "chysky_krest_anna_jirsova_1797",
+                 "chysky_snatek_jan_pesek_anna_jirsova_1824", "chysky_umrti_katerina_jirsova_1830",
+                 "chysky_umrti_jan_jirsa_1831", "chysky_krest_barbora_peskova_1832"],
+              note="Otec Anny Jirsové (č. 67). Oženil se 3. 2. 1788 ve dvaceti letech jako „Jan Girsa neb Kaubík "
+                   "z Vilasovy Lhoty, krejčí“ (Vilasova Lhota je asi 5 km severozápadně od Chyšek); „Kaubík“ bylo "
+                   "nejspíš jméno chalupy, odkud pocházel. Při křtu dcery Anny 22. 9. 1797 „Jan Girsa, krejčí z Chyšky“ "
+                   "v čp. 30, při jejím sňatku 1824 „Jan (?) Jirsa, domkář a kostelník (?) z Chyšky“. Zemřel "
+                   "24. 9. 1831 v Malé Chyšce čp. 6 jako „domkář, krejčí a kostelník“, devět měsíců po ženě Kateřině; "
+                   "při křtu vnučky Barbory 1832 ho písař omylem jmenuje „Šimon“."),
+    135: dict(n="Kateřina Mau…ová (?)", y="asi 1768–1830", st="doc",
+              f=["* asi 1768 (při sňatku 1788 20 let, při úmrtí 1830 63 let)",
+                 "z Hory (?) Vladkovy (?) (1788, čteno nejistě)",
+                 "× 3. 2. 1788 Chyšky, Jan Jirsa, krejčí",
+                 "† 17. 12. 1830 Chyšky (Malá Chyška) čp. 6, 63 let, příčina čtena nejistě (snad vodnatelnost)"],
+              r=["chysky_snatek_jan_jirsa_katerina_1788", "chysky_krest_anna_jirsova_1797",
+                 "chysky_snatek_jan_pesek_anna_jirsova_1824", "chysky_umrti_katerina_jirsova_1830",
+                 "chysky_krest_barbora_peskova_1832"],
+              note="Matka Anny Jirsové (č. 67), žena Jana Jirsy (č. 134). Rodné příjmení čteme pokaždé trochu jinak: při "
+                   "sňatku 1788 „Katerzina Mau[ž]owka (?)“, při křtu dcery 1797 „Catharyna Mauč[k]a (?)“, při sňatku "
+                   "dcery 1824 „Kateřiny rozený Krau[c]ký (?)“, při křtu vnučky 1832 „Kateřiny Kaucký (?)“ – nejspíš "
+                   "tedy Maucká nebo Maušková."),
     136: dict(n="Josef Kubal", y="", st="doc",
               f=["chalupník v Oselně čp. 11 (1825)", "postavení: střední – chalupník v Oselně čp. 11"],
               r=["usilne_snatek_vojtech_kubal_katerina_nidlova_1825", "usilne_krest_jakub_kubal_1825",
@@ -2227,9 +2241,8 @@ ISSUES = [
      "kn. 24, P = sn. 23 – ve faře Chyšky 1784–1823 není, ženil se tedy jinde), křest kolem 1783 (Chyšky N kn. "
      "1–4) nebo úmrtí – v rejstřících zemřelých Chyšek 1832–1856 (kn. 26 a 27) dospělý Jan Pešek není."),
     ("Jak se jmenoval otec Anny Jirsové (č. 134) – Šimon, nebo Jan?",
-     "Otevřené: při křtu vnučky Barbory 1832 „† Šimon Jirsa, domkář z Malé Chyšky“, při sňatku Anny 1824 nejspíš "
-     "„Jan (?) Jirsa, domkář a kostelník (?)“ (kolonka přes hřbet knihy, čteno zčásti). Matka v obou Kateřina. "
-     "Rozhodne Annin křest (asi 1798, Chyšky N kn. 1–4) nebo úmrtí jejího otce."),
+     "Vyřešeno: Jan. Křest Anny 22. 9. 1797 (Chyšky N kn. 6, sn. 3) i její sňatek 1824 jmenují Jana Jirsu, matka "
+     "je ve všech zápisech Kateřina; „Šimon“ při křtu vnučky Barbory 1832 je chyba písaře."),
     ("Kolik let bylo Martinu Lišákovi (č. 312) při druhém sňatku 1807 – 45, nebo 65?",
      "V zápisu z 7. 7. 1807 (Hosín O kn. 15, sn. 37) je první číslice věku nejistá. 45 (→ * asi 1762) se špatně "
      "snáší se synem Šimonem (* asi 1775) a vnukem 1800; 65 (→ * asi 1742) sedí líp. Rozhodne jeho úmrtní zápis "
