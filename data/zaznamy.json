@@ -2986,7 +2986,47 @@
   "druh": "N",
   "datum": "31. 7. 1815",
   "nazev": "Křest Jakuba Kadlece, Bohunice čp. 19",
-  "shrnuti": "Narozen (pokřtěn) 31. 7. 1815 v Bohunicích čp. 19 (fara Týn nad Vltavou; N Týn kn. 8, sn. 95, oddíl Bohunice 1815, poslední zápis na straně). Jakub, katolík, chlapec, manželský. Otec Vojtěch Kadlec, chalupník, syn Jakuba a Marianny Kadlecových ze Smilovic (?). Matka Anna, dcera Matěje Michálka (?), chalupníka, a Johany […] (?) z Bohunic. Kmotři Matěj […] (?), chalupník, a Marianna […] (?), oba z Bohunic; kněz „idem“; bába Marianna Kadlecová z Bohunic. Pravděpodobně Jakub Kadlec (č. 92) – dům čp. 19 a otec Vojtěch sedí s jeho sňatkem 1838 (23 let → * 1814/1815) i se křty jeho dětí 1839 a 1844. Rozpor: tam je jeho matka „Marie Petrůšková / Petrýšková z Temelína (?)“, tady Anna, dcera Matěje Michálka (?) z Bohunic – buď nevlastní matka (Vojtěchova druhá žena), nebo jiný Jakub. Proto ztotožnění jen jako pravděpodobné.",
+  "shrnuti": "Narozen (pokřtěn) 31. 7. 1815 v Bohunicích čp. 19 (fara Týn nad Vltavou; N Týn kn. 8, sn. 95, oddíl Bohunice 1815, poslední zápis na straně). Jakub, katolík, chlapec, manželský. Otec Vojtěch Kadlec, chalupník, syn Jakuba a Marianny […] ze Smilovic (?) (ve křtech sourozenců 1820–1827 „syn † Jakuba, chalupníka z Bohunic, a Marianny Bodlákové (?) ze Smilovic“). Matka Anna, dcera Matěje Michálka (?) (ve křtech sourozenců „Michala“), chalupníka, a Johany […] (?) z Bohunic. Kmotři Matěj […] (?), chalupník, a Marianna […] (?), oba z Bohunic; kněz „idem“; bába Marianna Kadlecová z Bohunic. Pravděpodobně Jakub Kadlec (č. 92) – dům čp. 19, otec Vojtěch a věk (23 let při sňatku 1838 → * 1814/1815) sedí; jiný Jakub se Vojtěchovi v Bohunicích 1814–1815 ani 1819–1831 nenarodil. Rozpor: ve sňatku 1838 a křtech jeho dětí 1839 a 1844 je jako matka zapsána „Marie Petrůšková / Petrýšková z Temelína (?)“ – podle křtů sourozenců 1820–1827 (vždy matka Anna Michalová) nejspíš Vojtěchova druhá žena, tedy nevlastní matka.",
   "odkaz": "https://digi.ceskearchivy.cz/8103/95/1950/2450/50/0"
+ },
+ {
+  "klic": "tyn_krest_matej_kadlec_1820",
+  "snimek": 202,
+  "datum": "20. 1. 1820",
+  "nazev": "Křest Matěje Kadlece, Bohunice čp. 19",
+  "shrnuti": "Narozen a pokřtěn 20. 1. 1820 v Bohunicích čp. 19 (fara Týn nad Vltavou; N Týn kn. 9, sn. 202, oddíl Bohunice 1819–1820, poslední zápis na straně). Matěj, katolík, chlapec, manželský. Otec Vojtěch Kadlec, chalupník, syn † Jakuba, chalupníka z Bohunic, a Marianny Bodlákové (?) (zde „Lodakowý“ ?) ze Smilovic. Matka Anna, dcera Matěje Michala (?), chalupníka, a Johanny […] (?), obě z Bohunic. Kmotři Matěj […] (?) a Magdalena […] (?) z Bohunic (čteno jen orientačně). Mladší bratr Jakuba Kadlece (č. 92).",
+  "odkaz": "https://digi.ceskearchivy.cz/8104/202/2500/2895/100/0",
+  "svazek": "trebon_8104",
+  "druh": "N"
+ },
+ {
+  "klic": "tyn_krest_marianna_kadlecova_1822",
+  "snimek": 207,
+  "datum": "23. 12. 1822",
+  "nazev": "Křest Marianny Kadlecové, Bohunice čp. 19",
+  "shrnuti": "Narozena 23. 12. 1822 v Bohunicích čp. 19, pokřtěna 24. 12. (fara Týn nad Vltavou; N Týn kn. 9, sn. 207, oddíl Bohunice 1822). Marianna, katolička, děvče, manželská; u jména pozdější poznámka „ad emigrat.“ s datem (18../58 ?) – snad doklad k vystěhování 1858. Otec Vojtěch Kadlec, chalupník, syn † Jakuba, chalupníka z Bohunic, a † Marianny […] (?) ze Smilovic. Matka Anna, dcera Matěje Michala, chalupníka z Bohunic, a Johanny […] (?) z Bohunic. Kmotry a bábu jsme četli jen orientačně (Marianna […], Matěj […] z Bohunic). Mladší sestra Jakuba Kadlece (č. 92).",
+  "odkaz": "https://digi.ceskearchivy.cz/8104/207/2400/1530/60/0",
+  "svazek": "trebon_8104",
+  "druh": "N"
+ },
+ {
+  "klic": "tyn_krest_anna_kadlecova_1825",
+  "snimek": 210,
+  "datum": "5. 6. 1825",
+  "nazev": "Křest Anny Kadlecové, Bohunice čp. 19",
+  "shrnuti": "Narozena 5. 6. 1825 v Bohunicích čp. 19, pokřtěna 6. 6. (fara Týn nad Vltavou; N Týn kn. 9, sn. 210, oddíl Bohunice 1825). Anna Kadlecová, katolička, děvče, manželská. Otec Vojtěch Kadlec, chalupník, syn † Jakuba, chalupníka z Bohunic, a † Marianny Bodlákové (?) ze Smilovic. Matka Anna, dcera Matěje Michala, chalupníka z Bohunic, a Johanny Dvořákové (?) z Bohunic. Kmotři Anna Dvořáková (?) z Bohunic a Martin Mazák (?) z Bohunic čp. 9. Mladší sestra Jakuba Kadlece (č. 92).",
+  "odkaz": "https://digi.ceskearchivy.cz/8104/210/2150/1977/80/0",
+  "svazek": "trebon_8104",
+  "druh": "N"
+ },
+ {
+  "klic": "tyn_krest_vaclav_kadlec_1827",
+  "snimek": 214,
+  "datum": "14. 9. 1827",
+  "nazev": "Křest Václava Kadlece, Bohunice čp. 19",
+  "shrnuti": "Narozen 14. 9. 1827 v Bohunicích čp. 19, pokřtěn 15. 9. (fara Týn nad Vltavou; N Týn kn. 9, sn. 214, oddíl Bohunice 1827). Václav Kadlec, katolík, chlapec, manželský. Otec Vojtěch Kadlec, chalupník z Bohunic, syn † Jakuba, chalupníka z Bohunic, a Marianny Bodlákové (?) ze Smilovic. Matka Anna, dcera Matěje Michala z Bohunic čp. 44 a Johanny […] (?) z Bohunic. Kmotři Matěj Dvořák (?), chalupník z Bohunic čp. 35, a Magdalena […] (?) z čp. 9. Nejmladší známý sourozenec Jakuba Kadlece (č. 92).",
+  "odkaz": "https://digi.ceskearchivy.cz/8104/214/2450/1779/100/0",
+  "svazek": "trebon_8104",
+  "druh": "N"
  }
 ]

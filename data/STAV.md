@@ -4,6 +4,19 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 122 (4./5. 12. v noci) – matka Jakuba Kadlece: nejspíš Anna Michalová, čtyři noví předci v 9. generaci:**
+  - Prošel jsem celé Bohunice v knize narozených Týn 1819–1831. Vojtěchu Kadlecovi se v čp. 19 narodili ještě
+    **Matěj (1820), Marianna (1822), Anna (1825) a Václav (1827)**. U všech je matkou **Anna, dcera Matěje
+    Michala z Bohunic čp. 44**, stejně jako u Jakuba 1815; potom už žádné dítě.
+  - **Marie Petrůšková z Temelína (?)**, kterou jako Jakubovu matku uvádí jeho svatba 1838, je tedy nejspíš
+    **druhá žena Vojtěcha a Jakubova nevlastní matka**. V roce 1839 byla s Vojtěchem kmotrou vnuka. Jako
+    matka Jakuba (č. 185) je teď zapsaná **Anna Michalová** se stavem „pravděpodobná“. Marie je mezi
+    příbuznými.
+  - Noví předci: **Jakub Kadlec**, chalupník z Bohunic († před 1820), × **Marianna Bodláková (?) ze Smilovic**
+    (č. 368, 369). Dále **Matěj Michal**, chalupník a pak výminkář z Bohunic čp. 44, × **Johanna Dvořáková (?)**
+    (č. 370, 371).
+  - Rejstřík ženichů Týn 1818–1840: v lednu 1836 se ženil jiný Jakub Kadlec (syn Vavřince, chalupník). Není to
+    náš Jakub. Druhý sňatek Vojtěcha tam není.
 - **Kolo 121 (4. 12. večer) – svatba tesařů Kadlecových 1838 a nejspíš křest Jakuba 1815:**
   - Dočten celý křest **Vojtěcha Kadlece** (č. 46, 20. 4. 1839). Kmotry byli dědeček Vojtěch Kadlec,
     půlsedlák z Bohunic čp. 19, a jeho žena Marie. Pod jménem je poznámka **„Cop. 26/7 1871“ (?)**: Vojtěch se
@@ -370,15 +383,17 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 večer):** 173 osob, 299 zápisů, 68 svazků, deník ř. 1–122;
-  - **Kadlecovi/Valhodovi z Dubu (kola 117–121, ř. 118–122) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci):** 177 osob, 303 zápisů, 69 svazků, deník ř. 1–123;
+  - **Kadlecovi/Valhodovi z Dubu (kola 117–122, ř. 118–123) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
     asi 26. 7. 1871 (poznámka u křtu; není v Dubu XI/1869 – II/1873 ani v Týně O kn. 27 – str. 29 je Václav Kadlec
     ze Smilovic × Marie Volfová) → zkusit fary okolo Dubu (Volyně, Strunkovice, Vlachovo Březí, Prachatice) nebo
-    místo, kde Terezie sloužila; **matka Jakuba Kadlece** – Anna Michálková (?) (křest 1815, Týn N kn. 8 id 8103
-    sn. 95) × Marie Petrůšková (?) (sňatek 1838, Týn O kn. 25 id 8120 sn. 233): hledat úmrtí Anny Kadlecové
-    v Bohunicích po 1815 (Týn Z) a sňatek Vojtěcha s Marií (Týn O kn. 24 id 8119 je po obcích bez rejstříku,
-    oddíl Bohunice ~sn. 40 = 1811–1812; jinak fara Temelín); Kadlecovi ze Smilovic (Vojtěchovi rodiče Jakub
-    a Marianna ?); Kadlecovi v Bohunicích čp. 19 (Martin, 50. léta); křest Kateřiny Maršíkové (asi 1814,
+    místo, kde Terezie sloužila; **matka Jakuba Kadlece** – kolo 122: Bohunice 1819–1831 (Týn N kn. 9 id 8104,
+    sn. 202–221) prošlé, všechny děti Vojtěcha 1815–1827 mají matku Annu Michalovou → č. 185 = Anna (prob),
+    Marie Petrůšková (?) = nejspíš 2. žena (SIDE). Potvrdit: úmrtí Anny Kadlecové v Bohunicích 1827–1838 (Týn
+    Z kn. 32 id 8127, bez rejstříku pro ty roky – po obcích ?) nebo sňatek Vojtěcha s Marií (fara Temelín, asi
+    1828–1838); starší děti Vojtěcha a Anny před 1814 (Týn N kn. 7, po obcích) a 1816–1819 (N kn. 8, Bohunice
+    sn. 96–?); Kadlecovi a Bodlákovi ze Smilovic (kde ves leží ?); Kadlecovi v Bohunicích čp. 19 (Martin, 50. léta
+    – snad syn Vojtěcha z let 1816–1819); křest Kateřiny Maršíkové (asi 1814,
     Zvěrkovice – Týn N kn. 7/8, po obcích);
     rejstříky N Týn: kn. 10 (1832–39) K = sn. 365–366, kn. 11 (1840–49) K = sn. 370–373, kn. 12 (1850–58, id 8107)
     K = sn. 358–361; **první** sňatek Jakuba Valhody
