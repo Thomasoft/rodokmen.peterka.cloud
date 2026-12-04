@@ -1,0 +1,54 @@
+---
+// Bydliště: obce a pod každou předci, kteří tam podle zápisů žili. Bere se totéž co pole „Bydliště“ na stránce
+// osoby (lib/mista.js → residences: obce z data/mista.json nalezené ve faktech, bez míst sňatku), jen obráceně.
+import Base from '../layouts/Base.astro';
+import PersonLink from '../components/PersonLink.astro';
+import { people } from '../lib/data.js';
+import { residences, placeId, placeInfo } from '../lib/mista.js';
+
+const born = (p) => Number((p.years || p.y || '').match(/\d{4}/)?.[0] ?? 9999);
+// pro řazení: bez roku narození odhad podle dítěte (o generaci, tj. asi 30 let, dřív)
+const est = (p, d = 0) => (born(p) < 9999 ? born(p) : p.child && people[p.child] && d < 20 ? est(people[p.child], d + 1) - 30 : 9999);
+const byPlace = new Map();
+for (const p of Object.values(people)) {
+  if (p.st === 'unk') continue;
+  for (const r of residences(p)) {
+    if (!byPlace.has(r.name)) byPlace.set(r.name, []);
+    byPlace.get(r.name).push({ p, cp: r.cp });
+  }
+}
+const places = [...byPlace.entries()]
+  .map(([name, xs]) => {
+    xs.sort((a, b) => est(a.p) - est(b.p) || b.p.gen - a.p.gen);
+    const yrs = xs.map((x) => born(x.p)).filter((y) => y < 9999);
+    return { name, id: placeId(name), xs, ...placeInfo(name), od: yrs.length ? Math.min(...yrs) : null, do: yrs.length ? Math.max(...yrs) : null };
+  })
+  .sort((a, b) => a.name.localeCompare(b.name, 'cs'));
+const lidi = (n) => `${n} ${n === 1 ? 'předek' : n < 5 ? 'předci' : 'předků'}`;
+---
+<Base title="Bydliště" wide>
+  <h1>Kde kdo bydlel</h1>
+  <p class="lead">Obce, kde naši předci žili, a pod každou všichni, kdo tam podle zápisů bydleli – od nejstarších. U jména je číslo domu, pokud ho zápis uvádí. Na mapě je to vidět na stránce <a href="/mapa/">Mapa</a>.</p>
+  <nav class="place-index" aria-label="Obce">
+    {places.map((pl) => <a class="chip" href={`#${pl.id}`}>{pl.name} <b>{pl.xs.length}</b></a>)}
+  </nav>
+  <div class="places">
+    {places.map((pl) => (
+      <section class="card place" id={pl.id}>
+        <h2>{pl.name}</h2>
+        <p class="meta small muted">
+          {[pl.okres, lidi(pl.xs.length), pl.od && (pl.od === pl.do ? `narození ${pl.od}` : `narození ${pl.od}–${pl.do}`), pl.hypoteza && 'jen hypotéza'].filter(Boolean).join(' · ')}
+        </p>
+        <ul>
+          {pl.xs.map((x) => (
+            <li>
+              <PersonLink slug={x.p.slug} />
+              <span class="small muted">{[x.cp.length > 0 && `čp. ${x.cp.join(', ')}`, x.p.rel].filter(Boolean).join(' · ')}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+  <p class="small muted">Obec se tu objeví, když ji některý zápis u předka uvádí jako místo narození, bydliště nebo úmrtí. Místo sňatku se nepočítá – bývá to jen fara nevěsty.</p>
+</Base>

@@ -8,6 +8,17 @@ const read = (f, def) => { try { return JSON.parse(fs.readFileSync(path.resolve(
 const pattern = (name, re) => (!re || re === name) && /[aeoyiíé]$/.test(name) && name.length > 4 ? `${name}|${name.slice(0, -1)}[aeouyě]` : re || name;
 const mista = Object.entries(read('mista.json', {})).map(([name, e]) => [name, new RegExp(pattern(name, e.re))]);
 
+/** Kotva obce na stránce /bydliste/ („Malá Chyška“ → „mala-chyska“). */
+export const placeId = (name) => name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const placeHref = (name) => `/bydliste/#${placeId(name)}`;
+/** Údaje obce z data/mista.json (okres z popisu OpenStreetMap, hypotéza). */
+const mistaData = read('mista.json', {});
+export function placeInfo(name) {
+  const e = mistaData[name] ?? {};
+  const okres = e.osm?.match(/okres [^,]+/)?.[0] ?? (/Praha/.test(e.osm ?? '') ? 'Praha' : '');
+  return { okres, hypoteza: !!e.hypoteza };
+}
+
 /** [{ name: 'Úsilné', cp: ['21', '31'] }, …] v pořadí, jak jdou fakta. */
 export function residences(p) {
   const out = new Map();

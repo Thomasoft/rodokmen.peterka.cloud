@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import PersonLink from '../../components/PersonLink.astro';
 import Record from '../../components/Record.astro';
 import AncestorTree from '../../components/AncestorTree.astro';
-import { residences, potomci } from '../../lib/mista.js';
+import { residences, potomci, placeHref } from '../../lib/mista.js';
 import Jistota from '../../components/Jistota.astro';
 import { people, families, lineByK, records, dateKey, href, deathInfo, standing, lifeFacts, jistota, pocetZapisu } from '../../lib/data.js';
 
@@ -95,7 +95,7 @@ const jist = jistota(p);
     )}
     {stand.status.length > 0 && <><dt>Postavení</dt><dd>{stand.status.map((x) => <div>{x}</div>)}</dd></>}
     {stand.notable.length > 0 && <><dt>Význam</dt><dd>{stand.notable.map((x) => <div>★ {x}</div>)}</dd></>}
-    {residences(p).length > 0 && <><dt>Bydliště</dt><dd>{residences(p).map((x) => <div>{x.name}{x.cp.length > 0 && ` čp. ${x.cp.join(', ')}`}</div>)}</dd></>}
+    {residences(p).length > 0 && <><dt>Bydliště</dt><dd>{residences(p).map((x) => <div><a href={placeHref(x.name)} title={`Všichni, kdo bydleli – ${x.name}`}>{x.name}</a>{x.cp.length > 0 && ` čp. ${x.cp.join(', ')}`}</div>)}</dd></>}
     {life.length > 0 && <><dt>Práce a bydliště</dt><dd>{life.map((x) => <div>{x}</div>)}</dd></>}
     {others.length > 0 && <><dt>Další příbuzní</dt><dd>{others.map((x) => <div>{x.name}</div>)}</dd></>}
     {died.length > 0 && <><dt>{ona ? 'Zemřela' : 'Zemřel'}</dt><dd>{died.map((x) => <div>{x}</div>)}</dd></>}

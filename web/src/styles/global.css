@@ -359,3 +359,17 @@ li.flag-mark { margin-left: 0; }
 .twd-down { display: flex; flex-direction: column; align-items: center; }
 .twd-down i { display: block; height: 14px; border-left: 2px solid #b4532a; }
 .twd-note { margin: 0.7rem 0 0; text-align: left; font-size: 0.85rem; }
+
+/* Bydliště – obce a lidé v nich */
+.place-index { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.6rem 0 1.4rem; }
+.place-index a { text-decoration: none; }
+.place-index b { font-weight: 600; color: var(--muted); font-size: 0.75rem; }
+.places { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; align-items: start; }
+.place { scroll-margin-top: 6rem; }
+.place:target { border-color: #b4532a; box-shadow: 0 0 0 2px #b4532a33; }
+.place h2 { margin: 0; font-size: 1.25rem; border: 0; padding: 0; }
+.place .meta { margin: 0.1rem 0 0.5rem; }
+.place ul { list-style: none; margin: 0; padding: 0; }
+.place li { padding: 0.3rem 0; border-top: 1px solid var(--line); }
+.place li:first-child { border-top: 0; }
+.place li .small { display: block; }
