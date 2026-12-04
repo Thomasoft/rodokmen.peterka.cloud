@@ -233,8 +233,11 @@ na západ. Narodily se jen rok po sobě, ale podle zápisů šlo o dvě různé 
 ## Ježkovi: podruzi z Olešníku
 Prababička Anna dostala příjmení po tatínkovi [Františkovi Ježkovi](/osoba/frantisek-jezek-1877/) – a ten ho měl po
 mamince [Terezii](/osoba/terezie-jezkova/): narodil se v roce 1877 v Olešníku jako nemanželský syn a otce matrika
-neuvádí. Terezie byla dcerou [Johanny Ježkové](/osoba/johanna-jezkova/) a Johanna dcerou Matouše Ježka; obě
+neuvádí. Terezie byla dcerou [Johanny Ježkové](/osoba/johanna-jezkova-1820/) a Johanna dcerou Matouše Ježka; obě
 generace byly podruzi – lidé bez vlastního domu a pole, kteří bydleli v podnájmu u sedláků a pracovali za mzdu.
+Terezie i Johanna byly svobodné a vychovávaly děti samy: Terezie měla v domku čp. 4 tři děti (Annu, Václava, který
+zemřel jako tříměsíční, a Františka), Johanna dvě dcery. Johanna zemřela v listopadu 1876 v 56 letech, tři měsíce
+předtím, než se jí narodil vnuk František.
 František začínal jako čeledín, v roce 1900 se ve 23 letech oženil s Marií Kadlecovou a pak byl v Olešníku
 dělníkem. Plnoletost tehdy začínala až ve 24 letech, a tak k svatbě potřeboval povolení okresního soudu v Hluboké.
 
