@@ -299,5 +299,12 @@
   "lat": 49.5572,
   "lon": 14.3541,
   "osm": "Vilasova Lhota, Kojetín, Petrovice, okres Příbram, Středočeský kraj, 262 55, Česko"
+ },
+ "Kvašťov": {
+  "re": "Kvašť",
+  "dotaz": "Kvašťov, Chyšky",
+  "lat": 49.5126,
+  "lon": 14.4437,
+  "osm": "Kvašťov, Květuš, Chyšky, okres Písek, Jihočeský kraj, 398 53, Česko"
  }
 }

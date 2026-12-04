@@ -4,6 +4,13 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 113 (4. 12. dopoledne) – Peškovi: šafář z Kvašťova a Janova první rodina:**
+  - Rodiče Jana Peška (č. 66): **Václav Pešek, šafář panského dvora v Kvašťově** (č. 132) a **Dorota Kolumbová (?)**
+    (č. 133) – předci v 8. generaci. Potvrzuje je sňatek Janova bratra **Martina**, vysloužilého vojáka (14. 2. 1831).
+  - Janova **první žena Rozárie Hrubalová (?)**, dcera **Magdalena** (* asi 1808) se vdala 16. 5. 1831 – otec Jan se
+    podepsal třemi křížky. Barbořin nevlastní bratr je nejspíš **Matěj Pešek** (1852 na statku čp. 12).
+  - Děti Jirsových: **Jan † 1809** (3½ roku) a 1812 zemřela novorozená **Anna, nemanželská dcera Anny Jirsové** –
+    nevíme jistě, jestli naší Anny (tehdy 14 let), nebo starší sestry stejného jména.
 - **Kolo 112 (4. 12. dopoledne) – Jirsovi z Malé Chyšky, předci v 8. generaci:**
   - **Oprava:** otec Anny Jirsové (č. 67) se jmenoval **Jan**, ne Šimon (Šimon byl omyl písaře při křtu 1832).
   - **Anna** se narodila **22. 9. 1797** v Malé Chyšce čp. 30.
@@ -280,7 +287,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 155 osob, 269 zápisů, 56 svazků, deník ř. 1–112;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 dopoledne):** 157 osob, 273 zápisů, 58 svazků, deník ř. 1–113;
   Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
