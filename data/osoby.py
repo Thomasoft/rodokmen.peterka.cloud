@@ -783,7 +783,8 @@ P = {
                   "„Martina“. Sňatek 9. 2. 1837 v Pohoří (36 let → * asi 1801). Podle čitelného křtu dcery Františky "
                   "1852 byl synem † Vojtěcha Hevery, chalupníka z Drahenic čp. 4, a † Anny roz. Kudějové (?); "
                   "v roce 1852 bydlel v domku tchána Jana Štěpána, Svučice čp. 44. V rejstříku narozených Pohoří "
-                  "1836–1872 je z Heverů jen Františka 1852 (a Josef 1869/70, asi vnuk) – kde se narodily ostatní "
+                  "1836–1872 je z Heverů jen Františka 1852 (a Josef 1869/70 – vnuk, nemanželský syn dcery Anny, "
+                  "† 27. 1. 1870 v čp. 44) – kde se narodily ostatní "
                   "děti včetně prababičky Marie (č. 25), zatím nevíme. V rejstříku oddaných je ještě Matěj Hevera "
                   "1844 (fol. 55, nečteno) – snad bratr. Zemřel 6. 5. 1856 v čp. 44 na dušnost (58 let); šest dní "
                   "po něm zemřel v čp. 40 Josef Češka (č. 48), otec Václava, za kterého se Martinova dcera Marie "
@@ -1928,6 +1929,11 @@ SIDE = [
            "Štěpána, dcera domkáře Martina Hevery a Marie Štěpánové. Z jejího křtu víme, že Heverové pocházeli "
            "z Drahenic u Březnice.",
          r=["pohori_krest_frantiska_heverova_1852"]),
+    dict(k=25, n="Anna Heverová",
+         t="Sestra praprababičky Marie Heverové, „dcera Martina Hevery, domkáře ze Svučic č. 44“. Na podzim 1869 "
+           "se jí narodil nemanželský syn Josef, který zemřel 27. 1. 1870 "
+           "ve třech měsících na psotník. Kdy a kde se narodila, zatím nevíme.",
+         r=["pohori_umrti_josef_hevera_1870"]),
     dict(k=61, n="Terezie Zajíčková (* 1824)",
          t="Nejstarší sestra prapraprababičky Marie Zajíčkové – narozena 21. 2. 1824 na statku v Mišovicích čp. 12, "
            "první známé dítě Františka a Marie Zajíčkových. Další dcera dostala roku 1839 opět jméno Terezie, takže "

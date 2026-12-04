@@ -4,6 +4,13 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 105 – další dcera Heverových, Anna:**
+  - V knize zemřelých 1870 je **Josef Hevera**, „syn Anny Heverovy, dcery Martina Hevery, domkáře ze Svučic č. 44“ –
+    zemřel **27. 1. 1870** ve třech měsících na psotník. **Anna** je tedy další dcera Martina a Marie (č. 50, 51),
+    sestra prababičky Marie (č. 25); syna měla za svobodna.
+  - Stopa „Češka Josef 1850“ z rejstříku do rodiny nepatří (pětiletý syn Františka Č… z jiné vsi).
+  - Kolo skončilo dřív: **Chrome se odpojil** (rozšíření Claude in Chrome nehlásí žádný prohlížeč). Další na řadě
+    je Josefův křest (N kn. 7, str. 317) – může prozradit víc o Anně.
 - **Kolo 104 – Josefa Štěpánová přežila muže jen o sedm měsíců:**
   - Prapraprababička **Josefa Štěpánová, rozená Kubátová (?)** (č. 103, 7. generace) zemřela **8. 10. 1852** ve
     Svučicích čp. 44 jako domkářka, **60 let** (* asi 1792). Její muž Jan zemřel v témže domě v březnu 1852 a v srpnu
@@ -228,7 +235,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 13. kolo):** 145 osob, 248 zápisů, 47 svazků, deník ř. 1–104;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci, 13. kolo):** 145 osob, 249 zápisů, 47 svazků, deník ř. 1–105;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
   - **Implex Češků (vyřešeno 3. 12., deník ř. 92):** Josef Češka × Anna Sedláčková jsou v rodokmenu dvakrát –
@@ -270,8 +277,9 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     9. 5. 1852** čp. 39 (y „1801 – asi 1852“; ztotožnění pravděpodobné – jiný dům, bez manžela); SIDE Vojtěch Češka
     † 19. 1. 1856; nová zajímavost „Smutné jaro 1856 ve Svučicích“. Sňatek 198 × 199 v Pohoří O kn. 3 9/1752 –
     10/1755 není. **Hotovo ř. 104:** **103 † 8. 10. 1852** čp. 44, 60 let (y „asi 1792 – 1852“, adresa
-    **josefa-kubatova-1792**); stopa Jan Štěpán, chalupník čp. 14 (1856, × Marie Krahulcová). Zbývá:
-    „Češka Josef 131 1850“ (Z kn. 13 sn. 68) a „Hevera Josef 22 1870“ (Z kn. 14) nečteny.
+    **josefa-kubatova-1792**); stopa Jan Štěpán, chalupník čp. 14 (1856, × Marie Krahulcová). **Hotovo ř. 105:**
+    † 27. 1. 1870 Josef Hevera, nemanželský syn **Anny Heverové**, dcery č. 50 (SIDE k=25); „Češka Josef 131 1850“
+    do rodiny nepatří. Zbývá: Josefův křest N kn. 7 pag. 317 (id 6552, sn. = pag.) kvůli Anně.
   - **Hotovo 4. 12. v noci (deník ř. 102) – Černívsko Z kn. 9 sn. 74–76 a Z kn. 10 sn. 107–110 (oddíl Černívsko
     1787 – 4/1850):** **198 † 27. 3. 1800** čp. 1 (y „asi 1729–1800“, adresa **vaclav-sedlacek-1729**), **199 † 2. 11.
     1810** čp. 1 (y „asi 1730–1810“, adresa **dorota-kochova-1730**; odkazy v zajímavostech opraveny); nové zápisy
