@@ -1431,7 +1431,7 @@ P = {
                   "po otci vedl bratr Matěj, takže písař roku 1829 nejspíš spletl otce s bratrem. Věk sedí přibližně "
                   "(při úmrtí zapsáno 60 let, podle křtu 58). Rodiče zemřeli ve mlýně čp. 1 – otec 1800, matka 1810 – "
                   "a právě v čp. 1 porodila Dorota 1801 dceru Annu. Žádný zápis sice nespojuje Dorotu s Václavem "
-                  "výslovně, souhra křtu 1771 a mlýna čp. 1 je ale dost silná – Tomáš 4. 12. 2026 schválil vést "
+                  "výslovně, souhra křtu 1771 a mlýna čp. 1 je ale dost silná – Tomáš schválil (4. 12. 2026) vést "
                   "rodiče č. 198 a 199 jako jisté (deník ř. 95, 101, 102)."),
     198: dict(n="Václav Sedláček", y="asi 1729–1800", st="doc",
               f=["mlynář v Černívsku („z Černiska, mlynář“, „Molitor ex Černisko“), poddaný panství Drahenice (křty dětí 1755–1773)",
