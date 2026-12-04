@@ -313,5 +313,19 @@
   "lat": 49.0663,
   "lon": 14.3661,
   "osm": "Zliv, okres České Budějovice, Jihočeský kraj, 373 44, Česko"
+ },
+ "Malešice": {
+  "re": "Malešic",
+  "dotaz": "Malešice, Dříteň",
+  "lat": 49.1614,
+  "lon": 14.324,
+  "osm": "Malešice, Dříteň, okres České Budějovice, Jihočeský kraj, 373 51, Česko"
+ },
+ "Radomilice": {
+  "re": "Radomilic",
+  "dotaz": "Radomilice, Česko",
+  "lat": 49.1233,
+  "lon": 14.2588,
+  "osm": "Radomilice, Dříteň, okres České Budějovice, Jihočeský kraj, 387 71, Česko"
  }
 }

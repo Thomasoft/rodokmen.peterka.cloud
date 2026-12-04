@@ -709,10 +709,11 @@ P = {
                   "domek ve Velici čp. 39. Úmrtí 1. 8. 1950 v Praze II farář připsal ke křtu podle oznámení "
                   "obvodního národního výboru – proč byl v Praze, zatím nevíme."),
     21: dict(n="Marie Kadlecová", y="* 1879", st="doc",
-             f=["* 15. 12. 1879 Zbudov čp. 29", "× 11. 7. 1905 Nákří, Josef Bouda"],
-             r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "zahaji_snatek_tomas_bouda_anna_jezkova_1928"],
-             note="Matka pradědečka Tomáše Boudy (č. 10). Narození podle sňatku 1905 (zápis v knize narozených Nákří, "
-                  "tom. VI list 426 – zatím nečten)."),
+             f=["* 15. 12. 1879 Zbudov čp. 29", "pokřtěna týž den (fara Nákří)", "× 11. 7. 1905 Nákří, Josef Bouda"],
+             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "zahaji_snatek_tomas_bouda_anna_jezkova_1928"],
+             note="Matka pradědečka Tomáše Boudy (č. 10). Křest 15. 12. 1879 je v knize narozených Nákří kn. 6 na "
+                  "fol. 476 (poznámka u sňatku 1905 uváděla list 426). Narodila se ve Zbudově čp. 29, kde otec "
+                  "Jakub sloužil jako obecní sluha; po ní tam přišli na svět sourozenci Jakub (1881) a Anna (1883)."),
     22: dict(n="František Ježek", y="* 1877", st="doc",
              f=["* 10. 2. 1877 Olešník čp. 4", "pokřtěn 11. 2. 1877 v Zahájí", "čeledín v Olešníku čp. 14 (1900)", "postavení: chudší – čeledín, později dělník",
                 "× 6. 11. 1900 Zahájí, Marie Kadlecová", "dělník v Olešníku čp. 30 (1928)"],
@@ -723,12 +724,13 @@ P = {
                   "začínala ve 24 letech, potřeboval povolení okresního soudu v Hluboké (sňatek uvádí narození "
                   "11. 2. – to je den křtu). V roce 1910 mu zemřel syn František (kniha zemřelých Zahájí kn. 13, sn. 181 – tehdy dělník v Olešníku čp. 17)."),
     23: dict(n="Marie Kadlecová", y="* 1878", st="doc",
-             f=["* 2. 12. 1878 Dub (okres Volyně)", "× 6. 11. 1900 Zahájí, František Ježek",
+             f=["* 2. 12. 1878 Dub čp. 47 (okres Volyně)", "pokřtěna týž den v Dubu", "× 6. 11. 1900 Zahájí, František Ježek",
                 "rodem z Dubu čp. 47 u Volyně (1910, 1928)"],
-             r=["zahaji_snatek_frantisek_jezek_marie_kadlecova_1900", "zahaji_snatek_tomas_bouda_anna_jezkova_1928"],
-             note="Matka prababičky Anny Ježkové (č. 11). Pocházela z Dubu u Volyně (dnes okres Prachatice), ve "
-                  "sňatku 1900 bydliště Olešník. S matkou pradědečka Tomáše Boudy (č. 21) má stejné jméno, ale "
-                  "jde o jinou rodinu – ta byla ze Zbudova. Křest je ve farnosti Dub (zatím nehledán)."),
+             r=["dub_krest_marie_kadlecova_1878", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900", "zahaji_snatek_tomas_bouda_anna_jezkova_1928"],
+             note="Matka prababičky Anny Ježkové (č. 11). Narodila se 2. 12. 1878 v Dubu čp. 47 u Volyně (dnes okres "
+                  "Prachatice) v rodině tesaře Vojtěcha Kadlece; křestní list si farář vydal 3. 10. 1900, měsíc před "
+                  "její svatbou v Zahájí. S matkou pradědečka Tomáše Boudy (č. 21) má stejné jméno i rok narození, "
+                  "ale jde o jinou rodinu – ta byla ze Zbudova."),
     24: dict(n="Václav Češka", y="1828 – po 1888", st="doc",
              f=["* 21. 9. 1828 Svučice čp. 40", "syn Josefa Češky, domkáře ze Svučic čp. 40, a Anny Sedláčkové z Hošovic (křest 1828)",
                 "domkář ve Slavkovicích čp. 12 (1857–1888, 1912)", "postavení: chudší – domkář ve Slavkovicích čp. 12",
@@ -863,13 +865,20 @@ P = {
              r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
              note="Babička pradědečka Tomáše Boudy; v matrikách „Kateřina rozená Marhoun z Kočína č. 18“."),
     42: dict(n="Jakub Kadlec", y="", st="doc",
-             f=["obecní sluha ve Zbudově čp. 29 (1905)", "postavení: chudší – obecní sluha"],
-             r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
-             note="Otec Marie Kadlecové (č. 21); podle sňatku dcery 1905 a křtu vnuka 1905 („obecního slouhy“)."),
+             f=["sluha ve Zbudově čp. 29 (1879, 1881, 1883), obecní sluha (1905)", "postavení: chudší – obecní sluha",
+                "syn † Matouše Kadlece, sluhy z Malešic čp. 17, a † Marie Ouhledové (?) z Malešic čp. 10",
+                "děti: Marie (* 1879), Jakub (* 1881), Anna (* 1883)"],
+             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883",
+                "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
+             note="Otec Marie Kadlecové (č. 21); podle křtů dětí 1879–1883 a sňatku dcery 1905 („obecního slouhy“). "
+                  "Pocházel z Malešic (okres Týn nad Vltavou), kde byl sluhou i jeho otec Matouš – obecní služba "
+                  "se v rodině dědila. V době křtů dětí už byli oba jeho rodiče po smrti."),
     43: dict(n="Marie Souchová", y="", st="doc",
-             f=["z Dívčic čp. 10"],
-             r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
-             note="Matka Marie Kadlecové (č. 21); v matrikách „Marie rozená Soucha z Dívčic č. 10“."),
+             f=["z Dívčic čp. 10", "dcera Václava Souchy, kováře v Dívčicích čp. 10, a Anny Lakynové (?) z Radomilic"],
+             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883",
+                "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
+             note="Matka Marie Kadlecové (č. 21); v matrikách „Marie rozená Soucha z Dívčic č. 10“. Byla dcerou "
+                  "kováře – kovárna v Dívčicích čp. 10 (podle křtů jejích dětí 1879–1883)."),
     45: dict(n="Terezie Ježková", y="", st="doc",
              f=["z Olešníku čp. 4", "dcera Johanny Ježkové, podruhyně v Olešníku čp. 4",
                 "služka v Olešníku čp. 4 (1875)",
@@ -883,12 +892,17 @@ P = {
                   "zemřela, zatím nevíme – v rejstříku zemřelých fary Zahájí 1860–1922 pod jménem Ježková není "
                   "(snad se později vdala nebo odešla jinam)."),
     46: dict(n="Vojtěch Kadlec", y="", st="doc",
-             f=["tesař v Dubu (1900)"], r=["zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
-             note="Otec Marie Kadlecové (č. 23); podle jejího sňatku 1900 – nezletilé dceři dal k sňatku svolení."),
-    47: dict(n="Terezie Valvodová", y="", st="doc",
-             f=["z Dubu čp. 30"], r=["zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
-             note="Matka Marie Kadlecové (č. 23); podle sňatku dcery 1900. Rodné příjmení je hůř čitelné "
-                  "(„roz. Valvodové“ – snad Valvodová, Vojvodová)."),
+             f=["tesař v Dubu čp. 47 (1878), tesař v Dubu (1900)",
+                "syn Jakuba Kadlece, nájemníka z „Vltavo-Týna“ čp. 17, a Kateřiny Maršíkové z Jarkovic čp. 17"],
+             r=["dub_krest_marie_kadlecova_1878", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
+             note="Otec Marie Kadlecové (č. 23); podle jejího křtu 1878 a sňatku 1900 – nezletilé dceři dal k sňatku "
+                  "svolení. Jeho rodiče žili podle křtu dcery v „Vltavo-Týně“ čp. 17 – snad Týn nad Vltavou, čtení "
+                  "nejisté. Do Dubu se přiženil (manželka byla dcerou domkáře z Dubu čp. 30)."),
+    47: dict(n="Terezie Valhodová", y="", st="doc",
+             f=["z Dubu čp. 30", "dcera † Jakuba Valhody, domkáře v Dubu čp. 30, a Marie Květoňové z Újezdce"],
+             r=["dub_krest_marie_kadlecova_1878", "zahaji_snatek_frantisek_jezek_marie_kadlecova_1900"],
+             note="Matka Marie Kadlecové (č. 23). Rodné příjmení Valhodová je zřetelně v křtu dcery 1878; ve sňatku "
+                  "dcery 1900 bylo čteno nejistě „Valvodová“."),
     80: dict(n="Václav Bouda", y="", st="doc",
              f=["nájemník v Kníně čp. 23 (1877)"], r=["krtenov_krest_josef_bouda_1877"],
              note="Otec Tomáše Boudy (č. 40); podle křtu vnuka Josefa 1877. V rejstříku fary Křtěnov jsou Boudové "
@@ -904,6 +918,27 @@ P = {
              f=["z Malého Zablatí"], r=["krtenov_krest_josef_bouda_1877"],
              note="Matka Kateřiny Marhounové (č. 41); podle křtu vnuka Josefa 1877 („Marie rozená Trnková "
                   "z Malého Zablatí“)."),
+    84: dict(n="Matouš Kadlec", y="† před 1879", st="doc",
+             f=["sluha v Malešicích čp. 17 (okres Týn nad Vltavou)", "postavení: chudší – sluha",
+                "† před 15. 12. 1879 (křest vnučky Marie)"],
+             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+             note="Otec Jakuba Kadlece (č. 42); podle křtů vnoučat ve Zbudově 1879–1883 („syn † Matouše Kadlece, "
+                  "slouhy z Malešic č. 17“). Sluhou byl později i syn Jakub ve Zbudově."),
+    85: dict(n="Marie Ouhledá (?)", y="† před 1879", st="doc",
+             f=["z Malešic čp. 10", "† před 15. 12. 1879 (křest vnučky Marie)"],
+             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+             note="Matka Jakuba Kadlece (č. 42), žena Matouše Kadlece (č. 84); podle křtů vnoučat 1879–1883. Rodné "
+                  "příjmení je ve všech třech zápisech špatně čitelné („Ouhledá“ ?)."),
+    86: dict(n="Václav Soucha", y="", st="doc",
+             f=["kovář v Dívčicích čp. 10 (1879, 1881, 1883)", "postavení: řemeslník – kovář"],
+             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+             note="Otec Marie Souchové (č. 43); podle křtů vnoučat ve Zbudově 1879–1883. Při nich ještě žil "
+                  "(bez křížku)."),
+    87: dict(n="Anna Lakynová (?)", y="", st="doc",
+             f=["z Radomilic čp. 7 (okres Netolice)"],
+             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+             note="Matka Marie Souchové (č. 43), žena kováře Václava Souchy (č. 86); podle křtů vnoučat 1879–1883. "
+                  "Rodné příjmení čteno nejistě („Lakynová“ ?)."),
     91: dict(n="Johanna Ježková", y="asi 1820–1876", st="doc",
              f=["* asi 1820 (při úmrtí 1876 56 let)", "svobodná, podruhyně v Olešníku čp. 4 (1873, 1875) a čp. 32 (1874)",
                 "postavení: chudší – podruhyně", "dcera Matouše Ježka, podruha v Olešníku",
@@ -915,6 +950,27 @@ P = {
                   "v podnájmu v různých domcích Olešníka (čp. 4, 32, 36). Zemřela 19. 11. 1876 ve věku 56 let na "
                   "dušnost, tři měsíce před narozením vnuka Františka (č. 22); den před smrtí ji zaopatřil kaplan "
                   "Josef Bartoš. Úmrtní zápis uvádí jejího otce Matouše jako „podruha ze Zlivě“."),
+    92: dict(n="Jakub Kadlec", y="", st="doc",
+             f=["nájemník ve „Vltavo-Týně“ čp. 17 (1878) – snad Týn nad Vltavou (?)", "postavení: chudší – nájemník"],
+             r=["dub_krest_marie_kadlecova_1878"],
+             note="Otec Vojtěcha Kadlece (č. 46); podle křtu vnučky Marie v Dubu 1878 („manželský syn Jakuba Kadlece, "
+                  "nájemníka z Vltavo-Týna čís. 17“). Pozor: s Jakubem Kadlecem ze Zbudova (č. 42) jde o jiného "
+                  "člověka – ten byl synem Matouše z Malešic."),
+    93: dict(n="Kateřina Maršíková", y="", st="doc",
+             f=["z Jarkovic čp. 17"],
+             r=["dub_krest_marie_kadlecova_1878"],
+             note="Matka Vojtěcha Kadlece (č. 46), žena Jakuba Kadlece (č. 92); podle křtu vnučky Marie 1878."),
+    94: dict(n="Jakub Valhoda", y="† před 1878", st="doc",
+             f=["domkář v Dubu čp. 30", "postavení: chudší – domkář", "† před 2. 12. 1878 (křest vnučky Marie)"],
+             r=["dub_krest_marie_kadlecova_1878"],
+             note="Otec Terezie Valhodové (č. 47); podle křtu vnučky Marie v Dubu 1878 („manželská dcera † Jakuba "
+                  "Valhody, domkáře z Dubu čís. 30“)."),
+    95: dict(n="Marie Květoňová", y="", st="doc",
+             f=["z Oujezdce (Újezdce)"],
+             r=["dub_krest_marie_kadlecova_1878"],
+             note="Matka Terezie Valhodové (č. 47), žena Jakuba Valhody (č. 94); podle křtu vnučky Marie 1878 "
+                  "(„Marie rozené Květoň z Oujezdce“). Který Újezdec to je, zatím nevíme – obcí toho jména je v jižních "
+                  "Čechách několik."),
     182: dict(n="Matouš Ježek", y="", st="doc",
               f=["podruh v Olešníku (1873–1877: čp. 32)", "„podruh ze Zlivě“ (1876)",
                  "postavení: chudší – podruh, bez vlastního domu"],
@@ -1737,6 +1793,14 @@ SIDE = [
            "Budějovicích (církev československá) oženil s Kateřinou Kantorovou z Borku a v roce 1924 bydlel "
            "v Nemanicích čp. 50; sestře Anně šel za svědka na svatbu.",
          r=["budejovice_snatek_jan_viktora_katerina_kantorova_1922", "budejovice_snatek_josef_peterka_anna_viktorova_1924"]),
+    dict(k=21, n="Jakub Kadlec (* 1881)",
+         t="Mladší bratr Marie – narozen a pokřtěn 1. 6. 1881 ve Zbudově čp. 29, syn obecního sluhy Jakuba Kadlece "
+           "a Marie Souchové. Další osud zatím neznáme.",
+         r=["nakri_krest_jakub_kadlec_1881"]),
+    dict(k=21, n="Anna Kadlecová (* 1883)",
+         t="Mladší sestra Marie – narozena a pokřtěna 26. 3. 1883 ve Zbudově čp. 29. Na okraji zápisu je pozdější "
+           "poznámka, snad o jejím úmrtí 19. 6. 1940 (čteno nejistě).",
+         r=["nakri_krest_anna_kadlecova_1883"]),
     dict(k=67, n="Kateřina Jirsová (* před 1797)",
          t="Starší sestra Anny (narozená mezi svatbou rodičů 1788 a rokem 1797, její křest jsme zatím nehledali). "
            "13. 4. 1812 se jí v domku rodičů v Malé Chyšce čp. 3 narodila nemanželská dcera Anna; za otce je zapsán "

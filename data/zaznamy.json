@@ -166,7 +166,7 @@
   "druh": "O",
   "datum": "6. 11. 1900",
   "nazev": "Sňatek Františka Ježka a Marie Kadlecové (rodiče prababičky Anny)",
-  "shrnuti": "6. 11. 1900 v Zahájí: František Ježek (23 let, svobodný), čeledín v Olešníku čp. 14, * 11. 2. 1877 (podle křtu 10. 2.), syn Terezie Ježkové, dcery Johanny Ježkové, podruhyně z Olešníku čp. 4 (ta byla dcerou Matouše Ježka, podruha z Olešníku, a Anny roz. Hovorkové z Olešníku) – a Marie Kadlecová (22 let, svobodná) z Olešníku, * 2. 12. 1878 (křestní list z Dubu), dcera Vojtěcha Kadlece, tesaře z Dubu, a Terezie roz. Valvodové (?) z Dubu čp. 30. Oba nezletilí: ženich dostal povolení okresního soudu v Hluboké, nevěstě dal svolení otec. Oddával kaplan Matěj Novák, svědci František Kalaš (?), rolník v Olešníku čp. 12, a Jakub Horký, domkář v Zahájí čp. 26.",
+  "shrnuti": "6. 11. 1900 v Zahájí: František Ježek (23 let, svobodný), čeledín v Olešníku čp. 14, * 11. 2. 1877 (podle křtu 10. 2.), syn Terezie Ježkové, dcery Johanny Ježkové, podruhyně z Olešníku čp. 4 (ta byla dcerou Matouše Ježka, podruha z Olešníku, a Anny roz. Hovorkové z Olešníku) – a Marie Kadlecová (22 let, svobodná) z Olešníku, * 2. 12. 1878 (křestní list z Dubu), dcera Vojtěcha Kadlece, tesaře z Dubu, a Terezie roz. Valvodové (?) z Dubu čp. 30 (podle křtu nevěsty 1878 správně Valhodové). Oba nezletilí: ženich dostal povolení okresního soudu v Hluboké, nevěstě dal svolení otec. Oddával kaplan Matěj Novák, svědci František Kalaš (?), rolník v Olešníku čp. 12, a Jakub Horký, domkář v Zahájí čp. 26.",
   "odkaz": "https://digi.ceskearchivy.cz/8702/99/2400/1995/45/0"
  },
  {
@@ -2828,5 +2828,45 @@
   "nazev": "Křest Anny, nemanželské dcery Kateřiny Jirsové, Chyšky (Malá Chyška) čp. 3",
   "shrnuti": "Narozena a pokřtěna 13. 4. 1812 v Malé Chyšce čp. 3 (N kn. 6, sn. 23, levá strana, šestý zápis): Anna (příjmení „Nowakowa“ připsáno po otci, přeškrtnuté „G…“ = Girsowa; nad jménem křížek – zemřela), katolička, nemanželská. Otec zapsán „Jan Novák, voják od … regimentu (?) … infanterie (?)“ (název pluku čten nejistě), matka „Kateřina, dcera Jana Jirsy (Gerse ?), domkáře z Chyšky“. Kmotři Marjana Bachorová (?), farská hospodyně, a Matěj Žalanský (?), rychtář, oba z Chyšky. Je to tatáž holčička, která zemřela 18. 4. 1812 v čp. 3 ve stáří pěti dnů (Z kn. 18) – tam je matka zapsána jako „Anna Jirsová“. Křest je přímý zápis s otcem i matkou, proto platí, že matkou byla Kateřina, starší sestra Anny Jirsové (č. 67), ne Anna sama.",
   "odkaz": "https://digi.ceskearchivy.cz/4255/23/1730/2583/100/0"
+ },
+ {
+  "klic": "dub_krest_marie_kadlecova_1878",
+  "svazek": "trebon_3369",
+  "snimek": 63,
+  "druh": "N",
+  "datum": "2. 12. 1878",
+  "nazev": "Křest Marie Kadlecové, Dub čp. 47",
+  "shrnuti": "Narozena a pokřtěna 2. 12. 1878 v Dubu čp. 47 (okresní hejtmanství Strakonice, okresní soud Volyně; N Dub kn. 3, sn. 63, první zápis, str. 119–120). Marie, katolička, manželská. Otec Vojtěch Kadlec, tesař v Dubu čp. 47, manželský syn Jakuba Kadlece, nájemníka z Vltavo-Týna (Týna nad Vltavou ?) čp. 17, a Kateřiny rozené Maršíkové z Jarkovic čp. 17. Matka Terezie, manželská dcera † Jakuba Valhody, domkáře z Dubu čp. 30, a Marie rozené Květoňové z Oujezdce (Újezdce). Kmotři Vojtěch Bízl (?), truhlář z Dubu čp. 34, a jeho matka Maxmiliana; křtil farář P. Václav Pokorný, bába Maxmiliana Keppl, zkoušená, z Dubu čp. 34. Poznámka „vydal křestní list 3/10 1900 č. 124“ – list k její svatbě 6. 11. 1900 v Zahájí. Rodné příjmení matky je Valhodová (ve sňatku 1900 čteno nejistě „Valvodová“).",
+  "odkaz": "https://digi.ceskearchivy.cz/3369/63/2100/971/50/0"
+ },
+ {
+  "klic": "nakri_krest_marie_kadlecova_1879",
+  "svazek": "trebon_5767",
+  "snimek": 466,
+  "druh": "N",
+  "datum": "15. 12. 1879",
+  "nazev": "Křest Marie Kadlecové, Zbudov čp. 29",
+  "shrnuti": "Narozena a pokřtěna 15. 12. 1879 ve Zbudově čp. 29 (N Nákří kn. 6, oddíl Zbudov, sn. 466 = fol. 476, první zápis; v rejstříku na portálu „Kadlecová Marie, Zbudov 1879“). Otec Jakub Kadlec, sluha ve Zbudově čp. 29, syn † Matouše Kadlece, sluhy z Malešic čp. 17, a † Marie rozené Ouhledové (?) z Malešic čp. 10. Matka Marie, dcera Václava Souchy, kováře z Dívčic čp. 10, a Anny rozené Lakynové (?) z Radomilic (?) čp. 7. Kmotři František Jauša (?) … č. 16 a manželka Marie; křtil farář P. Jan Martinů (?), bába Marie Bartáková (?). Je to Marie Kadlecová (č. 21), matka pradědečka Tomáše Boudy; poznámka u sňatku 1905 odkazovala na „tom. VI fol. 426“, zápis je ale na fol. 476.",
+  "odkaz": "https://digi.ceskearchivy.cz/5767/466/2551/1262/100/0"
+ },
+ {
+  "klic": "nakri_krest_jakub_kadlec_1881",
+  "svazek": "trebon_5767",
+  "snimek": 473,
+  "druh": "N",
+  "datum": "1. 6. 1881",
+  "nazev": "Křest Jakuba Kadlece, Zbudov čp. 29",
+  "shrnuti": "Narozen a pokřtěn 1. 6. 1881 ve Zbudově čp. 29 (N Nákří kn. 6, sn. 473 = fol. 482, druhý zápis). Jakub, syn Jakuba Kadlece, sluhy ze Zbudova čp. 29 (syna † Matouše Kadlece, sluhy z Malešic čp. 17, a † Marie Ouhledové (?) z Malešic čp. 10), a Marie, dcery Václava Souchy, kováře z Dívčic čp. 10, a Anny Lakynové (?) z Radomilic čp. 7. Kmotři František Jauša (?) z Zablatí (?) čp. 47 a manželka Marie. Mladší bratr Marie Kadlecové (č. 21).",
+  "odkaz": "https://digi.ceskearchivy.cz/5767/473/2400/1500/50/0"
+ },
+ {
+  "klic": "nakri_krest_anna_kadlecova_1883",
+  "svazek": "trebon_5767",
+  "snimek": 481,
+  "druh": "N",
+  "datum": "26. 3. 1883",
+  "nazev": "Křest Anny Kadlecové, Zbudov čp. 29",
+  "shrnuti": "Narozena a pokřtěna 26. 3. 1883 ve Zbudově čp. 29 (N Nákří kn. 6, sn. 481 = fol. 490, první zápis). Anna, dcera Jakuba Kadlece, sluhy ze Zbudova čp. 29 (syna † Matouše Kadlece, sluhy z Malešic čp. 17, a † Marie Ouhledové (?) z Malešic čp. 10, okres Vltavotýnský), a Marie, dcery Václava Souchy, kováře z Dívčic čp. 10, a Anny Lakynové (?) z Radomilic čp. 7, okres Netolice. Kmotři Emanuel (?) Dvořák (?) z Zablatí (?) čp. 43 a manželka Marie. Mladší sestra Marie Kadlecové (č. 21).",
+  "odkaz": "https://digi.ceskearchivy.cz/5767/481/2400/1300/50/0"
  }
 ]

@@ -4,6 +4,17 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 116 (4. 12.) – křty obou Marií Kadlecových, osm nových předků v 7. generaci:**
+  - **Marie Kadlecová z Dubu** (č. 23, babiččina linie) – křest 2. 12. 1878 v Dubu čp. 47 (N Dub kn. 3, sn. 63).
+    Nově: dědeček **Jakub Kadlec**, nájemník z „Vltavo-Týna“ čp. 17, × **Kateřina Maršíková** z Jarkovic (č. 92, 93);
+    dědeček **† Jakub Valhoda**, domkář v Dubu čp. 30, × **Marie Květoňová** z Újezdce (č. 94, 95). Matka Terezie
+    (č. 47) se za svobodna jmenovala **Valhodová** (ne „Valvodová“).
+  - **Marie Kadlecová ze Zbudova** (č. 21, Boudova linie) – křest 15. 12. 1879 ve Zbudově čp. 29 (Nákří kn. 6,
+    sn. 466 – nalezeno přes dobrovolnický rejstřík, ne přes chybné „fol. 426“). Nově: **† Matouš Kadlec**, sluha
+    z Malešic čp. 17, × **Marie Ouhledá (?)** (č. 84, 85); **Václav Soucha**, kovář v Dívčicích čp. 10, × **Anna
+    Lakynová (?)** z Radomilic (č. 86, 87). Sourozenci Jakub (* 1881) a Anna (* 1883).
+  - Shoda čísla domu 17 u obou dědečků Kadlecových (Malešice čp. 17, okres Týn – Týn čp. 17) je zatím jen náhoda
+    k ověření, ne doklad příbuzenství.
 - **Kolo 115 (4. 12. odpoledne) – sourozenci Anny Jirsové z Malé Chyšky:**
   - Kniha narozených Chyšky 1796–1815 prošlá pro Malou Chyšku 1798–1812: Anna (č. 67) měla bratry **Prokopa**
     (* 24. 8. 1800, čp. 30), **Jana** (* 25. 11. 1805, † 1809) a **Matěje** (* 21. 5. 1808, čp. 3).
@@ -297,7 +308,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 157 osob, 283 zápisů, 59 svazků, deník ř. 1–115;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 165 osob, 287 zápisů, 60 svazků, deník ř. 1–116;
   Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).
@@ -728,7 +739,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
   * 10. 2. 1877 Olešník 4, nemanželský)** × **Marie Kadlecová (č. 23, * 2. 12. 1878 Dub u Volyně)**, sňatek
   6. 11. 1900 Zahájí (sn. 99). Dál po ženské linii: Terezie Ježková (č. 45) → Johanna Ježková, podruhyně Olešník 4
   (č. 91) → Matouš Ježek, podruh, × Anna Hovorková (č. 182, 183); Kadlecovi: Vojtěch, tesař v Dubu (č. 46) ×
-  Terezie Valvodová (?) z Dubu 30 (č. 47). **Nástroj:** DigiArchiv u knih Zahájí má dobrovolnické jmenné
+  Terezie Valhodová z Dubu 30 (č. 47; křest dcery 1878 → rodiče č. 92–95). **Nástroj:** DigiArchiv u knih Zahájí má dobrovolnické jmenné
   rejstříky (záložka Rejstříky → písmeno → řádek vede na snímek; číslo snímku je v onclick `page=`) – vždy je
   projít, než napíšu „není online“. Stopa Marie Ježková * 1907 (dcera Václava) je jiná rodina, ne sestra Anny.
   **Další kroky Ježkovi:** narození Terezie Ježkové (asi 1845–1857, Zahájí N kn. 4/5 nebo index kn. 17 sn. 14–18);
