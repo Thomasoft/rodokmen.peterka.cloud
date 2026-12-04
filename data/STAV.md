@@ -4,6 +4,16 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 118 (4. 12. odpoledne) – Jakub Valhoda z Chotovin: celý život v datech:**
+  - **Jakub Valhoda** (č. 94) se narodil **18. 7. 1801** v **Chotovinách** a zemřel **5. 12. 1869** v Dubu čp. 13
+    sešlostí věkem (68 let). Jeho žena **Marie Květoňová** (č. 95) zemřela **9. 3. 1852** v Dubu čp. 30 **na tyfus**
+    (50 let). Terezii (č. 47) byly tehdy čtyři roky.
+  - Za rok, **12. 4. 1853**, se Jakub jako vdovec znovu oženil s Mariannou Kroupovou (?) z Dubu čp. 5. Pak bydlel
+    v domku **čp. 13**. V tom domě se později narodily Kadlecovy děti Josef a Josefa: Terezie s mužem bydlela u otce.
+  - Terezie měla sestru **Rozálii** (* 1838). Rozáliin nemanželský syn Josef zemřel v dubnu 1869 v čp. 13, bylo mu
+    21 dní.
+  - Ve sňatku 1853 jsou rodiče Jakuba zapsaní s jinými místy než v roce 1848: Radkov (?) a Červené Záhoří (?).
+    Čtení je nejisté, obě místa ale mohou ležet u Chotovin. Je to stopa pro faru Chotoviny.
 - **Kolo 117 (4. 12. odpoledne) – Kadlecovi a Valhodovi z Dubu, čtyři předci v 8. generaci:**
   - Marie Kadlecová z Dubu (č. 23) měla dva starší sourozence: **Josefa** (* 22. 1. 1873) a **Josefu**
     (* 17. 8. 1875), oba z Dubu čp. 13. Rodina se pak přestěhovala do čp. 47. Jiné Kadlecovy děti v rejstříku fary
@@ -330,13 +340,15 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 169 osob, 290 zápisů, 61 svazků, deník ř. 1–118;
-  - **Kadlecovi/Valhodovi z Dubu (kolo 117, ř. 118) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové (v Dubu
-    není; zkusit Týn nad Vltavou ~1870–1872, ženich z „Vltavo-Týna“ čp. 17); sňatek Jakuba Valhody × Marie Květoňové
-    (asi 1834–1836, Dub – rejstřík O kn. 14 id 3380, oddíl V, nebo fara Chotoviny); úmrtí Jakuba Valhody (před 1/1873,
-    Dub Z); křty sourozenců Terezie (rejstřík N kn. 13 sn. 63: Jan Křtitel 1836, Rozálie 1838, František 1846 – Dub
-    čp. 30; Josefa 1841, Martin 1850, Václav 1852 a 1859 – N Dub kn. 1 a kn. 2 id 3368); Valhodovi v Chotovinách
-    (SOA Třeboň, fara Chotoviny). Rejstřík N kn. 13: K = sn. 31–34, T = sn. 58, V = sn. 61–63, Z = sn. 64–66.
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 169 osob, 294 zápisů, 63 svazků, deník ř. 1–119;
+  - **Kadlecovi/Valhodovi z Dubu (kola 117–118, ř. 118–119) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
+    (v Dubu není; zkusit Týn nad Vltavou ~1870–1872, ženich z „Vltavo-Týna“ čp. 17); **první** sňatek Jakuba Valhody
+    × Marie Květoňové (asi 1834–1835; v Dubu není – rejstřík O díl V ani O kn. 4 V/1834 – II/1838) → fara Chotoviny,
+    tam i jeho křest 18. 7. 1801 (rodiče Jan × Magdalena Lavičková/Falatová ?); křty sourozenců Terezie (rejstřík
+    N kn. 13 sn. 63: Jan Křtitel 1836, Rozálie 1838, František 1846 – Dub čp. 30; Josefa 1841, Martin 1850, Václav 1852
+    a 1859 – N Dub kn. 1 a kn. 2 id 3368); stopa Kateřina rozená Valhodová „z Dubu čp. 30“, matka dítěte † VII/1852
+    v Dubu čp. 41 (Z Dub kn. 6 sn. 51). Rejstřík N kn. 13: K = sn. 31–34, T = sn. 58, V = sn. 61–63, Z = sn. 64–66;
+    rejstřík Z kn. 15 (id 3381) V = sn. 40; Z Dub kn. 6 (id 3372) sn. 82–83 = 1869.
   Tomáš chce střídat bloky – teď **taťkova strana (Šandovi z Hůr, Lišákovi)**, pak zase maminčina;
   pořadí podle Tomáše: **1. maminčina strana, 6.–8. generace**, pak hluboké linie Peterka, statky Kukačka/Nídl/Šanda,
   Jelmo/Kateřina Nováková (k137).

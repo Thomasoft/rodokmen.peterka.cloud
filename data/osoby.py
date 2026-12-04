@@ -921,7 +921,9 @@ P = {
                   "svatbu jsme v Dubu nenašli. V rejstříku narozených fary jsou další Valhodovi – z Dubu čp. 30 Jan "
                   "Křtitel (14. 6. 1836), Rozálie (2. 5. 1838) a František (16. 8. 1846), z Dubu bez čísla Josefa "
                   "(25. 4. 1841), Martin (10. 11. 1850), Václav (1852) a Václav (1859) – nejspíš její sourozenci, "
-                  "zápisy jsme zatím nečetli."),
+                  "zápisy jsme zatím nečetli (Václav 1859 by byl už z otcova druhého manželství, pokud je jeho). "
+                  "Matka jí zemřela na tyfus 9. 3. 1852, když jí byly čtyři roky; otec se 1853 znovu oženil "
+                  "a rodina se přestěhovala do domku čp. 13, kde pak bydlela i Terezie s Vojtěchem Kadlecem."),
     80: dict(n="Václav Bouda", y="", st="doc",
              f=["nájemník v Kníně čp. 23 (1877)"], r=["krtenov_krest_josef_bouda_1877"],
              note="Otec Tomáše Boudy (č. 40); podle křtu vnuka Josefa 1877. V rejstříku fary Křtěnov jsou Boudové "
@@ -979,24 +981,41 @@ P = {
              f=["z Jarkovic čp. 17"],
              r=["dub_krest_marie_kadlecova_1878"],
              note="Matka Vojtěcha Kadlece (č. 46), žena Jakuba Kadlece (č. 92); podle křtu vnučky Marie 1878."),
-    94: dict(n="Jakub Valhoda", y="† před 1873", st="doc",
-             f=["z Chotovin u Tábora", "zedník (?) v Dubu čp. 30 (1848), později domkář v Dubu čp. 30",
+    94: dict(n="Jakub Valhoda", y="1801 – 1869", st="doc",
+             f=["* 18. 7. 1801 Chotoviny (datum podle sňatku 1853, místo podle úmrtí 1869 „roz. z Chotovin“)",
+                "zedník (?) v Dubu čp. 30 (1848), domkář v Dubu čp. 30, od 1853 v Dubu čp. 13",
                 "postavení: chudší – domkář",
                 "syn Jana Valhody z Chotovin čp. 20 a Magdaleny Lavičkové (?) z Moravče čp. 13 (panství Chotoviny)",
-                "† před 22. 1. 1873 (křest vnuka Josefa)"],
-             r=["dub_krest_terezie_valhodova_1848", "dub_krest_josef_kadlec_1873", "dub_krest_marie_kadlecova_1878"],
-             note="Otec Terezie Valhodové (č. 47). Pocházel z Chotovin u Tábora (asi 70 km od Dubu); do Dubu se "
-                  "přiženil do domku čp. 30, který patřil otci jeho ženy, domkáři Štěpánovi (?) Květoňovi. Při křtu "
-                  "dcery 1848 zapsán jako zedník (?), v křtech vnoučat 1873–1878 jako † domkář z Dubu čp. 30 – zemřel "
-                  "tedy před lednem 1873. Jeho svatbu ani úmrtí jsme zatím nehledali."),
-    95: dict(n="Marie Květoňová", y="", st="doc",
-             f=["z Dubu čp. 30 (1848); v křtech vnoučat 1873–1878 „z Oujezdce“ (Újezdec u Dubu)",
-                "dcera Štěpána (?) Květoně, domkáře z Dubu čp. 30, a Anny Vypatové (?) z Újezdce čp. 19"],
-             r=["dub_krest_terezie_valhodova_1848", "dub_krest_josef_kadlec_1873", "dub_krest_marie_kadlecova_1878"],
+                "× 12. 4. 1853 Dub, Marianna Kroupová (?) (ženich vdovec, 2. sňatek)",
+                "† 5. 12. 1869 Dub čp. 13, 68 let, příčina: sešlost věkem (marasmus senilis)"],
+             r=["dub_krest_terezie_valhodova_1848", "dub_umrti_marie_valhodova_1852",
+                "dub_snatek_jakub_valhoda_marianna_kroupova_1853", "dub_umrti_josef_valhoda_1869",
+                "dub_umrti_jakub_valhoda_1869", "dub_krest_josef_kadlec_1873", "dub_krest_marie_kadlecova_1878"],
+             note="Otec Terezie Valhodové (č. 47). Narodil se 18. 7. 1801 v Chotovinách u Tábora (asi 70 km od Dubu); "
+                  "do Dubu se přiženil do domku čp. 30, který patřil otci jeho ženy, domkáři Štěpánovi (?) Květoňovi. "
+                  "Při křtu dcery 1848 zapsán jako zedník (?). Žena Marie zemřela 9. 3. 1852 na tyfus; 12. 4. 1853 "
+                  "se jako 52letý vdovec znovu oženil s 50letou Mariannou, dcerou zemřelého sedláka Matěje Kroupy (?) "
+                  "z Dubu čp. 5, a bydlel pak v domku čp. 13. Tam zemřel 5. 12. 1869 sešlostí věkem; v témže domě se "
+                  "1873 a 1875 narodila vnoučata Josef a Josefa Kadlecovi. Ve sňatku 1853 jsou místa u jeho rodičů "
+                  "zapsána jinak než 1848 – otec Jan „sluha (?) z Radkova (?) čp. 16“, matka Magdalena „rozená "
+                  "Falatová (?) z Červeného Záhoří (?) čp. 15“ (čteno nejistě); obě místa by mohla ležet u Chotovin. "
+                  "Jeho první svatbu (asi 1834–1835) jsme v Dubu nenašli – nejspíš byla v Chotovinách. Stopa: "
+                  "v červenci 1852 zemřelo v Dubu čp. 41 dítě Kateřiny rozené Valhodové „z Dubu čp. 30“ – snad "
+                  "Jakubova příbuzná, zatím nevíme."),
+    95: dict(n="Marie Květoňová", y="asi 1802 – 1852", st="doc",
+             f=["* asi 1802 (při úmrtí 1852 50 let)",
+                "z Dubu čp. 30 (1848); v křtech vnoučat 1873–1878 „z Oujezdce“ (Újezdec u Dubu)",
+                "dcera Štěpána (?) Květoně, domkáře z Dubu čp. 30, a Anny Vypatové (?) z Újezdce čp. 19",
+                "† 9. 3. 1852 Dub čp. 30, 50 let, příčina: tyfus"],
+             r=["dub_krest_terezie_valhodova_1848", "dub_umrti_marie_valhodova_1852", "dub_krest_josef_kadlec_1873",
+                "dub_krest_marie_kadlecova_1878"],
              note="Matka Terezie Valhodové (č. 47), žena Jakuba Valhody (č. 94). Podle křtu dcery Terezie 1848 byla "
                   "dcerou domkáře Štěpána (?) Květoně z Dubu čp. 30 a Anny rozené Vypatové (?) z Újezdce čp. 19 – obojí "
                   "statek Dub. V křtech vnoučat 1873–1878 se o ní píše „rozená Květoň z Oujezdce“: Újezdec je ves fary "
-                  "Dub asi 3 km od Dubu, odkud byla její matka (snad se tam i narodila)."),
+                  "Dub asi 3 km od Dubu, odkud byla její matka (snad se tam i narodila). Zemřela 9. 3. 1852 v Dubu "
+                  "čp. 30 na tyfus, bylo jí 50 let; dceři Terezii byly čtyři roky. V zápisu o úmrtí vnuka Josefa 1869 "
+                  "ji písař zapsal jako „Marii rozenou Výšatovou (?) z Oujezdce“ – nejspíš zaměnil příjmení její "
+                  "matky (Vypatová ?)."),
     188: dict(n="Jan Valhoda", y="", st="doc",
               f=["z Chotovin čp. 20 (panství Chotoviny, u Tábora)"],
               r=["dub_krest_terezie_valhodova_1848"],
@@ -1858,6 +1877,11 @@ SIDE = [
     dict(k=23, n="Josefa Kadlecová (* 1875)",
          t="Starší sestra Marie – narozena a pokřtěna 17. 8. 1875 v Dubu čp. 13. Další osud zatím neznáme.",
          r=["dub_krest_josefa_kadlecova_1875"]),
+    dict(k=47, n="Rozálie Valhodová (* 1838)",
+         t="Starší sestra Terezie – podle rejstříku narozených fary Dub narozena 2. 5. 1838 v Dubu čp. 30 (zápis "
+           "jsme zatím nečetli). V domku otce Jakuba v Dubu čp. 13 se jí narodil nemanželský syn Josef, který "
+           "3. 4. 1869 zemřel ve věku 21 dní na křeče.",
+         r=["dub_umrti_josef_valhoda_1869"]),
     dict(k=67, n="Kateřina Jirsová (* před 1797)",
          t="Starší sestra Anny (narozená mezi svatbou rodičů 1788 a rokem 1797, její křest jsme zatím nehledali). "
            "13. 4. 1812 se jí v domku rodičů v Malé Chyšce čp. 3 narodila nemanželská dcera Anna; za otce je zapsán "
