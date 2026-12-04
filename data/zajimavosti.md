@@ -238,6 +238,10 @@ dědečkovi z maminčiny strany, tesaři Václavu Maršíkovi; tesařem byl i Vo
 z Bohunic. Řemeslo se tak v rodině dědilo nejméně tři generace: Maršík – Kadlec – Kadlec. Písař v Dubu o třicet
 let později napsal místo Zvěrkovic „Jarkovice“ – číslo domu 17 ale prozradilo, že jde o tentýž dům.
 
+Jakub se s Kateřinou Maršíkovou oženil 6. listopadu 1838 jako třiadvacetiletý tesařský tovaryš. Ke svatbě
+potřeboval svolení otce, protože plnoletost tehdy začínala až ve 24 letech. Malý Vojtěch se narodil o necelého půl
+roku později, v dubnu 1839, takže svatba se zřejmě chystala ve spěchu.
+
 ## Ježkovi: podruzi z Olešníku
 Prababička Anna dostala příjmení po tatínkovi [Františkovi Ježkovi](/osoba/frantisek-jezek-1877/) – a ten ho měl po
 mamince [Terezii](/osoba/terezie-jezkova/): narodil se v roce 1877 v Olešníku jako nemanželský syn a otce matrika

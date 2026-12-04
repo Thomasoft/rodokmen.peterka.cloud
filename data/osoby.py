@@ -899,6 +899,7 @@ P = {
                   "(snad se později vdala nebo odešla jinam)."),
     46: dict(n="Vojtěch Kadlec", y="* 1839", st="doc",
              f=["* 20. 4. 1839 Zvěrkovice čp. 17 (fara Týn nad Vltavou)", "pokřtěn 21. 4. 1839",
+                "oddán 26. 7. 1871 (?) – podle poznámky u křtu, místo sňatku neznámé",
                 "tesař v Dubu čp. 13 (1873, 1875), v Dubu čp. 47 (1878), tesař v Dubu (1900)",
                 "syn Jakuba Kadlece, tesaře ve Zvěrkovicích čp. 17 (1844), později nájemníka z „Vltavo-Týna“ čp. 17, "
                 "a Kateřiny Maršíkové ze Zvěrkovic čp. 17"],
@@ -912,8 +913,11 @@ P = {
                   "nenašli (rejstřík oddaných 1784–1887 ani kniha oddaných XI/1869 – II/1873 ji nemají) a není ani "
                   "v rejstříku oddaných fary Týn nad Vltavou 1869–1873. Narodil se 20. 4. 1839 ve Zvěrkovicích čp. 17 "
                   "(dnes část Temelína) v domě dědečka, tesaře Václava Maršíka; „Vltavo-Týn“ a „Jarkovice“ v dubských "
-                  "zápisech jsou nejspíš týnská fara a Zvěrkovice. Na okraji jeho křtu je pozdější poznámka s daty – "
-                  "snad o sňatku – zatím nedočtená."),
+                  "zápisech jsou nejspíš týnská fara a Zvěrkovice. Kmotrem mu byl dědeček Vojtěch Kadlec, půlsedlák "
+                  "z Bohunic čp. 19. Pod jménem v křtu je pozdější poznámka „Cop. 18 26/7 71“ (?) – oddán 26. 7. 1871 "
+                  "(den a měsíc čteny nejistě). Sňatek ale není v Dubu ani v Týně (kniha oddaných 1869–1896), takže "
+                  "se brali jinde – nejspíš tam, kde Terezie nebo Vojtěch tehdy sloužili či pracovali. Syn Josef "
+                  "(leden 1873) je zapsán jako manželský."),
     47: dict(n="Terezie Valhodová", y="* 1848", st="doc",
              f=["* 16. 1. 1848 Dub čp. 30", "pokřtěna týž den v Dubu",
                 "dcera Jakuba Valhody, zedníka (?) z Chotovin, později domkáře v Dubu čp. 30, a Marie Květoňové z Dubu čp. 30"],
@@ -922,8 +926,8 @@ P = {
              note="Matka Marie Kadlecové (č. 23). Narodila se 16. 1. 1848 v Dubu čp. 30 – v domě, který patřil jejímu "
                   "dědečkovi Štěpánovi (?) Květoňovi; otec Jakub Valhoda sem přišel z Chotovin u Tábora. Rodné příjmení "
                   "Valhodová je zřetelně v křtech dětí 1873–1878; ve sňatku dcery 1900 bylo čteno nejistě „Valvodová“. "
-                  "S tesařem Vojtěchem Kadlecem měla v Dubu děti Josefa (1873), Josefu (1875) a Marii (1878); jejich "
-                  "svatbu jsme v Dubu nenašli. V rejstříku narozených fary jsou další Valhodovi – z Dubu čp. 30 Jan "
+                  "S tesařem Vojtěchem Kadlecem měla v Dubu děti Josefa (1873), Josefu (1875) a Marii (1878); podle "
+                  "poznámky u Vojtěchova křtu se brali asi 26. 7. 1871, svatbu jsme ale v Dubu ani v Týně nenašli. V rejstříku narozených fary jsou další Valhodovi – z Dubu čp. 30 Jan "
                   "Křtitel (14. 6. 1836), Rozálie (2. 5. 1838) a František (16. 8. 1846), z Dubu bez čísla Josefa "
                   "(25. 4. 1841), Martin (10. 11. 1850), Václav (1852) a Václav (1859) – nejspíš její sourozenci, "
                   "zápisy jsme zatím nečetli (Václav 1859 by byl už z otcova druhého manželství, pokud je jeho). "
@@ -976,26 +980,37 @@ P = {
                   "v podnájmu v různých domcích Olešníka (čp. 4, 32, 36). Zemřela 19. 11. 1876 ve věku 56 let na "
                   "dušnost, tři měsíce před narozením vnuka Františka (č. 22); den před smrtí ji zaopatřil kaplan "
                   "Josef Bartoš. Úmrtní zápis uvádí jejího otce Matouše jako „podruha ze Zlivě“."),
-    92: dict(n="Jakub Kadlec", y="", st="doc",
-             f=["tesař ve Zvěrkovicích čp. 17 (fara Týn nad Vltavou) (1844)",
+    92: dict(n="Jakub Kadlec", y="* asi 1815", st="doc",
+             f=["* asi 1815 (23 let při sňatku 1838), z Bohunic (?) u Týna nad Vltavou",
+                "× 6. 11. 1838 Týn nad Vltavou, Kateřina Maršíková", "tesařský tovaryš (1838)",
+                "tesař ve Zvěrkovicích čp. 17 (fara Týn nad Vltavou) (1844)",
                 "nájemník ve „Vltavo-Týně“ čp. 17 (1873, 1878) – Týn nad Vltavou (?)", "postavení: chudší – nájemník",
                 "syn Vojtěcha Kadlece, půlsedláka z Bohunic (?), a Marie Petrýškové (?) z Temelína (?)"],
-             r=["tyn_krest_jan_kadlec_1844", "dub_krest_marie_kadlecova_1878"],
+             r=["tyn_krest_jan_kadlec_1844", "dub_krest_marie_kadlecova_1878", "tyn_snatek_jakub_kadlec_katerina_marsikova_1838", "tyn_krest_vojtech_kadlec_1839", "tyn_krest_jakub_kadlec_1815"],
              note="Otec Vojtěcha Kadlece (č. 46); podle křtu vnučky Marie v Dubu 1878 („manželský syn Jakuba Kadlece, "
                   "nájemníka z Vltavo-Týna čís. 17“). Při křtu syna Jana 1844 tesař ve Zvěrkovicích (dnes část "
                   "Temelína), bydlel v domě tchána Václava Maršíka čp. 17. Podle rejstříků narozených fary Týn měl "
                   "s Kateřinou ve Zvěrkovicích dalších dětí: Anna 9. 7. 1842, Jan 11. 5. 1844, Kateřina 25. 9. 1846, "
                   "František 23. 8. 1849 a Matěj 31. 1. 1852 (čp. 17); kromě Jana zápisy nečteny. Jeho otec Vojtěch "
                   "byl půlsedlákem v Bohunicích (u Týna); v Bohunicích čp. 19 žil v 50. letech Martin Kadlec, snad "
-                  "Jakubův bratr. Pozor: s Jakubem Kadlecem ze Zbudova (č. 42) jde o jiného člověka – ten byl synem "
+                  "Jakubův bratr. Oženil se 6. 11. 1838 jako třiadvacetiletý tesařský tovaryš – otec Vojtěch k tomu "
+                  "dal svolení, protože Jakub ještě nebyl plnoletý (24 let); první známé dítě Vojtěch se narodilo "
+                  "za půl roku. Matka je ve sňatku zapsána jako „Marie Petrůšk[ová] (?) z Temelín[ce] (?)“. "
+                  "Pravděpodobně je to Jakub narozený 31. 7. 1815 v Bohunicích čp. 19 chalupníkovi Vojtěchu Kadlecovi "
+                  "(N Týn kn. 8, sn. 95) – ten zápis ale jako matku uvádí Annu, dceru Matěje Michálka (?) z Bohunic; "
+                  "viz sporná místa. Pozor: s Jakubem Kadlecem ze Zbudova (č. 42) jde o jiného člověka – ten byl synem "
                   "Matouše z Malešic."),
-    93: dict(n="Kateřina Maršíková", y="", st="doc",
-             f=["ze Zvěrkovic čp. 17 (v Dubu zapsáno „z Jarkovic čp. 17“)",
+    93: dict(n="Kateřina Maršíková", y="* asi 1814", st="doc",
+             f=["* asi 1814 (24 let při sňatku 1838)",
+                "× 6. 11. 1838 Týn nad Vltavou, Jakub Kadlec",
+                "ze Zvěrkovic čp. 17 (v Dubu zapsáno „z Jarkovic čp. 17“)",
                 "dcera Václava Maršíka, tesaře ze Zvěrkovic čp. 17, a Marianny Lambuškové (?) z Hněvkovic"],
-             r=["tyn_krest_jan_kadlec_1844", "dub_krest_marie_kadlecova_1878"],
+             r=["tyn_krest_jan_kadlec_1844", "dub_krest_marie_kadlecova_1878", "tyn_snatek_jakub_kadlec_katerina_marsikova_1838", "tyn_krest_vojtech_kadlec_1839"],
              note="Matka Vojtěcha Kadlece (č. 46), žena Jakuba Kadlece (č. 92); podle křtu vnučky Marie 1878 a křtu "
                   "syna Jana 1844. Ve křtech vnoučat v Dubu (1873, 1878) je „z Jarkovic čís. 17“ – podle křtu syna "
-                  "1844 jde o Zvěrkovice čp. 17, dům jejího otce, tesaře Václava Maršíka."),
+                  "1844 jde o Zvěrkovice čp. 17, dům jejího otce, tesaře Václava Maršíka. Při sňatku 1838 už její "
+                  "matka nežila (v zápisu jen „a + N.“), přesto ji křest syna Jana 1844 jmenuje jako Mariannu, "
+                  "selskou dceru z Hněvkovic."),
     94: dict(n="Jakub Valhoda", y="1801 – 1869", st="doc",
              f=["* 18. 7. 1801 Radkov čp. 16 (panství Chotoviny, fara Borotín)", "pokřtěn týž den",
                 "zedník (?) v Dubu čp. 30 (1848), domkář v Dubu čp. 30, od 1853 v Dubu čp. 13",
@@ -1036,26 +1051,35 @@ P = {
                   "matky (Vypatová ?)."),
     184: dict(n="Vojtěch Kadlec", y="", st="doc",
               f=["půlsedlák v Bohunicích (?) u Týna nad Vltavou (1844)", "postavení: střední – půlsedlák"],
-              r=["tyn_krest_jan_kadlec_1844"],
+              r=["tyn_krest_jan_kadlec_1844", "tyn_krest_vojtech_kadlec_1839", "tyn_snatek_jakub_kadlec_katerina_marsikova_1838", "tyn_krest_jakub_kadlec_1815"],
               note="Otec Jakuba Kadlece (č. 92); podle křtu vnuka Jana 1844 („syn Wojtěcha Kadlece půlsedláka "
                    "z Bohunic“ – název obce čten nejistě). Kmotrem téhož Jana byl „Vojtěch Kadlec, půlsedlák z Bohunic "
-                   "čp. 19“ – nejspíš on sám, nebo stejnojmenný syn. Po něm měl jméno vnuk Vojtěch (č. 46)."),
+                   "čp. 19“ – nejspíš on sám, nebo stejnojmenný syn. Po něm měl jméno vnuk Vojtěch (č. 46); i u jeho "
+                   "křtu 1839 byl kmotrem „Wojtěch Kadlec pulsedl. z Bohunic N. 19 a Marie manželka“ a otec Jakub je "
+                   "tu zapsán jako syn Vojtěcha z Bohunic čp. 19. V roce 1815 (křest syna Jakuba, pravděpodobně "
+                   "č. 92) byl Vojtěch v Bohunicích čp. 19 chalupníkem a sám je tam zapsán jako syn Jakuba "
+                   "a Marianny Kadlecových ze Smilovic (?); manželkou mu tehdy byla Anna, dcera Matěje Michálka (?) "
+                   "z Bohunic. Porodní bábou byla Marianna Kadlecová z Bohunic – snad jeho matka. Druhý sňatek "
+                   "Vojtěcha v Týně 1818–1840 není (rejstřík ženichů K čten celý)."),
     185: dict(n="Marie Petrýšková (?)", y="", st="doc",
               f=["z Temelína (?)"],
-              r=["tyn_krest_jan_kadlec_1844"],
+              r=["tyn_krest_jan_kadlec_1844", "tyn_krest_vojtech_kadlec_1839", "tyn_snatek_jakub_kadlec_katerina_marsikova_1838"],
               note="Matka Jakuba Kadlece (č. 92), žena Vojtěcha Kadlece (č. 184); podle křtu vnuka Jana 1844 "
-                   "(„Marie roz. dcery N. Petrýška ze Temelína“ – příjmení i obec čteny nejistě, otec bez jména)."),
+                   "(„Marie roz. dcery N. Petrýška ze Temelína“ – příjmení i obec čteny nejistě, otec bez jména). "
+                   "Ve sňatku syna 1838 „Marie Petrůšk[ová] (?) z Temelín[ce] (?)“ – snad Temelínec u Temelína."),
     186: dict(n="Václav Maršík", y="", st="doc",
               f=["tesař ve Zvěrkovicích čp. 17 (1844)", "postavení: řemeslník – tesař"],
-              r=["tyn_krest_jan_kadlec_1844"],
+              r=["tyn_krest_jan_kadlec_1844", "tyn_krest_vojtech_kadlec_1839", "tyn_snatek_jakub_kadlec_katerina_marsikova_1838"],
               note="Otec Kateřiny Maršíkové (č. 93); podle křtu vnuka Jana 1844 („Kateřina dcera Wáclawa Maršíka "
                    "tesaře ze Zwěrkowic na Tejnsku N. 17“). V jeho domě čp. 17 se rodily děti dcery Kateřiny a zetě "
                    "Jakuba Kadlece, také tesaře; tesařem byl i vnuk Vojtěch (č. 46)."),
-    187: dict(n="Marianna Lambušková (?)", y="", st="doc",
+    187: dict(n="Marianna Lambušková (?)", y="† před 1838", st="doc",
               f=["selská dcera z Hněvkovic (u Týna nad Vltavou)"],
-              r=["tyn_krest_jan_kadlec_1844"],
+              r=["tyn_krest_jan_kadlec_1844", "tyn_krest_vojtech_kadlec_1839", "tyn_snatek_jakub_kadlec_katerina_marsikova_1838"],
               note="Matka Kateřiny Maršíkové (č. 93), žena Václava Maršíka (č. 186); podle křtu vnuka Jana 1844 "
-                   "(„Marianny sedlské dcery N. Lambušky z Hněwkowic“ – příjmení čteno nejistě, otec bez jména)."),
+                   "(„Marianny sedlské dcery N. Lambušky z Hněwkowic“ – příjmení čteno nejistě, otec bez jména). "
+                   "Při sňatku dcery 6. 11. 1838 už nežila („a + N.“). "
+                   "Ve křtu vnuka Vojtěcha 1839 je zapsána jako „Marie“ s příjmením špatně čitelným (Pau-/Laušků ?)."),
     188: dict(n="Jan Valhoda", y="", st="doc",
               f=["sluha v Radkově čp. 16 (panství Chotoviny, fara Borotín) (1801)", "postavení: chudší – sluha",
                  "v Chotovinách čp. 20 (podle křtu vnučky 1848)"],
@@ -2525,6 +2549,15 @@ ISSUES = [
      "V zápisu z 7. 7. 1807 (Hosín O kn. 15, sn. 37) je první číslice věku nejistá. 45 (→ * asi 1762) se špatně "
      "snáší se synem Šimonem (* asi 1775) a vnukem 1800; 65 (→ * asi 1742) sedí líp. Rozhodne jeho úmrtní zápis "
      "(Hosín Z kn. 20 oddíl Hrdějovice po 1807, nebo Z kn. 21)."),
+    ("Kdo byla matka Jakuba Kadlece (č. 92) – Marie Petrůšková z Temelína, nebo Anna Michálková z Bohunic?",
+     "Sňatek Jakuba 6. 11. 1838 a křty jeho synů 1839 a 1844 (vše fara Týn nad Vltavou) jmenují jeho matku Marii "
+     "Petrůškovou / Petrýškovou (?) z Temelína (?) – proto je tak zapsaná jako č. 185. Jediný Jakub, který se v té "
+     "době narodil Vojtěchu Kadlecovi v Bohunicích čp. 19, je ale z 31. 7. 1815 (N Týn kn. 8, sn. 95) a jeho matkou "
+     "je Anna, dcera Matěje Michálka (?) z Bohunic. Možnosti: Anna zemřela a Marie byla Vojtěchova druhá žena "
+     "(kmotry 1839 a 1844 byli „Vojtěch Kadlec a Marie manželka“), pozdější zápisy pak uvedly nevlastní matku; nebo "
+     "v Bohunicích čp. 19 žili dva Vojtěchové (otec a syn). Rozhodne úmrtí Anny Kadlecové v Bohunicích po 1815 "
+     "(Týn Z) a sňatek Vojtěcha Kadlece s Marií – v Týně 1818–1840 není, hledat ve faře Temelín nebo v Týně "
+     "1815–1817 (O kn. 24)."),
     ("Kde ležel „Voslov“, odkud byla Anna Vojčková (maminka prababičky Anny Krákorové)?",
      "Hypotéza: nejspíš Oslov u Vltavy (okres Písek) – její otec Vojtěch Vojček tam byl „pobřežným“, tedy "
      "hlídačem na řece, a jinou obec toho jména neznáme. V matrikách zatím neověřeno."),

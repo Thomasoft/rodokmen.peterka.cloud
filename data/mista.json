@@ -390,5 +390,12 @@
   "lat": 49.1928,
   "lon": 14.3487,
   "osm": "Temelín, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Týn nad Vltavou": {
+  "re": "Týn\\ nad\\ Vltavou",
+  "dotaz": "Týn nad Vltavou, Česko",
+  "lat": 49.2234,
+  "lon": 14.4211,
+  "osm": "Týn nad Vltavou, okres České Budějovice, Jihočeský kraj, Česko"
  }
 }

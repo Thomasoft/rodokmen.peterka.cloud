@@ -4,6 +4,17 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 121 (4. 12. večer) – svatba tesařů Kadlecových 1838 a nejspíš křest Jakuba 1815:**
+  - Dočten celý křest **Vojtěcha Kadlece** (č. 46, 20. 4. 1839). Kmotry byli dědeček Vojtěch Kadlec,
+    půlsedlák z Bohunic čp. 19, a jeho žena Marie. Pod jménem je poznámka **„Cop. 26/7 1871“ (?)**: Vojtěch se
+    asi 26. 7. 1871 oženil. Svatba ale není v Dubu ani v Týně (zápis „Kadlec 1871“ v Týně je jiný Václav ze
+    Smilovic), takže místo zatím neznáme.
+  - **Jakub Kadlec × Kateřina Maršíková** (č. 92, 93) se vzali **6. 11. 1838** v Týně nad Vltavou (oddíl
+    Zvěrkovice). Jemu bylo 23 let a byl tesařský tovaryš, svolení dal otec Vojtěch. Jí bylo 24 let a matka jí už
+    nežila. Syn Vojtěch se narodil za půl roku.
+  - Pravděpodobný **křest Jakuba: 31. 7. 1815 v Bohunicích čp. 19**, otec chalupník Vojtěch Kadlec, syn Jakuba
+    a Marianny Kadlecových ze Smilovic (?). **Rozpor:** matkou je tu Anna, dcera Matěje Michálka (?) z Bohunic,
+    pozdější zápisy ale mají Marii Petrůškovou z Temelína (?). Proto zatím jen „pravděpodobně“ (sporná místa).
 - **Kolo 120 (4. 12. odpoledne) – Vojtěch Kadlec ze Zvěrkovic u Temelína, čtyři noví předci v 8. generaci:**
   - Tesař **Vojtěch Kadlec** (č. 46, otec praprababičky Marie Kadlecové č. 23) se narodil **20. 4. 1839 ve
     Zvěrkovicích čp. 17** (dnes část Temelína), fara Týn nad Vltavou.
@@ -359,12 +370,16 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 odpoledne):** 173 osob, 297 zápisů, 66 svazků, deník ř. 1–121;
-  - **Kadlecovi/Valhodovi z Dubu (kola 117–120, ř. 118–121) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
-    (v Dubu není ani v Týně – rejstřík O kn. 27 K 1869–1873, id 8122 sn. 309; přečíst okrajovou poznámku u jeho
-    křtu, Týn N kn. 10 id 8105 sn. 343, a podle ní hledat; jinak fara Temelín nebo Dub 1866–1869); sňatek Jakuba
-    Kadlece × Kateřiny Maršíkové asi 1836–1839 (Týn O; Vojtěch * 1839 je nejstarší známé dítě); křest Jakuba (asi
-    1805–1815, Bohunice – Týn N kn. 8/9, rejstříky na konci knih); Kadlecovi v Bohunicích čp. 19 (Martin, 50. léta);
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 večer):** 173 osob, 299 zápisů, 68 svazků, deník ř. 1–122;
+  - **Kadlecovi/Valhodovi z Dubu (kola 117–121, ř. 118–122) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
+    asi 26. 7. 1871 (poznámka u křtu; není v Dubu XI/1869 – II/1873 ani v Týně O kn. 27 – str. 29 je Václav Kadlec
+    ze Smilovic × Marie Volfová) → zkusit fary okolo Dubu (Volyně, Strunkovice, Vlachovo Březí, Prachatice) nebo
+    místo, kde Terezie sloužila; **matka Jakuba Kadlece** – Anna Michálková (?) (křest 1815, Týn N kn. 8 id 8103
+    sn. 95) × Marie Petrůšková (?) (sňatek 1838, Týn O kn. 25 id 8120 sn. 233): hledat úmrtí Anny Kadlecové
+    v Bohunicích po 1815 (Týn Z) a sňatek Vojtěcha s Marií (Týn O kn. 24 id 8119 je po obcích bez rejstříku,
+    oddíl Bohunice ~sn. 40 = 1811–1812; jinak fara Temelín); Kadlecovi ze Smilovic (Vojtěchovi rodiče Jakub
+    a Marianna ?); Kadlecovi v Bohunicích čp. 19 (Martin, 50. léta); křest Kateřiny Maršíkové (asi 1814,
+    Zvěrkovice – Týn N kn. 7/8, po obcích);
     rejstříky N Týn: kn. 10 (1832–39) K = sn. 365–366, kn. 11 (1840–49) K = sn. 370–373, kn. 12 (1850–58, id 8107)
     K = sn. 358–361; **první** sňatek Jakuba Valhody
     × Marie Květoňové (asi 1834–1835; v Dubu není – rejstřík O díl V ani O kn. 4 V/1834 – II/1838) → fara Borotín
