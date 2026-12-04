@@ -1935,10 +1935,11 @@ SIDE = [
            "z Drahenic u Březnice.",
          r=["pohori_krest_frantiska_heverova_1852"]),
     dict(k=25, n="Anna Heverová",
-         t="Sestra praprababičky Marie Heverové, „dcera Martina Hevery, domkáře ze Svučic č. 44“. Na podzim 1869 "
-           "se jí narodil nemanželský syn Josef, který zemřel 27. 1. 1870 "
-           "ve třech měsících na psotník. Kdy a kde se narodila, zatím nevíme.",
-         r=["pohori_umrti_josef_hevera_1870"]),
+         t="Sestra praprababičky Marie Heverové, „dcera Martina Hevery, domkáře ze Svučic č. 44“; křest jejího syna "
+           "výslovně jmenuje i matku „Marii rozenou Štěpánovou ze Svučic č. 44“. 9. 11. 1869 se jí v čp. 44 "
+           "narodil nemanželský syn Josef (otec nezapsán), který zemřel 27. 1. 1870 na psotník. Kdy a kde se "
+           "sama narodila, zatím nevíme.",
+         r=["pohori_krest_josef_hevera_1869", "pohori_umrti_josef_hevera_1870"]),
     dict(k=61, n="Terezie Zajíčková (* 1824)",
          t="Nejstarší sestra prapraprababičky Marie Zajíčkové – narozena 21. 2. 1824 na statku v Mišovicích čp. 12, "
            "první známé dítě Františka a Marie Zajíčkových. Další dcera dostala roku 1839 opět jméno Terezie, takže "
