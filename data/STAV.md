@@ -4,6 +4,16 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 124 (5. 12. po půlnoci) – svatba Kadlecových z Bohunic 1808 a dva starší bratři Jakuba:**
+  - **Vojtěch Kadlec (č. 184) a Anna Michalová (č. 185) se vzali 7. 6. 1808 v Týně nad Vltavou** (O Týn kn. 24,
+    sn. 39): ženich 24 let, chalupník z Bohunic čp. 19, syn Jakuba z Bohunic a Marianny „rozené Lodákové (?)“ ze
+    Smilovic; nevěsta 20 let, dcera chalupníka Matěje Michala a Johanny rozené Dvořákové (?). Vojtěch se tedy
+    narodil asi 1784, Anna asi 1788.
+  - V Bohunicích se jim pak narodili **Matěj (20. 3. 1811)** a **Tomáš (26. 11. 1813)** (N Týn kn. 7, sn. 121
+    a 125) – starší bratři Jakuba (č. 92). Porodní bábou byla pokaždé Marianna Kadlecová, nejspíš babička.
+  - Tím je skoro jisté, že **Anna je opravdu Jakubova matka** (byla Vojtěchovou ženou nepřetržitě 1808–1827);
+    Marie Petrůšková, zapsaná u Jakubovy svatby 1838, byla druhá žena.
+  - Prošlo se s dokladem: Bohunice narozených VI/1808 – XII/1813 (konec oddílu) a oddaných 1808, 1811–1816.
 - **Kolo 123 (4./5. 12. v noci) – našel se křest Tomáše Lišáka (* 21. 12. 1803) a víme, kdy zemřel jeho děda Martin:**
   - **Tomáš Lišák (č. 78)**, otec Marie Lišákové, se narodil **21. 12. 1803 v Hrdějovicích čp. 9** (Hosín N kn. 9,
     sn. 114). Hledali jsme ho kolem roku 1800, protože mu při svatbě 1837 písař zapsal 37 let – ve skutečnosti mu
@@ -394,7 +404,11 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 4. 12. 2026 v noci):** 177 osob, 308 zápisů, 69 svazků, deník ř. 1–124;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 177 osob, 311 zápisů, 71 svazků, deník ř. 1–125;
+  - **Kadlecovi z Bohunic (kolo 124, ř. 125):** sňatek Vojtěcha × Anny Michalové 7. 6. 1808 a křty Matěje 1811
+    a Tomáše 1813 nalezeny. Dál: úmrtí Jakuba Kadlece (č. 368) 1815–1820 a malého Matěje (1811–1820) v Týně Z
+    (kniha do 1816 a Z kn. 32 od 1817, id 8127); Vojtěchův křest asi 1784 (Týn N kniha před 1805, oddíl Bohunice);
+    sňatek Jakuba Kadlece × Marianny Bodlákové/Lodákové (?) asi 1775–1784 (Týn O, nebo fara Smilovic).
   - **Lišákovi (kolo 123, ř. 124):** křest Tomáše 21. 12. 1803 nalezen; Martin Lišák † asi 1816–1818 mimo
     Hrdějovice („bývalý podruh ze vsi K…ic (?)“ – ztotožnit ves: Komařice ? Křenovice ? – a hledat tam jeho úmrtí
     a Šimonův křest asi 1775); sňatek Šimon × Marianna Pistrová před 1802 (ne v Hosíně) → fara nevěsty (Lipnice ?).
