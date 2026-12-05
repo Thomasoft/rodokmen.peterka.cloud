@@ -397,6 +397,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   mimo Hrdějovice.
 - **Pozor:** DigiArchiv (archiv Třeboň) mi ve 4:10 začal odmítat snímky (chyba 429 – „moc dotazů“, podruhé za
   24 h). Podle pravidel jsem tam dnes skončil; zbytek noci jsem jen zapisoval. Příště budu procházet pomaleji.
+  Záložní cesta přes FamilySearch teď nejde: **přihlášení na FamilySearch vypršelo** – jestli ji chceš mít
+  připravenou, přihlas se tam prosím znovu v Chromu (heslo za tebe nezadávám).
 - Stav: 187 osob, 344 zápisů, 79 svazků. Vše uloženo v gitu (poslední commit `f03d371`) a nasazeno na web.
 
 **Co potřebuju od tebe (stačí krátce):**
@@ -549,7 +551,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 ## Rozpracováno (aktualizovat průběžně)
 - **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 ráno):** 187 osob, 344 zápisů, 79 svazků, deník ř. 1–136;
   - **DigiArchiv 5. 12. 2026 ve 4:10 vrátil HTTP 429** (2. odmítnutí za 24 h) – ten den už ne; další den pomalu
-    (≥ 15 s mezi snímky, menší dávky, přestávky).
+    (≥ 15 s mezi snímky, menší dávky, přestávky). FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 135 (ř. 136):** NOZ Týn kn. 2 (**id 8097**, 1685–1723, orientace
     v popisu svazku; poznámky „A R“ s příjmeními otců = rychlé vodítko) – **orientačně sn. 293–350 (IV/1708 – XII/1712)**.
     Tomáš Kadlec ani Ludmila nenalezeni. Nalezeni sourozenci: Johana Kadlecová 6. 4. 1710 (sn. 319, matka Alžběta →
