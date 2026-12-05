@@ -4,6 +4,19 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 135 (5. 12. v noci) – starší kniha 1685–1723, sourozenci předků:**
+  - Poprvé otevřena kniha křtů Týn 1685–1723. Projel jsem roky 1708–1712 a hledal křty Tomáše Kadlece (* asi 1711)
+    a Ludmily Buchtelové (* asi 1707). **Jejich vlastní křty zatím nemám**, ale našel jsem **jejich sourozence**:
+    - **Johana Kadlecová, 6. 4. 1710**, dcera **Pavla Kadlece a Alžběty** z Bohunic → Tomášova matka se nejspíš
+      jmenovala **Alžběta** (nová osoba č. 1473, zatím pravděpodobná).
+    - **Uršula Buchtelová, 22. 9. 1709** (matka Alžběta) a **Tomáš František Buchtel, 15. 12. 1711** (matka **Anna**),
+      děti Matěje Buchtela z Bohunic → Ludmilina matka je Alžběta, nebo Anna. To zatím nevíme (otázka v seznamu
+      nejasností).
+    - **Vít Bodlák, 5. 6. 1711**, syn **Matěje Bodláka a Doroty** ze Smilovic → matka Vojtěcha Bodláka se nejspíš
+      jmenovala **Dorota** (nová osoba č. 1477, pravděpodobná).
+  - Ve farnosti žili i jiní Kadlecové (Dražíč, Albrechce), ti ale s naší rodinou zřejmě nesouvisejí.
+  - **Ve 4:10 archiv (DigiArchiv) odmítl další snímky (chyba 429, „moc dotazů“)** – druhé odmítnutí za 24 hodin.
+    Podle pravidel jsem na něj dnes přestal sahat. Příště pomaleji.
 - **Kolo 134 (5. 12. v noci) – rozluštěno: „Tomáš Buchtel“ je Tomáš Kadlec:**
   - V knize zemřelých Týn 1769–1792 jsem našel **úmrtí obou rodičů Jakuba Kadlece**: 3. 2. 1771 zemřel v Bohunicích
     čp. 19 **„Tomáš Buchtel, chalupník“, 60 let**, a 6. 12. 1771 v **témže domě čp. 19** jeho vdova **Ludmila,
@@ -501,7 +514,16 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 340 zápisů, 78 svazků, deník ř. 1–135;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 ráno):** 187 osob, 344 zápisů, 79 svazků, deník ř. 1–136;
+  - **DigiArchiv 5. 12. 2026 ve 4:10 vrátil HTTP 429** (2. odmítnutí za 24 h) – ten den už ne; další den pomalu
+    (≥ 15 s mezi snímky, menší dávky, přestávky).
+  - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 135 (ř. 136):** NOZ Týn kn. 2 (**id 8097**, 1685–1723, orientace
+    v popisu svazku; poznámky „A R“ s příjmeními otců = rychlé vodítko) – **orientačně sn. 293–350 (IV/1708 – XII/1712)**.
+    Tomáš Kadlec ani Ludmila nenalezeni. Nalezeni sourozenci: Johana Kadlecová 6. 4. 1710 (sn. 319, matka Alžběta →
+    č. 1473 `prob`), Uršula Buchtelová 22. 9. (?) 1709 (sn. 312, matka Alžběta), Tomáš František Buchtel 15. 12. 1711
+    (sn. 337, matka Anna) → ISSUE matka Ludmily; Vít Bodlák 5. 6. 1711 (sn. 332, matka Dorota → č. 1477 `prob`).
+    Dál: **Ludmila a Vojtěch Bodlák – křty 1703 – III/1708** (8097 asi sn. 250–292); **Tomáš – 1713–1715** (8097 od
+    sn. 351); úmrtí Vojtěcha Bodláka 1751–1768 (NOZ kn. 4, zemřelí asi od sn. 182).
   - **Kadlecovi – kolo 134 (ř. 135):** Z Týn kn. 29 (1769–1792, **id 8124**, orientace v popisu svazku) – s dokladem
     sn. 21–25 (X/1770 – XII/1771). Nalezeno: † 3. 2. 1771 „Thomas Buchtele gazarius“, Bohunice čp. 19, 60 let (sn. 21),
     † 6. 12. 1771 „Ludmilla vidua post † Thomam Kadlec“, čp. 19, 64 let (sn. 25) → ISSUE Buchtel = Kadlec vyřešen,
