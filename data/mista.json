@@ -397,5 +397,12 @@
   "lat": 49.2234,
   "lon": 14.4211,
   "osm": "Týn nad Vltavou, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Smilovice": {
+  "re": "Smilovic",
+  "dotaz": "Smilovice, Žimutice",
+  "lat": 49.2306,
+  "lon": 14.4832,
+  "osm": "Smilovice, Žimutice, okres České Budějovice, Jihočeský kraj, 391 71, Česko"
  }
 }

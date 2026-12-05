@@ -405,8 +405,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
    jména i věk sedí). Když ne, vrátím je na „pravděpodobné“.
 2. **Svatba Bodlák × Barešová 1735:** zápis neříká, že jde o rodiče Marianny, ale sedí ves, jména i kmotr (Jiří
    Michalec). Alžbětu a Vojtěcha vedu jako jisté, Matěje Bodláka a kováře Jiřího Bareše jako pravděpodobné. Souhlasíš?
-3. **Smilovice** („Smilowitz“) jsou podle matrik vsí týnské fary, ale nevím, jak se jmenují dnes (na mapě chybí).
-   Nevíš, kde u Týna leží – nebo jestli to nejsou dnešní Smilovice pod jiným názvem?
+3. ~~Smilovice~~ – vyřešeno sám: dnešní **Smilovice, část obce Žimutice** (katastr „Smilovice u Týna nad Vltavou“,
+   asi 5 km východně od Týna); přidané na mapu.
 4. **Martin Lišák** (č. 312) zemřel asi 1816–1818 ve vsi „K…ic“ (Komařice? Křenovice?). Mám ho dohledat, nebo
    pokračovat u Kadlců (křty Ludmily a Vojtěcha Bodláka 1703–1708)?
 (Pět bodů z noci 3.–4. 12. Tomáš 4. 12. ráno schválil, jak byly navržené: nemanželské děti Marie Maňáskové
@@ -616,7 +616,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     (sn. 114) a Matěje 1787 (sn. 146). Kolo 127: **křest Vojtěcha 13. 4. 1781** (sn. 91, „avo Thoma“, matka „nata
     Adalberto Bodlak“) → noví č. 736 Tomáš Kadlec (prob) a č. 738 Vojtěch Bodlák (doc); ISSUE otec Jakuba 2 : 1 pro
     Tomáše. Orientace knihy (sn. 91–114) v popisu svazku trebon_8100. ~~Sňatek Jakuba × Marianny~~ (hotovo v kole 128);
-    **Smilovice** zanést do mista.json (ves týnské fary – ztotožnit dnešní název); druhý sňatek Vojtěcha
+    ~~Smilovice do mista.json~~ (hotovo 5. 12.: Smilovice, část obce Žimutice); druhý sňatek Vojtěcha
     s Marií Petrůškovou (?) IX/1829 – 1838 (fara Temelín ?); Vojtěchovo úmrtí po 1844 (Z Týn kn. 32 do 1846, pak
     další kniha).
   - **Lišákovi (kolo 123, ř. 124):** křest Tomáše 21. 12. 1803 nalezen; Martin Lišák † asi 1816–1818 mimo
