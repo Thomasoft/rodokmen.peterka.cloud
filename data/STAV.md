@@ -4,6 +4,18 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 133 (5. 12. v noci) – dvě další sestry Marianny Bodlákové, Marie Anna pořád chybí:**
+  - **Marianna Bodláková měla sestry Annu (25. 7. 1748) a Veroniku (13. 5. 1751)** – obě ze Smilovic, dcery
+    Vojtěcha Bodláka, u Veroniky je i matka Alžběta. Veronika je nejspíš ta, která se 1777 vdala za Jana Broma
+    z Bohunic. Vojtěch tedy v roce 1750 ještě žil.
+  - Tomáš „Buchtel“ byl 11. 7. 1748 svědkem při křtu v Bohunicích – ještě žil.
+  - **Dcera Marie Anna (∞ 1766) v týnských křtech 1733–1751 není** – prošel jsem i zbytek roku 1748 a knihu 4
+    do května 1751. Mohla být pokřtěná jinde.
+  - Oprava: kmotři „Gemin“ ze Semenec nejsou špatně čtení Maškovi – v roce 1750 je kmotra zapsaná „Anna, manželka
+    Vojtěcha Gemina od Mašků“. Gemin je příjmení, „u Mašků“ jméno gruntu. Stejně se po gruntu psal i Tomáš Kadlec
+    jako „Buchtel“ – to jeho ztotožnění podporuje.
+  - Stopa: v Bohunicích žil i **Jiří Kadlec** s manželkou Rozinou (syn Vavřinec 29. 7. 1750) – pozdější rychtář,
+    snad Tomášův příbuzný.
 - **Kolo 132 (5. 12. v noci) – další děti Tomáše „Buchtela“ a bratr Marianny Bodlákové:**
   - Tomáš „Buchtel“ (nejspíš Tomáš Kadlec) a Ludmila z Bohunic měli ještě **Magdalenu (1. 6. 1744)** a **Kateřinu
     (8. 2. 1747)** – celkem tedy šest známých dětí 1735–1747. U Kateřiny je otec psán jako chalupník (1738–1744 sedlák).
@@ -481,7 +493,15 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 336 zápisů, 77 svazků, deník ř. 1–133;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 338 zápisů, 77 svazků, deník ř. 1–134;
+  - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 133 (ř. 134):** N kn. 3 (8098) **sn. 330–335** (5. 4. – XII/1748)
+    a N kn. 4 (**id 8099**) **sn. 3–21 (I/1749 – V/1751)** prošlé s dokladem (orientace v popisu svazku 8099).
+    Nové: Anna Bodláková 25. 7. 1748 (8098 sn. 332), Veronika Bodláková 13. 5. 1751 (8099 sn. 21); „Thomas Buchtela
+    casarius“ svědek 11. 7. 1748 (8098 sn. 331); „Anna Uxor Adalberti Gemin od Mašků“ 3. 6. 1750 (8099 sn. 14) –
+    Gemin příjmení, Mašek grunt. Marie Anna (∞ 1766) v křtech XII/1733 – V/1751 není. Stopa: Jiří Kadlec × Rozina,
+    Bohunice, syn Vavřinec 29. 7. 1750 (8099 sn. 15). Dál: **zemřelí** – Tomáš Kadlec / Ludmila († asi 1770–1781,
+    Z Týn od 1769 – svazek zatím neurčen) a Vojtěch Bodlák († 1751–1768, zemřelí v NOZ kn. 4 asi od sn. 182);
+    Dorota Bodláková (* asi 1751–1755) v N kn. 4 od sn. 22.
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 132 (ř. 133):** N kn. 3 (8098) prošlé s dokladem **sn. 206–244
     (II/1744 – 4. 4. 1748)**; sn. 245 = poznámka „další křty viz za oddanými“, **křty od 5. 4. 1748 začínají sn. 330
     (pravá strana)**, oddaní běží do 1751 (sn. 326 = 1750–II/1751). Nové: Magdalena Buchtelová 1. 6. 1744 (sn. 210),

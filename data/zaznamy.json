@@ -3356,7 +3356,27 @@
   "snimek": 234,
   "datum": "8. 2. 1747",
   "nazev": "Křest Kateřiny, dcery Tomáše „Buchtela“ (Kadlece) a Ludmily, Bohunice",
-  "shrnuti": "Pokřtěna 8. 2. 1747 v Týně nad Vltavou (NOZ Týn kn. 3, sn. 234, pravá strana, poslední zápis; na okraji „eadem 8. Catharina Senensis e Bohonitz“ – předchozí zápis je z 8. února). Jméno Kateřina Sienská. Otec Tomáš Buchtel, chalupník (gazarius), poddaný z Bohunic, matka Ludmila. Kmotra Anna Mašková ze Semenec, svědci Františka Ziglová z Týna a Vojtěch Mašek ze Semenec; křtil kaplan. Šesté známé dítě Tomáše „Buchtela“ (nejspíš Tomáše Kadlece, č. 736) a Ludmily. Kmotři Anna a Vojtěch ze Semenec jsou zřejmě tíž, které děkan u starších dětí psal „Gemin“ – kaplan je píše úhledně „Maschkowa“ a „Maschek“, takže „Gemin“ bude nejspíš špatně čitelné „Mašek“.",
+  "shrnuti": "Pokřtěna 8. 2. 1747 v Týně nad Vltavou (NOZ Týn kn. 3, sn. 234, pravá strana, poslední zápis; na okraji „eadem 8. Catharina Senensis e Bohonitz“ – předchozí zápis je z 8. února). Jméno Kateřina Sienská. Otec Tomáš Buchtel, chalupník (gazarius), poddaný z Bohunic, matka Ludmila. Kmotra Anna Mašková ze Semenec, svědci Františka Ziglová z Týna a Vojtěch Mašek ze Semenec; křtil kaplan. Šesté známé dítě Tomáše „Buchtela“ (nejspíš Tomáše Kadlece, č. 736) a Ludmily. Kmotři Anna a Vojtěch ze Semenec jsou titíž, které děkan u starších dětí psal „Gemin“: Vojtěch Gemin seděl na gruntu „u Mašků“ – v roce 1750 je kmotra zapsána „Anna Uxor Adalberti Gemin od Mašků“ (NOZ Týn kn. 4, sn. 14) – a kaplan je tu psal podle chalupy. Stejně se po gruntu psal i otec: Tomáš Kadlec jako „Buchtel“.",
   "odkaz": "https://digi.ceskearchivy.cz/8098/234/3400/3220/70/0"
+ },
+ {
+  "klic": "tyn_krest_anna_bodlakova_1748",
+  "svazek": "trebon_8098",
+  "druh": "N",
+  "snimek": 332,
+  "datum": "25. 7. 1748",
+  "nazev": "Křest Anny Bodlákové, Smilovice",
+  "shrnuti": "Pokřtěna 25. 7. 1748 v Týně nad Vltavou (NOZ Týn kn. 3, sn. 332, levá strana; křty od dubna 1748 jsou v knize až za oddanými; na okraji „25 Julii Anna Smilowitz“), narozena den předtím. Otec Vojtěch Bodlák, chalupník (gazarius) a poddaný ze Smilovic; matku zápis nejmenuje. Kmotra Marie Anna Michalcová ze Smilovic, svědci Zuzana Horalová (?) z Čenkova (?) a Tomáš Herrmánek, pastýř ze Smilovic; křtil P. Vojtěch. Mladší sestra Marianny Bodlákové (č. 369) – po Marianně (I/1744) a Jakubovi (IV/1746) třetí známé dítě Vojtěcha Bodláka. Kmotrovství drželi Michalcovi ze Smilovic: Jiří Michalec byl kmotrem Marianny i Jakuba a svědkem na svatbě rodičů 1735.",
+  "odkaz": "https://digi.ceskearchivy.cz/8098/332/1340/940/70/0"
+ },
+ {
+  "klic": "tyn_krest_veronika_bodlakova_1751",
+  "svazek": "trebon_8099",
+  "druh": "N",
+  "snimek": 21,
+  "datum": "13. 5. 1751",
+  "nazev": "Křest Veroniky Bodlákové, Smilovice",
+  "shrnuti": "Pokřtěna 13. 5. 1751 v Týně nad Vltavou (NOZ Týn kn. 4, sn. 21, levá strana; na okraji „Ex Smilowitz Rosalia Veronica“, v zápisu je nad jménem Veronika připsáno „Rosalia“). Otec Vojtěch Bodlák ze Smilovic, matka Alžběta, poddaní týnského panství. Kmotra Marianna, manželka Josefa Zemličky ze Smilovic, svědci Tomáš Herrmánek z Dobšic (?), pastýř (?) – týž svědek jako u sestry Anny 1748 –, a Magdalena, manželka Stanislava Pimeleše (?) z Čenkova; křtil kaplan Jakub Kraus. Čtvrté známé dítě Vojtěcha a Alžběty, sestra Marianny (č. 369). Nejspíš ta Veronika, dcera Vojtěcha Bodláka ze Smilovic, která si 19. 10. 1777 vzala Jana Broma alias Dvořáka z Bohunic. Otec Vojtěch tedy ještě v roce 1750 žil (zemřel před listopadem 1768).",
+  "odkaz": "https://digi.ceskearchivy.cz/8099/21/1340/2310/70/0"
  }
 ]

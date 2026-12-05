@@ -1256,6 +1256,7 @@ P = {
                  "děti (nejspíš): Tomáš (* 15. 12. 1735), Václav (* 7. 1. 1738), Jakub (* 2?. 7. 1740), Josef (* 20. 3. 1743), "
                  "Magdalena (* 1. 6. 1744), Kateřina (* 8. 2. 1747)",
                  "21. 10. 1743 svědek při křtu v Bohunicích („Thomas Buchtele e Bohonitz“, s Kateřinou Buchtelovou)",
+                 "11. 7. 1748 svědek při křtu v Bohunicích („Thomas Buchtela casarius“ – chalupník)",
                  "další děti: Marie Anna (∞ 23. 11. 1766 Tomáš Mayer (?) z Koloměřic (?)), Tomáš (∞ 12. 6. 1770 "
                  "Marie Magdalena, vdova po Benešovi)"],
               r=["tyn_krest_vojtech_kadlec_1781", "tyn_krest_matej_kadlec_1787", "tyn_snatek_jakub_kadlec_marianna_bodlakova_1768", "tyn_snatek_marie_anna_kadlecova_1766", "tyn_snatek_tomas_kadlec_1770", "tyn_snatek_tomas_karlec_ludmila_buchtelova_1733", "tyn_krest_tomas_buchtel_1735", "tyn_krest_vaclav_buchtel_1738", "tyn_krest_jakub_buchtel_1740", "tyn_krest_josef_buchtel_1743", "tyn_krest_magdalena_buchtelova_1744", "tyn_krest_katerina_buchtelova_1747"],
@@ -1284,8 +1285,13 @@ P = {
                    "a „Thomas Buchtele e Bohonitz“ svědky při křtu v Bohunicích (sn. 202) – Tomáš tehdy žil. "
                    "Další děti „Tomáše Buchtela“ a Ludmily: Magdalena 1. 6. 1744 (sn. 210, otec sedlák) a Kateřina "
                    "8. 2. 1747 (sn. 234, otec chalupník); kmotři u všech dětí od 1740 jsou Anna a Vojtěch ze Semenec "
-                   "(děkan je psal „Gemin“, kaplan 1747 „Mašek“). Dceru Marii Annu (∞ 1766) jsme v křtech do 4. 4. 1748 "
-                   "nenašli – narodila se nejspíš později (křty od dubna 1748 jsou v knize až za oddanými, sn. 330 dál)."),
+                   "(děkan je psal „Gemin“, kaplan 1747 „Mašek“ – Vojtěch Gemin seděl na gruntu „u Mašků“, v roce 1750 je "
+                   "kmotra zapsána „Anna Uxor Adalberti Gemin od Mašků“; i v Semenci se tedy psalo po gruntu, stejně "
+                   "jako u Tomáše). 11. 7. 1748 byl „Thomas Buchtela casarius“ svědkem při křtu v Bohunicích (sn. 331) – "
+                   "tehdy ještě žil. Dceru Marii Annu (∞ 1766) jsme v týnských křtech XII/1733 – V/1751 (NOZ Týn kn. 3 "
+                   "a 4, čteno s dokladem) nenašli – ani jako dceru Buchtela, ani Kadlece; mohla být pokřtěna jinde. "
+                   "V Bohunicích žil v té době i Jiří Kadlec s manželkou Rozinou (syn Vavřinec 29. 7. 1750, NOZ Týn kn. 4, "
+                   "sn. 15) – pozdější bohunický rychtář, snad Tomášův příbuzný."),
     737: dict(n="Ludmila Buchtelová", y="", st="prob",
               f=["dcera Matěje Buchtela (z Bohunic u Týna nad Vltavou ?)",
                  "∞ 1. 2. 1733 Týn nad Vltavou – Tomáš, syn † Pavla Karlce (Kadlece) z Bohunic",
@@ -1303,13 +1309,15 @@ P = {
     738: dict(n="Vojtěch Bodlák", y="", st="doc",
               f=["ze Smilovic u Týna nad Vltavou (ves týnské fary)",
                  "† před 13. 11. 1768 (sňatek dcery: „filia post defunctum Adalbertum Bodlak“)",
-                 "dcery: Marianna (∞ 1768 Jakub Kadlec), Dorota (∞ 1780 Josef Skopec), nejspíš Veronika "
-                 "(∞ 1777 Jan Brom alias Dvořák)",
+                 "dcery: Marianna (∞ 1768 Jakub Kadlec), Dorota (∞ 1780 Josef Skopec), Anna (* 24. 7. 1748), "
+                 "Veronika (* 13. 5. 1751, nejspíš ∞ 1777 Jan Brom alias Dvořák)",
                  "∞ 18. 10. 1735 Týn nad Vltavou – Alžběta Barešová (?), dcera kováře Jiřího Bareše",
                  "sedlák (rusticus) ve Smilovicích, manželka Alžběta (křest dcery Marianny I/1744)",
                  "1746 podruh (inquilinus) – křest syna Jakuba 29. 4. 1746 ve Smilovicích",
+                 "1748 chalupník (gazarius) – křest dcery Anny 25. 7. 1748 ve Smilovicích",
+                 "křest dcery Veroniky 13. 5. 1751 ve Smilovicích (matka Alžběta)",
                  "nejspíš syn † Matěje Bodláka ze Smilovic (podle sňatku 1735)"],
-              r=["tyn_krest_vojtech_kadlec_1781", "tyn_snatek_jakub_kadlec_marianna_bodlakova_1768", "tyn_snatek_josef_skopec_dorota_bodlakova_1780", "tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735", "tyn_krest_marianna_bodlakova_1744", "tyn_krest_jakub_bodlak_1746"],
+              r=["tyn_krest_vojtech_kadlec_1781", "tyn_snatek_jakub_kadlec_marianna_bodlakova_1768", "tyn_snatek_josef_skopec_dorota_bodlakova_1780", "tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735", "tyn_krest_marianna_bodlakova_1744", "tyn_krest_jakub_bodlak_1746", "tyn_krest_anna_bodlakova_1748", "tyn_krest_veronika_bodlakova_1751"],
               note="Otec Marianny Bodlákové (č. 369). Jmenuje ho křest vnuka Vojtěcha Kadlece 13. 4. 1781 "
                    "v Bohunicích čp. 19 („uxoris ejus Marianae nata Adalberto Bodlak“) – vnuk dostal jméno po něm. "
                    "Sňatek dcery 13. 11. 1768 v Týně (NOZ Týn kn. 4, sn. 327) ho uvádí už jako zemřelého: „Maria Anna "
@@ -1329,13 +1337,18 @@ P = {
                    "žena se jmenovala Alžběta; kmotrem byl Jiří Michalec ze Smilovic, svědek už na svatbě 1735. "
                    "Ztotožnění se sňatkem 1735 je tím skoro jisté. "
                    "29. 4. 1746 dal pokřtít syna Jakuba („Patris Adalberti Bodlák Inquilini … Matris Elisabethae“, "
-                   "sn. 228) – kmotr opět Jiří Michalec ze Smilovic; Vojtěch je tu ale psán jako podruh, ne sedlák."),
+                   "sn. 228) – kmotr opět Jiří Michalec ze Smilovic; Vojtěch je tu ale psán jako podruh, ne sedlák. "
+                   "Další děti: Anna, narozená 24. 7. a pokřtěná 25. 7. 1748 (sn. 332, otec chalupník, kmotra Marie Anna "
+                   "Michalcová), a Veronika 13. 5. 1751 (NOZ Týn kn. 4, sn. 21, „filia Adalberti Bodlák ex Smilowitz, "
+                   "Matris Elisabethae“) – ta se nejspíš 1777 vdala za Jana Broma. U obou byl svědkem smilovický "
+                   "pastýř Tomáš Herrmánek. Vojtěch tedy v roce 1750 ještě žil."),
     739: dict(n="Alžběta Barešová (?)", y="", st="doc",
               f=["dcera kováře Jiřího Bareše od (?) Smilovic u Týna nad Vltavou",
                  "∞ 18. 10. 1735 Týn nad Vltavou – Vojtěch Bodlák ze Smilovic",
                  "matka Marianny (* I/1744 Smilovice: „Matris Elisabethae“)",
-                 "matka Jakuba (* 29. 4. 1746 Smilovice)"],
-              r=["tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735", "tyn_krest_marianna_bodlakova_1744", "tyn_krest_jakub_bodlak_1746"],
+                 "matka Jakuba (* 29. 4. 1746 Smilovice)",
+                 "matka Veroniky (* 13. 5. 1751 Smilovice: „Matris Elisabethae“)"],
+              r=["tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735", "tyn_krest_marianna_bodlakova_1744", "tyn_krest_jakub_bodlak_1746", "tyn_krest_veronika_bodlakova_1751"],
               note="Matka Marianny Bodlákové (č. 369): křest Marianny v lednu 1744 ve Smilovicích (NOZ Týn kn. 3, "
                    "sn. 205) uvádí rodiče „Adalberti Bodlák Rustici … e Smilowitz, Matris Elisabethae“. Marianniny "
                    "pozdější zápisy (sňatek 1768, křty dětí 1781–1787) jmenují jen otce. Vojtěch, syn zemřelého Matěje "
@@ -3081,11 +3094,11 @@ ISSUES = [
      "křtí děti „Tomáše Buchtela“ a Ludmily: Tomáš 15. 12. 1735 (sn. 123), Václav 7. 1. 1738 (sn. 149), Jakub "
      "v červenci 1740 (sn. 173), Josef 20. 3. 1743 (sn. 196), Magdalena 1. 6. 1744 (sn. 210) a Kateřina 8. 2. 1747 "
      "(sn. 234) – Jakub je jediný Jakub, syn Tomáše, v bohunických křtech XII/1733 – IV/1748 (sn. 101–244, čteno "
-     "s dokladem). Proti: Jakubovi bylo při úmrtí 1814 napsáno 80 let (→ asi 1734), podle křtu by měl 74. Dcera "
-     "Marie Anna (∞ 1766) do 4. 4. 1748 pokřtěna není – narodila se asi 1748–1750. "
-     "Potvrdit by šlo křtem Marie Anny (NOZ Týn kn. 3, křty od 5. 4. 1748 jsou za oddanými od sn. 330), úmrtím "
-     "Tomáše nebo Ludmily (zemřelí v kn. 3, pak Z Týn), případně pozemkovou knihou Bohunic (kdo měl Buchtelův "
-     "grunt)."),
+     "s dokladem). „Thomas Buchtela casarius“ byl ještě 11. 7. 1748 svědkem v Bohunicích (sn. 331). Proti: Jakubovi "
+     "bylo při úmrtí 1814 napsáno 80 let (→ asi 1734), podle křtu by měl 74. Dcera Marie Anna (∞ 1766) v týnských "
+     "křtech XII/1733 – V/1751 (NOZ Týn kn. 3 a 4) není – ani jako dcera Buchtela, ani Kadlece; mohla být pokřtěna "
+     "jinde. Potvrdit by šlo úmrtím Tomáše nebo Ludmily (zemřelí NOZ Týn kn. 4 asi od sn. 182, od 1769 Z Týn), "
+     "případně pozemkovou knihou Bohunic (kdo měl Buchtelův grunt)."),
 ]
 
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):
