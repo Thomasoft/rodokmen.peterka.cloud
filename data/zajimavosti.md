@@ -242,6 +242,20 @@ Jakub se s Kateřinou Maršíkovou oženil 6. listopadu 1838 jako třiadvacetile
 potřeboval svolení otce, protože plnoletost tehdy začínala až ve 24 letech. Malý Vojtěch se narodil o necelého půl
 roku později, v dubnu 1839, takže svatba se zřejmě chystala ve spěchu.
 
+## Kadlec, kterému v Bohunicích říkali Buchtel
+1. února 1733 se v Týně nad Vltavou oženil [Tomáš Kadlec](/osoba/tomas-kadlec-1711/), syn zemřelého
+[Pavla Kadlece](/osoba/pavel-kadlec/) z Bohunic, s [Ludmilou](/osoba/ludmila-buchtelova-1707/), dcerou
+[Matěje Buchtela](/osoba/matej-buchtel/). Přiženil se k ní na grunt – a od té doby ho farář v matrikách psal jako
+**„Tomáše Buchtela“**: u křtů všech šesti dětí z let 1735–1747, včetně syna
+[Jakuba](/osoba/jakub-kadlec-1740/), našeho předka. Jméno chalupy bylo pro faráře důležitější než příjmení
+ženicha. Podobně dopadli i kmotři ze Semenec: Vojtěch Gemin seděl na gruntu „u Mašků“, a tak ho kaplan v roce
+1747 zapsal jako Vojtěcha Maška.
+
+Že „Tomáš Buchtel“ a Tomáš Kadlec jsou jeden člověk, prozradila až kniha zemřelých. 3. února 1771 zemřel
+v Bohunicích čp. 19 „Tomáš Buchtel, chalupník“, 60 let. O deset měsíců později zemřela v **témže domě čp. 19**
+Ludmila, kterou farář tentokrát zapsal jako „vdovu po zemřelém Tomáši Kadlecovi“. V čp. 19 pak hospodařil
+jejich syn Jakub Kadlec a po něm další Kadlecové.
+
 ## Ježkovi: podruzi z Olešníku
 Prababička Anna dostala příjmení po tatínkovi [Františkovi Ježkovi](/osoba/frantisek-jezek-1877/) – a ten ho měl po
 mamince [Terezii](/osoba/terezie-jezkova/): narodil se v roce 1877 v Olešníku jako nemanželský syn a otce matrika
