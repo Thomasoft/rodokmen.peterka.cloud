@@ -317,3 +317,14 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   ztrácí). Fráze v uvozovkách ANNO nevynucuje – hledání podle běžného jména vrací desítky nesouvisejících seznamů,
   proto je lepší hledat podle vzácné obce. Seznamy z roku 1914 jsou otočené tabulky, OCR je nepoužitelné – číst
   ze snímku. Javascript v prohlížeči má limit 45 s, dávky proto po jednom vydání.
+- **DigiArchiv (SOA Třeboň): poznámky uživatelů jako „rejstřík“ a limit 429 (kolo 135, 5. 12. 2026):** u starých
+  knih (NOZ Týn 1685–1723) má většina snímků v panelu „Index | Poznámky uživatelů“ přepis od dobrovolníka („A R“,
+  2014): rok a příjmení otců v pořadí zápisů, mezera bez čárky odděluje levou a pravou stranu. Číst ho jde bez
+  zvětšování (`contentDocument.getElementById('poznamky_b').innerText` v rámci `ram_obsah`; `innerHTML` blokuje
+  Claude in Chrome jako „cookie/query string data“) a ve zvětšení číst jen snímky se shodou – asi 4× rychlejší
+  průchod knihou bez rejstříku. Je to jen orientační doklad (přepisovatel hledané jméno může přečíst jinak:
+  Kadlec = „Kadlecz / Karlecz / Chadlez“). **Pozor na limit:** po asi 60 snímcích za 15 min (10 s čekání +
+  4 s načtení na snímek) a ~150 snímcích za noc vrátil `view.php` HTTP 429 – podruhé za 24 h. Stránka se pak jen
+  tváří prázdná (bez chybové hlášky), poznat to jde jen z `read_network_requests`. Návrh do `portaly.md`:
+  u DigiArchivu tempo ≥ 15 s na snímek, dávky nejvýš ~30 snímků a mezi nimi přestávka; při prázdné stránce hned
+  kontrolovat síťové požadavky.

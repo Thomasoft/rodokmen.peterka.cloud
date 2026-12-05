@@ -376,9 +376,42 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     vůbec není. (Vojtěch Řeznoha, v kole 96 ještě „Mikuláš“, se v kole 97 našel: † 1852.)
 
 ## Ráno pro Tomáše (co čeká na tvoje rozhodnutí)
-- Zatím nic. (Pět bodů z noci 3.–4. 12. Tomáš 4. 12. ráno schválil tak, jak byly navržené: nemanželské děti
-  Marie Maňáskové a narození Kateřiny Řeznohové na webu zůstávají, Kateřina † 1869 je č. 115, č. 457 zůstává
-  „pravděpodobná“, č. 198 a 199 jsou jisté (`doc`).)
+**Noc 4.–5. 12. 2026 (kola 121–135, taťkova strana – Kadlecovi z Bohunic u Týna nad Vltavou):**
+- **Kadlecovi jsou teď doložení až do roku 1733, i se jménem Tomášova otce Pavla.** Řada odspodu:
+  praprababička Marie Kadlecová (č. 23) ← její otec Vojtěch * 20. 4. 1839 (č. 46) ← Jakub * asi 1815, tesař,
+  ∞ 1838 Kateřina Maršíková (č. 92, 93) ← Vojtěch * 13. 4. 1781
+  Bohunice čp. 19, ∞ 1808 Anna Michalová (č. 184, 185) ← Jakub * VII/1740, † 1814, ∞ 1768 Marianna Bodláková
+  ze Smilovic (č. 368, 369) ← **Tomáš Kadlec * asi 1711, † 3. 2. 1771**, ∞ 1733 **Ludmila Buchtelová * asi 1707,
+  † 6. 12. 1771** (č. 736, 737) ← **Pavel Kadlec** († před 1733) a **Matěj Buchtel** z Bohunic (č. 1472, 1474).
+- **Největší zápletka noci:** Tomášovy děti 1735–1747 jsou v matrice zapsané pod jménem **„Tomáš Buchtel“** –
+  přiženil se na Buchtelův grunt a farář ho psal po chalupě. Jistotu daly až zápisy úmrtí: oba manželé zemřeli
+  1771 v **témže domě Bohunice čp. 19**, on jako „Tomáš Buchtel“, ona jako „vdova po Tomáši Kadlecovi“. V čp. 19
+  pak hospodařil Jakub.
+- **Bodlákovi ze Smilovic:** svatba Vojtěcha Bodláka s Alžbětou, dcerou kováře Jiřího Bareše (?), 18. 10. 1735;
+  jejich děti Marianna (I/1744 – naše prapra…babička), Jakub 1746, Anna 1748, Veronika 1751. Vojtěchův otec Matěj
+  Bodlák († před 1735) je nejstarší generace rodokmenu.
+- **Ve starší knize 1685–1723** (kolo 135) jsem našel **sourozence**: Johanu Kadlecovou 1710 (matka Alžběta →
+  Tomášova matka nejspíš Alžběta), Uršulu 1709 a Tomáše Františka Buchtela 1711 a Víta Bodláka 1711 (matka Dorota).
+  Vlastní křty Tomáše, Ludmily a Vojtěcha Bodláka jsem v letech 1708–1712 nenašel.
+- Na Lišákově straně: **Tomáš Lišák * 21. 12. 1803** v Hrdějovicích čp. 9 (kolo 123); děd Martin zemřel asi 1816–1818
+  mimo Hrdějovice.
+- **Pozor:** DigiArchiv (archiv Třeboň) mi ve 4:10 začal odmítat snímky (chyba 429 – „moc dotazů“, podruhé za
+  24 h). Podle pravidel jsem tam dnes skončil; zbytek noci jsem jen zapisoval. Příště budu procházet pomaleji.
+- Stav: 187 osob, 344 zápisů, 79 svazků. Vše uloženo v gitu (poslední commit `f03d371`) a nasazeno na web.
+
+**Co potřebuju od tebe (stačí krátce):**
+1. **Jsou pro tebe úmrtí 1771 dost silný doklad?** Na jejich základě jsem jako jisté (`doc`) označil Ludmilu
+   Buchtelovou (č. 737), Pavla Kadlece (č. 1472) a Matěje Buchtela (č. 1474). Já myslím, že ano (týž dům čp. 19,
+   jména i věk sedí). Když ne, vrátím je na „pravděpodobné“.
+2. **Svatba Bodlák × Barešová 1735:** zápis neříká, že jde o rodiče Marianny, ale sedí ves, jména i kmotr (Jiří
+   Michalec). Alžbětu a Vojtěcha vedu jako jisté, Matěje Bodláka a kováře Jiřího Bareše jako pravděpodobné. Souhlasíš?
+3. **Smilovice** („Smilowitz“) jsou podle matrik vsí týnské fary, ale nevím, jak se jmenují dnes (na mapě chybí).
+   Nevíš, kde u Týna leží – nebo jestli to nejsou dnešní Smilovice pod jiným názvem?
+4. **Martin Lišák** (č. 312) zemřel asi 1816–1818 ve vsi „K…ic“ (Komařice? Křenovice?). Mám ho dohledat, nebo
+   pokračovat u Kadlců (křty Ludmily a Vojtěcha Bodláka 1703–1708)?
+(Pět bodů z noci 3.–4. 12. Tomáš 4. 12. ráno schválil, jak byly navržené: nemanželské děti Marie Maňáskové
+a narození Kateřiny Řeznohové na webu zůstávají, Kateřina † 1869 je č. 115, č. 457 zůstává „pravděpodobná“,
+č. 198 a 199 jsou jisté (`doc`).)
 
 ## Pro koho
 - Výchozí osoba: Tomáš Peterka, * 12. 6. 1990 České Budějovice (rodokmen je jeho vlastní; žijící – na web jen jméno a rok).
