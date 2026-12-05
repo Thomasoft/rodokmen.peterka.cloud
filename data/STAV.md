@@ -4,6 +4,14 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 134 (5. 12. v noci) – rozluštěno: „Tomáš Buchtel“ je Tomáš Kadlec:**
+  - V knize zemřelých Týn 1769–1792 jsem našel **úmrtí obou rodičů Jakuba Kadlece**: 3. 2. 1771 zemřel v Bohunicích
+    čp. 19 **„Tomáš Buchtel, chalupník“, 60 let**, a 6. 12. 1771 v **témže domě čp. 19** jeho vdova **Ludmila,
+    zapsaná jako „vdova po † Tomáši Kadlecovi“, 64 let**. V čp. 19 pak hospodařil Jakub Kadlec. Tomáš se 1733
+    přiženil na Buchtelův grunt a farář ho psal po gruntu – teď je to doložené.
+  - Proto jsou teď jisté (`doc`): Ludmila Buchtelová (č. 737), její otec Matěj Buchtel (č. 1474) a Tomášův otec Pavel
+    Kadlec (č. 1472); Jakubův křest 1740 i šest jeho sourozenců. Tomáš se narodil asi 1711, Ludmila asi 1707.
+  - Stopa: v Bohunicích zemřela 26. 12. 1770 Dorota, vdova po Václavu Kadlecovi (70 let) – Václav byl snad Tomášův bratr.
 - **Kolo 133 (5. 12. v noci) – dvě další sestry Marianny Bodlákové, Marie Anna pořád chybí:**
   - **Marianna Bodláková měla sestry Annu (25. 7. 1748) a Veroniku (13. 5. 1751)** – obě ze Smilovic, dcery
     Vojtěcha Bodláka, u Veroniky je i matka Alžběta. Veronika je nejspíš ta, která se 1777 vdala za Jana Broma
@@ -493,7 +501,14 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 338 zápisů, 77 svazků, deník ř. 1–134;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 340 zápisů, 78 svazků, deník ř. 1–135;
+  - **Kadlecovi – kolo 134 (ř. 135):** Z Týn kn. 29 (1769–1792, **id 8124**, orientace v popisu svazku) – s dokladem
+    sn. 21–25 (X/1770 – XII/1771). Nalezeno: † 3. 2. 1771 „Thomas Buchtele gazarius“, Bohunice čp. 19, 60 let (sn. 21),
+    † 6. 12. 1771 „Ludmilla vidua post † Thomam Kadlec“, čp. 19, 64 let (sn. 25) → ISSUE Buchtel = Kadlec vyřešen,
+    č. 737, 1472, 1474 `doc`. Stopy: Dorota, vdova po Václavu Kadlecovi, † 26. 12. 1770 (sn. 21); Josef, syn rychtáře
+    Jiřího Kadlece, † IV/1775 (sn. 40). Dál: křest Tomáše (* asi 1711, syn Pavla „Karlce“) a Ludmily (* asi 1707,
+    dcera Matěje Buchtela) – NOZ Týn kn. 2 (1700–1724?, id asi 8097, zatím neotevřená); úmrtí Vojtěcha Bodláka
+    (1751–1768, zemřelí v NOZ kn. 4 asi od sn. 182).
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 133 (ř. 134):** N kn. 3 (8098) **sn. 330–335** (5. 4. – XII/1748)
     a N kn. 4 (**id 8099**) **sn. 3–21 (I/1749 – V/1751)** prošlé s dokladem (orientace v popisu svazku 8099).
     Nové: Anna Bodláková 25. 7. 1748 (8098 sn. 332), Veronika Bodláková 13. 5. 1751 (8099 sn. 21); „Thomas Buchtela
