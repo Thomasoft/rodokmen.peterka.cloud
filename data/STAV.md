@@ -4,6 +4,13 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 131 (5. 12. v noci) – křest Marianny Bodlákové (1744) a další syn Tomáše „Buchtela“:**
+  - **Marianna Bodláková (č. 369), Jakubova žena, pokřtěna v lednu 1744** (den „1?“, mezi 10. a 15. 1.) jako dcera
+    **Vojtěcha Bodláka, sedláka ze Smilovic, a Alžběty**. Tím je doložená i matka Alžběta (č. 739 teď `doc`); kmotr
+    Jiří Michalec ze Smilovic byl svědkem už na svatbě Vojtěcha a Alžběty 1735 → ztotožnění se sňatkem 1735 skoro jisté.
+  - Tomáš „Buchtel“ a Ludmila z Bohunic měli ještě **syna Josefa (20. 3. 1743)**; kmotr Vojtěch Gemin ze Semenec
+    vysvětlil nečitelného kmotra u Jakuba 1740. Ludmila „Buchtelová“ byla 11. 6. 1741 kmotrou, Tomáš „Buchtel“ 21. 10.
+    1743 svědkem – oba tehdy žili v Bohunicích. Dcera Marie Anna (∞ 1766) zatím nenalezena (hledám dál od 1744).
 - **Kolo 130 (5. 12. v noci) – nejspíš křest Jakuba Kadlece (1740) a jeho matka Ludmila Buchtelová:**
   - Prošel jsem všechny týnské křty od prosince 1733 do července 1740 (NOZ Týn kn. 3, sn. 124–173). Jediný Jakub,
     syn Tomáše, z Bohunic byl pokřtěn **v červenci 1740 (den „2?“, mezi 22. a 26. 7.) jako syn „Tomáše Buchtela,
@@ -466,7 +473,14 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 331 zápisů, 77 svazků, deník ř. 1–131;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 333 zápisů, 77 svazků, deník ř. 1–132;
+  - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 131 (ř. 132):** N kn. 3 (8098) prošlé s dokladem **sn. 174–205
+    (VIII/1740 – I/1744)**. Nové: křest Marianny Bodlákové I/1744 (sn. 205) → č. 369 * 1744, č. 739 `doc`; Josef,
+    syn Tomáše Buchtela × Ludmily, 20. 3. 1743 (sn. 196). Stopy: Ludmila Buchtelová kmotra 11. 6. 1741 (sn. 182),
+    Tomáš Buchtel + Kateřina Buchtelová svědci 21. 10. 1743 (sn. 202), Václav „Karlec“ svědek 1. 10. 1743 (sn. 202),
+    Václav Kadlec × Dorota: další děti 28. 6. 1740 Maria Anna (sn. 172), 28. 11. 1743 Barbara (sn. 203).
+    Pár „Thomas Michal × Johanna“ z let 1737/38 je ve skutečnosti **Thomas Masař** (sn. 188) – stopa k Michalům padá.
+    Dál: **N od sn. 206 (II/1744 →)** – Marie Anna, dcera Tomáše „Buchtela“ (∞ 1766, asi 1744–1748).
   - **Kadlecovi / Buchtelovi – kolo 130 (ř. 131):** N kn. 3 (8098) prošlé s dokladem **sn. 124–173 (I/1736 –
     VII/1740)**. Jakub = nejspíš „Jacobus, syn Tomáše Buchtela, sedláka z Bohunic, a Ludmily“ (sn. 173, VII/1740);
     sourozenci Tomáš 15. 12. 1735 (sn. 123), Václav 7. 1. 1738 (sn. 149); sňatek Tomáš „Karlec“ × Ludmila Buchtelová

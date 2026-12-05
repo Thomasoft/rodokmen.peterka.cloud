@@ -1320,7 +1320,15 @@
   "cs": "7. ledna 1738 byl pokřtěn Václav, syn Tomáše Buchtela, sedláka a poddaného z Bohunic, a Ludmily. Kmotrem byl Václav Brom z Týna, svědky Tomáš Spirmen (?) z Týna a Anna Gemigová (?) ze Semenec."
  },
  "tyn_krest_jakub_buchtel_1740": {
-  "orig": "[okraj:] 1740 – 2? Julij – Jacobus – Bohonitz || Baptizatus est Infans Nomine Jacobus Patris Thomae Buchtele Rustici Subd. e Bohonitz Matris Ludmillae, Levans Adalbertus […] (?) e Temenec (?), adst. Wenceslaus Brom Tyna et Anna Masařowa.",
-  "cs": "V červenci 1740 (mezi 22. a 26. 7.) byl pokřtěn Jakub, syn Tomáše Buchtela, sedláka a poddaného z Bohunic, a Ludmily. Kmotrem byl Vojtěch […] z Temelínce (?), svědky Václav Brom z Týna a Anna Masařová."
+  "orig": "[okraj:] 1740 – 2? Julij – Jacobus – Bohonitz || Baptizatus est Infans Nomine Jacobus Patris Thomae Buchtele Rustici Subd. e Bohonitz Matris Ludmillae, Levans Adalbertus [přeškrtnuto] Gemin (?) e Semenec (?), adst. Wenceslaus Brom Tyna et Anna Masařowa.",
+  "cs": "V červenci 1740 (mezi 22. a 26. 7.) byl pokřtěn Jakub, syn Tomáše Buchtela, sedláka a poddaného z Bohunic, a Ludmily. Kmotrem byl Vojtěch Gemin (?) ze Semenec (?), svědky Václav Brom z Týna a Anna Masařová."
+ },
+ "tyn_krest_josef_buchtel_1743": {
+  "orig": "[okraj:] 20 Martii Josephus Bohonitio || Baptizatus est Infans Nomine Josephus Patris Thomae Buchtele Rustici Subditi e Bohonitz Matris Ludmillae, Levans Adalbertus Gemin e Semenec, adst. Joannes Fiegl Civis Tynensis et Anna Gemigowa e Semenec. Bapt. Decanus.",
+  "cs": "20. března 1743 byl pokřtěn Josef, syn Tomáše Buchtela, sedláka a poddaného z Bohunic, a Ludmily. Kmotrem byl Vojtěch Gemin ze Semenec, svědky Jan Fiegl, týnský měšťan, a Anna Gemigová ze Semenec. Křtil děkan."
+ },
+ "tyn_krest_marianna_bodlakova_1744": {
+  "orig": "[okraj:] 1? Januarii Mariana Smilowitio || Baptizatus est Infans Nomine Mariana Patris Adalberti Bodlák Rustici Subditi e Smilowitz Matris Elisabethae, Levans Magdalena Hajkowa (?) e […] (?), adst. Mariana Terešowa (?) e Smilowitz et Georgius Michalec e Smilowitz. Bapt. Decanus.",
+  "cs": "V lednu 1744 (mezi 10. a 15. 1.) byla pokřtěna Marianna, dcera Vojtěcha Bodláka, sedláka a poddaného ze Smilovic, a Alžběty. Kmotrou byla Magdalena Hajková (?) z […], svědky Mariana Terešová (?) a Jiří Michalec, oba ze Smilovic. Křtil děkan."
  }
 }
