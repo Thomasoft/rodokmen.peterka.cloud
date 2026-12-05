@@ -4,6 +4,14 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 132 (5. 12. v noci) – další děti Tomáše „Buchtela“ a bratr Marianny Bodlákové:**
+  - Tomáš „Buchtel“ (nejspíš Tomáš Kadlec) a Ludmila z Bohunic měli ještě **Magdalenu (1. 6. 1744)** a **Kateřinu
+    (8. 2. 1747)** – celkem tedy šest známých dětí 1735–1747. U Kateřiny je otec psán jako chalupník (1738–1744 sedlák).
+  - **Marianna Bodláková měla bratra Jakuba (29. 4. 1746, Smilovice)** – otec Vojtěch Bodlák, matka Alžběta, kmotr
+    zase Jiří Michalec. Vojtěch je tu ale „podruh“, ne sedlák jako 1744.
+  - Prošel jsem všechny týnské křty až do 4. 4. 1748 (sn. 206–244) – **dcera Marie Anna (∞ 1766) tam není**, narodila
+    se asi až 1748–1750. Další křty jsou v knize schované za oddanými (od sn. 330) – tam pokračuju.
+  - Stopa mimo linii: 7. 11. 1747 křtil ve Smilovicích sedlák **Jan Kadlec** s manželkou Uršulou (dcera Kateřina).
 - **Kolo 131 (5. 12. v noci) – křest Marianny Bodlákové (1744) a další syn Tomáše „Buchtela“:**
   - **Marianna Bodláková (č. 369), Jakubova žena, pokřtěna v lednu 1744** (den „1?“, mezi 10. a 15. 1.) jako dcera
     **Vojtěcha Bodláka, sedláka ze Smilovic, a Alžběty**. Tím je doložená i matka Alžběta (č. 739 teď `doc`); kmotr
@@ -473,7 +481,16 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 333 zápisů, 77 svazků, deník ř. 1–132;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 336 zápisů, 77 svazků, deník ř. 1–133;
+  - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 132 (ř. 133):** N kn. 3 (8098) prošlé s dokladem **sn. 206–244
+    (II/1744 – 4. 4. 1748)**; sn. 245 = poznámka „další křty viz za oddanými“, **křty od 5. 4. 1748 začínají sn. 330
+    (pravá strana)**, oddaní běží do 1751 (sn. 326 = 1750–II/1751). Nové: Magdalena Buchtelová 1. 6. 1744 (sn. 210),
+    Kateřina Buchtelová 8. 2. 1747 (sn. 234, otec gazarius), Jakub Bodlák 29. 4. 1746 (sn. 228, otec inquilinus).
+    Kmotři „Gemin“ ze Semenec = nejspíš Maškovi (kaplan 1747 píše „Maschek“). Stopy: kmotra sn. 213 (2. 9. 1744)
+    „Ludmilla …lowa Tyna“ byla mlynářka Pelechová (sn. 228), ne Buchtelová; Jan Kadlec, sedlák ve Smilovicích
+    × Uršula, dcera Kateřina 7. 11. 1747 (sn. 241); zběžně „Georgius Bodl…“ (?) z Hlavatců svědek 15. 7. 1747
+    (sn. 238) a „Joannes Bodl…k“ (?) kmotr 24. 9. 1747 (sn. 240) – neověřeno. Dál: **N od sn. 330 (IV/1748 →
+    1751)** – Marie Anna, dcera Tomáše „Buchtela“; pak Z (úmrtí Tomáše/Ludmily).
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 131 (ř. 132):** N kn. 3 (8098) prošlé s dokladem **sn. 174–205
     (VIII/1740 – I/1744)**. Nové: křest Marianny Bodlákové I/1744 (sn. 205) → č. 369 * 1744, č. 739 `doc`; Josef,
     syn Tomáše Buchtela × Ludmily, 20. 3. 1743 (sn. 196). Stopy: Ludmila Buchtelová kmotra 11. 6. 1741 (sn. 182),
