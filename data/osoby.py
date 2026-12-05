@@ -1254,8 +1254,10 @@ P = {
               f=["ze Smilovic u Týna nad Vltavou (ves týnské fary)",
                  "† před 13. 11. 1768 (sňatek dcery: „filia post defunctum Adalbertum Bodlak“)",
                  "dcery: Marianna (∞ 1768 Jakub Kadlec), Dorota (∞ 1780 Josef Skopec), nejspíš Veronika "
-                 "(∞ 1777 Jan Brom alias Dvořák)"],
-              r=["tyn_krest_vojtech_kadlec_1781", "tyn_snatek_jakub_kadlec_marianna_bodlakova_1768", "tyn_snatek_josef_skopec_dorota_bodlakova_1780"],
+                 "(∞ 1777 Jan Brom alias Dvořák)",
+                 "∞ 18. 10. 1735 Týn nad Vltavou – Alžběta Barešová (?), dcera kováře Jiřího Bareše",
+                 "nejspíš syn † Matěje Bodláka ze Smilovic (podle sňatku 1735)"],
+              r=["tyn_krest_vojtech_kadlec_1781", "tyn_snatek_jakub_kadlec_marianna_bodlakova_1768", "tyn_snatek_josef_skopec_dorota_bodlakova_1780", "tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735"],
               note="Otec Marianny Bodlákové (č. 369). Jmenuje ho křest vnuka Vojtěcha Kadlece 13. 4. 1781 "
                    "v Bohunicích čp. 19 („uxoris ejus Marianae nata Adalberto Bodlak“) – vnuk dostal jméno po něm. "
                    "Sňatek dcery 13. 11. 1768 v Týně (NOZ Týn kn. 4, sn. 327) ho uvádí už jako zemřelého: „Maria Anna "
@@ -1264,7 +1266,34 @@ P = {
                    "25. 1. 1780 vdala za Josefa Skopce, syna podruha, s bydlištěm Bohunice čp. 19 – v domě Jakuba "
                    "Kadlece, který jí šel za svědka (křty dětí 15. 8. 1783 a 29. 12. 1786); zemřela v čp. 19 dne "
                    "7. 2. 1819 (68 let). Nejspíš dcerou byla i Veronika, která si 19. 10. 1777 vzala Jana Broma alias "
-                   "Dvořáka z Bohunic čp. 10 („filia † (?) Adalberti Bodlák Smilowic.“)."),
+                   "Dvořáka z Bohunic čp. 10 („filia † (?) Adalberti Bodlák Smilowic.“). "
+                   "Sňatek: 18. 10. 1735 se v Týně oženil „Adalbertus defuncti Mathiae Bodlák Smilowicensis filius“ "
+                   "s Alžbětou, dcerou kováře Jiřího Bareše od (?) Smilovic (NOZ Týn kn. 3, sn. 277). Že je to on, "
+                   "zápis přímo neříká, ale sedí místo, jméno i doba (Marianna * asi 1742, Dorota * asi 1751) a jiný "
+                   "Vojtěch Bodlák ze Smilovic se v týnských matrikách 1724–1768 neobjevil – proto vedeme Alžbětu "
+                   "(č. 739) a Matěje Bodláka (č. 1476) jako pravděpodobné. Narodil se tedy nejspíš kolem 1710."),
+    739: dict(n="Alžběta Barešová (?)", y="", st="prob",
+              f=["dcera kováře Jiřího Bareše od (?) Smilovic u Týna nad Vltavou",
+                 "∞ 18. 10. 1735 Týn nad Vltavou – Vojtěch Bodlák ze Smilovic"],
+              r=["tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735"],
+              note="Nejspíš matka Marianny Bodlákové (č. 369). Marianniny zápisy (sňatek 1768, křty dětí 1781–1787) "
+                   "jmenují jen otce Vojtěcha Bodláka ze Smilovic, matku ne. Vojtěch, syn zemřelého Matěje Bodláka ze "
+                   "Smilovic, se 18. 10. 1735 v Týně oženil s Alžbětou, dcerou kováře Jiřího Bareše (NOZ Týn kn. 3, "
+                   "sn. 277; příjmení i slovo před „Smilowitz“ čteno nejistě). Marianna se narodila asi 1742, sestra "
+                   "Dorota asi 1751 – obě by mohly být z tohoto manželství, pokud Vojtěch neměl další ženu. Ověřit by "
+                   "to šlo křtem Marianny (asi 1740–1744) v NOZ Týn kn. 3."),
+    1476: dict(n="Matěj Bodlák", y="", st="prob",
+               f=["ze Smilovic u Týna nad Vltavou", "† před 18. 10. 1735 (sňatek syna: „defuncti Mathiae Bodlák“)"],
+               r=["tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735"],
+               note="Otec Vojtěcha Bodláka (č. 738) podle sňatku 18. 10. 1735 v Týně (NOZ Týn kn. 3, sn. 277: "
+                    "„Adalbertus defuncti Mathiae Bodlák Smilowicensis filius“). Pravděpodobné jen proto, že není "
+                    "jisté, že ženich z roku 1735 je náš Vojtěch (viz č. 738). Zemřel před říjnem 1735."),
+    1478: dict(n="Jiří Bareš (?)", y="", st="prob",
+               f=["kovář u (?) Smilovic (1735)"],
+               r=["tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735"],
+               note="Otec Alžběty (č. 739) podle sňatku 18. 10. 1735 v Týně (NOZ Týn kn. 3, sn. 277: „Elisabetha "
+                    "Georgii Bareš (?) fabri … Smilowitz filia“) – kovář, nejspíš v kovárně u Smilovic. Příjmení "
+                    "čteno nejistě; pravděpodobný stejně jako jeho dcera."),
     188: dict(n="Jan Valhoda", y="", st="doc",
               f=["sluha v Radkově čp. 16 (panství Chotoviny, fara Borotín) (1801)", "postavení: chudší – sluha",
                  "v Chotovinách čp. 20 (podle křtu vnučky 1848)"],
@@ -2968,6 +2997,15 @@ ISSUES = [
      "Matouš Pouzar řečený Valenta – to by vysvětlilo Fauzar 1818 i „…Welanty“ 1836; ověřit. Vedeme Pelantu a Novotnou "
      "(nejvíc a nejpodrobnějších zápisů); rozhodl by Rosinin křest kolem 1790/91 – v Hůrách pod P ani v lednu "
      "1788 není, zkusit Libníč N kn. 1 (id 5218, bez rejstříku) a úmrtí Matouše a Marianny v Hůrách (Z kn. 12)."),
+    ("Kdo byla manželka Tomáše Kadlece (č. 736) a kdy se narodil jeho syn Jakub (č. 368)?",
+     "Jakub zemřel 1814 jako osmdesátiletý (→ * asi 1734), ale v křtech fary Týn 1734 a 1735 (NOZ Týn kn. 3, "
+     "sn. 101–123, X/1733 – XII/1735, čteno s dokladem) žádný Jakub z Bohunic není. Stopy: 1. 2. 1733 se v Týně "
+     "oženil „Thomas defuncti Pauli Karlec (?) e Bohonitz“ s Ludmilou, dcerou Matěje Buchtele (sn. 268) – „Karlec“ "
+     "může být jen jinak psaný Kadlec; 29. 6. 1734 byl pokřtěn Pavel, syn „Mathiae Karlec rustici e Bohonitz“ "
+     "a Doroty (sn. 108) – nejspíš Tomášův bratr, který syna pojmenoval po zemřelém otci; 15. 12. 1735 Tomáš, syn "
+     "„Thomae Buchtele (?) gazarii ex Bohonitz“ a Ludmily (sn. 123) – snad tentýž pár, Tomáš psaný po ženině "
+     "chalupě. V oddaných 1732–1743 (sn. 268–305) jiný sňatek Tomáše Kadlece není. Hledat dál křty 1736–1745 "
+     "(Jakub mohl být mladší, než udává úmrtní zápis), hlavně děti Tomáše a Ludmily z Bohunic, a Tomášovo úmrtí."),
 ]
 
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):

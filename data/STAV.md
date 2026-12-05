@@ -4,6 +4,14 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 129 (5. 12. v noci) – svatba Vojtěcha Bodláka 1735 a první stopy k ženě Tomáše Kadlece:**
+  - V nejstarší týnské knize (NOZ Týn kn. 3, 1724–1751) jsem našel **sňatek 18. 10. 1735: Vojtěch, syn zemřelého
+    Matěje Bodláka ze Smilovic, si vzal Alžbětu, dceru kováře Jiřího Bareše (?)**. Nejspíš jde o rodiče Marianny
+    Bodlákové (* asi 1742) – zápis to přímo neříká, proto jsou **Alžběta (č. 739), Matěj Bodlák (č. 1476) a kovář
+    Jiří Bareš (č. 1478)** vedení jako *pravděpodobní*. Matěj Bodlák je tak v rodokmenu vůbec nejstarší generace – 10 generací nazpět od Tomáše.
+  - **Jakubův křest (* asi 1734) se v letech 1734–1735 nenašel.** Zajímavá stopa: 1. 2. 1733 se oženil „Tomáš, syn
+    zemřelého Pavla Karlce (?) z Bohunic“ s Ludmilou Buchtelovou – „Karlec“ může být jen jinak napsaný Kadlec.
+    V otevřených otázkách je to rozepsané.
 - **Kolo 128 (5. 12. v noci) – svatba Jakuba Kadlece 1768: jeho otcem byl Tomáš, spor vyřešen:**
   - **Jakub Kadlec (č. 368) a Marie Anna (Marianna) Bodláková (č. 369) se vzali 13. 11. 1768** v kostele sv. Jakuba
     v Týně nad Vltavou (kniha NOZ Týn kn. 4, 1749–1768, sn. 327 – úplně poslední sňatek knihy). Zápis říká
@@ -447,7 +455,14 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 179 osob, 326 zápisů, 76 svazků, deník ř. 1–129;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 182 osob, 327 zápisů, 77 svazků, deník ř. 1–130;
+  - **Kadlecovi / Bodlákovi – kolo 129 (ř. 130):** NOZ Týn kn. 3 (1724–1751, **id 8098**, 420 sn., chronologicky
+    za celou faru; N asi sn. 1–245 po ~10 sn. na rok, O asi 245–325, pak Z – orientace v popisu svazku). Nalezen
+    sňatek **Vojtěcha Bodláka × Alžběty Barešové (?) 18. 10. 1735** (sn. 277) → č. 739, 1476, 1478 jako `prob`.
+    Prošlé: O sn. 268–305 (XI/1732 – XI/1743), N sn. 101–123 (X/1733 – XII/1735) – Jakub tam není. Nový ISSUE
+    (manželka Tomáše Kadlece; stopa „Thomas … Karlec“ × Ludmila Buchtelová 1. 2. 1733, sn. 268). Dál: **N od sn. 124
+    (1736 →)** – děti Tomáše a Ludmily z Bohunic (Jakub, Marie Anna, Tomáš ml.), křest Marianny Bodlákové asi
+    1740–1744 (Smilovice, Vojtěch × Alžběta).
   - **Kadlecovi z Bohunic – kolo 128 (ř. 129):** **sňatek Jakuba × Marianny Bodlákové 13. 11. 1768** (NOZ Týn kn. 4,
     id 8099, sn. 327; „Jacobus filius Thomae Kadlec“) → č. 736 Tomáš Kadlec doložený, ISSUE otce Jakuba vyřešen;
     sňatky sourozenců 1766 (Marie Anna, sn. 323), 1770 (Tomáš, 8117 sn. 8) a Doroty Bodlákové 1780 (8117 sn. 24)
