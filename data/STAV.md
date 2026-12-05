@@ -4,6 +4,18 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 128 (5. 12. v noci) – svatba Jakuba Kadlece 1768: jeho otcem byl Tomáš, spor vyřešen:**
+  - **Jakub Kadlec (č. 368) a Marie Anna (Marianna) Bodláková (č. 369) se vzali 13. 11. 1768** v kostele sv. Jakuba
+    v Týně nad Vltavou (kniha NOZ Týn kn. 4, 1749–1768, sn. 327 – úplně poslední sňatek knihy). Zápis říká
+    „Jakub, syn Tomáše Kadlece, rodem z Bohunic“ a „Marie Anna, dcera zemřelého Vojtěcha Bodláka, rodem ze
+    Smilovic“; svědkem byl Jiří Kadlec. **Tomáš Kadlec (č. 736) je tím doložený** a sporné místo Jiří × Tomáš je
+    vyřešené. Vojtěch Bodlák (č. 738) zemřel před listopadem 1768.
+  - Jakub a Marianna byli svoji už 13 let před narozením syna Vojtěcha (1781) – **starší děti se nejspíš rodily
+    v Bohunicích 1769–1780** (zatím nehledané).
+  - Sourozenci: Tomášova dcera **Marie Anna** se vdala 23. 11. 1766 (za Tomáše Mayera (?) z Koloměřic (?)), syn
+    **Tomáš** se 12. 6. 1770 oženil s vdovou Marií Magdalenou Benešovou. Mariannina sestra **Dorota Bodláková** se
+    25. 1. 1780 vdala za Josefa Skopce a bydleli u Kadlecových v čp. 19 (svědek Jakub).
+  - Svatbu jsem hledal zpětně od II/1781: kniha oddaných 1769–1781 (sn. 4–26) a pak starší kniha 1764–1768.
 - **Kolo 127 (5. 12. v noci) – našel se křest Vojtěcha Kadlece (* 13. 4. 1781) a s ním dva noví předci:**
   - **Vojtěch Kadlec (č. 184)**, otec Jakuba (č. 92), se narodil **13. 4. 1781 v Bohunicích čp. 19** (N Týn kn. 5,
     sn. 91). U svatby 1808 mu tedy nebylo 24, ale 27 let. Hledal jsem ho zpětně od srpna 1782 po snímcích.
@@ -435,15 +447,21 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 179 osob, 322 zápisů, 74 svazků, deník ř. 1–128;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 179 osob, 326 zápisů, 76 svazků, deník ř. 1–129;
+  - **Kadlecovi z Bohunic – kolo 128 (ř. 129):** **sňatek Jakuba × Marianny Bodlákové 13. 11. 1768** (NOZ Týn kn. 4,
+    id 8099, sn. 327; „Jacobus filius Thomae Kadlec“) → č. 736 Tomáš Kadlec doložený, ISSUE otce Jakuba vyřešen;
+    sňatky sourozenců 1766 (Marie Anna, sn. 323), 1770 (Tomáš, 8117 sn. 8) a Doroty Bodlákové 1780 (8117 sn. 24)
+    zapsány, SIDE. Prošlé oddané s dokladem: 8099 sn. 315–327 (X/1764 – XII/1768) a 8117 sn. 4–26 (I/1769 – II/1781).
+    Dál: **starší děti Jakuba a Marianny 1769–1780** (N Týn kn. 5, id 8100, sn. ~2–90, celá fara po datech – hledat
+    „Kadlec … Bohonitz“); **Jakubův křest asi 1734–1745** a Tomášova rodina (NOZ Týn kn. 4, 8099, narození zhruba
+    sn. 1–181; starší kniha před 1749 zjistit, id kolem 8096–8098); Tomášovo úmrtí 1768–1781 (8099 Z / Z Týn po 1769);
+    Vojtěch Bodlák † 1764–1768 (8099 Z, sn. ~200–250).
   - **Kadlecovi z Bohunic (kola 124–127, ř. 125–128):** sňatek Vojtěcha × Anny Michalové 1808, křty Matěje 1811,
     Tomáše 1813 a Marianny 1818, úmrtí Jakuba st. 1814, Marianny 1822, Anny 1829 a čtyř dětí nalezeny; ISSUE
     matky Jakuba vyřešen (Anna). Kolo 126: N Týn kn. 5 (1769–1792, id 8100, bez rejstříku) – křty Anny 1784
     (sn. 114) a Matěje 1787 (sn. 146). Kolo 127: **křest Vojtěcha 13. 4. 1781** (sn. 91, „avo Thoma“, matka „nata
     Adalberto Bodlak“) → noví č. 736 Tomáš Kadlec (prob) a č. 738 Vojtěch Bodlák (doc); ISSUE otec Jakuba 2 : 1 pro
-    Tomáše. Orientace knihy (sn. 91–114) v popisu svazku trebon_8100. Dál: **sňatek Jakuba × Marianny Bodlákové**
-    před IV/1781 (Týn O kniha před 1807 – id zjistit, kolem 8116–8118; v O bývá i ženichův otec → rozhodne Tomáš ×
-    Jiří); starší sourozenci Vojtěcha (8100 sn. < 91, ale jen pokud sňatek ukáže, že byl dřív než 1780);
+    Tomáše. Orientace knihy (sn. 91–114) v popisu svazku trebon_8100. ~~Sňatek Jakuba × Marianny~~ (hotovo v kole 128);
     **Smilovice** zanést do mista.json (ves týnské fary – ztotožnit dnešní název); druhý sňatek Vojtěcha
     s Marií Petrůškovou (?) IX/1829 – 1838 (fara Temelín ?); Vojtěchovo úmrtí po 1844 (Z Týn kn. 32 do 1846, pak
     další kniha).
