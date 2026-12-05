@@ -4,6 +4,17 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 130 (5. 12. v noci) – nejspíš křest Jakuba Kadlece (1740) a jeho matka Ludmila Buchtelová:**
+  - Prošel jsem všechny týnské křty od prosince 1733 do července 1740 (NOZ Týn kn. 3, sn. 124–173). Jediný Jakub,
+    syn Tomáše, z Bohunic byl pokřtěn **v červenci 1740 (den „2?“, mezi 22. a 26. 7.) jako syn „Tomáše Buchtela,
+    sedláka z Bohunic, a Ludmily“**. Tentýž pár měl i syny **Tomáše (15. 12. 1735)** a **Václava (7. 1. 1738)**.
+  - Proč „Buchtel“: 1. 2. 1733 se oženil **„Tomáš, syn zemřelého Pavla Karlce z Bohunic“ s Ludmilou, dcerou Matěje
+    Buchtela**. Že „Karlec/Karley“ je jen jinak psaný Kadlec, potvrdil jiný bohunický pár (Václav × Dorota): 1736
+    „Karley“, 1738 a 1740 „Kadlez“, pokaždé se stejným kmotrem. Tomáš se zřejmě přiženil na Buchtelův grunt a farář
+    ho psal po něm – to bylo běžné. Jména dětí Tomáš a Jakub sedí na Tomáše Kadlece známého ze sňatků 1768 a 1770.
+  - Zapsáno jako **pravděpodobné**: Jakub (č. 368) * nejspíš VII/1740 (při úmrtí mu napsali 80 let, byl by o 6 let
+    mladší), nové osoby **Ludmila Buchtelová (č. 737), Pavel Kadlec (č. 1472), Matěj Buchtel (č. 1474)**; čtyři nové
+    zápisy (sňatek 1733, křty 1735, 1738, 1740). Otevřená otázka na webu: potvrdit křtem dcery Marie Anny nebo úmrtím.
 - **Kolo 129 (5. 12. v noci) – svatba Vojtěcha Bodláka 1735 a první stopy k ženě Tomáše Kadlece:**
   - V nejstarší týnské knize (NOZ Týn kn. 3, 1724–1751) jsem našel **sňatek 18. 10. 1735: Vojtěch, syn zemřelého
     Matěje Bodláka ze Smilovic, si vzal Alžbětu, dceru kováře Jiřího Bareše (?)**. Nejspíš jde o rodiče Marianny
@@ -455,7 +466,14 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 182 osob, 327 zápisů, 77 svazků, deník ř. 1–130;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 v noci):** 185 osob, 331 zápisů, 77 svazků, deník ř. 1–131;
+  - **Kadlecovi / Buchtelovi – kolo 130 (ř. 131):** N kn. 3 (8098) prošlé s dokladem **sn. 124–173 (I/1736 –
+    VII/1740)**. Jakub = nejspíš „Jacobus, syn Tomáše Buchtela, sedláka z Bohunic, a Ludmily“ (sn. 173, VII/1740);
+    sourozenci Tomáš 15. 12. 1735 (sn. 123), Václav 7. 1. 1738 (sn. 149); sňatek Tomáš „Karlec“ × Ludmila Buchtelová
+    1. 2. 1733 (sn. 268) → č. 737, 1472, 1474 `prob`, ISSUE přepsán. Karlec = Kadlec potvrzeno (Václav × Dorota:
+    sn. 135 „Karley“, 155 a 172 „Kadlez“). Dál: **N od sn. 174 (VIII/1740 →)** – dcera Marie Anna (∞ 1766) a další
+    děti Tomáše a Ludmily (rozhodne, zda je „Buchtel“ = Kadlec), Marianna Bodláková (Smilovice, Vojtěch × Alžběta,
+    asi 1740–1744); pak úmrtí Tomáše/Ludmily.
   - **Kadlecovi / Bodlákovi – kolo 129 (ř. 130):** NOZ Týn kn. 3 (1724–1751, **id 8098**, 420 sn., chronologicky
     za celou faru; N asi sn. 1–245 po ~10 sn. na rok, O asi 245–325, pak Z – orientace v popisu svazku). Nalezen
     sňatek **Vojtěcha Bodláka × Alžběty Barešové (?) 18. 10. 1735** (sn. 277) → č. 739, 1476, 1478 jako `prob`.
