@@ -404,8 +404,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 **Co potřebuju od tebe (stačí krátce):**
 1. ~~Úmrtí 1771 jako doklad~~ – **Tomáš 5. 12. ráno schválil:** Ludmila Buchtelová (č. 737), Pavel Kadlec
    (č. 1472) a Matěj Buchtel (č. 1474) zůstávají jisté (`doc`).
-2. **Svatba Bodlák × Barešová 1735:** zápis neříká, že jde o rodiče Marianny, ale sedí ves, jména i kmotr (Jiří
-   Michalec). Alžbětu a Vojtěcha vedu jako jisté, Matěje Bodláka a kováře Jiřího Bareše jako pravděpodobné. Souhlasíš?
+2. ~~Svatba Bodlák × Barešová 1735~~ – **Tomáš 5. 12. ráno schválil:** Alžběta a Vojtěch zůstávají jisté (`doc`),
+   Matěj Bodlák a kovář Jiří Bareš pravděpodobní.
 3. ~~Smilovice~~ – vyřešeno sám: dnešní **Smilovice, část obce Žimutice** (katastr „Smilovice u Týna nad Vltavou“,
    asi 5 km východně od Týna); přidané na mapu.
 4. **Martin Lišák** (č. 312) zemřel asi 1816–1818 ve vsi „K…ic“ (Komařice? Křenovice?). Mám ho dohledat, nebo
