@@ -402,9 +402,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - Stav: 187 osob, 344 zápisů, 79 svazků. Vše uloženo v gitu (poslední commit `f03d371`) a nasazeno na web.
 
 **Co potřebuju od tebe (stačí krátce):**
-1. **Jsou pro tebe úmrtí 1771 dost silný doklad?** Na jejich základě jsem jako jisté (`doc`) označil Ludmilu
-   Buchtelovou (č. 737), Pavla Kadlece (č. 1472) a Matěje Buchtela (č. 1474). Já myslím, že ano (týž dům čp. 19,
-   jména i věk sedí). Když ne, vrátím je na „pravděpodobné“.
+1. ~~Úmrtí 1771 jako doklad~~ – **Tomáš 5. 12. ráno schválil:** Ludmila Buchtelová (č. 737), Pavel Kadlec
+   (č. 1472) a Matěj Buchtel (č. 1474) zůstávají jisté (`doc`).
 2. **Svatba Bodlák × Barešová 1735:** zápis neříká, že jde o rodiče Marianny, ale sedí ves, jména i kmotr (Jiří
    Michalec). Alžbětu a Vojtěcha vedu jako jisté, Matěje Bodláka a kováře Jiřího Bareše jako pravděpodobné. Souhlasíš?
 3. ~~Smilovice~~ – vyřešeno sám: dnešní **Smilovice, část obce Žimutice** (katastr „Smilovice u Týna nad Vltavou“,
