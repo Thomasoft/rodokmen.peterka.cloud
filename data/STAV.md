@@ -14,7 +14,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     zajímavosti o Buchtelovi.
   - Nová Tomášova sestra **Marianna Kadlecová, 8. 12. 1705**. Byla nejspíš prvním dítětem Pavla a Alžběty.
   - **Vojtěch Bodlák v letech 1703–1708 pokřtěn není**, stejně jako dřív v letech 1708–1712. Zbývají roky 1713–1715.
-  - DigiArchiv vydržel asi 100 snímků za 1,5 hodiny bez chyby, protože jsem mezi snímky čekal 15–20 s.
+  - DigiArchiv vydržel asi 95 snímků za 40 minut bez chyby, protože jsem mezi snímky čekal 15–20 s.
 - **Kolo 135 (5. 12. v noci) – starší kniha 1685–1723, sourozenci předků:**
   - Poprvé otevřena kniha křtů Týn 1685–1723. Projel jsem roky 1708–1712 a hledal křty Tomáše Kadlece (* asi 1711)
     a Ludmily Buchtelové (* asi 1707). **Jejich vlastní křty zatím nemám**, ale našel jsem **jejich sourozence**:
@@ -560,7 +560,8 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 
 ## Rozpracováno (aktualizovat průběžně)
 - **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 odpoledne):** 188 osob, 347 zápisů, 79 svazků, deník ř. 1–137;
-  - **DigiArchiv 6. 12.:** asi 100 snímků za 1,5 h při 15–20 s mezi snímky bez chyby 429 – to tempo držet.
+  - **DigiArchiv 6. 12. (16:05–16:45):** asi 95 snímků za 40 min při 15–20 s mezi snímky bez chyby 429 – tempo
+    držet, po takové dávce dát přestávku.
     FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 136 (ř. 137):** NOZ Týn kn. 2 (8097) **orientačně sn. 212–292
     (1703 – IV/1708)**. Nalezeno: **Ludmila 16. 9. 1707** (sn. 282, matka Anna → nová č. 1475 `doc`), **Tomáš Kadlec
