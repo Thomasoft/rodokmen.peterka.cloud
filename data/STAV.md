@@ -4,6 +4,19 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 145 (6. 12. noc) – Peterkové z Přestavlk: úmrtí tří generací, Janouchovi z Mrákotic:**
+  - **Jakub Peterka (č. 128) † 15. (?) 10. 1833** v Přestavlkách čp. 20 jako výminkář (?), 72 (?) let → i úmrtí
+    ukazuje na * asi 1761. Křty 1759 – XI/1760 jsme prošli – jiný Jakub tam není, takže v Přestavlkách 1759–1765
+    zůstává jen Jakub z roku 1765 (dál `prob`). Nová sestra toho Jakuba: **Marie Magdalena * 9. 6. 1760**.
+  - **Magdalena Pobišková (č. 129) † 19. 8. 1843** čp. 20 jako „Marye, vdova po † Jakubu Peterkovi“ → nejspíš
+    Marie Magdalena (zápis uvádí 90 let – silně nadsazeno). Křest v Rohově 1765–1770 není; jediný Pobišek (?) tam
+    je František s Marianou (syn Josef 1767).
+  - **Jan Peterka (č. 64) † 27. 11. 1861** čp. 20, výminkář, 65 (?) let, na ochrnutí plic.
+  - **Mrákotice:** Václav Janouch (č. 130), sedlák v čp. 8, synové **Jan Nepomuk * 1797** a **František * 1801** –
+    u Františka matka „Dorota, dcera Jana Nevařila (?)“ → potvrzuje rodné příjmení Doroty (č. 131). Křest
+    samotné Františky (č. 65) v oddílu Mrákotice 1796–1808 není.
+  - Deník ř. 145 (ř. 144 patří souběžnému kolu Třeboň); 6 nových zápisů, svazky Prčice Z 1831–1846 (ebad_13069)
+    a Z 1847–1865 (ebad_13070).
 - **Kolo 143 (6. 12. večer) – Draheničky: Martinova matka zemřela mladá, Vojtěch se oženil podruhé:**
   - **Anna Heverová, manželka Vojtěcha (č. 101), † v květnu 1802 v čp. 4, 27 let**, snad při porodu
     (→ * asi 1775). Martinovi byly dva a půl roku.

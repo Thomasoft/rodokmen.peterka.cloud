@@ -3556,7 +3556,7 @@
   "druh": "O",
   "datum": "11. 11. 1792",
   "nazev": "Sňatek Jakuba Peterky a Magdaleny Pobiškové, Přestavlky",
-  "shrnuti": "Oddáni 11. 11. 1792 (Prčice O kn. 11, Přestavlky, sn. 45, druhý zápis); oddával prčický děkan František Rasdl (?). Ženich Jakub Peterka, katolík, 30 let (→ * asi 1762), svobodný; nevěsta Magdalena Pobišková, katolička, 24 let (→ * asi 1768). Ve sloupci svědků Matěj (?) Parasek (?) a … Dvořáková (?), u nich „syn sedláka“ a „dcera …“ (zápis pokračuje pod výřezem, nečteno). Při křtu syna Jana 1800 je Magdalena „rozená Pobiškowa z Rohowa“, při křtech vnuků 1830 a 1832 se jmenuje Marie.",
+  "shrnuti": "Oddáni 11. 11. 1792 (Prčice O kn. 11, Přestavlky, sn. 45, druhý zápis); oddával prčický děkan František Rasdl (?). Ženich Jakub Peterka, katolík, 30 let (→ * asi 1762), svobodný; nevěsta Magdalena Pobišková, katolička, 24 let (→ * asi 1768). Svědci Matěj Parasek a Anna Dvořáková; ve sloupci stavu „syn sedláka“ a „dcera sedláka“ – jména rodičů zápis neuvádí. Při křtu syna Jana 1800 je Magdalena „rozená Pobiškowa z Rohowa“, při křtech vnuků 1830 a 1832 se jmenuje Marie.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/13066/45"
  },
  {
@@ -3566,7 +3566,7 @@
   "druh": "N",
   "datum": "20. 7. 1765",
   "nazev": "Křest Jakuba Peterky, Přestavlky",
-  "shrnuti": "Pokřtěn 20. 7. 1765 v děkanském kostele v Prčici (Prčice N kn. 5, sn. 53, na okraji „De Přžestawlk“); křtil František Kmetek (?), zámecký kaplan mitrovický (?). Jakub, manželský syn Jana Peterky ze vsi Přestavlky a jeho manželky Alžběty, poddaných panství Mitrovice (?). Kmotr Václav Křepelka z Přestavlk, svědci Jan … a Kateřina Ješková (?). Ztotožnění s ženichem z roku 1792 (č. 128) je pravděpodobné, ne jisté: je to jediný Jakub Peterka v Přestavlkách v prosinci 1760 – červenci 1765, ale ženichovi bylo 1792 podle zápisu 30 let (→ * asi 1762); roky 1759–1760 jsme neprošli.",
+  "shrnuti": "Pokřtěn 20. 7. 1765 v děkanském kostele v Prčici (Prčice N kn. 5, sn. 53, na okraji „De Přžestawlk“); křtil František Kmetek (?), zámecký kaplan mitrovický (?). Jakub, manželský syn Jana Peterky ze vsi Přestavlky a jeho manželky Alžběty, poddaných panství Mitrovice (?). Kmotr Václav Křepelka z Přestavlk, svědci Jan … a Kateřina Ješková (?). Ztotožnění s ženichem z roku 1792 (č. 128) je pravděpodobné, ne jisté: je to jediný Jakub Peterka v Přestavlkách v prosinci 1760 – červenci 1765, ale ženichovi bylo 1792 podle zápisu 30 let (→ * asi 1762); roky 1759 – XI/1760 (sn. 27–32) jiného Jakuba Peterku nemají. Úmrtí 1833 (72 let) ale také ukazuje na narození asi 1761.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/13060/53"
  },
  {
@@ -3638,5 +3638,65 @@
   "nazev": "Sňatek Jana … a Barbory Heverové, Draheničky",
   "shrnuti": "Oddáni 8. 11. 1795 v Draheničkách, dům čp. 4 (Drahenice O kn. 2, oddíl Draheničky pag. 1 = sn. 58): ženich Jan, vlastní syn Jana Lom… (?) z H… (?), 23 let, svobodný; nevěsta Barbora, vlastní dcera Pavla Hevery ze vsi Draheniček, 17 (?) let, svobodná. Oddal lokalista P. Ferdinand Pezold; dva svědkové podepsáni křížky. Dokládá, že Pavel Hevera († 1816, 88 let) žil v Draheničkách a dům čp. 4 – kam se o rok později stěhuje Vojtěch Hevera (č. 100) – byl Heverův. Barbora je tak snad Vojtěchova sestra.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/5262/58"
+ },
+ {
+  "klic": "prcice_krest_marie_magdalena_peterkova_1760",
+  "svazek": "ebad_13060",
+  "snimek": 30,
+  "druh": "N",
+  "datum": "10. 6. 1760",
+  "nazev": "Křest Marie Magdaleny Peterkové, Přestavlky",
+  "shrnuti": "Pokřtěna 10. 6. 1760 v kostele sv. Vavřince v Prčici kaplanem Tobiášem Mikovcem; narozena 9. 6. 1760. Vlastní dcera Jana Peterky a jeho manželky Alžběty, poddaných hraběnky Vratislavové (panství Mitrovice) ze vsi Přestavlky. Kmotra Marie Magdalena Charvátová, svědkové Kateřina Křepelková (?) a Jakub Just, všichni z městečka Prčice. Další dítě Jana a Alžběty (č. 256, 257) – starší sestra Jakuba (* 1765, č. 128), pokud je jeho křest ten pravý. O dva řádky výš (25. 5. 1760) je pokřtěn Jan, syn Matěje Peterky a Anny z Přestavlk – druhá peterkovská rodina ve vsi.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/30"
+ },
+ {
+  "klic": "prcice_krest_frantisek_janouch_1801",
+  "svazek": "ebad_13062",
+  "snimek": 46,
+  "druh": "N",
+  "datum": "8. 4. 1801",
+  "nazev": "Křest Františka Janoucha, Mrákotice",
+  "shrnuti": "Mrákotice čp. 8, 8. 4. 1801 (Prčice N kn. 7, oddíl Mrákotice, pag. 87): František, katolík, chlapec, manželský. Otec Václav Janouch, sedlák; matka Dorota, dcera Jana Nevařila (?), sedláka z … (?). Kmotři Vojtěch … (?) a Ludmila Kmeichová (?); křtil týž kněz jako u předchozího zápisu (Bernard Vamáček ?). Starší bratr Františky Janouchové (č. 65) – potvrzuje, že její matka Dorota (č. 131) byla rozená Nevařilová a že Václav Janouch (č. 130) hospodařil v Mrákoticích čp. 8 už roku 1801.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13062/46"
+ },
+ {
+  "klic": "prcice_krest_jan_nepomuk_janouch_1797",
+  "svazek": "ebad_13062",
+  "snimek": 46,
+  "druh": "N",
+  "datum": "16. 5. 1797",
+  "nazev": "Křest Jana Nepomuka Janoucha, Mrákotice",
+  "shrnuti": "Mrákotice čp. 8, 16. 5. 1797 (Prčice N kn. 7, oddíl Mrákotice, pag. 86): Jan Nepomuk, katolík, chlapec, manželský. Otec Václav Janouch, sedlák; matka Dorota, rozená Wistrková (?) – čtení nejisté, pozdější zápisy ji píší Nevařilová. Kmotři Jakub Malušek (?), bažantník (?), a Magdalena Bartová, selka (?); křtil P. Jan Hanke (?). Nejstarší známé dítě Václava a Doroty Janouchových (č. 130, 131), bratr Františky (č. 65).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13062/46"
+ },
+ {
+  "klic": "prcice_umrti_jakub_peterka_1833",
+  "svazek": "ebad_13069",
+  "snimek": 66,
+  "druh": "Z",
+  "datum": "15. 10. 1833",
+  "nazev": "Úmrtí Jakuba Peterky, Přestavlky",
+  "shrnuti": "Zemřel 15. (?) 10. 1833 v Přestavlkách čp. 20, pohřben 17. 10. (Prčice Z kn. 1831–1846, oddíl Přestavlky, pag. 66–67): Jakub Peterka, výminkář (?), poddaný panství Mitrovice. Katolík, muž, 72 (?) let; nemoc „na slabost věku“ (?); pohřbil děkan Desiderius Procházka, zaopatřil kooperátor František Bohata. Jde o Jakuba (č. 128) – čp. 20 je chalupa jeho syna Jana (č. 64). Věk 72 ukazuje na narození asi 1761, stejně jako věk 30 při sňatku 1792 (→ asi 1762); v Přestavlkách je ale v letech 1759–1765 pokřtěn jen Jakub z roku 1765.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13069/66"
+ },
+ {
+  "klic": "prcice_umrti_marie_peterkova_1843",
+  "svazek": "ebad_13069",
+  "snimek": 75,
+  "druh": "Z",
+  "datum": "19. 8. 1843",
+  "nazev": "Úmrtí Marie Peterkové, vdovy po Jakubovi, Přestavlky",
+  "shrnuti": "Zemřela 19. 8. 1843 v Přestavlkách čp. 20, pohřbena 21. 8. (Prčice Z kn. 1831–1846, oddíl Přestavlky): Marie, zůstalá vdova po † Jakubu Peterkovi, chalupníkovi, poddaná panství Mitrovice. Katolička, žena, 90 (?) let, „na starost“; zaopatřil 9. 8. P. Antonín Burian. Je to Magdalena Pobišková (č. 129) – vdova po Jakubovi (č. 128, † 1833 v témže čp. 20); jméno Marie odpovídá křtům vnuků 1830 a 1832, Magdalena sňatku 1792 a křtu syna 1800 – nejspíš Marie Magdalena. Věk 90 je proti 24 letům při sňatku 1792 (→ asi 1768) silně nadsazený.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13069/75"
+ },
+ {
+  "klic": "prcice_umrti_jan_peterka_1861",
+  "svazek": "ebad_13070",
+  "snimek": 153,
+  "druh": "Z",
+  "datum": "27. 11. 1861",
+  "nazev": "Úmrtí Jana Peterky, Přestavlky",
+  "shrnuti": "Zemřel 27. 11. 1861 v Přestavlkách čp. 20, pohřben 29. 11. v Prčici (Prčice Z kn. 1847–1865, oddíl Přestavlky, pag. 184): Jan Peterka, výminkář z Přestavlk, dříve panství Mitrovice, nyní okres Sedlec. Katolík, muž, 65 (?) let; nemoc „na ochrnutí plic“; pohřbil kurát Antonín Burian, zaopatřil 14. 11. 1861 kaplan P. Alois Svoboda. Jde o Jana (č. 64, * 27. 6. 1800) – chalupník v čp. 20 od 1830, teď na výminku; věk 65 je o čtyři roky nadsazený. Jiný Jan Peterka, cestář a vdovec z čp. 4, zemřel 25. 5. 1862 v 85 letech (sn. 154) – ten to není.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13070/153"
  }
 ]

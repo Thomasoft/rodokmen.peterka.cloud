@@ -292,5 +292,77 @@
   ],
   "status": "ok",
   "note": "hlavička a sňatek 8. 11. 1795, čp. 4"
+ },
+ "prcice_krest_marie_magdalena_peterkova_1760": {
+  "boxes": [
+   [
+    0.02,
+    0.14,
+    0.98,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_krest_frantisek_janouch_1801": {
+  "boxes": [
+   [
+    0.0,
+    0.17,
+    0.92,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_krest_jan_nepomuk_janouch_1797": {
+  "boxes": [
+   [
+    0.07,
+    0.05,
+    0.86,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_umrti_jakub_peterka_1833": {
+  "boxes": [
+   [
+    0.0,
+    0.25,
+    1.0,
+    0.85
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_umrti_jan_peterka_1861": {
+  "boxes": [
+   [
+    0.0,
+    0.17,
+    1.0,
+    0.75
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_umrti_marie_peterkova_1843": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

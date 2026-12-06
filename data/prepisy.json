@@ -1420,8 +1420,8 @@
   "cs": "Jan Křtitel, zapsán 27. června 1800, Přestavlky čp. 19. Katolík, chlapec, manželský. Otec Jakub Peterka, sedlák, poddaný panství Mitrovice. Matka Magdalena rozená Pobišková z Rohova. Kmotři Josef Pegval (?), sedlák v Přestavlkách, a Kateřina Filipová (?), selka ze Sanovy (?). Křtil kurát Mazurek (?)."
  },
  "prcice_snatek_jakub_peterka_magdalena_pobiskova_1792": {
-  "orig": "[1792] Novemb. 11. – 1 – [ženich] Peterka Jakub – [katol.] 1 – [let] 30 – [svobodný] 1 – [nevěsta] Pobiškowa Magdalena – [katol.] 1 – [let] 24 – [svědci] Parasek (?) Matěj (?); Dwořákowa (?) … – [stav] syn sedláka; dcera … (zápis pokračuje pod výřezem, nečteno) – [oddávající] Franc. Rasdl (?) Decanus loci",
-  "cs": "11. listopadu 1792 oddal místní děkan František Rasdl (?) Jakuba Peterku, katolíka, 30 let, svobodného, a Magdalenu Pobiškovou, katoličku, 24 let. Ve sloupci svědků Matěj (?) Parasek (?) a … Dvořáková (?), s poznámkami „syn sedláka“ a „dcera …“."
+  "orig": "[1792] Novemb. 11. – 1 – [ženich] Peterka Jakub – [katol.] 1 – [let] 30 – [svobodný] 1 – [nevěsta] Pobiškowa Magdalena – [katol.] 1 – [let] 24 – [svědci] Parasek Matěg; Dwořákowa Anna – [stav] syn sedláka; dcera sedláka – [oddávající] Franc. Rasdl (?) Decanus loci",
+  "cs": "11. listopadu 1792 oddal místní děkan František Rasdl (?) Jakuba Peterku, katolíka, 30 let, svobodného, a Magdalenu Pobiškovou, katoličku, 24 let. Svědci Matěj Parasek a Anna Dvořáková; ženich je zapsán jako syn sedláka, nevěsta jako dcera sedláka."
  },
  "prcice_krest_jakub_peterka_1765": {
   "orig": "[na okraji] De Přžestawlk – Anno Domini 1765 die 20 mense Julio in Ecclesia Decanata Prčicensi a Reverendo ac Religioso (?) Presbytero Francisco Kmetek (?) hic aulico (?) Capellano Mitrowicensi (?) baptizatus est Jacobus, filius legitimus Joannis Peterka ex pago Přžestawlk et uxoris ejus Elisabethae, parentum dominii Mitrowicensis (?) sub[ditorum] […] nata eadem (?). Levans (?): Wenceslaus Křepelka ex Přžestawlk, testes […] Joannes […] et Catharina Ješkowa (?) ex Prčic (?)",
@@ -1454,5 +1454,29 @@
  "drahenice_snatek_jan_barbora_heverova_1795": {
   "orig": "8. Novembris 1795 – 4 – Jann, wlastnj syn Jana Lom… (?) z … H… (?) – [katol.] 1 – [věk] 23 – [svob.] 1 – Barbora, wlastnj dcera Pawla Hewery ze wsy Draheniček – [katol.] 1 – [věk] 17 (?) – [svob.] 1 – Copulavit P. Ferdinandus Pezold Localis; Testes Jan … +, Martin … +++",
   "cs": "8. listopadu 1795 byli v Draheničkách (dům čp. 4) oddáni Jan, vlastní syn Jana Lom… (?) z H… (?), 23 let, svobodný, a Barbora, vlastní dcera Pavla Hevery ze vsi Draheniček, asi 17 let, svobodná. Oddal lokalista Ferdinand Pezold, svědkové se podepsali křížky."
+ },
+ "prcice_krest_marie_magdalena_peterkova_1760": {
+  "orig": "Ex Přestawlk – 10 Mense Junio in Ecclesia Commendata S. Laurentii Martyris a me Presbitero Tobia Mikowetz eodem Ecclesiae Capellano baptisata fuit Maria Magdalena filia legitima Joannis Peterka et uxoris ejus Elisabetha parentum subditorum ex pago Přestawlk Illustrissimae Comitissae Wratislaviane, nata 9 ejus(dem); levans fuit Maria Magdalena Charwatowa, testes Catharina Krzepelkowa (?) et Jacobus Just, omnes ex Oppido Prčicz.",
+  "cs": "Z Přestavlk – 10. června 1760 jsem já, kněz Tobiáš Mikovec, kaplan téhož kostela, v kostele sv. Vavřince mučedníka pokřtil Marii Magdalenu, vlastní dceru Jana Peterky a jeho manželky Alžběty, poddaných urozené hraběnky Vratislavové ze vsi Přestavlky, narozenou 9. téhož měsíce. Kmotrou byla Marie Magdalena Charvátová, svědky Kateřina Křepelková (?) a Jakub Just, všichni z městečka Prčice."
+ },
+ "prcice_krest_frantisek_janouch_1801": {
+  "orig": "[1801] 8 April – [č. d.] 8 – Frantisstk. – [katol.] 1 – [chlapec] 1 – [manž.] 1 – [otec] Waclaw Janauch, sedlák – [matka] Dorothea, dcera Jana Newařila (?), sedláka z … (?) – [kmotři] Wogtěch … (?); Ludmila Kmeichowa (?) – [stav] sedlák …; … – Baptizavit idem",
+  "cs": "8. dubna 1801, Mrákotice čp. 8: František, katolík, chlapec, manželský. Otec Václav Janouch, sedlák, matka Dorota, dcera Jana Nevařila (?), sedláka z … (?). Kmotři Vojtěch … (?) a Ludmila Kmeichová (?). Křtil týž kněz jako u předchozího zápisu."
+ },
+ "prcice_krest_jan_nepomuk_janouch_1797": {
+  "orig": "[1797] 16 Maji – [č. d.] 8 – Jan Nepomuk – [katol.] 1 – [chlapec] 1 – [manž.] 1 – [otec] Janauch Waczlaw, sedlák – [matka] Dorota, rozena Wistrkowa (?) – [kmotři] Malušek (?) Jakub; Bartowa Magdalena – [stav] bažantník (?); sedlka (?) – P. Hanke (?) Joannes baptisavit",
+  "cs": "16. května 1797, Mrákotice čp. 8: Jan Nepomuk, katolík, chlapec, manželský. Otec Václav Janouch, sedlák, matka Dorota rozená Wistrková (?). Kmotři Jakub Malušek (?), bažantník (?), a Magdalena Bartová, selka (?). Křtil P. Jan Hanke (?)."
+ },
+ "prcice_umrti_jakub_peterka_1833": {
+  "orig": "[1833] Octobris den 15 (?) umřel a 17 pochowán – [č. d.] 20 – Jakub Peterka, wýminkář (?) poddaný k Mitrowicům – [katol.] 1 – [muž] 1 – [wěk] 72 (?) – [nemoc] Na slabost wěku (?) N: Sch: 63 – et sepelivit Des. Procházka Decanus, providi Franciscus Bohata Cooperator",
+  "cs": "15. (?) října 1833 zemřel a 17. října byl pohřben Jakub Peterka z Přestavlk čp. 20, výminkář (?), poddaný panství Mitrovice. Katolík, muž, 72 (?) let, příčina smrti stáří (?). Pohřbil děkan Desiderius Procházka, svátostmi zaopatřil kooperátor František Bohata."
+ },
+ "prcice_umrti_marie_peterkova_1843": {
+  "orig": "[1843] Augustus den 19 umřela a den 21 pochowána – [č. d.] 20 – Marye, zůstalá wdowa po † Jakubowi Peterkowi, chalupníkowi k Mitrowicům poddaná – [katol.] 1 – [žena] 1 – [wěk] 90 – [nemoc] Na starost, Nr. Sch. 36 – Providi ego die 9no Augusti Pater Antonius Burian …",
+  "cs": "19. srpna 1843 zemřela a 21. srpna byla pohřbena Marie z Přestavlk čp. 20, pozůstalá vdova po zemřelém Jakubu Peterkovi, chalupníkovi, poddaná panství Mitrovice. Katolička, žena, 90 let, zemřela stářím. Svátostmi ji 9. srpna zaopatřil P. Antonín Burian."
+ },
+ "prcice_umrti_jan_peterka_1861": {
+  "orig": "[1861 listopad] dne 27. – [pohřbu] dne 29. – sepelivit Antonius Burian Curatus – Peterka Ján, výminkář z Přestavlk, prvé k Mittrovicům, nyní k okresu Sedleckému – čís. 20 – [katol.] 1 – [muž] 1 – [věk] 65 – Prčice – Na ochrnutí plic, Nro Sch. 79 – Opatřen dne 14 listopadu 861 od P. Aloisia Swobody, kaplana",
+  "cs": "27. listopadu 1861 zemřel a 29. listopadu byl v Prčici pohřben Jan Peterka, výminkář z Přestavlk čp. 20 (dříve panství Mitrovice, nyní okres Sedlec), katolík, 65 let, na ochrnutí plic. Pohřbil kurát Antonín Burian; 14. listopadu ho zaopatřil kaplan P. Alois Svoboda."
  }
 }

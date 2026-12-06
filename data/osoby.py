@@ -166,27 +166,36 @@ P = {
                   "ze stejného domu čp. 79 – nejspíš strýc. Syn Jan se narodil v roce 1896 v Oselně čp. 20, dcera "
                   "Anna 1901 v čp. 28 – rodina se tedy po vsi stěhovala, nejspíš bydlela v nájmu. Ve sčítání 1921 "
                   "jako majitel bytu v Oselně nefiguruje (čp. 28 tehdy patřilo Matěji Očenáškovi)."),
-    64: dict(n="Jan Peterka", y="* 1800", st="doc",
+    64: dict(n="Jan Peterka", y="1800 – 1861", st="doc",
              f=["* 27. 6. 1800 Přestavlky čp. 19 (Jan Křtitel), syn sedláka Jakuba Peterky a Magdaleny Pobiškové z Rohova",
                 "× 20. 11. 1821 Mrákotice čp. 8 (fara Prčice), Františka Janouchová; ženichovi 22 let, nevěstě 18",
                 "hospodář na chalupě v Přestavlkách čp. 20 (1830), chalupník tamtéž (1832, 1856), panství Mitrovice",
+                "výminkář v Přestavlkách čp. 20 (1861)",
+                "† 27. 11. 1861 Přestavlky čp. 20, pohřben 29. 11. v Prčici; 65 (?) let, na ochrnutí plic",
                 "postavení: střední – chalupník s vlastní chalupou"],
-             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_krest_jan_peterka_1800", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_josef_peterka_1858"],
+             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_krest_jan_peterka_1800", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_josef_peterka_1858", "prcice_umrti_jan_peterka_1861"],
              note="Otec Františka Peterky (č. 32). Narodil se 27. 6. 1800 v Přestavlkách čp. 19 jako syn sedláka "
                   "Jakuba Peterky a Magdaleny Pobiškové z Rohova (Prčice N kn. 7, sn. 52). 20. 11. 1821 se oženil "
                   "s osmnáctiletou Františkou Janouchovou z Mrákotic čp. 8 (Prčice O kn. 11, sn. 42) a hospodařil "
                   "na chalupě čp. 20 v Přestavlkách – křty synů Františka (1830) a Jakuba (1832) o něm píšou "
                   "„narozený z No 20“, ačkoli křest 1800 má čp. 19 (viz nejasnosti). Při sňatku syna 1856: „Jan "
                   "Peterka, chalupník z Přestavlk č. d. 20, bývalé panství Mitrovice, okres Sedlec, kraj Tábor“; "
-                  "při křtu vnuka 1858 je uveden bez křížku. Úmrtí zatím nehledáno."),
+                  "při křtu vnuka 1858 je uveden bez křížku. Zemřel 27. 11. 1861 v čp. 20 jako výminkář – chalupu "
+                  "tedy už předal (Prčice Z kn. 1847–1865, sn. 153; věk 65 je o čtyři roky nadsazený). Jiný Jan "
+                  "Peterka, cestář z čp. 4, zemřel 1862 v 85 letech. V zemřelých se objevují i děti „Jana Peterky, "
+                  "chalupníka“ z čp. 20 – Marie (?) 1837 a Vojtěch (?) 1839 (Z kn. 1831–1846, sn. 68 a 69, "
+                  "podrobně nečteno)."),
     65: dict(n="Františka Janouchová", y="* asi 1803", st="doc",
              f=["* asi 1803 Mrákotice čp. 8 (18 let při sňatku 1821), dcera Václava Janoucha a Doroty Nevařilové (?)",
                 "× 20. 11. 1821 Mrákotice (fara Prčice), Jan Peterka z Přestavlk",
                 "žena chalupníka v Přestavlkách čp. 20 (1830, 1832)",
                 "dcera Václava Janoucha, výminkáře v Mrákoticích čp. 2, panství Prčice (1856)"],
-             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_josef_peterka_1858"],
+             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_josef_peterka_1858", "prcice_krest_frantisek_janouch_1801", "prcice_krest_jan_nepomuk_janouch_1797"],
              note="Matka Františka Peterky (č. 32). Narodila se v Mrákoticích čp. 8 asi v roce 1803 (při sňatku "
-                  "20. 11. 1821 jí bylo 18; Prčice O kn. 11, sn. 42), křest zatím nehledán. Ze sňatku syna 1856 "
+                  "20. 11. 1821 jí bylo 18; Prčice O kn. 11, sn. 42). Křest v oddílu Mrákotice knihy N 1790–1812 "
+                  "(sn. 46–47, roky 1796 – II/1808) není – jsou tam bratři Jan Nepomuk (* 16. 5. 1797) a František "
+                  "(* 8. 4. 1801), oba v čp. 8; v letech 1803 a 1806 už v čp. 8 křtí sedlák Josef … (?). Hledat "
+                  "v jiných oddílech knihy (Prčice, Rohov) nebo před rokem 1796. Ze sňatku syna 1856 "
                   "(„matky Františky, dcery Václava Janoucha, výminkáře z Mrákotic č. d. 2, bývalé panství Prčice“). "
                   "Mrákotice jsou dnes část Sedlce-Prčice."),
     66: dict(n="Jan Pešek", y="* asi 1783", st="doc",
@@ -337,44 +346,64 @@ P = {
                   "Nýdovou (?) – nejspíš chyba písaře, viz nejasnosti. Otce Jakuba jí zabil blesk 2. 8. 1820, když "
                   "jí byly čtyři roky. Starší bratr Jan Křtitel (* 1814) si v listopadu 1838 vyzvedl křestní list "
                   "k sňatku."),
-    128: dict(n="Jakub Peterka", y="* 1765 (?)", st="doc",
+    128: dict(n="Jakub Peterka", y="1765 (?) – 1833", st="doc",
               f=["* 20. 7. 1765 Přestavlky (?), syn Jana Peterky a Alžběty – křest pravděpodobný, podle věku při "
-                 "sňatku spíš * asi 1762",
+                 "sňatku (30) i úmrtí (72) spíš * asi 1761–1762",
                  "× 11. 11. 1792 Přestavlky (fara Prčice), Magdalena Pobišková; ženichovi 30 let, nevěstě 24",
                  "sedlák v Přestavlkách, poddaný panství Mitrovice (1800); syn Jan se narodil v čp. 19",
                  "chalupník (1821, 1832) – Přestavlky čp. 20 (?)",
+                 "výminkář (?) v Přestavlkách čp. 20 (1833)",
+                 "† 15. (?) 10. 1833 Přestavlky čp. 20, pohřben 17. 10.; 72 (?) let, stářím (?)",
                  "postavení: střední – sedlák, později chalupník"],
-              r=["prcice_krest_jakub_peterka_1765", "prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832"],
+              r=["prcice_krest_jakub_peterka_1765", "prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_umrti_jakub_peterka_1833", "prcice_krest_marie_magdalena_peterkova_1760"],
               note="Otec Jana Peterky (č. 64). Oženil se 11. 11. 1792 v Prčici s Magdalenou Pobiškovou (Prčice O kn. 11, "
                    "sn. 45; ženich 30 let, nevěsta 24). Při křtu syna Jana 1800 „Peterka Jakub, sedlák, poddaný "
                    "mitrowský“, při Janově sňatku 1821 a křtu vnuka 1832 chalupník. Křest: v Přestavlkách je v letech "
                    "XII/1760 – VII/1765 jediný Jakub Peterka, pokřtěný 20. 7. 1765 jako syn Jana Peterky a Alžběty "
                    "(Prčice N kn. 5, sn. 53) – ztotožnění je pravděpodobné, ne jisté, protože věk 30 při sňatku "
-                   "ukazuje spíš na rok 1762 a roky 1759–1760 jsme neprošli (viz nejasnosti). Další děti Jana "
-                   "a Alžběty: Anna (* 24. 5. 1763, sn. 42) a Martin (* 28. 10. 1768, sn. 67)."),
-    129: dict(n="Magdalena Pobišková", y="* asi 1768", st="doc",
-              f=["* asi 1768 (24 let při sňatku 1792)", "z Rohova (fara Prčice, 1800)",
+                   "ukazuje spíš na rok 1762 (viz nejasnosti). Roky 1759 – XI/1760 (sn. 27–32) jsme prošli – žádný "
+                   "Jakub Peterka tam není, takže v Přestavlkách 1759–1765 zůstává jediný Jakub z roku 1765. Další "
+                   "děti Jana a Alžběty: Marie Magdalena (* 9. 6. 1760, sn. 30), Anna (* 24. 5. 1763, sn. 42) "
+                   "a Martin (* 28. 10. 1768, sn. 67). Zemřel 15. (?) 10. 1833 v Přestavlkách čp. 20 – na chalupě "
+                   "syna Jana – jako výminkář (?), podle zápisu 72 let (Prčice Z kn. 1831–1846, sn. 66). I tento věk "
+                   "ukazuje na narození asi 1761; pokud je správný, narodil se snad jinde a křest z roku 1765 patří "
+                   "jinému Jakubovi."),
+    129: dict(n="Magdalena Pobišková", y="asi 1768 – 1843", st="doc",
+              f=["* asi 1768 (24 let při sňatku 1792; při úmrtí zapsáno 90 let)", "z Rohova (fara Prčice, 1800)",
                  "× 11. 11. 1792 Přestavlky (fara Prčice), Jakub Peterka",
-                 "v křtech vnuků 1830 a 1832 zapsaná jako „Marie Pobiškowa z Rohowa“"],
-              r=["prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832"],
+                 "v křtech vnuků 1830 a 1832 i při úmrtí 1843 zapsaná jako Marie – nejspíš Marie Magdalena",
+                 "† 19. 8. 1843 Přestavlky čp. 20, pohřbena 21. 8., vdova po chalupníkovi Jakubu Peterkovi; stářím"],
+              r=["prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_umrti_marie_peterkova_1843"],
               note="Matka Jana Peterky (č. 64). Sňatek 1792 a křest syna Jana 1800 („Magdalena rozená Pobiškowa "
                    "z Rohowa“) ji jmenují Magdalena, křty vnuků Františka 1830 a Jakuba 1832 Marie – nejspíš omyl "
                    "pozdějšího písaře (viz nejasnosti). Rohov je ves u Sedlce-Prčice, dnes část Sedlce-Prčice. "
-                   "Křest v Rohově XII/1767 – III/1769 (Prčice N kn. 5, sn. 64–67) nenalezen."),
+                   "Zemřela 19. 8. 1843 v Přestavlkách čp. 20 jako „Marye, zůstalá wdowa po † Jakubowi Peterkowi, "
+                   "chalupníkowi“ (Prčice Z kn. 1831–1846, sn. 75) – i úmrtní zápis ji jmenuje Marie, takže to "
+                   "nejspíš byla Marie Magdalena. Věk 90 je proti sňatku 1792 silně nadsazený. Křest v Rohově "
+                   "VIII/1765 – VIII/1770 (Prčice N kn. 5, sn. 54–71) nenalezen; jediný Pobišek (?) tam je František "
+                   "s Marianou – syn Josef pokřtěn 27. 6. 1767 (sn. 61), příjmení se dá číst i Sobíšek."),
     130: dict(n="Václav Janouch", y="", st="doc",
               f=["z Mrákotic čp. 8 – tam se narodila dcera Františka (zápis jejího sňatku 1821 má také čp. 8)",
+                 "sedlák v Mrákoticích čp. 8 (1797, 1801)",
+                 "děti: Jan Nepomuk (* 16. 5. 1797), František (* 8. 4. 1801), Františka (* asi 1803)",
                  "výminkář (?) (1830), sedlák (?) (1832)",
                  "výminkář v Mrákoticích čp. 2, panství Prčice (1856)", "postavení: na výměnku – bývalý hospodář",
                  "manželka Dorota Nevařilová (?)"],
-              r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832"],
+              r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_frantisek_janouch_1801", "prcice_krest_jan_nepomuk_janouch_1797"],
               note="Otec Františky Janouchové (č. 65), děd Františka Peterky. Zápis sňatku dcery 20. 11. 1821 "
                    "uvádí Mrákotice čp. 8, kde se Františka podle křtů vnuků 1830 a 1832 i narodila. Výminkář = "
-                   "hospodář, který už předal statek a žil na výměnku – v roce 1856 v Mrákoticích čp. 2."),
+                   "hospodář, který už předal statek a žil na výměnku – v roce 1856 v Mrákoticích čp. 2. Jako sedlák "
+                   "v čp. 8 ho uvádějí křty synů Jana Nepomuka 1797 a Františka 1801 (Prčice N kn. 7, sn. 46)."),
     131: dict(n="Dorota Nevařilová (?)", y="", st="doc",
-              f=["× Václav Janouch, Mrákotice čp. 8"],
-              r=["prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832"],
+              f=["dcera Jana Nevařila (?), sedláka (1801)",
+                 "× Václav Janouch, Mrákotice čp. 8",
+                 "děti: Jan Nepomuk (* 1797), František (* 1801), Františka (* asi 1803)"],
+              r=["prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_frantisek_janouch_1801", "prcice_krest_jan_nepomuk_janouch_1797"],
               note="Matka Františky Janouchové (č. 65). Při sňatku dcery 1821 jen „Dorota z Mrákotic“, při křtech "
-                   "vnuků Františka 1830 a Jakuba 1832 „Doroty Newařilowy (?) z Mrákotic“ – příjmení čtené nejistě."),
+                   "vnuků Františka 1830 a Jakuba 1832 „Doroty Newařilowy (?) z Mrákotic“. Příjmení potvrzuje křest "
+                   "syna Františka 8. 4. 1801: „Dorothea, dcera Jana Newařila (?), sedláka z …“ (odkud, nečteno). "
+                   "Křest staršího syna Jana Nepomuka 1797 ji ale píše „rozená Wistrkowa (?)“ – čtení nejisté, "
+                   "snad omyl písaře."),
     132: dict(n="Václav Pešek", y="", st="doc",
               f=["šafář na panském dvoře v Kvašťově (fara Chyšky)", "zemřel před únorem 1831",
                  "postavení: střední – panský šafář (správce dvora)"],
@@ -1981,14 +2010,15 @@ P = {
                    "(1845); kmotrou v roce 1857 byla „Kateřina Šimsová, selka ze Střížovic“ – nejspíš ona sama."),
     256: dict(n="Jan Peterka", y="", st="prob",
               f=["ze vsi Přestavlky, poddaný panství Mitrovice (?) (1765)", "manželka Alžběta",
-                 "děti v Přestavlkách: Anna (* 1763), Jakub (* 1765), Martin (* 1768)"],
-              r=["prcice_krest_jakub_peterka_1765"],
+                 "děti v Přestavlkách: Marie Magdalena (* 1760), Anna (* 1763), Jakub (* 1765), Martin (* 1768)"],
+              r=["prcice_krest_jakub_peterka_1765", "prcice_krest_marie_magdalena_peterkova_1760"],
               note="Otec Jakuba Peterky (č. 128), pokud je Jakubův křest 20. 7. 1765 (Prčice N kn. 5, sn. 53) ten "
-                   "správný – proto jen pravděpodobný. V Přestavlkách tehdy žila ještě rodina Matěje Peterky "
-                   "a Anny (děti Magdalena 1765, Vojtěch 1768) – asi příbuzní."),
+                   "správný – proto jen pravděpodobný. Nejstarší známé dítě je Marie Magdalena, pokřtěná 10. 6. 1760 "
+                   "(sn. 30; poddaní hraběnky Vratislavové). V Přestavlkách tehdy žila ještě rodina Matěje Peterky "
+                   "a Anny (děti Jan 1760, Magdalena 1765, snad další Magdalena 1766, Vojtěch 1768) – asi příbuzní."),
     257: dict(n="Alžběta", y="", st="prob",
               f=["manželka Jana Peterky z Přestavlk (1765)"],
-              r=["prcice_krest_jakub_peterka_1765"],
+              r=["prcice_krest_jakub_peterka_1765", "prcice_krest_marie_magdalena_peterkova_1760"],
               note="Matka Jakuba Peterky (č. 128) podle pravděpodobného křtu 1765; rodné příjmení zápis neuvádí. "
                    "Roku 1761 šla za kmotru „Elisabetha Peterková ex Přestawlk“ – nejspíš ona."),
     510: dict(n="Jan Antoní", y="", st="doc",
@@ -3351,13 +3381,17 @@ ISSUES = [
      "Matěje Haudka v Hroznějovicích (?)."),
     ("Je Jakub Peterka pokřtěný 20. 7. 1765 opravdu ženich z roku 1792 (č. 128)?",
      "Pravděpodobně ano, jisté to není. Při sňatku 11. 11. 1792 (Prčice O kn. 11, sn. 45) mu bylo podle zápisu 30 let "
-     "(→ * asi 1762), v Přestavlkách je ale v letech XII/1760 – VII/1765 jediný Jakub Peterka – syn Jana a Alžběty, "
-     "pokřtěný 20. 7. 1765 (N kn. 5, sn. 53). Věk při sňatku se tehdy často zaokrouhloval. Neprošli jsme roky 1759–1760 "
-     "a jiné vsi fary; otce Jana (č. 256) a matku Alžbětu (č. 257) proto vedeme jako pravděpodobné."),
+     "(→ * asi 1762) a při úmrtí 15. (?) 10. 1833 72 let (→ * asi 1761; Z kn. 1831–1846, sn. 66) – oba věky se shodují. "
+     "V Přestavlkách je ale v letech 1759 – VII/1765 (N kn. 5, sn. 27–53, prošlo se celé) jediný Jakub Peterka – syn "
+     "Jana a Alžběty, pokřtěný 20. 7. 1765 (sn. 53). Buď byl Jakub o tři až čtyři roky mladší, než písaři psali, nebo "
+     "se narodil jinde (jiná ves fary, jiná fara). Otce Jana (č. 256) a matku Alžbětu (č. 257) proto vedeme jako "
+     "pravděpodobné."),
     ("Jmenovala se manželka Jakuba Peterky (č. 129) Magdalena, nebo Marie?",
-     "Magdalena – tak ji píše sňatek 1792 i křest syna Jana 1800 („Magdalena rozená Pobiškowa z Rohowa“). Křty vnuků "
-     "Františka 1830 a Jakuba 1832 uvádějí „Marye Pobiškowy (z Rohowa)“ – nejspíš omyl písaře o generaci později. "
-     "Rozhodl by její křest (Rohov, asi 1768) nebo úmrtí; v Rohově XII/1767 – III/1769 (N kn. 5, sn. 64–67) není."),
+     "Nejspíš obojí – Marie Magdalena. Sňatek 1792 a křest syna Jana 1800 („Magdalena rozená Pobiškowa z Rohowa“) "
+     "píšou Magdalena, křty vnuků 1830 a 1832 („Marye Pobiškowy z Rohowa“) i její úmrtí 19. 8. 1843 v Přestavlkách "
+     "čp. 20 („Marye, zůstalá wdowa po † Jakubowi Peterkowi, chalupníkowi“, Z kn. 1831–1846, sn. 75) Marie. Křest "
+     "v Rohově VIII/1765 – VIII/1770 (N kn. 5, sn. 54–71) jsme nenašli; v Rohově je jen František Pobišek (?) "
+     "s Marianou (syn Josef 1767)."),
     ("Narodil se Jan Peterka (č. 64) v Přestavlkách čp. 19, nebo čp. 20?",
      "Křest 27. 6. 1800 (Prčice N kn. 7, sn. 52) píše čp. 19, křty jeho synů 1830 a 1832 „narozený z No 20“. Buď se "
      "rodina mezi lety 1800 a 1821 přestěhovala ze statku čp. 19 (otec Jakub byl 1800 sedlák) na chalupu čp. 20 "
