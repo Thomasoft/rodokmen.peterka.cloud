@@ -243,7 +243,7 @@ potřeboval svolení otce, protože plnoletost tehdy začínala až ve 24 letech
 roku později, v dubnu 1839, takže svatba se zřejmě chystala ve spěchu.
 
 ## Kadlec, kterému v Bohunicích říkali Buchtel
-1. února 1733 se v Týně nad Vltavou oženil [Tomáš Kadlec](/osoba/tomas-kadlec-1711/), syn zemřelého
+1. února 1733 se v Týně nad Vltavou oženil [Tomáš Kadlec](/osoba/tomas-kadlec-1707/), syn zemřelého
 [Pavla Kadlece](/osoba/pavel-kadlec/) z Bohunic, s [Ludmilou](/osoba/ludmila-buchtelova-1707/), dcerou
 [Matěje Buchtela](/osoba/matej-buchtel/). Přiženil se k ní na grunt – a od té doby ho farář v matrikách psal jako
 **„Tomáše Buchtela“**: u křtů všech šesti dětí z let 1735–1747, včetně syna
@@ -255,6 +255,9 @@ roku později, v dubnu 1839, takže svatba se zřejmě chystala ve spěchu.
 v Bohunicích čp. 19 „Tomáš Buchtel, chalupník“, 60 let. O deset měsíců později zemřela v **témže domě čp. 19**
 Ludmila, kterou farář tentokrát zapsal jako „vdovu po zemřelém Tomáši Kadlecovi“. V čp. 19 pak hospodařil
 jejich syn Jakub Kadlec a po něm další Kadlecové.
+
+Oba se narodili v Bohunicích v roce 1707, necelé tři měsíce po sobě: Ludmila 16. září, Tomáš 9. prosince. Vyrůstali
+ve stejné vsi a v roce 1771 také zemřeli ve stejném roce.
 
 ## Ježkovi: podruzi z Olešníku
 Prababička Anna dostala příjmení po tatínkovi [Františkovi Ježkovi](/osoba/frantisek-jezek-1877/) – a ten ho měl po

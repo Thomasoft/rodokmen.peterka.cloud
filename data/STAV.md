@@ -4,6 +4,17 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 136 (6. 12. odpoledne) – křty Tomáše Kadlece a Ludmily Buchtelové nalezeny:**
+  - **Ludmila Buchtelová se narodila 16. 9. 1707** v Bohunicích. Rodiče byli Matěj Buchtel a **Anna**, takže
+    otázka „Alžběta, nebo Anna?“ je vyřešená. Anna je nová osoba č. 1475 (jistá). „Alžběta“ u Uršuly 1709 je nejspíš
+    chyba písaře.
+  - **Tomáš Kadlec se narodil 9. 12. 1707** v Bohunicích. Rodiče byli Pavel Kadlec a **Alžběta**, kterou teď
+    vedeme jako jistou. Při úmrtí 1771 mu farář napsal 60 let, ve skutečnosti mu bylo 63.
+  - Tomáš a Ludmila tedy byli vrstevníci ze stejné vsi, narození necelé tři měsíce po sobě. Doplnil jsem to do
+    zajímavosti o Buchtelovi.
+  - Nová Tomášova sestra **Marianna Kadlecová, 8. 12. 1705**. Byla nejspíš prvním dítětem Pavla a Alžběty.
+  - **Vojtěch Bodlák v letech 1703–1708 pokřtěn není**, stejně jako dřív v letech 1708–1712. Zbývají roky 1713–1715.
+  - DigiArchiv vydržel asi 100 snímků za 1,5 hodiny bez chyby, protože jsem mezi snímky čekal 15–20 s.
 - **Kolo 135 (5. 12. v noci) – starší kniha 1685–1723, sourozenci předků:**
   - Poprvé otevřena kniha křtů Týn 1685–1723. Projel jsem roky 1708–1712 a hledal křty Tomáše Kadlece (* asi 1711)
     a Ludmily Buchtelové (* asi 1707). **Jejich vlastní křty zatím nemám**, ale našel jsem **jejich sourozence**:
@@ -548,9 +559,16 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 5. 12. 2026 ráno):** 187 osob, 344 zápisů, 79 svazků, deník ř. 1–136;
-  - **DigiArchiv 5. 12. 2026 ve 4:10 vrátil HTTP 429** (2. odmítnutí za 24 h) – ten den už ne; další den pomalu
-    (≥ 15 s mezi snímky, menší dávky, přestávky). FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 odpoledne):** 188 osob, 347 zápisů, 79 svazků, deník ř. 1–137;
+  - **DigiArchiv 6. 12.:** asi 100 snímků za 1,5 h při 15–20 s mezi snímky bez chyby 429 – to tempo držet.
+    FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
+  - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 136 (ř. 137):** NOZ Týn kn. 2 (8097) **orientačně sn. 212–292
+    (1703 – IV/1708)**. Nalezeno: **Ludmila 16. 9. 1707** (sn. 282, matka Anna → nová č. 1475 `doc`), **Tomáš Kadlec
+    9. 12. 1707** (sn. 286, matka Alžběta → č. 1473 `doc`), sestra Marianna 8. 12. 1705 (sn. 252). Vojtěch Bodlák
+    1703–1712 není. Dál: **sňatky Pavel Kadlec × Alžběta (asi 1704–1705) a Matěj Buchtel × Anna (asi 1705–1707)** –
+    v NOZ kn. 2 najít oddíl oddaných (rodiče ženichů = další generace); **Vojtěch Bodlák – křest 1713–1715** (8097 od
+    sn. 351, nebo 1695–1702); úmrtí Vojtěcha Bodláka 1751–1768 (NOZ kn. 4, zemřelí asi od sn. 182); pak Martin
+    Lišák († asi 1816–1818, Komařice?/Křenovice?).
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 135 (ř. 136):** NOZ Týn kn. 2 (**id 8097**, 1685–1723, orientace
     v popisu svazku; poznámky „A R“ s příjmeními otců = rychlé vodítko) – **orientačně sn. 293–350 (IV/1708 – XII/1712)**.
     Tomáš Kadlec ani Ludmila nenalezeni. Nalezeni sourozenci: Johana Kadlecová 6. 4. 1710 (sn. 319, matka Alžběta →
