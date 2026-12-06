@@ -4,6 +4,11 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 137 (6. 12. odpoledne) – Martin Lišák v Křenovicích nezemřel:**
+  - Prošel jsem knihu zemřelých Křenovic (fara Dubné) za roky 1815–1819 a k tomu rejstřík celé knihy 1784–1879.
+    **Žádný Lišák tam není.** Martin tedy zemřel jinde. Zbývají Komařice nebo jiná ves na „K…ice“.
+  - Stopa: v únoru 1817 zemřela v Křenovicích čp. 1 **Dorothea Wilhelmin, 80 let**. Stejné jméno měla matka
+    Marie Pistrové (č. 315). Zápis ale neuvádí manžela, proto ji s naší Dorotou zatím nespojuji.
 - **Kolo 136 (6. 12. odpoledne) – křty Tomáše Kadlece a Ludmily Buchtelové nalezeny:**
   - **Ludmila Buchtelová se narodila 16. 9. 1707** v Bohunicích. Rodiče byli Matěj Buchtel a **Anna**, takže
     otázka „Alžběta, nebo Anna?“ je vyřešená. Anna je nová osoba č. 1475 (jistá). „Alžběta“ u Uršuly 1709 je nejspíš
@@ -559,7 +564,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 odpoledne):** 188 osob, 347 zápisů, 79 svazků, deník ř. 1–137;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 odpoledne):** 188 osob, 347 zápisů, 79 svazků, deník ř. 1–138;
   - **DigiArchiv 6. 12. (16:05–16:45):** asi 95 snímků za 40 min při 15–20 s mezi snímky bez chyby 429 – tempo
     držet, po takové dávce dát přestávku.
     FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
@@ -568,8 +573,8 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     9. 12. 1707** (sn. 286, matka Alžběta → č. 1473 `doc`), sestra Marianna 8. 12. 1705 (sn. 252). Vojtěch Bodlák
     1703–1712 není. Dál: **sňatky Pavel Kadlec × Alžběta (asi 1704–1705) a Matěj Buchtel × Anna (asi 1705–1707)** –
     v NOZ kn. 2 najít oddíl oddaných (rodiče ženichů = další generace); **Vojtěch Bodlák – křest 1713–1715** (8097 od
-    sn. 351, nebo 1695–1702); úmrtí Vojtěcha Bodláka 1751–1768 (NOZ kn. 4, zemřelí asi od sn. 182); pak Martin
-    Lišák († asi 1816–1818, Komařice?/Křenovice?).
+    sn. 351, nebo 1695–1702); úmrtí Vojtěcha Bodláka 1751–1768 (NOZ kn. 4, zemřelí asi od sn. 182). Martin
+    Lišák – Křenovice vyloučené (kolo 137, ř. 138), zbývají Komařice.
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 135 (ř. 136):** NOZ Týn kn. 2 (**id 8097**, 1685–1723, orientace
     v popisu svazku; poznámky „A R“ s příjmeními otců = rychlé vodítko) – **orientačně sn. 293–350 (IV/1708 – XII/1712)**.
     Tomáš Kadlec ani Ludmila nenalezeni. Nalezeni sourozenci: Johana Kadlecová 6. 4. 1710 (sn. 319, matka Alžběta →
@@ -642,6 +647,9 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
   - **Lišákovi (kolo 123, ř. 124):** křest Tomáše 21. 12. 1803 nalezen; Martin Lišák † asi 1816–1818 mimo
     Hrdějovice („bývalý podruh ze vsi K…ic (?)“ – ztotožnit ves: Komařice ? Křenovice ? – a hledat tam jeho úmrtí
     a Šimonův křest asi 1775); sňatek Šimon × Marianna Pistrová před 1802 (ne v Hosíně) → fara nevěsty (Lipnice ?).
+    **Kolo 137 (ř. 138): Křenovice vyloučené** – Dubné Z kn. 34 (id 3416) 1815–1819 s dokladem + rejstřík L (sn. 64)
+    bez Lišáka. Zbývá: Komařice (fara Kamenný Újezd ?), jiné vsi Krumlovského panství na „K…ic“; stopa Dorothea
+    Wilhelmin † II/1817 Křenovice čp. 1, 80 let (sn. 15) – možná matka Marie Pistrové (č. 315), nespojeno.
   - **Kadlecovi/Valhodovi z Dubu (kola 117–122, ř. 118–123) – zbývá:** sňatek Vojtěcha Kadlece × Terezie Valhodové
     asi 26. 7. 1871 (poznámka u křtu; není v Dubu XI/1869 – II/1873 ani v Týně O kn. 27 – str. 29 je Václav Kadlec
     ze Smilovic × Marie Volfová) → zkusit fary okolo Dubu (Volyně, Strunkovice, Vlachovo Březí, Prachatice) nebo

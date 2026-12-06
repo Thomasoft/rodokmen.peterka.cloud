@@ -520,7 +520,7 @@ P = {
                  "1. žena Marianna † 11. 10. 1806 Hrdějovice, 69 let",
                  "× 7. 7. 1807 Hosín, Marianna Zoubková, dcera † Václava Zoubka, podruha z Hrdějovic čp. 7; ženich vdovec (2. sňatek), podruh v Hrdějovicích čp. 21",
                  "podruh z Křenovic (?), Krumlovské panství (1812)",
-                 "† asi 1816–1818, ne v Hrdějovicích – 20. 1. 1819 „† Martin Lišák, bývalý podruh ze vsi K…ic (?)“"],
+                 "† asi 1816–1818, ne v Hrdějovicích ani v Křenovicích – 20. 1. 1819 „† Martin Lišák, bývalý podruh ze vsi K…ic (?)“"],
               r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_matej_lisak_1800",
                  "hosin_snatek_martin_lisak_marianna_zoubkova_1807", "hosin_umrti_marianna_lisakova_1806",
                  "hosin_umrti_katerina_lisakova_1819"],
@@ -533,8 +533,9 @@ P = {
                    "20. 1. 1819 v Hrdějovicích jako „dcera po † Martinovi Lišákovi, bývalém podruhu ze vsi K…ic (?)“ – "
                    "Martin tedy zemřel mezi asi 1816 a lednem 1819, a to mimo Hrdějovice (kniha zemřelých Hrdějovic "
                    "1807–1824 ho nemá). Původ: ve křtech vnoučat 1812 a 1815 „podruh z Křenovic (?), panství "
-                   "Krumlovské“, 1819 ves čteme Komařic (?) či Krumanic (?) – v knize narozených Křenovic 1784–1819 "
-                   "(fara Dubné) Lišákové nejsou, ves tedy bude nejspíš jiná."),
+                   "Krumlovské“, 1819 ves čteme dřív Komařic (?) či Krumanic (?), při novém čtení také Křenovic (?). "
+                   "V Křenovicích (fara Dubné) ale Lišákové nejsou ani v knize narozených 1784–1819, ani v knize "
+                   "zemřelých 1784–1879 (zápisy 1815–1819 i rejstřík, prošlo 6. 12. 2026) – Martin tedy zemřel jinde."),
     313: dict(n="Marianna Pandlová (?)", y="asi 1737–1806", st="doc",
               f=["* asi 1737 (při úmrtí 1806 69 let) – ztotožnění s úmrtím pravděpodobné", "ze Svin… (?), Krumlovské panství",
                  "† 11. 10. 1806 Hrdějovice čp. 30 (?), 69 let, příčina: krvotok (krvácení) – „Marianna, manželka Martina Lišáka, podruha z Hrdějic“"],
@@ -556,7 +557,8 @@ P = {
               f=["ze Zaloge (?), Krumlovské panství"],
               r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815"],
               note="Matka Marie Pistrové (č. 157); „Dorota rozená Wilhelmová (?) ze Zaloge (?)“ – příjmení i ves čteme "
-                   "nejistě."),
+                   "nejistě. Stopa: v únoru 1817 zemřela v Křenovicích čp. 1 (fara Dubné) „Dorothea Wilhelmin“, 80 let "
+                   "(* asi 1737) – manžel v zápisu není, proto ji s naší Dorotou zatím nespojujeme."),
     158: dict(n="Jakub Šanda", y="1797–1820", st="doc",
               f=["* 2. 5. 1797 Hůry čp. 28 (fara Libníč), syn sedláka Martina Šandy a Terezie Kašparové (?)",
                  "× 1. 3. 1813 Hůry, Rosina Pelantová; ženichovi 16 let (ve skutečnosti 15 let a 10 měsíců)",

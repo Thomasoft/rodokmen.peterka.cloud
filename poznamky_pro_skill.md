@@ -328,3 +328,9 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   tváří prázdná (bez chybové hlášky), poznat to jde jen z `read_network_requests`. Návrh do `portaly.md`:
   u DigiArchivu tempo ≥ 15 s na snímek, dávky nejvýš ~30 snímků a mezi nimi přestávka; při prázdné stránce hned
   kontrolovat síťové požadavky.
+  - **Ověřeno 6. 12. 2026 (kolo 136):** při 15–20 s mezi snímky (snímek dál tlačítkem ◀ ve spodní liště, ne novým
+    načtením stránky; přechod na jiný snímek přes adresu jen u zvětšení nálezu) prošlo asi 95 snímků za 40 min bez
+    chyby. Druhá past: když se okno prohlížeče zmenší, spodní lišta se posune a klikání na pevné souřadnice
+    „naprázdno“ vypadá jako zaseknutý archiv – po každém kliknutí kontrolovat číslo snímku v roletce
+    (`select.selectedOptions[0].text`). Adresa `/<id>/<snímek>/<x>/<y>/<zoom>/0` otevře snímek rovnou přiblížený
+    (46 % = obě strany čitelně pro hrubé čtení, 70 % = jeden zápis).

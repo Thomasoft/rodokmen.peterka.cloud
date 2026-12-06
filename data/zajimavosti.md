@@ -257,7 +257,7 @@ Ludmila, kterou farář tentokrát zapsal jako „vdovu po zemřelém Tomáši K
 jejich syn Jakub Kadlec a po něm další Kadlecové.
 
 Oba se narodili v Bohunicích v roce 1707, necelé tři měsíce po sobě: Ludmila 16. září, Tomáš 9. prosince. Vyrůstali
-ve stejné vsi a v roce 1771 také zemřeli ve stejném roce.
+ve stejné vsi a oba zemřeli v roce 1771.
 
 ## Ježkovi: podruzi z Olešníku
 Prababička Anna dostala příjmení po tatínkovi [Františkovi Ježkovi](/osoba/frantisek-jezek-1877/) – a ten ho měl po
