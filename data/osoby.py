@@ -1618,18 +1618,23 @@ P = {
     50: dict(n="Martin Hevera", y="1799 – 1856", st="doc",
              f=["* 30. 10. 1799 Draheničky čp. 4 (fara Drahenice), syn chalupníka Vojtěcha Hevery a Anny",
                 "rodem z Draheniček (v zápisech 1837 a 1852 „Drahenice č. 4, panství Březnice“)",
+                "sourozenci: Jan Nepomuk (* 1795), Josef (* 1796); nevlastní bratr Matěj (* 1808, z otcova druhého manželství)",
+                "matka Anna zemřela v květnu 1802, když mu byly dva a půl roku",
                 "ze Svučic čp. 4 (?) (1837)", "× 9. 2. 1837 Pohoří, Marie Štěpánová; ženichovi 36 let",
                 "domkář ve Svučicích čp. 44 (1852, 1856) – v domku tchána Jana Štěpána († 1852)",
                 "křest vnuka 1888 ho uvádí jako domkáře ze Svučic čp. 23 (tehdy už 32 let po smrti)",
                 "postavení: chudší – domkář ve Svučicích čp. 44",
                 "† 6. 5. 1856 Svučice čp. 44, 58 let, dušnost"],
              r=["pohori_krest_josef_ceska_1888", "pohori_snatek_martin_hevera_marie_stepanova_1837",
-                "pohori_krest_frantiska_heverova_1852", "pohori_umrti_martin_hevera_1856", "drahenice_krest_martin_hevera_1799"],
+                "pohori_krest_frantiska_heverova_1852", "pohori_umrti_martin_hevera_1856", "drahenice_krest_martin_hevera_1799", "drahenice_umrti_anna_heverova_1802"],
              note="Děd Josefa Češky (č. 12) z matčiny strany; v křtu 1888 jméno nad řádkem opraveno z „Matěje“ na "
                   "„Martina“. Narodil se 30. 10. 1799 v Draheničkách čp. 4 (Drahenice N kn. 1, sn. 94) – Draheničky "
                   "jsou malá ves fary Drahenice hned u Svučic, kam se Martin přiženil; pozdější zápisy píšou "
                   "zjednodušeně „Drahenice“. Věk při sňatku 1837 (36) i při úmrtí 1856 (58) s rokem 1799 zhruba "
-                  "souhlasí. Starší bratr Josef (* 1. 8. 1796 ?, N kn. 1, sn. 91 – čtení nejisté). Sňatek 9. 2. 1837 "
+                  "souhlasí. Starší bratři Jan Nepomuk (* 14. 5. 1795, ještě v čp. 1) a Josef (* 1. 8. 1796, N kn. 1, "
+                  "sn. 89 a 91). Matka Anna zemřela v květnu 1802 ve 27 letech (Z kn. 3, sn. 79); otec se znovu oženil "
+                  "s Magdalenou ze Vševil (?) a 1808 se mu narodil syn Matěj – snad ten Matěj Hevera, který se 1844 "
+                  "ženil v Pohoří (viz níže). Sňatek 9. 2. 1837 "
                   "v Pohoří. Podle čitelného křtu dcery Františky "
                   "1852 byl synem † Vojtěcha Hevery, chalupníka z Drahenic čp. 4, a † Anny roz. Kudějové (?); "
                   "v roce 1852 bydlel v domku tchána Jana Štěpána, Svučice čp. 44. V rejstříku narozených Pohoří "
@@ -1708,24 +1713,42 @@ P = {
                   "a František 1857."),
     100: dict(n="Vojtěch Hevera", y="asi 1760 – 1833", st="doc",
               f=["* asi 1760 (73 let při úmrtí)",
-                 "chalupník v Draheničkách čp. 4, fara Drahenice (1799, 1833; v zápisu 1852 „Drahenice č. 4, panství Březnice“)",
+                 "chalupník v Draheničkách čp. 1 (1795), od 1796 v čp. 4, fara Drahenice (1796, 1799, 1808, 1833; v zápisu 1852 „Drahenice č. 4, panství Březnice“)",
                  "postavení: střední – chalupník",
+                 "× asi 1794, Anna, dcera Bartoloměje … z Dožic (?) (1. manželství) – sňatek v Draheničkách 1789–1795 není, nejspíš ve faře nevěsty",
+                 "děti s Annou: Jan Nepomuk (* 14. 5. 1795, čp. 1), Josef (* 1. 8. 1796) a Martin (* 30. 10. 1799, čp. 4)",
+                 "vdovec od května 1802 (Anna † ve 27 letech, snad při porodu)",
+                 "× asi 1803, Magdalena, dcera Josefa Hvězdy (?) ze Vševil (?) (2. manželství, mezi V/1802 a 1808) – syn Matěj * 3. 7. 1808 Draheničky čp. 4",
                  "† 12. 9. 1833 Draheničky čp. 4, 73 let, úbytě (?); pohřben 14. 9."],
-              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852", "drahenice_krest_martin_hevera_1799", "drahenice_umrti_vojtech_hevera_1833"],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852", "drahenice_krest_martin_hevera_1799", "drahenice_umrti_vojtech_hevera_1833", "drahenice_krest_jan_hevera_1795", "drahenice_krest_josef_hevera_1796", "drahenice_umrti_anna_heverova_1802", "drahenice_krest_matej_hevera_1808", "drahenice_snatek_jan_barbora_heverova_1795"],
               note="Otec Martina Hevery (č. 50). Kurentový sňatek 1837 jsme četli „po † Matějovi (?)“, čitelný křest "
                    "vnučky Františky 1852 ale jasně píše „syn † Vojtěcha Hevery, chalupníka z Drahenic č. 4, kraje "
                    "plzeňského, panství březnického“. V matrikách fary Drahenice (SOA Praha) je rodina zapsaná "
                    "v Draheničkách čp. 4: křest syna Martina 1799 a Vojtěchovo úmrtí 12. 9. 1833 v 73 letech "
                    "(Drahenice Z kn. 3, sn. 89). Snad jeho otcem byl Pavel Hevera, chalupník v Draheničkách čp. 4, "
-                   "† 10. 4. 1816 v 88 letech (Z kn. 3, sn. 83) – zatím jen domněnka."),
-    101: dict(n="Anna Kudějová (?)", y="† před 1837", st="doc",
-              f=["z Dožic (?) (1852)", "„rozená …zová (?) z Po…žic (?)“ (křest syna Martina 1799)",
-                 "× Vojtěch Hevera, chalupník v Draheničkách čp. 4", "† před únorem 1837"],
-              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852", "drahenice_krest_martin_hevera_1799"],
+                   "† 10. 4. 1816 v 88 letech (Z kn. 3, sn. 83) – domněnku podporuje sňatek Pavlovy dcery Barbory "
+                   "8. 11. 1795 právě v domě čp. 4 (O kn. 2, sn. 58), kam se Vojtěch o rok později přestěhoval z čp. 1. "
+                   "Kolo 143: nejstarší dítě s Annou je Jan Nepomuk 1795, sňatek tedy asi 1794 – v Draheničkách "
+                   "1789–1834 ho není, nejspíš byl ve faře nevěsty. Anna zemřela v květnu 1802 ve 27 letech; "
+                   "s druhou ženou Magdalenou měl syna Matěje 1808 (a snad už Matěje 5. 2. 1805, kde je otec čten "
+                   "nejistě). Druhý sňatek v Draheničkách 1802–1816 také není."),
+    101: dict(n="Anna Kudějová (?)", y="asi 1775 – 1802", st="doc",
+              f=["* asi 1775 (27 let při úmrtí)",
+                 "„vlastní dcera Bartoloměje Kašpara (?) z Dožic (?)“ (křest syna Jana 1795); u Josefa 1796 příjmení otce nepřečteno",
+                 "z Dožic (?) (1852)", "„rozená …zová (?) z Po…žic (?)“ (křest syna Martina 1799)",
+                 "× asi 1794, Vojtěch Hevera, chalupník v Draheničkách čp. 1, od 1796 čp. 4",
+                 "děti: Jan Nepomuk (* 1795), Josef (* 1796), Martin (* 1799)",
+                 "† 2. (?) 5. 1802 Draheničky čp. 4, 27 let, snad při porodu"],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852", "drahenice_krest_martin_hevera_1799", "drahenice_krest_jan_hevera_1795", "drahenice_krest_josef_hevera_1796", "drahenice_umrti_anna_heverova_1802"],
               note="Matka Martina Hevery (č. 50); rodné příjmení a obec podle křtu vnučky 1852 („Anny roz. Kudějove "
                    "z Dožic“ ?), v kurentovém sňatku 1837 nepřečteny. Křest syna Martina 1799 má „Anna rozená "
                    "…zová (?) z Po…žic (?)“ – ani jedno čtení není jisté (viz nejasnosti). Kmotrem 1799 byl Josef "
-                   "Pudig (?) z Drahenic – kdyby šlo o Kuděje, podpořilo by to čtení z roku 1852."),
+                   "Pudig (?) z Drahenic – kdyby šlo o Kuděje, podpořilo by to čtení z roku 1852. Kolo 143: křty synů "
+                   "Jana 1795 a Josefa 1796 ji jmenují „Anna, vlastní dcera Bartoloměje … z Dožic (?)“ – obec Dožice "
+                   "(u Mladého Smolivce, asi 20 km západně) se tak opakuje ve čtyřech zápisech, příjmení otce čteme "
+                   "jednou „Kašpar“ (?), jindy vůbec. Kudějové přitom v Draheničkách žili (čp. 9 v roce 1834, kmotra "
+                   "Magdalena Kudějová 1805). Zemřela mladá: v květnu 1802 v čp. 4, 27 let, snad při porodu (Z kn. 3, "
+                   "sn. 79) – Martinovi byly dva a půl roku."),
     102: dict(n="Jan Štěpán", y="asi 1782 – 1852", st="doc",
               f=["* asi 1782 (při úmrtí 1852 70 let)", "domkář ve Svučicích čp. 44 (1811, 1837)", "postavení: chudší – domkář ve Svučicích čp. 44",
                  "manželka Josefka Kubátová (?) (křest dcery Marie 1811; sňatek zatím nenalezen)",
@@ -2541,6 +2564,25 @@ SIDE = [
          t="Mladší bratr Františka – narozen 10. 8. 1832 v Přestavlkách čp. 20, pokřtěn 11. 8. v Prčici; rodiče "
            "Jan Peterka, chalupník, a Františka Janouchová z Mrákotic. Další osud zatím nehledán.",
          r=["prcice_krest_jakub_peterka_1832"]),
+    dict(k=50, n="Jan Nepomuk Hevera (* 1795)",
+         t="Nejstarší známý bratr Martina – narozen 14. 5. 1795 v Draheničkách čp. 1, kde rodina bydlela, než se "
+           "přestěhovala do čp. 4. Matka Anna je tu „vlastní dcera Bartoloměje Kašpara (?) z Dožic (?)“. Další osud "
+           "zatím nehledán.",
+         r=["drahenice_krest_jan_hevera_1795"]),
+    dict(k=50, n="Josef Hevera (* 1796)",
+         t="Starší bratr Martina – narozen 1. 8. 1796 v Draheničkách čp. 4; pokřtil ho lokalista Ferdinand Pezold. "
+           "Další osud zatím nehledán.",
+         r=["drahenice_krest_josef_hevera_1796"]),
+    dict(k=50, n="Matěj Hevera (* 1808)", sourozenec="otec",
+         t="Nevlastní bratr Martina z otcova druhého manželství s Magdalenou, dcerou Josefa Hvězdy (?) ze Vševil (?) – "
+           "narozen 3. 7. 1808 v Draheničkách čp. 4. Snad je to Matěj Hevera, který se 1844 ženil v Pohoří; "
+           "v rejstříku zemřelých fary Drahenice je ale i Matěj Hevera 1822 (nečteno).",
+         r=["drahenice_krest_matej_hevera_1808"]),
+    dict(k=100, n="Barbora Heverová (* asi 1778)",
+         t="Dcera Pavla Hevery z Draheniček – 8. 11. 1795 se v domě čp. 4 vdala za Jana, syna Jana Lom… (?) "
+           "z H… (?); nevěstě 17 (?) let. Byla-li Pavel Vojtěchův otec, je Barbora jeho mladší sestra – zatím "
+           "jen domněnka.",
+         r=["drahenice_snatek_jan_barbora_heverova_1795"]),
     dict(k=33, n="Magdalena Pešková (* asi 1808)", sourozenec="otec",
          t="Nevlastní sestra Barbory – dcera Jana Peška z prvního manželství s Rozárií Hrubalovou (?), narozená asi "
            "1808. 16. 5. 1831 se z otcova statku v Malé Chyšce čp. 12 vdala za Františka Ry…(?) ze Kvašťova; otec dal "
@@ -3330,10 +3372,12 @@ ISSUES = [
      "(Drahenice N kn. 1, sn. 94) i úmrtí Vojtěcha 12. 9. 1833 (Z kn. 3, sn. 89). Zápisy z Pohoří 1837 a 1852 "
      "psaly zjednodušeně „Drahenice č. 4, panství Březnice“; v rejstříku narozených obce Drahenice Heverové nejsou."),
     ("Jak se rodem jmenovala Anna, matka Martina Hevery (č. 101)?",
-     "Otevřené. Křest vnučky Františky 1852 (Pohoří) čteme „Anny roz. Kudějove z Dožic“ (?), křest syna Martina 1799 "
-     "(Drahenice N kn. 1, sn. 94) „Anna rozená …zová (?) z Po…žic (?)“; obojí je špatně čitelné. Kmotr 1799 Josef "
-     "Pudig (?) z Drahenic může být Kuděj. Rozhodl by sňatek Vojtěcha Hevery (asi 1785–1796, Drahenice O, nebo "
-     "fara nevěsty) nebo Annino úmrtí."),
+     "Otevřené, ale zúžené. Obec se opakuje: „z Dožic“ (?) čteme v křtu vnučky 1852 i v křtech synů Jana 1795 a "
+     "Josefa 1796 („Anna, vlastní dcera Bartoloměje … z Dožic“), 1799 snad „z Do…žic“. Příjmení: 1852 „Kudějová“ (?), "
+     "1795 „dcera Bartoloměje Kašpara“ (?), 1796 nečitelné, 1799 „…zová“ (?). Kudějové v Draheničkách žili (Josef "
+     "Kuděj z čp. 9 × 1834, kmotra Magdalena Kudějová 1805; kmotr 1799 „Josef Pudig“ bude Kudieg). Sňatek Vojtěcha "
+     "s Annou (asi 1794) v Draheničkách 1789–1834 není a Annino úmrtí 1802 (27 let) příjmení neuvádí. Rozhodne "
+     "nejspíš křest Anny asi 1775 nebo sňatek asi 1794 ve faře, kam patřily Dožice u Mladého Smolivce (SOA Plzeň)."),
 ]
 
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):

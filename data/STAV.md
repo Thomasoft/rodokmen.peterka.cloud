@@ -4,6 +4,16 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 143 (6. 12. večer) – Draheničky: Martinova matka zemřela mladá, Vojtěch se oženil podruhé:**
+  - **Anna Heverová, manželka Vojtěcha (č. 101), † v květnu 1802 v čp. 4, 27 let**, snad při porodu
+    (→ * asi 1775). Martinovi byly dva a půl roku.
+  - Martinovi bratři: **Jan Nepomuk * 14. 5. 1795** (ještě v čp. 1) a **Josef * 1. 8. 1796** (čp. 4). V obou
+    křtech je matka „Anna, vlastní dcera Bartoloměje … z Dožic (?)“ – Dožice u Mladého Smolivce
+    (Plzeň-jih) se opakují už ve čtyřech zápisech, příjmení otce (Kašpar? Kuděj?) zůstává nejisté.
+  - Druhá žena **Magdalena, dcera Josefa Hvězdy (?) ze Vševil (?)** – syn **Matěj * 3. 7. 1808** (SIDE).
+  - **Barbora, dcera Pavla Hevery, × 8. 11. 1795 v čp. 4** → Pavel (snad Vojtěchův otec) žil na čp. 4 (SIDE k=100).
+  - Sňatek Vojtěcha s Annou v Draheničkách 1789–1834 není – byl nejspíš ve faře nevěsty (Dožice → SOA Plzeň).
+  - Deník ř. 143; 5 nových zápisů, svazek Drahenice O kn. 2 (ebad_5262); nové místo Dožice, Vševily.
 - **Kola 141–142 (6. 12. večer) – SOA Praha (eBadatelna): Peterkové o tři generace starší, Heverové
   z Draheniček:**
   - **Prčice:** nalezen křest Josefa Peterky (25. 11. 1858, Přestavlky čp. 16), jeho otce **Františka

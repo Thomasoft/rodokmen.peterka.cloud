@@ -418,5 +418,19 @@
   "lat": 49.5065,
   "lon": 13.9733,
   "osm": "Draheničky, Svučice, Mišovice, okres Písek, Jihočeský kraj, 262 85, Česko"
+ },
+ "Dožice": {
+  "re": "Dožic",
+  "dotaz": "Dožice, Česko",
+  "lat": 49.5256,
+  "lon": 13.7038,
+  "osm": "Dožice, Mladý Smolivec, okres Plzeň-jih, Plzeňský kraj, 335 43, Česko"
+ },
+ "Vševily": {
+  "re": "Vševi",
+  "dotaz": "Vševily, Česko",
+  "lat": 49.5664,
+  "lon": 13.8753,
+  "osm": "Vševily, okres Příbram, Středočeský kraj, Česko"
  }
 }

@@ -202,5 +202,95 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "drahenice_umrti_anna_heverova_1802": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.14
+   ],
+   [
+    0.0,
+    0.8,
+    0.88,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "hlavička sloupců a zápis z května 1802, čp. 4"
+ },
+ "drahenice_krest_josef_hevera_1796": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.27
+   ],
+   [
+    0.0,
+    0.64,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "hlavička a druhý zápis (1. 8. 1796, čp. 4)"
+ },
+ "drahenice_krest_jan_hevera_1795": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.14
+   ],
+   [
+    0.0,
+    0.8,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "hlavička a poslední zápis (14. 5. 1795, čp. 1)"
+ },
+ "drahenice_krest_matej_hevera_1808": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.14
+   ],
+   [
+    0.0,
+    0.765,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "hlavička a zápis 3. 7. 1808, čp. 4"
+ },
+ "drahenice_snatek_jan_barbora_heverova_1795": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.18
+   ],
+   [
+    0.0,
+    0.74,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "hlavička a sňatek 8. 11. 1795, čp. 4"
  }
 }
