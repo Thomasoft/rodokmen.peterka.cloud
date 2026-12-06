@@ -94,5 +94,113 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "prcice_krest_josef_peterka_1858": {
+  "boxes": [
+   [
+    0.0,
+    0.02,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_krest_frantisek_peterka_1830": {
+  "boxes": [
+   [
+    0.05,
+    0.05,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_krest_jakub_peterka_1832": {
+  "boxes": [
+   [
+    0.06,
+    0.05,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_snatek_jan_peterka_frantiska_janouchova_1821": {
+  "boxes": [
+   [
+    0.03,
+    0.1,
+    0.97,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_krest_jan_peterka_1800": {
+  "boxes": [
+   [
+    0.03,
+    0.06,
+    0.9,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_snatek_jakub_peterka_magdalena_pobiskova_1792": {
+  "boxes": [
+   [
+    0.02,
+    0.83,
+    0.97,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "zápis pokračuje pod výřezem (svědci)"
+ },
+ "prcice_krest_jakub_peterka_1765": {
+  "boxes": [
+   [
+    0.02,
+    0.1,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "drahenice_krest_martin_hevera_1799": {
+  "boxes": [
+   [
+    0.0,
+    0.08,
+    0.99,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "drahenice_umrti_vojtech_hevera_1833": {
+  "boxes": [
+   [
+    0.02,
+    0.25,
+    0.92,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

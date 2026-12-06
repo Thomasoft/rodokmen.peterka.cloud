@@ -68,7 +68,7 @@ P = {
                  "Stanislava, potvrdila rodina: Tomášův otec Stanislav (3. 12. 2026) si pamatuje jména rodičů dědy "
                  "i dům čp. 21. Matrikou doloženo to zatím není – rodný list dědy hledá táta."),
     16: dict(n="Josef Peterka", y="* 1858", st="doc",
-             f=["* 25. 11. 1858 Přestavlky", "nájemník v Borku u Českých Budějovic (Bídě) čp. 21 (1883)",
+             f=["* 25. 11. 1858 Přestavlky čp. 16, pokřtěn 28. 11. v Prčici", "nájemník v Borku u Českých Budějovic (Bídě) čp. 21 (1883)",
                 "× 8. 5. 1883 Libníč, Rosálie Kubalová", "v Oselně od roku 1884 (podle sčítání 1921)",
                 "nájemník v Oselně čp. 31 (1886, 1909) a čp. 4 (?) (1904)",
                 "dělník v cihelně J. Pillmanna (?) v Budějovicích (1900)",
@@ -77,10 +77,11 @@ P = {
                 "postavení: chudší – nájemník a dělník v cihelně, od roku 1910 vlastní domek Oselno čp. 21"],
              r=["usilne_snatek_josef_peterka_rosalie_kubalova_1883", "usilne_snatek_jan_poncar_marie_peterkova_1904",
                 "usilne_snatek_frantisek_novotny_anna_peterkova_1909", "usilne_scitani_peterka_1900",
-                "usilne_scitani_peterka_1910", "usilne_scitani_peterka_1921"],
+                "usilne_scitani_peterka_1910", "usilne_scitani_peterka_1921", "prcice_krest_josef_peterka_1858"],
              note="Otec Josefa (č. 8), děd dědy Stanislava. Narodil se v Přestavlkách u Sedlce-Prčice, asi 60 km "
-                  "severně od Úsilného – datum shodně ve sčítání 1900 a 1910, křestní list mu ke svatbě vydala fara "
-                  "v Prčici. V roce 1883 bydlel v Borku u Českých Budějovic, kde byl jeho otec František hospodským (?), "
+                  "severně od Úsilného – datum shodně ve sčítání 1900 a 1910 i v prčické matrice: narozen 25. 11. 1858 "
+                  "v Přestavlkách čp. 16, pokřtěn 28. 11. (Prčice N kn. 10, sn. 278), otec František, čeledín u koní "
+                  "na přestavlckém dvoře, matka Barbora Pešková z Chyšek. V roce 1883 bydlel v Borku u Českých Budějovic, kde byl jeho otec František hospodským (?), "
                   "a po svatbě se usadil v nevěstině vsi Oselně (dnes Úsilné). Bydlel v nájmu, v roce 1900 už v čp. 21, "
                   "které mu v roce 1910 patřilo. Celý život pracoval v budějovických cihelnách, nakonec jako hlídač. "
                   "Že je předkem dědy Stanislava, stojí na synovi Josefovi (č. 8) – tuto vazbu potvrdila rodina "
@@ -98,15 +99,18 @@ P = {
                   "nezletilá (plnoletost tehdy 24 let), otec Jakub podepsal souhlas. Poznámky na okraji jejího křtu: "
                   "podle oznámení okresní politické správy v Českých Budějovicích z 13. 5. (?) 1922 přestoupila "
                   "k církvi československé a zemřela 21. 9. 1949 v Úsilném čp. 21 (?)."),
-    32: dict(n="František Peterka", y="* asi 1831", st="doc",
-             f=["* asi 1831 (25 let při sňatku), syn Jana Peterky, chalupníka v Přestavlkách čp. 20",
+    32: dict(n="František Peterka", y="* 1830", st="doc",
+             f=["* 29. 1. 1830 Přestavlky čp. 20, pokřtěn 30. 1. v Prčici; syn Jana Peterky, hospodáře na chalupě",
+                "mladší bratr Jakub (* 1832)",
                 "čeledín při koních na panském dvoře v Přestavlkách (1856)",
                 "× 11. 11. 1856 Chyšky, Barbora Davídková roz. Pešková (nevěsta se vdávala podruhé)",
                 "hospodský (?) v Borku u Českých Budějovic (Bídě) čp. 21 (1883)", "nádeník v Borku čp. 27 (1884)",
                 "postavení: chudší – čeledín, později nádeník"],
              r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856",
-                "usilne_snatek_josef_peterka_rosalie_kubalova_1883", "hosin_krest_marie_peterkova_1884"],
-             note="Otec Josefa Peterky (č. 16). Syn chalupníka z Přestavlk u Sedlce-Prčice; v roce 1856 sloužil jako "
+                "usilne_snatek_josef_peterka_rosalie_kubalova_1883", "hosin_krest_marie_peterkova_1884", "prcice_krest_frantisek_peterka_1830", "prcice_krest_josef_peterka_1858"],
+             note="Otec Josefa Peterky (č. 16). Narodil se 29. 1. 1830 v Přestavlkách čp. 20 jako syn chalupníka "
+                  "Jana Peterky a Františky Janouchové z Mrákotic (Prčice N kn. 9, sn. 212; věk 25 při sňatku sedí). "
+                  "V roce 1856 sloužil jako "
                   "čeledín u koní na panském dvoře v Přestavlkách a 11. 11. 1856 si v Chyškách u Milevska vzal "
                   "třiadvacetiletou vdovu Barboru Davídkovou, rozenou Peškovou. O dva roky později se jim "
                   "v Přestavlkách narodil syn Josef. Podle sňatku syna 1883 byl hospodský (?) v Borku čp. 21, podle "
@@ -119,7 +123,7 @@ P = {
                 "× 11. 11. 1856 Chyšky, František Peterka (nevěsta vdova, 2. sňatek)",
                 "postavení: ze selské rodiny, vdaná za čeledína"],
              r=["chysky_krest_barbora_peskova_1832", "chysky_snatek_frantisek_peterka_barbora_davidkova_1856",
-                "usilne_snatek_josef_peterka_rosalie_kubalova_1883", "hosin_krest_marie_peterkova_1884"],
+                "usilne_snatek_josef_peterka_rosalie_kubalova_1883", "hosin_krest_marie_peterkova_1884", "prcice_krest_josef_peterka_1858"],
              note="Matka Josefa Peterky (č. 16). Narodila se v Chyškách u Milevska, kterým se dřív říkalo Malá Chyška "
                   "(odtud „Barbora rodem Pěšek z Malé Chyšky“ při křtu vnučky 1884), v selském domě čp. 12. Poprvé "
                   "se vdala za Jana Davídka z Bratřkovic (?) a už ve 21 letech ovdověla; podruhé se vdala 11. 11. 1856 "
@@ -162,18 +166,29 @@ P = {
                   "ze stejného domu čp. 79 – nejspíš strýc. Syn Jan se narodil v roce 1896 v Oselně čp. 20, dcera "
                   "Anna 1901 v čp. 28 – rodina se tedy po vsi stěhovala, nejspíš bydlela v nájmu. Ve sčítání 1921 "
                   "jako majitel bytu v Oselně nefiguruje (čp. 28 tehdy patřilo Matěji Očenáškovi)."),
-    64: dict(n="Jan Peterka", y="", st="doc",
-             f=["chalupník v Přestavlkách čp. 20, panství Mitrovice, okres Sedlec (1856)",
+    64: dict(n="Jan Peterka", y="* 1800", st="doc",
+             f=["* 27. 6. 1800 Přestavlky čp. 19 (Jan Křtitel), syn sedláka Jakuba Peterky a Magdaleny Pobiškové z Rohova",
+                "× 20. 11. 1821 Mrákotice čp. 8 (fara Prčice), Františka Janouchová; ženichovi 22 let, nevěstě 18",
+                "hospodář na chalupě v Přestavlkách čp. 20 (1830), chalupník tamtéž (1832, 1856), panství Mitrovice",
                 "postavení: střední – chalupník s vlastní chalupou"],
-             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
-             note="Otec Františka Peterky (č. 32), nejstarší zatím známý Peterka v přímé linii. Známe ho ze sňatku "
-                  "syna 1856: „Jan Peterka, chalupník z Přestavlk č. d. 20, bývalé panství Mitrovice, okres Sedlec, "
-                  "kraj Tábor“. Přestavlky u Sedlce-Prčice patří k faře Prčice (matriky v SOA Praha, eBadatelna)."),
-    65: dict(n="Františka Janouchová", y="", st="doc",
-             f=["dcera Václava Janoucha, výminkáře v Mrákoticích čp. 2, panství Prčice (1856)"],
-             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
-             note="Matka Františka Peterky (č. 32); ze sňatku syna 1856 („matky Františky, dcery Václava Janoucha, "
-                  "výminkáře z Mrákotic č. d. 2, bývalé panství Prčice“). Mrákotice jsou dnes část Sedlce-Prčice."),
+             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_krest_jan_peterka_1800", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_josef_peterka_1858"],
+             note="Otec Františka Peterky (č. 32). Narodil se 27. 6. 1800 v Přestavlkách čp. 19 jako syn sedláka "
+                  "Jakuba Peterky a Magdaleny Pobiškové z Rohova (Prčice N kn. 7, sn. 52). 20. 11. 1821 se oženil "
+                  "s osmnáctiletou Františkou Janouchovou z Mrákotic čp. 8 (Prčice O kn. 11, sn. 42) a hospodařil "
+                  "na chalupě čp. 20 v Přestavlkách – křty synů Františka (1830) a Jakuba (1832) o něm píšou "
+                  "„narozený z No 20“, ačkoli křest 1800 má čp. 19 (viz nejasnosti). Při sňatku syna 1856: „Jan "
+                  "Peterka, chalupník z Přestavlk č. d. 20, bývalé panství Mitrovice, okres Sedlec, kraj Tábor“; "
+                  "při křtu vnuka 1858 je uveden bez křížku. Úmrtí zatím nehledáno."),
+    65: dict(n="Františka Janouchová", y="* asi 1803", st="doc",
+             f=["* asi 1803 Mrákotice čp. 8 (18 let při sňatku 1821), dcera Václava Janoucha a Doroty Nevařilové (?)",
+                "× 20. 11. 1821 Mrákotice (fara Prčice), Jan Peterka z Přestavlk",
+                "žena chalupníka v Přestavlkách čp. 20 (1830, 1832)",
+                "dcera Václava Janoucha, výminkáře v Mrákoticích čp. 2, panství Prčice (1856)"],
+             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_josef_peterka_1858"],
+             note="Matka Františka Peterky (č. 32). Narodila se v Mrákoticích čp. 8 asi v roce 1803 (při sňatku "
+                  "20. 11. 1821 jí bylo 18; Prčice O kn. 11, sn. 42), křest zatím nehledán. Ze sňatku syna 1856 "
+                  "(„matky Františky, dcery Václava Janoucha, výminkáře z Mrákotic č. d. 2, bývalé panství Prčice“). "
+                  "Mrákotice jsou dnes část Sedlce-Prčice."),
     66: dict(n="Jan Pešek", y="* asi 1783", st="doc",
              f=["* asi 1783 (při sňatku 1824 41 let)",
                 "× před 1808, Rozárie Hrubalová (?) (1. sňatek; z Ra…dešic (?), zemřela před 1824)",
@@ -322,11 +337,44 @@ P = {
                   "Nýdovou (?) – nejspíš chyba písaře, viz nejasnosti. Otce Jakuba jí zabil blesk 2. 8. 1820, když "
                   "jí byly čtyři roky. Starší bratr Jan Křtitel (* 1814) si v listopadu 1838 vyzvedl křestní list "
                   "k sňatku."),
+    128: dict(n="Jakub Peterka", y="* 1765 (?)", st="doc",
+              f=["* 20. 7. 1765 Přestavlky (?), syn Jana Peterky a Alžběty – křest pravděpodobný, podle věku při "
+                 "sňatku spíš * asi 1762",
+                 "× 11. 11. 1792 Přestavlky (fara Prčice), Magdalena Pobišková; ženichovi 30 let, nevěstě 24",
+                 "sedlák v Přestavlkách, poddaný panství Mitrovice (1800); syn Jan se narodil v čp. 19",
+                 "chalupník (1821, 1832) – Přestavlky čp. 20 (?)",
+                 "postavení: střední – sedlák, později chalupník"],
+              r=["prcice_krest_jakub_peterka_1765", "prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832"],
+              note="Otec Jana Peterky (č. 64). Oženil se 11. 11. 1792 v Prčici s Magdalenou Pobiškovou (Prčice O kn. 11, "
+                   "sn. 45; ženich 30 let, nevěsta 24). Při křtu syna Jana 1800 „Peterka Jakub, sedlák, poddaný "
+                   "mitrowský“, při Janově sňatku 1821 a křtu vnuka 1832 chalupník. Křest: v Přestavlkách je v letech "
+                   "XII/1760 – VII/1765 jediný Jakub Peterka, pokřtěný 20. 7. 1765 jako syn Jana Peterky a Alžběty "
+                   "(Prčice N kn. 5, sn. 53) – ztotožnění je pravděpodobné, ne jisté, protože věk 30 při sňatku "
+                   "ukazuje spíš na rok 1762 a roky 1759–1760 jsme neprošli (viz nejasnosti). Další děti Jana "
+                   "a Alžběty: Anna (* 24. 5. 1763, sn. 42) a Martin (* 28. 10. 1768, sn. 67)."),
+    129: dict(n="Magdalena Pobišková", y="* asi 1768", st="doc",
+              f=["* asi 1768 (24 let při sňatku 1792)", "z Rohova (fara Prčice, 1800)",
+                 "× 11. 11. 1792 Přestavlky (fara Prčice), Jakub Peterka",
+                 "v křtech vnuků 1830 a 1832 zapsaná jako „Marie Pobiškowa z Rohowa“"],
+              r=["prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832"],
+              note="Matka Jana Peterky (č. 64). Sňatek 1792 a křest syna Jana 1800 („Magdalena rozená Pobiškowa "
+                   "z Rohowa“) ji jmenují Magdalena, křty vnuků Františka 1830 a Jakuba 1832 Marie – nejspíš omyl "
+                   "pozdějšího písaře (viz nejasnosti). Rohov je ves u Sedlce-Prčice, dnes část Sedlce-Prčice. "
+                   "Křest v Rohově XII/1767 – III/1769 (Prčice N kn. 5, sn. 64–67) nenalezen."),
     130: dict(n="Václav Janouch", y="", st="doc",
-              f=["výminkář v Mrákoticích čp. 2, panství Prčice (1856)", "postavení: na výměnku – bývalý hospodář"],
-              r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856"],
-              note="Otec Františky Janouchové (č. 65), děd Františka Peterky; ze sňatku vnuka 1856. Výminkář = "
-                   "hospodář, který už předal statek a žil na výměnku – v Mrákoticích čp. 2 tedy dřív hospodařil."),
+              f=["z Mrákotic čp. 8 – tam se narodila dcera Františka (zápis jejího sňatku 1821 má také čp. 8)",
+                 "výminkář (?) (1830), sedlák (?) (1832)",
+                 "výminkář v Mrákoticích čp. 2, panství Prčice (1856)", "postavení: na výměnku – bývalý hospodář",
+                 "manželka Dorota Nevařilová (?)"],
+              r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832"],
+              note="Otec Františky Janouchové (č. 65), děd Františka Peterky. Zápis sňatku dcery 20. 11. 1821 "
+                   "uvádí Mrákotice čp. 8, kde se Františka podle křtů vnuků 1830 a 1832 i narodila. Výminkář = "
+                   "hospodář, který už předal statek a žil na výměnku – v roce 1856 v Mrákoticích čp. 2."),
+    131: dict(n="Dorota Nevařilová (?)", y="", st="doc",
+              f=["× Václav Janouch, Mrákotice čp. 8"],
+              r=["prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832"],
+              note="Matka Františky Janouchové (č. 65). Při sňatku dcery 1821 jen „Dorota z Mrákotic“, při křtech "
+                   "vnuků Františka 1830 a Jakuba 1832 „Doroty Newařilowy (?) z Mrákotic“ – příjmení čtené nejistě."),
     132: dict(n="Václav Pešek", y="", st="doc",
               f=["šafář na panském dvoře v Kvašťově (fara Chyšky)", "zemřel před únorem 1831",
                  "postavení: střední – panský šafář (správce dvora)"],
@@ -1567,17 +1615,22 @@ P = {
                   "Dorotou v Černívsku 1795–1807 není (Anny 1805 a 1807 mají jiné matky, Marii a Josefu, a zapsané "
                   "otce Matěje (?) a Martina Sedláčka) a čp. 1 sedí na „Černíšek č. 1“ ze sňatku syna Tomáše 1871 "
                   "(deník ř. 95)."),
-    50: dict(n="Martin Hevera", y="asi 1801 – 1856", st="doc",
-             f=["* asi 1801 Drahenice (36 let při sňatku 1837, 58 při úmrtí 1856)", "rodem z Drahenic u Březnice (syn chalupníka z čp. 4)",
+    50: dict(n="Martin Hevera", y="1799 – 1856", st="doc",
+             f=["* 30. 10. 1799 Draheničky čp. 4 (fara Drahenice), syn chalupníka Vojtěcha Hevery a Anny",
+                "rodem z Draheniček (v zápisech 1837 a 1852 „Drahenice č. 4, panství Březnice“)",
                 "ze Svučic čp. 4 (?) (1837)", "× 9. 2. 1837 Pohoří, Marie Štěpánová; ženichovi 36 let",
                 "domkář ve Svučicích čp. 44 (1852, 1856) – v domku tchána Jana Štěpána († 1852)",
                 "křest vnuka 1888 ho uvádí jako domkáře ze Svučic čp. 23 (tehdy už 32 let po smrti)",
                 "postavení: chudší – domkář ve Svučicích čp. 44",
                 "† 6. 5. 1856 Svučice čp. 44, 58 let, dušnost"],
              r=["pohori_krest_josef_ceska_1888", "pohori_snatek_martin_hevera_marie_stepanova_1837",
-                "pohori_krest_frantiska_heverova_1852", "pohori_umrti_martin_hevera_1856"],
+                "pohori_krest_frantiska_heverova_1852", "pohori_umrti_martin_hevera_1856", "drahenice_krest_martin_hevera_1799"],
              note="Děd Josefa Češky (č. 12) z matčiny strany; v křtu 1888 jméno nad řádkem opraveno z „Matěje“ na "
-                  "„Martina“. Sňatek 9. 2. 1837 v Pohoří (36 let → * asi 1801). Podle čitelného křtu dcery Františky "
+                  "„Martina“. Narodil se 30. 10. 1799 v Draheničkách čp. 4 (Drahenice N kn. 1, sn. 94) – Draheničky "
+                  "jsou malá ves fary Drahenice hned u Svučic, kam se Martin přiženil; pozdější zápisy píšou "
+                  "zjednodušeně „Drahenice“. Věk při sňatku 1837 (36) i při úmrtí 1856 (58) s rokem 1799 zhruba "
+                  "souhlasí. Starší bratr Josef (* 1. 8. 1796 ?, N kn. 1, sn. 91 – čtení nejisté). Sňatek 9. 2. 1837 "
+                  "v Pohoří. Podle čitelného křtu dcery Františky "
                   "1852 byl synem † Vojtěcha Hevery, chalupníka z Drahenic čp. 4, a † Anny roz. Kudějové (?); "
                   "v roce 1852 bydlel v domku tchána Jana Štěpána, Svučice čp. 44. V rejstříku narozených Pohoří "
                   "1836–1872 je z Heverů jen Františka 1852 (a Josef 1869/70 – vnuk, nemanželský syn dcery Anny, "
@@ -1653,19 +1706,26 @@ P = {
                   "dcery Anny 1877 a její sňatek 1898 („Marie, rozená Bočkova z Bud č. 15“). Boudy (v matrikách "
                   "„Buda“) patřily k faře Mirotice. Mladší sourozenci z čp. 15: František Xaver 1845, Václav 1847 "
                   "a František 1857."),
-    100: dict(n="Vojtěch Hevera", y="† před 1837", st="doc",
-              f=["chalupník v Drahenicích čp. 4 (panství Březnice)", "postavení: střední – chalupník v Drahenicích",
-                 "† před únorem 1837"],
-              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
+    100: dict(n="Vojtěch Hevera", y="asi 1760 – 1833", st="doc",
+              f=["* asi 1760 (73 let při úmrtí)",
+                 "chalupník v Draheničkách čp. 4, fara Drahenice (1799, 1833; v zápisu 1852 „Drahenice č. 4, panství Březnice“)",
+                 "postavení: střední – chalupník",
+                 "† 12. 9. 1833 Draheničky čp. 4, 73 let, úbytě (?); pohřben 14. 9."],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852", "drahenice_krest_martin_hevera_1799", "drahenice_umrti_vojtech_hevera_1833"],
               note="Otec Martina Hevery (č. 50). Kurentový sňatek 1837 jsme četli „po † Matějovi (?)“, čitelný křest "
                    "vnučky Františky 1852 ale jasně píše „syn † Vojtěcha Hevery, chalupníka z Drahenic č. 4, kraje "
-                   "plzeňského, panství březnického“. Drahenice leží u Březnice (okres Příbram) – matriky jsou "
-                   "v SOA Praha."),
+                   "plzeňského, panství březnického“. V matrikách fary Drahenice (SOA Praha) je rodina zapsaná "
+                   "v Draheničkách čp. 4: křest syna Martina 1799 a Vojtěchovo úmrtí 12. 9. 1833 v 73 letech "
+                   "(Drahenice Z kn. 3, sn. 89). Snad jeho otcem byl Pavel Hevera, chalupník v Draheničkách čp. 4, "
+                   "† 10. 4. 1816 v 88 letech (Z kn. 3, sn. 83) – zatím jen domněnka."),
     101: dict(n="Anna Kudějová (?)", y="† před 1837", st="doc",
-              f=["z Dožic (?)", "† před únorem 1837"],
-              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852"],
+              f=["z Dožic (?) (1852)", "„rozená …zová (?) z Po…žic (?)“ (křest syna Martina 1799)",
+                 "× Vojtěch Hevera, chalupník v Draheničkách čp. 4", "† před únorem 1837"],
+              r=["pohori_snatek_martin_hevera_marie_stepanova_1837", "pohori_krest_frantiska_heverova_1852", "drahenice_krest_martin_hevera_1799"],
               note="Matka Martina Hevery (č. 50); rodné příjmení a obec podle křtu vnučky 1852 („Anny roz. Kudějove "
-                   "z Dožic“ ?), v kurentovém sňatku 1837 nepřečteny."),
+                   "z Dožic“ ?), v kurentovém sňatku 1837 nepřečteny. Křest syna Martina 1799 má „Anna rozená "
+                   "…zová (?) z Po…žic (?)“ – ani jedno čtení není jisté (viz nejasnosti). Kmotrem 1799 byl Josef "
+                   "Pudig (?) z Drahenic – kdyby šlo o Kuděje, podpořilo by to čtení z roku 1852."),
     102: dict(n="Jan Štěpán", y="asi 1782 – 1852", st="doc",
               f=["* asi 1782 (při úmrtí 1852 70 let)", "domkář ve Svučicích čp. 44 (1811, 1837)", "postavení: chudší – domkář ve Svučicích čp. 44",
                  "manželka Josefka Kubátová (?) (křest dcery Marie 1811; sňatek zatím nenalezen)",
@@ -1896,6 +1956,18 @@ P = {
                    "z Blatné“ – pocházela tedy z mlynářské rodiny. Pozdější zápisy píší „z Blatné“, „z … mlýna“ "
                    "a „z Čermáku (?)“ – snad jméno mlýna. Za kmotru šla vnoučatům Marii (1844) a Františku Xaverovi "
                    "(1845); kmotrou v roce 1857 byla „Kateřina Šimsová, selka ze Střížovic“ – nejspíš ona sama."),
+    256: dict(n="Jan Peterka", y="", st="prob",
+              f=["ze vsi Přestavlky, poddaný panství Mitrovice (?) (1765)", "manželka Alžběta",
+                 "děti v Přestavlkách: Anna (* 1763), Jakub (* 1765), Martin (* 1768)"],
+              r=["prcice_krest_jakub_peterka_1765"],
+              note="Otec Jakuba Peterky (č. 128), pokud je Jakubův křest 20. 7. 1765 (Prčice N kn. 5, sn. 53) ten "
+                   "správný – proto jen pravděpodobný. V Přestavlkách tehdy žila ještě rodina Matěje Peterky "
+                   "a Anny (děti Magdalena 1765, Vojtěch 1768) – asi příbuzní."),
+    257: dict(n="Alžběta", y="", st="prob",
+              f=["manželka Jana Peterky z Přestavlk (1765)"],
+              r=["prcice_krest_jakub_peterka_1765"],
+              note="Matka Jakuba Peterky (č. 128) podle pravděpodobného křtu 1765; rodné příjmení zápis neuvádí. "
+                   "Roku 1761 šla za kmotru „Elisabetha Peterková ex Přestawlk“ – nejspíš ona."),
     510: dict(n="Jan Antoní", y="", st="doc",
               f=["mlynář v Blatné (1827)"],
               r=["blatna_krest_marie_simsova_1827"],
@@ -2277,8 +2349,10 @@ LINES = {
     8: ("Peterkové z Úsilného", "Rod dědečka Stanislava Peterky – Úsilné (do 1924 Oselno) u Českých Budějovic, kam se "
                                 "1883 přiženil Josef Peterka z Přestavlk u Sedlce-Prčice; dělníci a hlídači "
                                 "v budějovických cihelnách, od roku 1910 s vlastním domkem. Starší generace: "
-                                "chalupník Jan Peterka v Přestavlkách čp. 20 a jeho syn František, čeledín u koní, "
-                                "který se 1856 oženil s Barborou Peškovou z Chyšek u Milevska."),
+                                "sedláci a chalupníci v Přestavlkách (fara Prčice, panství Mitrovice) – Jakub Peterka "
+                                "(× 1792 Magdalena Pobišková z Rohova), jeho syn Jan, chalupník v čp. 20, a vnuk "
+                                "František, čeledín u koní, který se 1856 oženil s Barborou Peškovou z Chyšek "
+                                "u Milevska."),
     9: ("Viktorovi z Úsilného", "Rod prababičky Anny Viktorové – čeledíni, dělníci a podruzi v Oselně (dnes Úsilné); "
                                 "děd František Viktora přišel jako čeledín odjinud (Štěpánov ?), babička byla "
                                 "z podruhovské rodiny Lišáků. Anna se 1924 provdala za Josefa Peterku ze sousedství."),
@@ -2463,6 +2537,10 @@ SIDE = [
          t="Nejmladší známý bratr Anny – narozen 21. 5. 1808 v Malé Chyšce čp. 3 a druhý den pokřtěn. Kmotry byli "
            "hajný Matěj Novák a Anna Randlová (?) z Branišova (?). V chyšských knihách zemřelých do roku 1838 není.",
          r=["chysky_krest_matej_jirsa_1808"]),
+    dict(k=32, n="Jakub Peterka (* 1832)",
+         t="Mladší bratr Františka – narozen 10. 8. 1832 v Přestavlkách čp. 20, pokřtěn 11. 8. v Prčici; rodiče "
+           "Jan Peterka, chalupník, a Františka Janouchová z Mrákotic. Další osud zatím nehledán.",
+         r=["prcice_krest_jakub_peterka_1832"]),
     dict(k=33, n="Magdalena Pešková (* asi 1808)", sourozenec="otec",
          t="Nevlastní sestra Barbory – dcera Jana Peška z prvního manželství s Rozárií Hrubalovou (?), narozená asi "
            "1808. 16. 5. 1831 se z otcova statku v Malé Chyšce čp. 12 vdala za Františka Ry…(?) ze Kvašťova; otec dal "
@@ -3229,6 +3307,33 @@ ISSUES = [
      "mu podle něj Buchtel (jako později Tomáši Kadlecovi). Zatím jen hypotéza: Matěj může být i syn Martina Buchtela, "
      "který se oženil jinde. Potvrdit by šlo úmrtím Matěje nebo Anny (např. „Haudek alias Buchtel“) nebo křtem "
      "Matěje Haudka v Hroznějovicích (?)."),
+    ("Je Jakub Peterka pokřtěný 20. 7. 1765 opravdu ženich z roku 1792 (č. 128)?",
+     "Pravděpodobně ano, jisté to není. Při sňatku 11. 11. 1792 (Prčice O kn. 11, sn. 45) mu bylo podle zápisu 30 let "
+     "(→ * asi 1762), v Přestavlkách je ale v letech XII/1760 – VII/1765 jediný Jakub Peterka – syn Jana a Alžběty, "
+     "pokřtěný 20. 7. 1765 (N kn. 5, sn. 53). Věk při sňatku se tehdy často zaokrouhloval. Neprošli jsme roky 1759–1760 "
+     "a jiné vsi fary; otce Jana (č. 256) a matku Alžbětu (č. 257) proto vedeme jako pravděpodobné."),
+    ("Jmenovala se manželka Jakuba Peterky (č. 129) Magdalena, nebo Marie?",
+     "Magdalena – tak ji píše sňatek 1792 i křest syna Jana 1800 („Magdalena rozená Pobiškowa z Rohowa“). Křty vnuků "
+     "Františka 1830 a Jakuba 1832 uvádějí „Marye Pobiškowy (z Rohowa)“ – nejspíš omyl písaře o generaci později. "
+     "Rozhodl by její křest (Rohov, asi 1768) nebo úmrtí; v Rohově XII/1767 – III/1769 (N kn. 5, sn. 64–67) není."),
+    ("Narodil se Jan Peterka (č. 64) v Přestavlkách čp. 19, nebo čp. 20?",
+     "Křest 27. 6. 1800 (Prčice N kn. 7, sn. 52) píše čp. 19, křty jeho synů 1830 a 1832 „narozený z No 20“. Buď se "
+     "rodina mezi lety 1800 a 1821 přestěhovala ze statku čp. 19 (otec Jakub byl 1800 sedlák) na chalupu čp. 20 "
+     "a pozdější písař napsal dům, kde Jan žil, nebo se domy přečíslovaly. Na totožnosti to nic nemění – otec Jakub "
+     "a matka Pobišková z Rohova sedí."),
+    ("Jak se jmenoval otec Anny, matky Barbory Peškové (č. 33) – Jan Jirsa, nebo Jan Melis (?)?",
+     "Křest Anny 1797 i její sňatek 1824 (Chyšky) jmenují Jana Jirsu. Křest vnuka Josefa Peterky 25. 11. 1858 "
+     "(Prčice N kn. 10, sn. 278) píše „Anny – dcery Jána Melis-a (?) chalupníka z Chišek“ – čtení nejisté; může jít "
+     "o chybu prčického písaře, který rodinu z Chyšek neznal, nebo o chalupnické přízvisko. Platí Jirsa."),
+    ("Pocházeli Heverové (č. 50, 100) z Drahenic, nebo z Draheniček?",
+     "Vyřešeno: z Draheniček čp. 4 – malé vsi fary Drahenice hned u Svučic. Tam je křest Martina 30. 10. 1799 "
+     "(Drahenice N kn. 1, sn. 94) i úmrtí Vojtěcha 12. 9. 1833 (Z kn. 3, sn. 89). Zápisy z Pohoří 1837 a 1852 "
+     "psaly zjednodušeně „Drahenice č. 4, panství Březnice“; v rejstříku narozených obce Drahenice Heverové nejsou."),
+    ("Jak se rodem jmenovala Anna, matka Martina Hevery (č. 101)?",
+     "Otevřené. Křest vnučky Františky 1852 (Pohoří) čteme „Anny roz. Kudějove z Dožic“ (?), křest syna Martina 1799 "
+     "(Drahenice N kn. 1, sn. 94) „Anna rozená …zová (?) z Po…žic (?)“; obojí je špatně čitelné. Kmotr 1799 Josef "
+     "Pudig (?) z Drahenic může být Kuděj. Rozhodl by sňatek Vojtěcha Hevery (asi 1785–1796, Drahenice O, nebo "
+     "fara nevěsty) nebo Annino úmrtí."),
 ]
 
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):

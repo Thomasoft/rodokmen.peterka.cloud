@@ -217,7 +217,7 @@
   "osm": "Jelmo, Libníč, okres České Budějovice, Jihočeský kraj, 373 71, Česko"
  },
  "Drahenice": {
-  "re": "Drahe",
+  "re": "Drahenic",
   "dotaz": "Drahenice, Česko",
   "lat": 49.5208,
   "lon": 13.9584,
@@ -404,5 +404,19 @@
   "lat": 49.2306,
   "lon": 14.4832,
   "osm": "Smilovice, Žimutice, okres České Budějovice, Jihočeský kraj, 391 71, Česko"
+ },
+ "Rohov": {
+  "re": "Rohov",
+  "dotaz": "Rohov, Sedlec-Prčice",
+  "lat": 49.5643,
+  "lon": 14.5636,
+  "osm": "Rohov, Staré Mitrovice, Sedlec-Prčice, okres Příbram, Středočeský kraj, 257 92, Česko"
+ },
+ "Draheničky": {
+  "re": "Draheničk",
+  "dotaz": "Draheničky, Česko",
+  "lat": 49.5065,
+  "lon": 13.9733,
+  "osm": "Draheničky, Svučice, Mišovice, okres Písek, Jihočeský kraj, 262 85, Česko"
  }
 }

@@ -551,5 +551,54 @@
   "svazek": "NOZ Týn nad Vltavou 1685–1723, kniha 2",
   "popis": "Matriční kniha fary Týn nad Vltavou 1685–1723 (Týn a všechny vsi fary), 782 snímků. Křty česky, po vsích s nadpisem („Z Bohonic“, „Ze Smilowic“), formulář „Infans – Parens – Mater – Levans – Astantes“, den křtu na levém okraji (měsíc jen při změně), strany číslované (sn. 300 = pag. 296–297). Asi 12 snímků na rok: sn. 293 = IV/1708, 299 = IX–X/1708, 302 = I/1709, 312 = IX–X/1709, 319 = III–IV/1710, 328 = XII/1710 – I/1711, 332 = IV–VI/1711, 337 = XI–XII/1711, 338 = přelom 1711/1712, 350 = konec 1712. Na většině snímků jsou v panelu „Poznámky“ poznámky uživatele „A R“ (2014) s rokem a příjmeními otců v pořadí zápisů (mezera bez čárky = předěl levé a pravé strany) – rychlé vodítko, ne doklad; Kadlec je tam „Kadlecz“, „Karlecz“ i „Chadlez“. Oddaní od asi sn. 475 (sn. 480 = 1690, 532 = 1702, 537 = 1703, 544 = 1704, 548 = 1705, 554 = 1706, 560 = přelom 1706/1707), česky, poznámky „A R“ tam uvádějí dvojice ženich–nevěsta. Navazuje NOZ kn. 3 (1724–1751, id 8098).",
   "url": "https://digi.ceskearchivy.cz/8097/1"
+ },
+ "ebad_13060": {
+  "archiv": "SOA Praha – Sbírka matrik, Římskokatolická farnost Prčice",
+  "portal": "eBadatelna",
+  "svazek": "Prčice 05, N 1749–1770",
+  "popis": "Narození fary Prčice 1749–1770 (Prčice a vsi fary), latinsky, chronologicky, ves na okraji („ex Přestawlk“). Sn. 33 ≈ XII/1760, 42 = V/1763, 51 = IV/1765, 53 = VII/1765, 64–67 = XII/1767–III/1769.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13060"
+ },
+ "ebad_13062": {
+  "archiv": "SOA Praha – Sbírka matrik, Římskokatolická farnost Prčice",
+  "portal": "eBadatelna",
+  "svazek": "Prčice 07, N 1790–1812",
+  "popis": "Narození fary Prčice 1790–1812, česky/latinsky, po vsích; sn. 52 = Přestavlky VI/1800.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13062"
+ },
+ "ebad_13064": {
+  "archiv": "SOA Praha – Sbírka matrik, Římskokatolická farnost Prčice",
+  "portal": "eBadatelna",
+  "svazek": "Prčice 09, N 1826–1850",
+  "popis": "Narození fary Prčice 1826–1850, tabulkový formulář, po vsích: Mrákotice sn. 177–193, Přestavlky sn. 207–249 a 286, Rohov sn. 250–266.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13064"
+ },
+ "ebad_13065": {
+  "archiv": "SOA Praha – Sbírka matrik, Římskokatolická farnost Prčice",
+  "portal": "eBadatelna",
+  "svazek": "Prčice 10, N 1851–1868",
+  "popis": "Narození fary Prčice 1851–1868, tabulkový formulář, po vsích: Mrákotice sn. 202–228, Přestavlky sn. 250–299 (sn. 278 = XI/1858).",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13065"
+ },
+ "ebad_13066": {
+  "archiv": "SOA Praha – Sbírka matrik, Římskokatolická farnost Prčice",
+  "portal": "eBadatelna",
+  "svazek": "Prčice 11, O 1790–1832",
+  "popis": "Oddaní fary Prčice 1790–1832, po vsích: Mrákotice sn. 41–44, Přestavlky sn. 45–53, Rohov sn. 54–56.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13066"
+ },
+ "ebad_5261": {
+  "archiv": "SOA Praha – Sbírka matrik, Římskokatolická farnost Drahenice",
+  "portal": "eBadatelna",
+  "svazek": "Drahenice 01, N 1787–1836",
+  "popis": "Narození fary Drahenice 1787–1836 (Drahenice, Draheničky a další vsi), tabulkový formulář po vsích; snímek ≈ strana + 2 (sn. 91 = Draheničky 1796, sn. 94 = 1799). Na začátku rejstřík.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5261"
+ },
+ "ebad_5263": {
+  "archiv": "SOA Praha – Sbírka matrik, Římskokatolická farnost Drahenice",
+  "portal": "eBadatelna",
+  "svazek": "Drahenice 03, Z 1787–1839",
+  "popis": "Zemřelí fary Drahenice 1787–1839, po vsích, Draheničky s vlastním stránkováním (pag. 14 = sn. 89; sn. 83 = 1814–1816). Na začátku rejstřík.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5263"
  }
 }

@@ -4,6 +4,19 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kola 141–142 (6. 12. večer) – SOA Praha (eBadatelna): Peterkové o tři generace starší, Heverové
+  z Draheniček:**
+  - **Prčice:** nalezen křest Josefa Peterky (25. 11. 1858, Přestavlky čp. 16), jeho otce **Františka
+    (29. 1. 1830, Přestavlky čp. 20)**, děda **Jana (27. 6. 1800, čp. 19)** a Janův sňatek s Františkou
+    Janouchovou z Mrákotic (20. 11. 1821). Nová generace: **Jakub Peterka**, sedlák, později chalupník
+    (č. 128), × 11. 11. 1792 **Magdalena Pobišková z Rohova** (č. 129); Františčina matka **Dorota Nevařilová (?)**
+    (č. 131). Jakubův křest je nejspíš 20. 7. 1765 (syn Jana a Alžběty, č. 256, 257 – zatím jen pravděpodobné,
+    viz nejasnosti). Bratr Františka Jakub * 1832 v SIDE.
+  - **Drahenice:** Heverové nebyli z Drahenic, ale ze sousedních **Draheniček čp. 4** (hned u Svučic).
+    **Martin Hevera * 30. 10. 1799**, otec **Vojtěch † 12. 9. 1833 v 73 letech** (* asi 1760). Matčino rodné
+    příjmení zůstává nejisté (…zová z Po…žic, nebo Kudějová z Dožic). Stopy: Pavel Hevera † 1816 (88 let) –
+    snad Vojtěchův otec; Češkové v Drahenicích/Draheničkách (k č. 48).
+  - Nové obce na mapě: Rohov, Draheničky. Deník ř. 141–142, 9 nových zápisů, 7 svazků.
 - **Kolo 139 (6. 12. podvečer) – další sourozenci, Vojtěch Bodlák stále chybí:**
   - Prošel jsem křty v Týně 1713–1715. **Vojtěch Bodlák mezi nimi není.** V letech 1703–1715 tedy pokřtěn
     nebyl, zbývají roky 1695–1702 nebo jiná farnost.
@@ -1185,8 +1198,10 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - **Další krok – otcova strana:** potvrdit s taťkou jméno Anna Viktorová (maminka dědy Stanislava); křest Anny
   Viktorové 6. 5. 1901 je v N Úsilné 1876–1948 na MÚ ČB (není online, viz archivni_dotazy); původ Františka
   Viktory – „Štěpánov / fara Štěpánovice (?)“, N 1865 (ISSUES); kn. 14 sn. 2 (Josef Kubal 1786 – sňatek č. 136?);
-  křest Josefa Peterky 25. 11. 1858 (fara Prčice – SOA Praha, eBadatelna, nutné přihlášení Tomáše; **rodiče
-  i prarodiče už známe ze sňatku 1856 v Chyškách, ř. 110** – Přestavlky čp. 20, Mrákotice čp. 2, Chyšky čp. 12;
+  ~~křest Josefa Peterky 25. 11. 1858~~ **hotovo 6. 12. (deník ř. 141)** – Peterkové v Prčici až k Jakubovi
+  (× 1792); dál: křest Magdaleny Pobiškové (Rohov, asi 1768, mimo XII/1767 – III/1769), Jakub 1759–1760,
+  úmrtí Jana (č. 64) a Jakuba (č. 128), křest Františky Janouchové (Mrákotice asi 1803, N kn. 7);
+  (dřívější poznámka: Přestavlky čp. 20, Mrákotice čp. 2, Chyšky čp. 12;
   další Peterkové v Chyškách: index O kn. 24 P – František × Marie Peterková 1855 Kvašťov 5, Jan × Terezie
   Dvořáková 1856 Květuš 19, nečteno; Peškové/Jirsové: Chyšky N kn. 5–6, O kn. 13–14, rejstřík N kn. 22 id 4271);
   Borek u ČB (fara Hosín) – úmrtí Františka a Barbory Peterkových: Hosín Z 1880–1949 (kn. 21A) není digitalizovaná
