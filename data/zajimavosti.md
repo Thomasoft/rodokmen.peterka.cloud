@@ -396,10 +396,12 @@ domů kolem třicítky a rodiny zakládali až potom.
 
 ## Heverové přišli od Březnice
 Ve starém zápisu sňatku z roku 1837, psaném kurentem, jsme jméno otce prapradědečka
-[Martina Hevery](/osoba/martin-hevera-1801/) četli „Matěj (?)“. Křest jeho dcery Františky z roku 1852 je ale psán
-čitelnou latinkou a říká jasně: Martin byl synem [Vojtěcha Hevery](/osoba/vojtech-hevera/), chalupníka
-z **Drahenic čp. 4** – vesnice u Březnice, tehdy v Plzeňském kraji a na březnickém panství. Martin se do Svučic
-přiženil a v roce 1852 bydlel v domku tchána, domkáře Jana Štěpána (čp. 44). Pro prababičku
+[Martina Hevery](/osoba/martin-hevera-1799/) četli „Matěj (?)“. Křest jeho dcery Františky z roku 1852 je ale psán
+čitelnou latinkou a říká jasně: Martin byl synem [Vojtěcha Hevery](/osoba/vojtech-hevera-1760/), chalupníka
+z **Drahenic čp. 4** – vesnice u Březnice, tehdy v Plzeňském kraji a na březnickém panství. Drahenické matriky
+pak upřesnily, že šlo o sousední ves **Draheničky** téže fary: tam se Martin 30. 10. 1799 narodil v čp. 4
+a tam také jeho otec Vojtěch 12. 9. 1833 zemřel. Draheničky leží hned vedle Svučic – Martin se tedy přiženil
+jen o kus dál. V roce 1852 bydlel v domku tchána, domkáře Jana Štěpána (čp. 44). Pro prababičku
 [Marii Heverovou](/osoba/marie-heverova/) to dává stopu: v Pohoří se nenarodila, mohla se narodit právě u Březnice.
 
 ## Svatba s tátovým podpisem
@@ -455,7 +457,7 @@ tedy po svatbě nejspíš usadil v domku po manželčině rodině.
 
 ## Smutné jaro 1856 ve Svučicích
 V květnu 1856 zemřeli ve Svučicích během jediného týdne dva praprapradědečkové. Šestého května domkář
-[Martin Hevera](/osoba/martin-hevera-1801/) z čp. 44 (58 let), dvanáctého května domkář
+[Martin Hevera](/osoba/martin-hevera-1799/) z čp. 44 (58 let), dvanáctého května domkář
 [Josef Češka](/osoba/josef-ceska-1796/) z čp. 40 (60 let). U obou farář zapsal stejnou příčinu – „dušnost“ – a na
 dušnost zemřel už v lednu i Josefův bratr Vojtěch. Svatby svých dětí se ani jeden nedožil: Josefův syn
 [Václav](/osoba/vaclav-ceska-1828/) si později vzal Martinovu dceru [Marii](/osoba/marie-heverova/) a v roce 1888
@@ -485,12 +487,13 @@ v rodném domě čp. 28 – a farář mu do knihy zemřelých zapsal 105 let. To
 lidí se tehdy jen odhadoval; i tak se dožil úctyhodného stáří a přežil vlastního syna Martina.
 
 ## Čeledín od koní a mladá vdova z Chyšek
-[František Peterka](/osoba/frantisek-peterka-1831/), syn chalupníka [Jana Peterky](/osoba/jan-peterka/) z Přestavlk
+[František Peterka](/osoba/frantisek-peterka-1830/), syn chalupníka [Jana Peterky](/osoba/jan-peterka-1800/) z Přestavlk
 čp. 20 u Sedlce-Prčice, sloužil v roce 1856 jako čeledín u koní na panském dvoře v Přestavlkách. 11. listopadu 1856
 se v Chyškách u Milevska – tehdy se vsi říkalo Malá Chyška – oženil s [Barborou](/osoba/barbora-peskova-1832/),
 dcerou zesnulého sedláka [Jana Peška](/osoba/jan-pesek-1783/) z čp. 12. Nevěstě bylo teprve třiadvacet a půl roku,
 a přesto už byla vdovou – první muž Jan Davídek jí zemřel v březnu 1854. Svatbu museli ohlásit na dvou okresních
 úřadech, v Sedlci a v Milevsku, a Barbora jako nezletilá potřebovala i svolení poručenského úřadu. O dva roky
 později se jim v Přestavlkách narodil syn [Josef](/osoba/josef-peterka-1858/), který se roku 1883 přiženil do
-Oselna (dnes Úsilné) a od kterého pochází celý rod Peterků z Úsilného. Jméno Peterka tak v rodokmenu sahá
-o generaci dál – až k chalupníkovi Janovi do Přestavlk.
+Oselna (dnes Úsilné) a od kterého pochází celý rod Peterků z Úsilného. Prčické matriky vedou jméno Peterka
+v Přestavlkách ještě dál: Janův otec [Jakub](/osoba/jakub-peterka-1765/) si tam 11. listopadu 1792 vzal Magdalenu
+Pobiškovou z nedalekého Rohova a nejspíš sám byl synem dalšího Jana z Přestavlk, pokřtěným v roce 1765.
