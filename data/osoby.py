@@ -1421,7 +1421,7 @@ P = {
                  "1746 podruh (inquilinus) – křest syna Jakuba 29. 4. 1746 ve Smilovicích",
                  "1748 chalupník (gazarius) – křest dcery Anny 25. 7. 1748 ve Smilovicích",
                  "křest dcery Veroniky 13. 5. 1751 ve Smilovicích (matka Alžběta)",
-                 "nejspíš syn † Matěje Bodláka ze Smilovic (podle sňatku 1735) a Doroty (křest bratra Víta 5. 6. 1711)"],
+                 "nejspíš syn † Matěje Bodláka ze Smilovic (podle sňatku 1735) a Doroty (křty bratrů Jana IV/1696 a Víta 5. 6. 1711)"],
               r=["tyn_krest_vojtech_kadlec_1781", "tyn_snatek_jakub_kadlec_marianna_bodlakova_1768", "tyn_snatek_josef_skopec_dorota_bodlakova_1780", "tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735", "tyn_krest_marianna_bodlakova_1744", "tyn_krest_jakub_bodlak_1746", "tyn_krest_anna_bodlakova_1748", "tyn_krest_veronika_bodlakova_1751"],
               note="Otec Marianny Bodlákové (č. 369). Jmenuje ho křest vnuka Vojtěcha Kadlece 13. 4. 1781 "
                    "v Bohunicích čp. 19 („uxoris ejus Marianae nata Adalberto Bodlak“) – vnuk dostal jméno po něm. "
@@ -1439,7 +1439,9 @@ P = {
                    "(č. 739) a Matěje Bodláka (č. 1476) jako pravděpodobné. Narodil se tedy nejspíš kolem 1710 – ve "
                    "křtech NOZ Týn kn. 2 z let 1703–1712 ale není (prohlíženo podle poznámek s příjmeními na "
                    "snímcích, jediný Bodlák je bratr Vít 1711) ani z let 1713 – XI/1715 (sn. 351–381, tamtéž; asi 15 "
-                   "zápisů má v poznámkách jen „?“); zbývá 1695–1702, nebo se narodil jinde. "
+                   "zápisů má v poznámkách jen „?“), ani z let 1695–1702 (sn. 115–211, tamtéž; rodiče se brali "
+                   "26. 1. 1695, v dubnu 1696 pokřtili syna Jana). Zbývá XII/1715–1723 (sn. 382 a dál), zápisy "
+                   "s „?“ v poznámkách, nebo se narodil jinde. "
                    "Křest Marianny v lednu 1744 (NOZ Týn kn. 3, sn. 205: „Mariana, Patris Adalberti Bodlák Rustici "
                    "Subditi e Smilowitz, Matris Elisabethae“) potvrdil, že Vojtěch byl sedlák ve Smilovicích a jeho "
                    "žena se jmenovala Alžběta; kmotrem byl Jiří Michalec ze Smilovic, svědek už na svatbě 1735. "
@@ -1480,8 +1482,8 @@ P = {
                     "Infans Joanna. Parens Pawel Kadlec. Mater Alžbieta“). Dřív s Alžbětou křtil Mariannu 8. 12. 1705 "
                     "(sn. 252) a Tomáše 9. 12. 1707 (sn. 286). Žádné jeho dítě v letech 1703 – XI/1705 (podle poznámek "
                     "na snímcích) – Marianna byla nejspíš první, svatba tedy asi 1704–1705. V týnských oddaných "
-                    "1702 – VII/1707 ale Pavel Kadlec není (orientačně, sn. 532–563) – nejspíš se ženil ve farnosti "
-                    "nevěsty."),
+                    "1694 – VII/1707 ale Pavel Kadlec není (orientačně, sn. 496–563; neověřen jen zápis „Kalecz – "
+                    "Marschik“ 1697 na sn. 511) – nejspíš se ženil ve farnosti nevěsty."),
     1473: dict(n="Alžběta", y="", st="doc",
                f=["manželka Pavla Kadlece z Bohunic u Týna nad Vltavou (1705–1715)",
                   "děti: Marianna (* 8. 12. 1705), Tomáš (* 9. 12. 1707), Johana (* 6. 4. 1710), Veronika (* 9. 1. 1713), Rozina (* 19. 2. 1715), vše Bohunice"],
@@ -1508,7 +1510,8 @@ P = {
                     "Františka 15. 12. 1711 (sn. 337, „Parens Matieg Buchtele. Mater Anna“). Ludmilin vlastní křest "
                     "16. 9. 1707 (sn. 282) uvádí matku Annu – „Alžběta“ u Uršuly je tedy nejspíš chyba písaře. Jiné "
                     "Buchtelovo dítě v letech 1703–1706 (podle poznámek na snímcích) není, Ludmila byla nejspíš první. "
-                    "Sňatek Matěje Buchtela v týnských oddaných 1702 – VII/1707 není (orientačně, sn. 532–563). Stopa: "
+                    "Sňatek Matěje Buchtela v týnských oddaných 1694 – VII/1707 není (orientačně, sn. 496–563; ženili "
+                    "se tam jen Vít Buchtel z jiné vsi 1695 a Šimon Buchtel z Bohunic 7. 9. 1698, sn. 500 a 517). Stopa: "
                     "na podzim 1706 se vdaly dvě dcery Martina Buchtela z Bohunic – Anna (19. 10., za Matěje Haudka) a "
                     "Marianna (2. 11., za Matěje Mo(r)haubu ?) (sn. 559); Martin mohl být Matějův otec, nebo se Matěj "
                     "Haudek na grunt přiženil (viz nejasnosti)."),
@@ -1523,29 +1526,57 @@ P = {
                     "(sn. 312) – nejspíš omyl písaře. Rodné příjmení neznáme – možná je to Anna, dcera Martina Buchtela "
                     "z Bohunic, která se 19. 10. 1706 vdala za Matěje Haudka (sn. 559; viz nejasnosti)."),
     1476: dict(n="Matěj Bodlák", y="", st="prob",
-               f=["ze Smilovic u Týna nad Vltavou", "manželka Dorota (1711)", "syn Vít * 5. 6. 1711 Smilovice",
+               f=["syn Jana Bodláka z Březnice (?)",
+                  "∞ 26. 1. 1695 Týn nad Vltavou – Dorota Hladečková (?), dcera Ondřeje Hladečka (?) ze Smilovic",
+                  "ve Smilovicích u Týna nad Vltavou (přiženil se)", "manželka Dorota (1696, 1711)",
+                  "děti: Jan (* IV/1696), Vít (* 5. 6. 1711), oba Smilovice",
                   "† před 18. 10. 1735 (sňatek syna: „defuncti Mathiae Bodlák“)"],
-               r=["tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735", "tyn_krest_vit_bodlak_1711"],
+               r=["tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735", "tyn_krest_vit_bodlak_1711",
+                  "tyn_snatek_matej_bodlak_dorota_hladeckova_1695", "tyn_krest_jan_bodlak_1696"],
                note="Otec Vojtěcha Bodláka (č. 738) podle sňatku 18. 10. 1735 v Týně (NOZ Týn kn. 3, sn. 277: "
                     "„Adalbertus defuncti Mathiae Bodlák Smilowicensis filius“). Pravděpodobné jen proto, že není "
                     "jisté, že ženich z roku 1735 je náš Vojtěch (viz č. 738). Zemřel před říjnem 1735. "
                     "5. 6. 1711 dal v Týně pokřtít syna Víta, matka Dorota (NOZ Týn kn. 2, sn. 332: „Ze Smilowic … "
-                    "Infans Wit. Parens Matieg Bodlak. Mater Dorota“) – jediný Bodlák ve křtech 1703–1715 (podle "
-                    "poznámek s příjmeními na snímcích)."),
-    1477: dict(n="Dorota", y="", st="prob",
-               f=["manželka Matěje Bodláka ze Smilovic u Týna nad Vltavou (1711)",
-                  "syn Vít * 5. 6. 1711 Smilovice"],
-               r=["tyn_krest_vit_bodlak_1711"],
-               note="Nejspíš matka Vojtěcha Bodláka (č. 738). Známe ji jen z křtu syna Víta 5. 6. 1711 v Týně (NOZ "
-                    "Týn kn. 2, sn. 332: „Parens Matieg Bodlak. Mater Dorota“, ze Smilovic). Vojtěchův vlastní křest "
-                    "zatím nemáme (ve křtech 1703–1715 podle poznámek na snímcích není), proto jen pravděpodobné. "
-                    "Rodné příjmení neznáme."),
+                    "Infans Wit. Parens Matieg Bodlak. Mater Dorota“). "
+                    "Svatba: 26. 1. 1695 se v Týně oženil „Matieg wlastnj Syn Jana Bodlaka z Brzeznic (?)“ s Dorotou, "
+                    "dcerou Ondřeje Hladečka (?) ze Smilovic (NOZ Týn kn. 2, oddaní, sn. 498; svědek Pavel Zmrhal ze "
+                    "Smilovic) – Matěj tedy pocházel odjinud a do Smilovic se přiženil. Jejich první dítě byl nejspíš "
+                    "Jan, pokřtěný v dubnu 1696 (sn. 132: „Ze Smilowic … Infans Jan. Parens Matieg Bodlak. Mater "
+                    "Dorota“). Další Bodlák ze Smilovic ve křtech 1695–1702 není (orientačně podle poznámek na "
+                    "snímcích; jiný Jakub Bodlák s Annou křtil ve Velké Doubravě (?) 1695–1702)."),
+    1477: dict(n="Dorota Hladečková (?)", y="", st="prob",
+               f=["dcera Ondřeje Hladečka (?) ze Smilovic u Týna nad Vltavou",
+                  "∞ 26. 1. 1695 Týn nad Vltavou – Matěj Bodlák, syn Jana Bodláka z Březnice (?)",
+                  "manželka Matěje Bodláka ze Smilovic (1696, 1711)",
+                  "děti: Jan (* IV/1696), Vít (* 5. 6. 1711), oba Smilovice"],
+               r=["tyn_krest_vit_bodlak_1711", "tyn_snatek_matej_bodlak_dorota_hladeckova_1695", "tyn_krest_jan_bodlak_1696"],
+               note="Nejspíš matka Vojtěcha Bodláka (č. 738). Jako matka stojí u křtu syna Víta 5. 6. 1711 v Týně (NOZ "
+                    "Týn kn. 2, sn. 332: „Parens Matieg Bodlak. Mater Dorota“, ze Smilovic) a syna Jana v dubnu 1696 "
+                    "(sn. 132). Svatba 26. 1. 1695 v Týně (sn. 498): „Matieg … s Dorotau wlastnj dcerau Ondržege "
+                    "Hladečka (?) ze Smilowic“ – rodné příjmení čteno nejistě (poznámka uživatele na snímku: "
+                    "„Hladeczek“). Byla ze Smilovic, Matěj se k ní přiženil. Vojtěchův vlastní křest zatím nemáme (ve "
+                    "křtech 1695–1715 podle poznámek na snímcích není), proto jen pravděpodobné."),
     1478: dict(n="Jiří Bareš (?)", y="", st="prob",
                f=["kovář u (?) Smilovic (1735)"],
                r=["tyn_snatek_vojtech_bodlak_alzbeta_baresova_1735"],
                note="Otec Alžběty (č. 739) podle sňatku 18. 10. 1735 v Týně (NOZ Týn kn. 3, sn. 277: „Elisabetha "
                     "Georgii Bareš (?) fabri … Smilowitz filia“) – kovář, nejspíš v kovárně u Smilovic. Příjmení "
                     "čteno nejistě; pravděpodobný stejně jako jeho dcera."),
+    2952: dict(n="Jan Bodlák", y="", st="prob",
+               f=["z Březnice (?)", "syn Matěj ∞ 26. 1. 1695 Týn nad Vltavou (Dorota Hladečková (?) ze Smilovic)"],
+               r=["tyn_snatek_matej_bodlak_dorota_hladeckova_1695"],
+               note="Otec Matěje Bodláka (č. 1476) podle jeho sňatku 26. 1. 1695 v Týně (NOZ Týn kn. 2, oddaní, sn. 498: "
+                    "„Matieg wlastnj Syn Jana Bodlaka z Brzeznic (?)“). Ves čtena nejistě – mohla by to být Březnice "
+                    "u Bechyně, nebo jiná ves; zápis neříká, že by Jan už nežil. Pravděpodobný stejně jako jeho syn "
+                    "(viz č. 738)."),
+    2954: dict(n="Ondřej Hladeček (?)", y="", st="prob",
+               f=["ze Smilovic u Týna nad Vltavou",
+                  "dcera Dorota ∞ 26. 1. 1695 Týn nad Vltavou (Matěj Bodlák)"],
+               r=["tyn_snatek_matej_bodlak_dorota_hladeckova_1695"],
+               note="Otec Doroty (č. 1477) podle jejího sňatku 26. 1. 1695 v Týně (NOZ Týn kn. 2, oddaní, sn. 498: "
+                    "„Dorotau wlastnj dcerau Ondržege Hladečka (?) ze Smilowic“). Příjmení čteno nejistě. Ve křtech "
+                    "1698–1702 se objevují další Hladečkové (snímky 159, 162, 186, 201, 204 – nečteno), snad příbuzní. "
+                    "Pravděpodobný stejně jako jeho dcera."),
     188: dict(n="Jan Valhoda", y="", st="doc",
               f=["sluha v Radkově čp. 16 (panství Chotoviny, fara Borotín) (1801)", "postavení: chudší – sluha",
                  "v Chotovinách čp. 20 (podle křtu vnučky 1848)"],
@@ -2562,6 +2593,10 @@ SIDE = [
          t="Mladší bratr Ludmily Buchtelové (č. 737) – pokřtěn 15. 12. 1711 v Týně nad Vltavou, otec Matěj "
            "Buchtel, matka Anna (stejně jako u Ludmily 1707), z Bohunic. Další osud zatím neznáme.",
          r=["tyn_krest_tomas_frantisek_buchtel_1711"]),
+    dict(k=738, n="Jan Bodlák (* 1696)",
+         t="Nejspíš starší bratr Vojtěcha Bodláka (č. 738) a první dítě rodičů – pokřtěn v dubnu 1696 (nejspíš "
+           "22. 4.) v Týně nad Vltavou, otec Matěj Bodlák, matka Dorota, ze Smilovic. Další osud zatím neznáme.",
+         r=["tyn_krest_jan_bodlak_1696"]),
     dict(k=738, n="Vít Bodlák (* 1711)",
          t="Nejspíš bratr Vojtěcha Bodláka (č. 738) – pokřtěn 5. 6. 1711 v Týně nad Vltavou, otec Matěj Bodlák, "
            "matka Dorota, ze Smilovic. Další osud zatím neznáme.",
@@ -3374,8 +3409,9 @@ ISSUES = [
      "Stopa z týnských oddaných (NOZ Týn kn. 2, id 8097, sn. 559): 19. 10. 1706 se oženil Matěj, syn Matěje Haudka "
      "z Hroznějovic (?), s Annou, dcerou Martina Buchtela z Bohunic; 2. 11. 1706 Matěj, syn Václava Mo(r)hauby (?) "
      "ze Zahájí (?), s Mariannou, dcerou téhož Martina Buchtela. Ludmila, dcera „Matěje Buchtela a Anny“, se narodila "
-     "16. 9. 1707 – jedenáct měsíců po první svatbě – a jiný sňatek Matěje Buchtela v Týně 1702 – VII/1707 není "
-     "(orientačně podle poznámek na snímcích). Je tedy možné, že se Matěj Haudek přiženil na Buchtelův grunt a říkali "
+     "16. 9. 1707 – jedenáct měsíců po první svatbě – a jiný sňatek Matěje Buchtela v Týně 1694 – VII/1707 není "
+     "(orientačně podle poznámek na snímcích; z Bohunic se v té době ženil jen Šimon Buchtel 7. 9. 1698, sn. 517). "
+     "Příjmení Haudek ve křtech 1707–1715 (podle týchž poznámek) vůbec není. Je tedy možné, že se Matěj Haudek přiženil na Buchtelův grunt a říkali "
      "mu podle něj Buchtel (jako později Tomáši Kadlecovi). Zatím jen hypotéza: Matěj může být i syn Martina Buchtela, "
      "který se oženil jinde. Potvrdit by šlo úmrtím Matěje nebo Anny (např. „Haudek alias Buchtel“) nebo křtem "
      "Matěje Haudka v Hroznějovicích (?)."),

@@ -4,6 +4,15 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 146 (6. 12. večer) – svatba Bodláků 1695, další generace na Smilovicích:**
+  - **Matěj Bodlák (č. 1476) se 26. 1. 1695 v Týně oženil s Dorotou, dcerou Ondřeje Hladečka (?) ze Smilovic.**
+    Matěj byl „vlastní syn Jana Bodláka z Březnice (?)“ – do Smilovic se tedy přiženil. Noví předci (pravděpodobní):
+    **č. 2952 Jan Bodlák** a **č. 2954 Ondřej Hladeček (?)** – 11 generací nazpět od Tomáše.
+  - **Jan Bodlák, syn Matěje a Doroty, pokřtěn v dubnu 1696** – nejspíš první dítě a bratr Vojtěcha.
+  - **Vojtěch Bodlák (č. 738) ve křtech 1695–1702 není** (orientačně podle poznámek na snímcích). Celkem tedy
+    chybí v letech 1695 – XI/1715; zbývá XII/1715–1723 nebo zápisy, které mají v poznámkách jen „?“.
+  - Sňatky Pavla Kadlece a Matěje Buchtela nejsou ani v letech 1694–1701. Hypotéza „Matěj Buchtel = přiženěný
+    Matěj Haudek“ tím zesílila (ISSUE doplněna). Stopa: Šimon Buchtel z Bohunic se ženil 7. 9. 1698.
 - **Kolo 145 (6. 12. noc) – Peterkové z Přestavlk: úmrtí tří generací, Janouchovi z Mrákotic:**
   - **Jakub Peterka (č. 128) † 15. (?) 10. 1833** v Přestavlkách čp. 20 jako výminkář (?), 72 (?) let → i úmrtí
     ukazuje na * asi 1761. Křty 1759 – XI/1760 jsme prošli – jiný Jakub tam není, takže v Přestavlkách 1759–1765
@@ -614,7 +623,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 odpoledne):** 188 osob, 350 zápisů, 79 svazků, deník ř. 1–140;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 večer):** 195 osob, 372 zápisů, 89 svazků, deník ř. 1–146;
   - **DigiArchiv 6. 12. (16:05–16:45):** asi 95 snímků za 40 min při 15–20 s mezi snímky bez chyby 429 – tempo
     držet, po takové dávce dát přestávku.
     FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
@@ -630,6 +639,11 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Marianna, dcery Martina Buchtela z Bohunic, ∞ 19. 10. a 2. 11. 1706 (Matěj Haudek, Matěj Mo(r)hauba ?) → ISSUE
     „Matěj Buchtel = Matěj Haudek?“. Dál: oddaní 1695–1701 (sn. ~505–531) pro Pavla/Matěje; křty Matěje Buchtela
     a Pavla Kadlece asi 1675–1685 (8097 od začátku, sn. ~17+); úmrtí Matěje Buchtela (zemřelí NOZ kn. 3, 1724–1751).
+  - **Kolo 146 (ř. 146):** 8097 oddaní sn. 496–531 (1694–1701) a křty sn. 115–211 (VI/1695 – I/1703) orientačně
+    podle „A R“; zobrazení při 15 % stačí na čtení poznámek a stahuje méně dlaždic. Nalezen sňatek Matěj Bodlák ×
+    Dorota Hladečková (?) 26. 1. 1695 (sn. 498) a křest Jana Bodláka IV/1696 (sn. 132). Vojtěch dál: **křty XII/1715
+    – 1723 (8097 od sn. 382)**; Hladečkové ve Smilovicích 1698–1702 (sn. 159, 162, 186, 201, 204) – Dorotini sourozenci;
+    oddaní před 1694 (sn. ~475–495) – sňatek Ondřeje Hladečka, Jana Bodláka; „Haudek – Kozak“ 1695 (sn. 502).
   - **Kolo 139 (ř. 140):** křty 8097 sn. 351–381 (1713 – XI/1715) orientačně – **Vojtěch Bodlák není** (asi 25 „?“
     v poznámkách, seznam v pracovni/k129_cteni_8098.md). Nalezeno: Veronika Kadlecová 9. 1. 1713 (sn. 351), Rozina
     Kadlecová 19. 2. 1715 (sn. 373), Marianna Buchtelová 29. 8. 1714 (sn. 369, matka Anna). Vojtěch dál: křty

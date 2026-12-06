@@ -340,3 +340,7 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
     skill by mohl v `portaly.md` u DigiArchivu zmínit čtení panelu `poznamky_b` přes JS a to, že u „?“ v poznámkách
     je výsledek jen orientační. Rejstřík ve hřbetu knihy (Dubné) číst po sloupcích ve 70 %; ve 36 % se „Lang“ a
     „Lišák“ nedají rozlišit.
+  - **Večer 6. 12. (kolo 146):** dalších asi 120 snímků (22:00–22:50) bez 429. Když se čtou jen poznámky uživatelů,
+    stačí otevírat snímek při zvětšení 15 % (`/<id>/<snímek>/2600/1333/15/0`) – stáhne se jen pár dlaždic, šetří to
+    archiv. Past: po spadlém spojení s rozšířením vrátilo čtení přes JS poznámky **předchozího** snímku (iframe se
+    ještě nepřenačetl) – vždy kontrolovat, že vybraný „Snímek N“ v rámečku odpovídá adrese, a čekat aspoň 6 s.
