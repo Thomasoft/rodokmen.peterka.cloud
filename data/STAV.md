@@ -623,7 +623,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 večer):** 195 osob, 372 zápisů, 89 svazků, deník ř. 1–146;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 večer):** 195 osob, 372 zápisů, 89 svazků, deník ř. 1–147;
   - **DigiArchiv 6. 12. (16:05–16:45):** asi 95 snímků za 40 min při 15–20 s mezi snímky bez chyby 429 – tempo
     držet, po takové dávce dát přestávku.
     FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
@@ -639,6 +639,12 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Marianna, dcery Martina Buchtela z Bohunic, ∞ 19. 10. a 2. 11. 1706 (Matěj Haudek, Matěj Mo(r)hauba ?) → ISSUE
     „Matěj Buchtel = Matěj Haudek?“. Dál: oddaní 1695–1701 (sn. ~505–531) pro Pavla/Matěje; křty Matěje Buchtela
     a Pavla Kadlece asi 1675–1685 (8097 od začátku, sn. ~17+); úmrtí Matěje Buchtela (zemřelí NOZ kn. 3, 1724–1751).
+  - **Martin Lišák (č. 312) – ř. 147, 6. 12. ve 23:15 přerušeno:** Hosín Z kn. 20 sn. 80 (Kateřina † I/1819)
+    znovu čteno v 70 % – ves dál nejistá („K(r)umanic / Komařic (?)“; Křenovice vyloučené, ř. 138). Matriku
+    Komařic se nepodařilo najít: fulltext DigiArchivu vrací hlavně knihy 20. století a **hledání s filtrem
+    datace vrátilo HTTP 503** → DigiArchiv zastaven brzdou, ten večer konec. Příště: farnost Komařice najít
+    v **Průzkumníkovi** (Sbírka matrik), fulltext s datací nepoužívat; Martinova dcera Kateřina (* asi 1817)
+    a jeho úmrtí 1816–1818 by měly být v téže farnosti.
   - **Kolo 146 (ř. 146):** 8097 oddaní sn. 496–531 (1694–1701) a křty sn. 115–211 (VI/1695 – I/1703) orientačně
     podle „A R“; zobrazení při 15 % stačí na čtení poznámek a stahuje méně dlaždic. Nalezen sňatek Matěj Bodlák ×
     Dorota Hladečková (?) 26. 1. 1695 (sn. 498) a křest Jana Bodláka IV/1696 (sn. 132). Vojtěch dál: **křty XII/1715

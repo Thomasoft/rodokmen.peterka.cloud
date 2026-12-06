@@ -344,3 +344,11 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
     stačí otevírat snímek při zvětšení 15 % (`/<id>/<snímek>/2600/1333/15/0`) – stáhne se jen pár dlaždic, šetří to
     archiv. Past: po spadlém spojení s rozšířením vrátilo čtení přes JS poznámky **předchozího** snímku (iframe se
     ještě nepřenačetl) – vždy kontrolovat, že vybraný „Snímek N“ v rámečku odpovídá adrese, a čekat aspoň 6 s.
+  - **6. 12. kolem 23:15:** hledání matrik podle obce přes horní pole „Hledání“ + ROZŠÍŘENÉ HLEDÁNÍ (TYP = matriční
+    knihy) vrací hlavně mladé knihy ze 20. století a hlášku „Váš dotaz je příliš obecný“. Po doplnění filtru
+    „Datace zemřelých“ (1817–1818) a kliknutí na HLEDAT zůstal rámeček prázdný (šedá stránka s ikonou chyby, iframe
+    přešel na cizí původ = chybová stránka Chromu) a hned nato se rozšíření Claude in Chrome na pár minut odpojilo.
+    Síťové požadavky pak ukázaly **HTTP 503 na `pages/search.php`** (hledání s `date_d_from/date_d_to`) – brzda
+    zastavena (`slusne.py zastav`), na DigiArchivu ten den konec. Předtím za den asi 310 snímků bez potíží, takže 503
+    spíš způsobil těžký dotaz fulltextu (filtr datace přes celý archiv) než počet snímků. Fulltext s filtrem datace
+    nepoužívat; farnost hledat Průzkumníkem (strom fondu Sbírka matrik) nebo podle id sousedních knih.
