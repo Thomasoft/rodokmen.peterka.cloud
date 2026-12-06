@@ -4,6 +4,14 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 138 (6. 12. podvečer) – svatby v Týně 1702–1707:**
+  - Hledal jsem svatby Pavla Kadlece s Alžbětou a Matěje Buchtela s Annou (rodiče Tomáše a Ludmily). **V Týně
+    nejsou.** Nejspíš se brali ve farnostech nevěst.
+  - **Zajímavá stopa:** na podzim 1706 se v Týně vdaly dvě dcery **Martina Buchtela z Bohunic**, obě za Matěje.
+    **Anna** si 19. 10. 1706 vzala Matěje Haudka a Marianna 2. 11. 1706 Matěje Mo(r)haubu (?). Ludmila,
+    dcera „Matěje Buchtela a Anny“, se narodila 16. 9. 1707, jedenáct měsíců po Annině svatbě. Je tedy možné,
+    že se Matěj Haudek přiženil na Buchtelův grunt a ves mu začala říkat Buchtel, stejně jako později Tomáši
+    Kadlecovi. Zatím je to jen hypotéza (zapsaná v nejasnostech).
 - **Kolo 137 (6. 12. odpoledne) – Martin Lišák v Křenovicích nezemřel:**
   - Prošel jsem knihu zemřelých Křenovic (fara Dubné) za roky 1815–1819 a k tomu rejstřík celé knihy 1784–1879.
     **Žádný Lišák tam není.** Martin tedy zemřel jinde. Zbývají Komařice nebo jiná ves na „K…ice“.
@@ -564,7 +572,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 odpoledne):** 188 osob, 347 zápisů, 79 svazků, deník ř. 1–138;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 odpoledne):** 188 osob, 347 zápisů, 79 svazků, deník ř. 1–139;
   - **DigiArchiv 6. 12. (16:05–16:45):** asi 95 snímků za 40 min při 15–20 s mezi snímky bez chyby 429 – tempo
     držet, po takové dávce dát přestávku.
     FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
@@ -575,6 +583,11 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     v NOZ kn. 2 najít oddíl oddaných (rodiče ženichů = další generace); **Vojtěch Bodlák – křest 1713–1715** (8097 od
     sn. 351, nebo 1695–1702); úmrtí Vojtěcha Bodláka 1751–1768 (NOZ kn. 4, zemřelí asi od sn. 182). Martin
     Lišák – Křenovice vyloučené (kolo 137, ř. 138), zbývají Komařice.
+  - **Kolo 138 (ř. 139):** oddaní NOZ Týn kn. 2 (8097, od sn. ~475; 532 = 1702, 544 = 1704, 554 = 1706, 563 = 1707)
+    orientačně podle „A R“ sn. 532–563 – sňatky Pavla Kadlece ani Matěje Buchtela nejsou. Stopa sn. 559: Anna a
+    Marianna, dcery Martina Buchtela z Bohunic, ∞ 19. 10. a 2. 11. 1706 (Matěj Haudek, Matěj Mo(r)hauba ?) → ISSUE
+    „Matěj Buchtel = Matěj Haudek?“. Dál: oddaní 1695–1701 (sn. ~505–531) pro Pavla/Matěje; křty Matěje Buchtela
+    a Pavla Kadlece asi 1675–1685 (8097 od začátku, sn. ~17+); úmrtí Matěje Buchtela (zemřelí NOZ kn. 3, 1724–1751).
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 135 (ř. 136):** NOZ Týn kn. 2 (**id 8097**, 1685–1723, orientace
     v popisu svazku; poznámky „A R“ s příjmeními otců = rychlé vodítko) – **orientačně sn. 293–350 (IV/1708 – XII/1712)**.
     Tomáš Kadlec ani Ludmila nenalezeni. Nalezeni sourozenci: Johana Kadlecová 6. 4. 1710 (sn. 319, matka Alžběta →

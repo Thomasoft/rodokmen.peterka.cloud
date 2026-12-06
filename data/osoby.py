@@ -1401,7 +1401,9 @@ P = {
                     "6. 4. 1710 dal v Týně pokřtít dceru Johanu, matka Alžběta (NOZ Týn kn. 2, sn. 319: „Z Bohonic … "
                     "Infans Joanna. Parens Pawel Kadlec. Mater Alžbieta“). Dřív s Alžbětou křtil Mariannu 8. 12. 1705 "
                     "(sn. 252) a Tomáše 9. 12. 1707 (sn. 286). Žádné jeho dítě v letech 1703 – XI/1705 (podle poznámek "
-                    "na snímcích) – Marianna byla nejspíš první, svatba tedy asi 1704–1705."),
+                    "na snímcích) – Marianna byla nejspíš první, svatba tedy asi 1704–1705. V týnských oddaných "
+                    "1702 – VII/1707 ale Pavel Kadlec není (orientačně, sn. 532–563) – nejspíš se ženil ve farnosti "
+                    "nevěsty."),
     1473: dict(n="Alžběta", y="", st="doc",
                f=["manželka Pavla Kadlece z Bohunic u Týna nad Vltavou (1705–1710)",
                   "děti: Marianna (* 8. 12. 1705), Tomáš (* 9. 12. 1707), Johana (* 6. 4. 1710), vše Bohunice"],
@@ -1409,7 +1411,8 @@ P = {
                note="Matka Tomáše Kadlece (č. 736) – jeho křest 9. 12. 1707 v Týně (NOZ Týn kn. 2, sn. 286: „Parens "
                     "Pawel Kadlez. Mater Alžbieta“, z Bohunic). Jako matka stojí i u Marianny 8. 12. 1705 (sn. 252) "
                     "a Johany 6. 4. 1710 (sn. 319). Rodné příjmení neznáme – sňatek s Pavlem byl nejspíš kolem "
-                    "1704–1705; v týnských oddaných ho zatím nikdo nehledal."),
+                    "1704–1705, ale v týnských oddaných 1702 – VII/1707 není (orientačně podle poznámek na snímcích, "
+                    "sn. 532–563) – nejspíš se brali ve farnosti nevěsty."),
     1474: dict(n="Matěj Buchtel", y="", st="doc",
                f=["z Bohunic u Týna nad Vltavou (Buchtelův grunt; křty dětí 1707–1711)",
                   "manželka Anna (1707 a 1711; v IX/1709 zapsána Alžběta)",
@@ -1426,7 +1429,11 @@ P = {
                     "pokřtít Uršulu 22. 9. (?) 1709 (sn. 312, „Parens Mateg Buchtel. Mater Alžbieta“) a Tomáše "
                     "Františka 15. 12. 1711 (sn. 337, „Parens Matieg Buchtele. Mater Anna“). Ludmilin vlastní křest "
                     "16. 9. 1707 (sn. 282) uvádí matku Annu – „Alžběta“ u Uršuly je tedy nejspíš chyba písaře. Jiné "
-                    "Buchtelovo dítě v letech 1703–1706 (podle poznámek na snímcích) není, Ludmila byla nejspíš první."),
+                    "Buchtelovo dítě v letech 1703–1706 (podle poznámek na snímcích) není, Ludmila byla nejspíš první. "
+                    "Sňatek Matěje Buchtela v týnských oddaných 1702 – VII/1707 není (orientačně, sn. 532–563). Stopa: "
+                    "na podzim 1706 se vdaly dvě dcery Martina Buchtela z Bohunic – Anna (19. 10., za Matěje Haudka) a "
+                    "Marianna (2. 11., za Matěje Mo(r)haubu ?) (sn. 559); Martin mohl být Matějův otec, nebo se Matěj "
+                    "Haudek na grunt přiženil (viz nejasnosti)."),
     1475: dict(n="Anna", y="", st="doc",
                f=["manželka Matěje Buchtela z Bohunic u Týna nad Vltavou (1707 a 1711)",
                   "děti: Ludmila (* 16. 9. 1707), Tomáš František (* 15. 12. 1711), nejspíš i Uršula (* 22. 9. (?) "
@@ -1435,7 +1442,8 @@ P = {
                note="Matka Ludmily Buchtelové (č. 737) – její křest 16. 9. 1707 v Týně (NOZ Týn kn. 2, sn. 282: „Z "
                     "Bohonic … Infans Lydmilla. Parens Mateg Buchtele. Mater Anna“). Jako matka stojí i u syna Tomáše "
                     "Františka 15. 12. 1711 (sn. 337). U dcery Uršuly 22. 9. (?) 1709 je matka zapsána jako Alžběta "
-                    "(sn. 312) – nejspíš omyl písaře. Rodné příjmení neznáme."),
+                    "(sn. 312) – nejspíš omyl písaře. Rodné příjmení neznáme – možná je to Anna, dcera Martina Buchtela "
+                    "z Bohunic, která se 19. 10. 1706 vdala za Matěje Haudka (sn. 559; viz nejasnosti)."),
     1476: dict(n="Matěj Bodlák", y="", st="prob",
                f=["ze Smilovic u Týna nad Vltavou", "manželka Dorota (1711)", "syn Vít * 5. 6. 1711 Smilovice",
                   "† před 18. 10. 1735 (sňatek syna: „defuncti Mathiae Bodlák“)"],
@@ -3199,6 +3207,15 @@ ISSUES = [
      "křtech XII/1733 – V/1751 (NOZ Týn kn. 3 a 4) není – ani jako dcera Buchtela, ani Kadlece; mohla být pokřtěna "
      "jinde. Potvrdit by šlo úmrtím Tomáše nebo Ludmily (zemřelí NOZ Týn kn. 4 asi od sn. 182, od 1769 Z Týn), "
      "případně pozemkovou knihou Bohunic (kdo měl Buchtelův grunt)."),
+    ("Byl Matěj Buchtel (č. 1474) ve skutečnosti přiženěný Matěj Haudek?",
+     "Stopa z týnských oddaných (NOZ Týn kn. 2, id 8097, sn. 559): 19. 10. 1706 se oženil Matěj, syn Matěje Haudka "
+     "z Hroznějovic (?), s Annou, dcerou Martina Buchtela z Bohunic; 2. 11. 1706 Matěj, syn Václava Mo(r)hauby (?) "
+     "ze Zahájí (?), s Mariannou, dcerou téhož Martina Buchtela. Ludmila, dcera „Matěje Buchtela a Anny“, se narodila "
+     "16. 9. 1707 – jedenáct měsíců po první svatbě – a jiný sňatek Matěje Buchtela v Týně 1702 – VII/1707 není "
+     "(orientačně podle poznámek na snímcích). Je tedy možné, že se Matěj Haudek přiženil na Buchtelův grunt a říkali "
+     "mu podle něj Buchtel (jako později Tomáši Kadlecovi). Zatím jen hypotéza: Matěj může být i syn Martina Buchtela, "
+     "který se oženil jinde. Potvrdit by šlo úmrtím Matěje nebo Anny (např. „Haudek alias Buchtel“) nebo křtem "
+     "Matěje Haudka v Hroznějovicích (?)."),
 ]
 
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):
