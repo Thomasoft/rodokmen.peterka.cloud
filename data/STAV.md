@@ -4,6 +4,12 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 139 (6. 12. podvečer) – další sourozenci, Vojtěch Bodlák stále chybí:**
+  - Prošel jsem křty v Týně 1713–1715. **Vojtěch Bodlák mezi nimi není.** V letech 1703–1715 tedy pokřtěn
+    nebyl, zbývají roky 1695–1702 nebo jiná farnost.
+  - Noví sourozenci předků: Tomášovy sestry **Veronika (9. 1. 1713)** a **Rozina (19. 2. 1715)** Kadlecovy
+    a Ludmilina sestra **Marianna Buchtelová (29. 8. 1714)**. Matkou Marianny je opět Anna.
+  - DigiArchiv dnes zvládl asi 185 snímků za 1,5 hodiny bez jediné chyby.
 - **Kolo 138 (6. 12. podvečer) – svatby v Týně 1702–1707:**
   - Hledal jsem svatby Pavla Kadlece s Alžbětou a Matěje Buchtela s Annou (rodiče Tomáše a Ludmily). **V Týně
     nejsou.** Nejspíš se brali ve farnostech nevěst.
@@ -572,7 +578,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 odpoledne):** 188 osob, 347 zápisů, 79 svazků, deník ř. 1–139;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 odpoledne):** 188 osob, 350 zápisů, 79 svazků, deník ř. 1–140;
   - **DigiArchiv 6. 12. (16:05–16:45):** asi 95 snímků za 40 min při 15–20 s mezi snímky bez chyby 429 – tempo
     držet, po takové dávce dát přestávku.
     FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
@@ -588,6 +594,11 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Marianna, dcery Martina Buchtela z Bohunic, ∞ 19. 10. a 2. 11. 1706 (Matěj Haudek, Matěj Mo(r)hauba ?) → ISSUE
     „Matěj Buchtel = Matěj Haudek?“. Dál: oddaní 1695–1701 (sn. ~505–531) pro Pavla/Matěje; křty Matěje Buchtela
     a Pavla Kadlece asi 1675–1685 (8097 od začátku, sn. ~17+); úmrtí Matěje Buchtela (zemřelí NOZ kn. 3, 1724–1751).
+  - **Kolo 139 (ř. 140):** křty 8097 sn. 351–381 (1713 – XI/1715) orientačně – **Vojtěch Bodlák není** (asi 25 „?“
+    v poznámkách, seznam v pracovni/k129_cteni_8098.md). Nalezeno: Veronika Kadlecová 9. 1. 1713 (sn. 351), Rozina
+    Kadlecová 19. 2. 1715 (sn. 373), Marianna Buchtelová 29. 8. 1714 (sn. 369, matka Anna). Vojtěch dál: křty
+    1695–1702 (8097 asi sn. 140–211) nebo jeho úmrtí 1751–1768 (NOZ kn. 4 = 8099, zemřelí – bez rejstříku a bez
+    poznámek, kde začínají, nejasné: sn. 190 jsou ještě křty 1751–1752).
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 135 (ř. 136):** NOZ Týn kn. 2 (**id 8097**, 1685–1723, orientace
     v popisu svazku; poznámky „A R“ s příjmeními otců = rychlé vodítko) – **orientačně sn. 293–350 (IV/1708 – XII/1712)**.
     Tomáš Kadlec ani Ludmila nenalezeni. Nalezeni sourozenci: Johana Kadlecová 6. 4. 1710 (sn. 319, matka Alžběta →

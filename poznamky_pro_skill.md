@@ -334,3 +334,9 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
     „naprázdno“ vypadá jako zaseknutý archiv – po každém kliknutí kontrolovat číslo snímku v roletce
     (`select.selectedOptions[0].text`). Adresa `/<id>/<snímek>/<x>/<y>/<zoom>/0` otevře snímek rovnou přiblížený
     (46 % = obě strany čitelně pro hrubé čtení, 70 % = jeden zápis).
+  - **Ověřeno 6. 12. 2026 (kola 137–139):** totéž tempo vydrželo celkem asi 185 snímků za 1,5 h (16:05–17:35),
+    tentokrát i s přechody přes adresu (`navigate` na `/<id>/<snímek>`, dva kroky `wait` 10 + 6–7 s). Poznámky
+    uživatelů DigiArchivu fungují jako náhradní rejstřík i u oddaných (dvojice „ženich–nevěsta“ po stranách) –
+    skill by mohl v `portaly.md` u DigiArchivu zmínit čtení panelu `poznamky_b` přes JS a to, že u „?“ v poznámkách
+    je výsledek jen orientační. Rejstřík ve hřbetu knihy (Dubné) číst po sloupcích ve 70 %; ve 36 % se „Lang“ a
+    „Lišák“ nedají rozlišit.
