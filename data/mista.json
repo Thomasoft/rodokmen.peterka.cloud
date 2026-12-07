@@ -439,5 +439,12 @@
   "lat": 49.251,
   "lon": 14.4204,
   "osm": "Koloděje, Týn nad Vltavou, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Netěchovice": {
+  "re": "Netěc",
+  "dotaz": "Netěchovice, Česko",
+  "lat": 49.2511,
+  "lon": 14.4453,
+  "osm": "Netěchovice, Týn nad Vltavou, okres České Budějovice, Jihočeský kraj, Česko"
  }
 }

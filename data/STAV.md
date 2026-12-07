@@ -4,6 +4,12 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 161 (7. 12. odpoledne) – Žemličkovi z Netěchovic a nový předek Václav Hajný z Nuzic:**
+  - Nalezen **křest Barbory Žemličkové 14. 6. 1800 v Netěchovicích čp. 20** – starší sestry Rozálie. Otec František
+    Žemlička, chalupník, matka **Kateřina, dcera zemřelého Václava Hajného z Nuzic** (ves u Týna, odtud „z Nůzů“ 1838).
+    Nový předek **Václav Hajný (č. 326)**. Netěchovice jsou nově na mapě.
+  - Rozálie sama v Netěchovicích 1794–1812 pokřtěná není – rodina se po roce 1800 asi stěhovala. Kmotři Barbory byli
+    „z Malé Zaubravy“ (?) – možná tatáž ves jako Rozáliino „z Labrova“ (snad Doubrava u Týna).
 - **Kolo 160 (7. 12. odpoledne) – Boudovi: bratr Antonín a stopa do Netěchovic:**
   - Nalezen **křest Antonína Boudy 11. 8. 1834** v Kníně čp. 24 – další Tomášův starší bratr. Zápis zřetelně píše
     Václavovu matku **Anna rozená Černá z Týna** a u Rozáliiny matky poprvé obec: **Kateřina Hajná z Netěchovic (?)**.
@@ -728,7 +734,10 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Kateřina Hajná „z Netěchowitz“ (?); Týn O kn. 23 Netěchovice (8118 sn. 54–55, 1793–1806) s dokladem – sňatek
     Žemlička × Hajná není, ale Žemličkové tam žili (František, chalupník čp. 12, dcera Rozálie * asi 1776). Dál:
     **Týn N kn. 6/7 (8101/8102) oddíl Netěchovice** – křest naší Rozálie asi 1805–1813; Týn O kn. 24 (8119, 1807–1817)
-    Netěchovice; najít „Zabrov“; úmrtí Františka Žemličky st. Původní tipy z kola 157: před 1794 (N kn. 5), **sňatek** v sousedních
+    Netěchovice; najít „Zabrov“; úmrtí Františka Žemličky st. **Kolo 161 (ř. 161):** Netěchovice N 1794–1812 (8101 sn.
+    173–182, 8102 sn. 158–169) – Rozálie není, ale křest sestry Barbory 14. 6. 1800 (čp. 20) → Kateřina = dcera † Václava
+    Hajného z Nuzic (č. 326). Dál: **fara a knihy Nuzic** (sňatek Žemlička × Hajná asi 1799, Hajní), ves „Zaubrava/Labrov“
+    (Doubrava u Týna ?) a její fara – Rozáliin křest asi 1801–1813. Původní tipy z kola 157: před 1794 (N kn. 5), **sňatek** v sousedních
     farách (Hosín, Bílá Hůrka, Temelín, Hluboká), **Václavův křest** ve faře Týn (matka „z Teyna“), úmrtí Františka
     Žemličky st. (Týn Z kn. 31/32 = 8126/8127). Týn N kn. 9 (8104): Koloděje fol. 243–255 = sn. ~247–257, rejstřík
     na konci (sn. 393–395); stopa 24. 11. 1823 Koloděje čp. 61 Jan František Xaver Žemlička (sn. 249).

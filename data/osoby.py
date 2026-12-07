@@ -1076,7 +1076,7 @@ P = {
                   "z Týna, takže první tip je fara Týn nad Vltavou."),
     81: dict(n="Rosalie Žemličková", y="", st="doc",
              f=["z Kaladdy (1831) / Kaludy (1838) čp. 13 – nejspíš Koloděje nad Lužnicí (?), fara Týn nad Vltavou",
-                "z Labrova (?) (1877) – možná Zabrov = Vesce u Týna (?)",
+                "z Labrova (?) (1877) – možná Doubrava u Týna (?)",
                 "dcera Františka Žemličky, chalupníka (1831) / domkáře (1838), a Kateřiny rozené Hajné"],
              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834"],
              note="Matka Tomáše Boudy (č. 40); podle křtu dcery Kateřiny 1831, syna Tomáše 1838 a vnuka Josefa "
@@ -1090,8 +1090,10 @@ P = {
                   "25. 10. 1831 se v Kolodějích vdávala jiná Rozálie Žemličková, 21letá dcera † Jakuba z čp. 10, "
                   "za Jakuba Kohouta (Týn O kn. 25, DigiArchiv 8120 sn. 170) – to není ona, naše Rozálie "
                   "měla s Václavem Boudou dceru už 10. 10. 1831. Křest syna Antonína 1834 uvádí její matku "
-                  "„z Netěchowitz“ (?) – v Netěchovicích u Týna žili kolem roku 1800 Žemličkové (chalupník "
-                  "František v čp. 12), takže tam je další tip na její křest."),
+                  "„z Netěchowitz“ (?) – a opravdu: 14. 6. 1800 se jejím rodičům v Netěchovicích čp. 20 narodila "
+                  "dcera Barbora, Rozáliina starší sestra (Týn N kn. 6, 8101 sn. 178). Rozálie sama tam v letech "
+                  "1794–1812 pokřtěná není. „Z Labrova“ (1877) a „z Zabrowa“ (1817) by mohla být ves, odkud byli "
+                  "kmotři Barbory 1800 („z malý Zaubrawy“ ?) – snad Doubrava u Týna; ověřit."),
     82: dict(n="Jan Marhoun", y="", st="doc",
              f=["obecní sluha (?) v Kočíně čp. 21 (1846, 1848)",
                 "nájemník v Kočíně čp. 18 (1877)", "postavení: chudší – nájemník, bez vlastního domu",
@@ -1169,40 +1171,41 @@ P = {
                    "příjmení je tam ale psané nezvykle („W…bůrky“ ?), ona jako rozená Šimanová (?) z Dyhořic (?), "
                    "panství Týn (?), a v témž domě žil i Matěj Blaha († 1825, 64 let). Ztotožnění je proto nejisté."),
     162: dict(n="František Žemlička", y="", st="doc",
-              f=["chalupník (1831, 1834), domkář (1838) v Kaladdy / Kaladay / Kaludy čp. 13 – nejspíš Koloděje nad Lužnicí (?)",
-                 "postavení: chudší – domkář", "× Kateřina Hajná"],
-              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834"],
-              note="Otec Rozálie Žemličkové (č. 81); podle křtu vnučky Kateřiny Boudové 1831 („dcera Frantiska "
-                   "Žemličky, chalupnjka z Kaladdy“) a vnuka Tomáše 1838 („domkáře z Kaludy N. 13“). V Kolodějích "
-                   "nad Lužnicí žili kolem roku 1800 Žemličkové Jakub (podruh, čp. 29), Jan (chalupník, čp. 18) "
-                   "a Josef (podruh, čp. 25), v letech 1793–1797 tam byl rychtářem Jan Žemlička a kolem 1815 žili "
-                   "chalupník Jakub (syn Jana), šafář Josef a chalupnice Anna Žemličková. František jako otec "
-                   "v kolodějské kapitole křtů 1794–1819 není a sňatek s Kateřinou Hajnou není v Kolodějích "
-                   "1793–1806 – rodina zřejmě přišla odjinud (Rozáliino „z Labrova“ ?). "
-                   "24. 11. 1823 se v Kolodějích čp. 61 narodil Jan František Xaver Žemlička, syn Františka "
-                   "Žemličky, zednického tovaryše, syna † Františka, chalupníka z Dvor… (?), a Kateřiny Lhotákové (?) "
-                   "z Velk… (?) (Týn N kn. 9, fol. 245, DigiArchiv 8104 sn. 249; přečteno ve zvětšení 150 %) – "
-                   "matka se tu jmenuje jinak než Kateřina Hajná, jde tedy nejspíš o jinou rodinu Žemličků. "
-                   "Silnější stopa vede do Netěchovic u Týna, odkud byla podle křtu vnuka 1834 jeho žena: "
-                   "26. 11. 1805 se tam vdávala Rozálie, 29letá dcera Františka Žemličky, chalupníka z Netěchovic "
-                   "čp. 12 (Týn O kn. 23, DigiArchiv 8118 sn. 55) – o generaci starší jmenovkyně naší Rozálie; "
-                   "v Netěchovicích žili 1796–1798 i sedlák Václav a chalupník Josef Žemlička (sn. 54). "
-                   "Náš František může být syn (nebo tentýž muž ve druhém manželství) toho netěchovického "
-                   "Františka – neověřeno. Sňatek s Kateřinou Hajnou v Netěchovicích 1793–1806 není."),
-    163: dict(n="Kateřina Hajná (?)", y="", st="doc",
-              f=["z Netěchovic (?) (1834) / z Nůzů (?) čp. 7, panství Protivín (?) (1838) – obě nejspíš vsi u Týna nad Vltavou",
-                 "× František Žemlička, domkář"],
-              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834"],
-              note="Matka Rozálie Žemličkové (č. 81), žena Františka Žemličky (č. 162); podle křtu vnučky Kateřiny "
-                   "1831 („M. Kateřiny rozš. Hayne“) a vnuka Tomáše 1838 („rozš. Hayny z Nůzů, panstwj Protiwjn N. 7“ ?). "
-                   "Příjmení Hajná potvrzují tři zápisy. Křest vnuka Antonína 1834 ji uvádí „rozš. Hayne "
-                   "z Netěchowitz“ (?) – Netěchovice jsou ves u Týna nad Vltavou; „z Nůzů“ z roku 1838 může být "
-                   "Nuzice, dnes také část Týna nad Vltavou (panství Protivín je tam čtené nejistě). Obě čtení tak "
-                   "ukazují do okolí Týna – tam hledat její křest a sňatek s Františkem Žemličkou. Stopa: "
-                   "kolem roku 1796 se v Netěchovicích vdávala Rozálie, dcera † Martina … (Bureše ?), „hajného "
-                   "w Netěchowic“ (Týn O kn. 23, DigiArchiv 8118 sn. 54) – v Netěchovicích tedy byl hajný "
-                   "(hlídač panského lesa); „Hajná“ může být skutečné příjmení, ale i přezdívka podle otcova "
-                   "povolání. Neověřeno."),
+              f=["chalupník v Netěchovicích čp. 20 (1800)",
+                 "chalupník (1831, 1834), domkář (1838) v Kaladdy / Kaladay / Kaludy čp. 13 – nejspíš Koloděje nad Lužnicí (?)",
+                 "postavení: chudší – domkář", "× Kateřina Hajná (z Nuzic)",
+                 "děti: Barbora (* 14. 6. 1800 Netěchovice), Rozálie"],
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834", "tyn_krest_barbora_zemlickova_1800"],
+              note="Otec Rozálie Žemličkové (č. 81); podle křtů jejích dětí v Kníně 1831, 1834 a 1838 („Frantiska "
+                   "Žemličky, chalupnjka z Kaladdy“, „domkáře z Kaludy N. 13“). Nejstarší doklad: 14. 6. 1800 mu "
+                   "s Kateřinou, dcerou † Václava Hajného z Nuzic, byla v Netěchovicích čp. 20 pokřtěna dcera "
+                   "Barbora (Týn N kn. 6, DigiArchiv 8101 sn. 178) – tehdy byl chalupník v Netěchovicích. "
+                   "Rozálie v netěchovické kapitole křtů 1794–1812 není (v letech 1794–1804 tam není ani jiné "
+                   "Františkovo dítě) a v kolodějské 1794–1819 František jako otec není – kde rodina žila mezi "
+                   "lety 1801 a 1831 a kde se Rozálie narodila, zatím nevím. "
+                   "Žemličkové žili kolem roku 1800 v Netěchovicích (chalupník František v čp. 12, jehož 29letá "
+                   "dcera Rozálie se vdávala 26. 11. 1805 – snad otec nebo příbuzný našeho Františka; sedlák Václav, "
+                   "chalupník Josef v čp. 4, Matěj) i v Kolodějích (rychtář Jan 1793–1797, Jakub, Josef, Anna). "
+                   "Sňatek s Kateřinou Hajnou není v Netěchovicích ani v Kolodějích 1793–1806 – byl nejspíš "
+                   "kolem 1799 v nevěstině obci Nuzice. Jan František Xaver Žemlička * 24. 11. 1823 v Kolodějích "
+                   "čp. 61 (syn zednického tovaryše Františka a Kateřiny Lhotákové (?), Týn N kn. 9, 8104 sn. 249) "
+                   "patří nejspíš k jiné rodině."),
+    163: dict(n="Kateřina Hajná", y="", st="doc",
+              f=["dcera † Václava Hajného z Nuzic u Týna nad Vltavou (1800)",
+                 "z Netěchovic (?) (1834) / z Nůzů (?) čp. 7, panství Protivín (?) (1838)",
+                 "× František Žemlička, chalupník, domkář"],
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834", "tyn_krest_barbora_zemlickova_1800"],
+              note="Matka Rozálie Žemličkové (č. 81), žena Františka Žemličky (č. 162). Křest dcery Barbory "
+                   "14. 6. 1800 v Netěchovicích ji zřetelně jmenuje „Katařina dcera po † Wáclawowi Haynym z Nužic“ "
+                   "(Týn N kn. 6, DigiArchiv 8101 sn. 178) – Nuzice jsou ves u Týna nad Vltavou, dnes jeho část; "
+                   "to vysvětluje „z Nůzů“ ve křtu vnuka Tomáše 1838. Příjmení Hajná potvrzují i křty vnoučat "
+                   "1831 a 1834 (1834 „z Netěchowitz“ – tam žila po svatbě)."),
+    326: dict(n="Václav Hajný", y="† před 1800", st="doc",
+              f=["z Nuzic u Týna nad Vltavou", "† před 14. 6. 1800"],
+              r=["tyn_krest_barbora_zemlickova_1800"],
+              note="Otec Kateřiny Hajné (č. 163); podle křtu vnučky Barbory Žemličkové 14. 6. 1800 v Netěchovicích "
+                   "(„dcera po † Wáclawowi Haynym z Nužic“). Tehdy už nežil. Jeho žena (matka Kateřiny) v zápisu "
+                   "uvedena není. Dál: křty a sňatky v Nuzicích (zjistit faru), úmrtí před 1800."),
     166: dict(n="Vavřinec Trnka", y="", st="doc",
               f=["podruh v Malém Záblatí čp. 37 (?) (1846)", "podruh v Dubném (?) čp. 7 (?) (1848)",
                  "postavení: chudší – podruh", "× Marie Anna … (?) z Malého Záblatí"],
@@ -3035,6 +3038,10 @@ SIDE = [
          t="Starší bratr Tomáše Boudy – narozen 11. 8. 1834 v Kníně čp. 24, pokřtěn druhý den; otec Václav Bouda, "
            "podruh, matka Rozálie rozená Žemličková. Kmotři Matěj Zimmer (?) a Johanna Stojtová (?) z Libějovic (?).",
          r=["krtenov_krest_antonin_bouda_1834"]),
+    dict(k=81, n="Barbora Žemličková (* 1800)",
+         t="Starší sestra Rozálie Žemličkové – narozena a pokřtěna 14. 6. 1800 v Netěchovicích čp. 20, dcera "
+           "Františka Žemličky, chalupníka, a Kateřiny, dcery † Václava Hajného z Nuzic.",
+         r=["tyn_krest_barbora_zemlickova_1800"]),
     dict(k=40, n="Jakub Bouda (1837)",
          t="Starší bratr Tomáše Boudy – podle rejstříku fary Křtěnov narozen 17. 7. 1837 v Kníně čp. 24, otec "
            "Václav Bouda (křest zatím nečten). Zemřel už 2. 8. 1837 na psotník (křeče kojenců), asi dva týdny starý.",
