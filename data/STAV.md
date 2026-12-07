@@ -4,6 +4,18 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 150 (7. 12. dopoledne) – Kadlecovi z Malešic: tři generace obecních sluhů:**
+  - **Svatba Jakuba Kadlece a Marie Souchové 25. 2. 1878 v Nákří** (O Nákří kn. 7, sn. 19): Jakub, sluha ze Zbudova
+    čp. 29, 39 let; Marie, kovářova dcera z Dívčic čp. 11, 32 let (* 2. 10. 1846). Otec Matouš byl tehdy „pastýř
+    z Malešic č. 17“ a už nežil.
+  - **Křest Jakuba 20. 7. 1839 v Malešicích čp. 17** (N Bílá Hůrka kn. 4, sn. 280; oddací zápis má 1838 → ISSUE).
+    Noví předci: **č. 168 Šimon Kadlec**, obecní sluha z Malešic, × **č. 169 Alžběta Kovářová (?)** z B…šlav (?);
+    **č. 170 Matěj Ouhleda**, podruh z Malešic čp. 10, × **č. 171 Anna Kmílová (?)**. Rodné příjmení Jakubovy matky
+    je teď jisté: **Marie Anna Ouhledová**. Obecními sluhy byli Šimon, Matouš i Jakub.
+  - Fara Bílá Hůrka (index NOZ kn. 10, id 2218, má záložku Rejstříky) zahrnuje i **Kočín a Malé Záblatí** – odtud
+    Marhounovi a Trnkovi (č. 82, 83).
+  - Vojtěch Bodlák (č. 738) v Týně kn. 2 až do konce křtů 1721 orientačně není. Ves Martina Lišáka čtena znovu:
+    „Kr(u)menic / Krumanic (?)“ – zatím neztotožněna.
 - **Kolo 146 (6. 12. večer) – svatba Bodláků 1695, další generace na Smilovicích:**
   - **Matěj Bodlák (č. 1476) se 26. 1. 1695 v Týně oženil s Dorotou, dcerou Ondřeje Hladečka (?) ze Smilovic.**
     Matěj byl „vlastní syn Jana Bodláka z Březnice (?)“ – do Smilovic se tedy přiženil. Noví předci (pravděpodobní):
@@ -623,7 +635,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 6. 12. 2026 večer):** 195 osob, 372 zápisů, 89 svazků, deník ř. 1–147;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 7. 12. 2026 dopoledne):** 202 osob, 379 zápisů, 92 svazků, deník ř. 1–150;
   - **DigiArchiv 6. 12. (16:05–16:45):** asi 95 snímků za 40 min při 15–20 s mezi snímky bez chyby 429 – tempo
     držet, po takové dávce dát přestávku.
     FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
@@ -639,16 +651,23 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Marianna, dcery Martina Buchtela z Bohunic, ∞ 19. 10. a 2. 11. 1706 (Matěj Haudek, Matěj Mo(r)hauba ?) → ISSUE
     „Matěj Buchtel = Matěj Haudek?“. Dál: oddaní 1695–1701 (sn. ~505–531) pro Pavla/Matěje; křty Matěje Buchtela
     a Pavla Kadlece asi 1675–1685 (8097 od začátku, sn. ~17+); úmrtí Matěje Buchtela (zemřelí NOZ kn. 3, 1724–1751).
-  - **Martin Lišák (č. 312) – ř. 147, 6. 12. ve 23:15 přerušeno:** Hosín Z kn. 20 sn. 80 (Kateřina † I/1819)
-    znovu čteno v 70 % – ves dál nejistá („K(r)umanic / Komařic (?)“; Křenovice vyloučené, ř. 138). Matriku
-    Komařic se nepodařilo najít: fulltext DigiArchivu vrací hlavně knihy 20. století a **hledání s filtrem
-    datace vrátilo HTTP 503** → DigiArchiv zastaven brzdou, ten večer konec. Příště: farnost Komařice najít
-    v **Průzkumníkovi** (Sbírka matrik), fulltext s datací nepoužívat; Martinova dcera Kateřina (* asi 1817)
-    a jeho úmrtí 1816–1818 by měly být v téže farnosti.
+  - **Kadlecovi z Malešic / Souchovi z Dívčic – kolo 150 (ř. 150):** Dál: **křest Marie Souchové 2. 10. 1846**
+    (Dívčice, Nákří N kn. 5 = id 5766, 1814–1859, 394 snímků; rejstřík 5771 narození S) → rodiče Václava Souchy
+    a Anny Lakynové (č. 172–175); **úmrtí Matouše Kadlece** (Malešice, asi 1840–1877, Bílá Hůrka Z – kniha zatím
+    nenalezena) kvůli věku a pak jeho křest (Malešice asi 1800–1815, N kn. 4 oddíl Malešice asi sn. 250–281);
+    **sňatek Jana Marhouna a Marie Trnkové** (č. 82, 83 – Kočín / Malé Záblatí, fara Bílá Hůrka). Kniha N kn. 4:
+    Malešice 1837–1842 = sn. 279–281, Malé Záblatí 1816–1817 = sn. 296–297, Radomilice 1837–1838 = sn. 340.
+  - **Martin Lišák (č. 312) – ř. 147 a 150:** ves ve křtech 1812, 1818 a úmrtí 1819 čtena 7. 12. ve zvětšení:
+    „Kr(u)menic / Kr(e)manic / Krumanic (?)“ bez dlouhého ž/ř → Křenovice ani Komařice to nejspíš nejsou;
+    „panství Krumlovské“ patří spíš k rodišti první ženy Marianny. Farnost Komařice v DigiArchivu (seznam K) není.
+    Ves zatím neztotožněna – zkusit seznam obcí panství Krumlov / Hluboká s „Kr…“; **fulltext DigiArchivu
+    s filtrem datace nepoužívat (HTTP 503, 6. 12.).**
   - **Kolo 146 (ř. 146):** 8097 oddaní sn. 496–531 (1694–1701) a křty sn. 115–211 (VI/1695 – I/1703) orientačně
     podle „A R“; zobrazení při 15 % stačí na čtení poznámek a stahuje méně dlaždic. Nalezen sňatek Matěj Bodlák ×
-    Dorota Hladečková (?) 26. 1. 1695 (sn. 498) a křest Jana Bodláka IV/1696 (sn. 132). Vojtěch dál: **křty XII/1715
-    – 1723 (8097 od sn. 382)**; Hladečkové ve Smilovicích 1698–1702 (sn. 159, 162, 186, 201, 204) – Dorotini sourozenci;
+    Dorota Hladečková (?) 26. 1. 1695 (sn. 498) a křest Jana Bodláka IV/1696 (sn. 132). Vojtěch: **křty XII/1715
+    – 1721 (sn. 382–460, konec křtů v kn. 2) prošlé 7. 12. orientačně (ř. 150) – není**; zbývají jen zápisy s „?“
+    (seznam v pracovni/k129_cteni_8098.md), křty 1722–1723 (za sn. 460 nejsou, NOZ kn. 3 = 8098 začíná 1724) a jeho úmrtí 1751–1768 (NOZ kn. 4)
+    kvůli věku; Hladečkové ve Smilovicích 1698–1702 (sn. 159, 162, 186, 201, 204) – Dorotini sourozenci;
     oddaní před 1694 (sn. ~475–495) – sňatek Ondřeje Hladečka, Jana Bodláka; „Haudek – Kozak“ 1695 (sn. 502).
   - **Kolo 139 (ř. 140):** křty 8097 sn. 351–381 (1713 – XI/1715) orientačně – **Vojtěch Bodlák není** (asi 25 „?“
     v poznámkách, seznam v pracovni/k129_cteni_8098.md). Nalezeno: Veronika Kadlecová 9. 1. 1713 (sn. 351), Rozina

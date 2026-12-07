@@ -596,7 +596,7 @@ P = {
               f=["podruh v Hrdějovicích (1800)", "postavení: chudší – podruh, bez vlastního domu",
                  "1. žena Marianna † 11. 10. 1806 Hrdějovice, 69 let",
                  "× 7. 7. 1807 Hosín, Marianna Zoubková, dcera † Václava Zoubka, podruha z Hrdějovic čp. 7; ženich vdovec (2. sňatek), podruh v Hrdějovicích čp. 21",
-                 "podruh z Křenovic (?), Krumlovské panství (1812)",
+                 "podruh z Krumenic (?) (1812; ves nejistá)",
                  "† asi 1816–1818, ne v Hrdějovicích ani v Křenovicích – 20. 1. 1819 „† Martin Lišák, bývalý podruh ze vsi K…ic (?)“"],
               r=["hosin_krest_vaclav_lisak_1812", "hosin_krest_katerina_lisakova_1815", "hosin_krest_matej_lisak_1800",
                  "hosin_snatek_martin_lisak_marianna_zoubkova_1807", "hosin_umrti_marianna_lisakova_1806",
@@ -612,7 +612,12 @@ P = {
                    "1807–1824 ho nemá). Původ: ve křtech vnoučat 1812 a 1815 „podruh z Křenovic (?), panství "
                    "Krumlovské“, 1819 ves čteme dřív Komařic (?) či Krumanic (?), při novém čtení také Křenovic (?). "
                    "V Křenovicích (fara Dubné) ale Lišákové nejsou ani v knize narozených 1784–1819, ani v knize "
-                   "zemřelých 1784–1879 (zápisy 1815–1819 i rejstřík, prošlo 6. 12. 2026) – Martin tedy zemřel jinde."),
+                   "zemřelých 1784–1879 (zápisy 1815–1819 i rejstřík, prošlo 6. 12. 2026) – Martin tedy zemřel jinde. "
+                   "Nové čtení 7. 12. 2026 ve zvětšení: křest 1812 „Martina Lišáka, podruha z Kr-umenic (?)“, křest 1818 "
+                   "„bývalého podruha ze vsi Kr(e)ma-nic (?)“, úmrtí 1819 „ze vsi Krumanic (?)“ – slovo nemá dlouhé "
+                   "ž/ř, takže Křenovice ani Komařice to nejspíš nejsou; ves s takovým jménem jsme zatím nenašli. "
+                   "„Panství Krumlovské“ v obou křtech patří spíš k rodišti jeho první ženy Marianny (1818 „rozené ze "
+                   "vsi Svinin (?), Krumlovského panství“)."),
     313: dict(n="Marianna Pandlová (?)", y="asi 1737–1806", st="doc",
               f=["* asi 1737 (při úmrtí 1806 69 let) – ztotožnění s úmrtím pravděpodobné", "ze Svin… (?), Krumlovské panství",
                  "† 11. 10. 1806 Hrdějovice čp. 30 (?), 69 let, příčina: krvotok (krvácení) – „Marianna, manželka Martina Lišáka, podruha z Hrdějic“"],
@@ -966,18 +971,31 @@ P = {
                 "1905 kmotra vnuka Tomáše", "gramotnost: křížky – 1905 jako kmotra vnuka Tomáše; psát neuměla, podepsala se křížky"],
              r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
              note="Babička pradědečka Tomáše Boudy; v matrikách „Kateřina rozená Marhoun z Kočína č. 18“."),
-    42: dict(n="Jakub Kadlec", y="", st="doc",
-             f=["sluha ve Zbudově čp. 29 (1879, 1881, 1883), obecní sluha (1905)", "postavení: chudší – obecní sluha",
-                "syn † Matouše Kadlece, sluhy z Malešic čp. 17, a † Marie Ouhledové (?) z Malešic čp. 10",
+    42: dict(n="Jakub Kadlec", y="* 1839", st="doc",
+             f=["* 20. 7. 1839 Malešice čp. 17 (fara Bílá Hůrka)", "pokřtěn týž den",
+                "× 25. 2. 1878 Nákří, Marie Souchová",
+                "sluha ve Zbudově čp. 29 (1878, 1879, 1881, 1883), obecní sluha (1905)", "postavení: chudší – obecní sluha",
+                "syn Matouše Kadlece, obecního sluhy (1839) a pastýře (1878) v Malešicích čp. 17, a Marie Anny "
+                "Ouhledové z Malešic čp. 10",
                 "děti: Marie (* 1879), Jakub (* 1881), Anna (* 1883)"],
-             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883",
+             r=["bila_hurka_krest_jakub_kadlec_1839", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883",
                 "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
-             note="Otec Marie Kadlecové (č. 21); podle křtů dětí 1879–1883 a sňatku dcery 1905 („obecního slouhy“). "
-                  "Pocházel z Malešic (okres Týn nad Vltavou), kde byl sluhou i jeho otec Matouš – obecní služba "
-                  "se v rodině dědila. V době křtů dětí už byli oba jeho rodiče po smrti."),
-    43: dict(n="Marie Souchová", y="", st="doc",
-             f=["z Dívčic čp. 10", "dcera Václava Souchy, kováře v Dívčicích čp. 10, a Anny Lakynové (?) z Radomilic"],
-             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883",
+             note="Otec Marie Kadlecové (č. 21). Narodil se 20. 7. 1839 v Malešicích čp. 17 (fara Bílá Hůrka) v rodině "
+                  "obecního sluhy – obecními sluhy v Malešicích byli jeho otec Matouš i dědeček Šimon a později jím "
+                  "byl i on ve Zbudově, takže služba obci se v rodině držela tři generace. Oženil se až v 38 letech: "
+                  "25. 2. 1878 si v Nákří vzal o sedm let mladší Marii Souchovou, kovářovu dceru z Dívčic; v oddacím "
+                  "zápisu je jako rok narození uveden 1838 a věk 39 let, farní matrika Bílé Hůrky i její rejstřík ho "
+                  "ale mají pod rokem 1839. Ke křtu je připsáno, že si jeho křestní list v letech 1940, 1942 a 1944 "
+                  "vyžádali znovu – nejspíš potomci, kteří za protektorátu dokládali svůj původ. V době sňatku i křtů "
+                  "dětí už byli oba jeho rodiče po smrti."),
+    43: dict(n="Marie Souchová", y="* 1846", st="doc",
+             f=["* 2. 10. 1846 (podle oddacího zápisu 1878; křest zatím nehledán)",
+                "× 25. 2. 1878 Nákří, Jakub Kadlec",
+                "z Dívčic čp. 11 (1878), čp. 10 (1879–1883)",
+                "dcera Václava Souchy, kováře v Dívčicích, a Anny Lakynové (?) z Radomilic"],
+             r=["nakri_snatek_jakub_kadlec_marie_souchova_1878",
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883",
                 "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
              note="Matka Marie Kadlecové (č. 21); v matrikách „Marie rozená Soucha z Dívčic č. 10“. Byla dcerou "
                   "kováře – kovárna v Dívčicích čp. 10 (podle křtů jejích dětí 1879–1883)."),
@@ -1044,27 +1062,59 @@ P = {
              f=["z Malého Zablatí"], r=["krtenov_krest_josef_bouda_1877"],
              note="Matka Kateřiny Marhounové (č. 41); podle křtu vnuka Josefa 1877 („Marie rozená Trnková "
                   "z Malého Zablatí“)."),
-    84: dict(n="Matouš Kadlec", y="† před 1879", st="doc",
-             f=["sluha v Malešicích čp. 17 (okres Týn nad Vltavou)", "postavení: chudší – sluha",
-                "† před 15. 12. 1879 (křest vnučky Marie)"],
-             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
-             note="Otec Jakuba Kadlece (č. 42); podle křtů vnoučat ve Zbudově 1879–1883 („syn † Matouše Kadlece, "
-                  "slouhy z Malešic č. 17“). Sluhou byl později i syn Jakub ve Zbudově."),
-    85: dict(n="Marie Ouhledá (?)", y="† před 1879", st="doc",
-             f=["z Malešic čp. 10", "† před 15. 12. 1879 (křest vnučky Marie)"],
-             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
-             note="Matka Jakuba Kadlece (č. 42), žena Matouše Kadlece (č. 84); podle křtů vnoučat 1879–1883. Rodné "
-                  "příjmení je ve všech třech zápisech špatně čitelné („Ouhledá“ ?)."),
+    84: dict(n="Matouš Kadlec", y="† před 1878", st="doc",
+             f=["obecní sluha v Malešicích čp. 17 (1839), pastýř (1878), sluha (1879)", "postavení: chudší – obecní sluha",
+                "syn † Šimona Kadlece, obecního sluhy z Malešic, a Alžběty Kovářové (?) z B…šlav (?)",
+                "× Marie Anna Ouhledová z Malešic čp. 10",
+                "† před 25. 2. 1878 (sňatek syna Jakuba)"],
+             r=["bila_hurka_krest_jakub_kadlec_1839", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+             note="Otec Jakuba Kadlece (č. 42); podle Jakubova křtu 1839 („Matauš Kadlec, obecní sluha z Malessic“), "
+                  "jeho sňatku 1878 („pastýře z Malešic č. 17“) a křtů vnoučat ve Zbudově 1879–1883. Obecním sluhou "
+                  "v Malešicích byl už jeho otec Šimon a později i syn Jakub ve Zbudově. Obecní sluha (pastýř) "
+                  "hlídal obecní stádo a vykonával drobné služby pro ves, bydlel často v obecní pastoušce."),
+    85: dict(n="Marie Anna Ouhledová", y="† před 1878", st="doc",
+             f=["z Malešic čp. 10", "dcera Matěje Ouhledy, podruha v Malešicích čp. 10, a Anny Kmílové (?)",
+                "† před 25. 2. 1878 (sňatek syna Jakuba)"],
+             r=["bila_hurka_krest_jakub_kadlec_1839", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+             note="Matka Jakuba Kadlece (č. 42), žena Matouše Kadlece (č. 84). Při křtu syna 1839 je zapsána jako "
+                  "„M Anna, dcera Matiege Auhledy, podruha z Malessic No 10“, při jeho sňatku 1878 „Marie rozená "
+                  "Ouhleda z Malešic č. 10“ – tím se potvrdilo dřív nejisté čtení příjmení z křtů vnoučat."),
     86: dict(n="Václav Soucha", y="", st="doc",
-             f=["kovář v Dívčicích čp. 10 (1879, 1881, 1883)", "postavení: řemeslník – kovář"],
-             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
-             note="Otec Marie Souchové (č. 43); podle křtů vnoučat ve Zbudově 1879–1883. Při nich ještě žil "
-                  "(bez křížku)."),
+             f=["kovář v Dívčicích čp. 11 (1878), čp. 10 (1879, 1881, 1883)", "postavení: řemeslník – kovář"],
+             r=["nakri_snatek_jakub_kadlec_marie_souchova_1878",
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+             note="Otec Marie Souchové (č. 43); podle jejího sňatku 1878 a křtů vnoučat ve Zbudově 1879–1883. Při "
+                  "nich ještě žil (bez křížku). Číslo domu kovárny se liší (1878 č. 11, potom č. 10)."),
     87: dict(n="Anna Lakynová (?)", y="", st="doc",
-             f=["z Radomilic čp. 7 (okres Netolice)"],
-             r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
-             note="Matka Marie Souchové (č. 43), žena kováře Václava Souchy (č. 86); podle křtů vnoučat 1879–1883. "
-                  "Rodné příjmení čteno nejistě („Lakynová“ ?)."),
+             f=["z Radomilic (čp. 7 podle křtů vnoučat; okres Netolice)"],
+             r=["nakri_snatek_jakub_kadlec_marie_souchova_1878",
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+             note="Matka Marie Souchové (č. 43), žena kováře Václava Souchy (č. 86); podle sňatku dcery 1878 a křtů "
+                  "vnoučat 1879–1883. Rodné příjmení čteno nejistě („Lakynová“ ?)."),
+    168: dict(n="Šimon Kadlec", y="† před 1839", st="doc",
+              f=["obecní sluha v Malešicích", "postavení: chudší – obecní sluha",
+                 "× Alžběta Kovářová (?) z B…šlav (?)", "† před 20. 7. 1839 (křest vnuka Jakuba)"],
+              r=["bila_hurka_krest_jakub_kadlec_1839"],
+              note="Otec Matouše Kadlece (č. 84); podle křtu vnuka Jakuba 1839 („Syn † Šimona Kadlece, Obecnjho "
+                   "Sluhy z Malessic“). První ze tří generací obecních sluhů – po něm Matouš v Malešicích a Jakub "
+                   "ve Zbudově."),
+    169: dict(n="Alžběta Kovářová (?)", y="", st="doc",
+              f=["z B…šlav (? – jméno vsi nepřečteno)", "v roce 1839 nejspíš už po smrti (křížek čten nejistě)"],
+              r=["bila_hurka_krest_jakub_kadlec_1839"],
+              note="Matka Matouše Kadlece (č. 84), žena Šimona Kadlece (č. 168); podle křtu vnuka Jakuba 1839. "
+                   "Rodné příjmení i ves jsou v zápisu špatně čitelné („rozený Kowařowý (?) z B…šlaw (?)“)."),
+    170: dict(n="Matěj Ouhleda", y="", st="doc",
+              f=["podruh v Malešicích čp. 10 (1839)", "postavení: chudší – podruh"],
+              r=["bila_hurka_krest_jakub_kadlec_1839"],
+              note="Otec Marie Anny Ouhledové (č. 85); podle křtu vnuka Jakuba Kadlece 1839 („Matiege Auhledy, "
+                   "Podruha z Malessic No 10“). Podruh bydlel v cizím domě a živil se prací pro druhé."),
+    171: dict(n="Anna Kmílová (?)", y="", st="doc",
+              f=["z Malešic"],
+              r=["bila_hurka_krest_jakub_kadlec_1839"],
+              note="Matka Marie Anny Ouhledové (č. 85), žena Matěje Ouhledy (č. 170); podle křtu vnuka Jakuba "
+                   "Kadlece 1839. Rodné příjmení je špatně čitelné („Kmílowý“ ?)."),
     91: dict(n="Johanna Ježková", y="asi 1820–1876", st="doc",
              f=["* asi 1820 (při úmrtí 1876 56 let)", "svobodná, podruhyně v Olešníku čp. 4 (1873, 1875) a čp. 32 (1874)",
                 "postavení: chudší – podruhyně", "dcera Matouše Ježka, podruha v Olešníku",
@@ -3448,6 +3498,11 @@ ISSUES = [
      "Kuděj z čp. 9 × 1834, kmotra Magdalena Kudějová 1805; kmotr 1799 „Josef Pudig“ bude Kudieg). Sňatek Vojtěcha "
      "s Annou (asi 1794) v Draheničkách 1789–1834 není a Annino úmrtí 1802 (27 let) příjmení neuvádí. Rozhodne "
      "nejspíš křest Anny asi 1775 nebo sňatek asi 1794 ve faře, kam patřily Dožice u Mladého Smolivce (SOA Plzeň)."),
+    ("Narodil se Jakub Kadlec (č. 42) roku 1838, nebo 1839?",
+     "Platí matrika: 1839. Oddací zápis z Nákří 25. 2. 1878 uvádí „nar. 20/7 1838“ a věk 39 let, nejspíš podle křestního "
+     "listu. V knize narozených Bílé Hůrky (N kn. 4, sn. 280) je ale jeho křest 20. 7. zapsán až pod nadpisem „Anno "
+     "Domini 1839“ (zápisy z ledna až července 1839 před ním) a rejstřík fary (NOZ kn. 10, sn. 91) ho má také u roku "
+     "1839; u roku 1838 v něm Jakub Kadlec není."),
 ]
 
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):
