@@ -966,11 +966,16 @@ P = {
              note="Děd pradědečka Tomáše Boudy – vnuk dostal jméno po něm. Syn Josef se mu narodil 1877 v Kníně "
                   "(fara Křtěnov), kde byl Tomáš nájemníkem (bydlel v cizím domě) v čp. 23 jako už jeho otec Václav. "
                   "V roce 1905 rodina žila ve Velici čp. 39, kde měl Tomáš vlastní domek a předal ho synovi."),
-    41: dict(n="Kateřina Marhounová", y="", st="doc",
-             f=["z Kočína čp. 18 (okres Týn nad Vltavou)", "dcera Jana Marhouna, nájemníka v Kočíně čp. 18",
+    41: dict(n="Kateřina Marhounová", y="* 1846", st="doc",
+             f=["* 15. 3. 1846 Kočín čp. 21 (fara Bílá Hůrka)", "pokřtěna 16. 3. 1846",
+                "z Kočína čp. 18 (okres Týn nad Vltavou)", "dcera Jana Marhouna, nájemníka v Kočíně čp. 18",
+                "sestra Rosina (* 1848 Kočín čp. 21)",
                 "1905 kmotra vnuka Tomáše", "gramotnost: křížky – 1905 jako kmotra vnuka Tomáše; psát neuměla, podepsala se křížky"],
-             r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
-             note="Babička pradědečka Tomáše Boudy; v matrikách „Kateřina rozená Marhoun z Kočína č. 18“."),
+             r=["bila_hurka_krest_katerina_marhounova_1846",
+                "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
+             note="Babička pradědečka Tomáše Boudy; v matrikách „Kateřina rozená Marhoun z Kočína č. 18“. Narodila se "
+                  "1846 v Kočíně v rodině obecního sluhy (?) – stejně jako její budoucí snacha Marie Kadlecová, vnučka "
+                  "obecního sluhy z Malešic. Křestní list si někdo vyžádal 25. 11. 1941 (nejspíš doklad o původu)."),
     42: dict(n="Jakub Kadlec", y="* 1839", st="doc",
              f=["* 20. 7. 1839 Malešice čp. 17 (fara Bílá Hůrka)", "pokřtěn týž den",
                 "× 25. 2. 1878 Nákří, Marie Souchová",
@@ -990,11 +995,11 @@ P = {
                   "vyžádali znovu – nejspíš potomci, kteří za protektorátu dokládali svůj původ. V době sňatku i křtů "
                   "dětí už byli oba jeho rodiče po smrti."),
     43: dict(n="Marie Souchová", y="* 1846", st="doc",
-             f=["* 2. 10. 1846 (podle oddacího zápisu 1878; křest zatím nehledán)",
+             f=["* 2. 10. 1846 Dívčice čp. 7 (fara Nákří)", "pokřtěna týž den",
                 "× 25. 2. 1878 Nákří, Jakub Kadlec",
                 "z Dívčic čp. 11 (1878), čp. 10 (1879–1883)",
                 "dcera Václava Souchy, kováře v Dívčicích, a Anny Lakynové (?) z Radomilic"],
-             r=["nakri_snatek_jakub_kadlec_marie_souchova_1878",
+             r=["nakri_krest_marie_souchova_1846", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
                 "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883",
                 "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
              note="Matka Marie Kadlecové (č. 21); v matrikách „Marie rozená Soucha z Dívčic č. 10“. Byla dcerou "
@@ -1056,12 +1061,19 @@ P = {
              f=["z Labrova (?)"], r=["krtenov_krest_josef_bouda_1877"],
              note="Matka Tomáše Boudy (č. 40); podle křtu vnuka Josefa 1877. Rodná obec je špatně čitelná."),
     82: dict(n="Jan Marhoun", y="", st="doc",
-             f=["nájemník v Kočíně čp. 18 (1877)", "postavení: chudší – nájemník, bez vlastního domu"], r=["krtenov_krest_josef_bouda_1877"],
-             note="Otec Kateřiny Marhounové (č. 41); podle křtu vnuka Josefa 1877."),
+             f=["obecní sluha (?) v Kočíně čp. 21 (1846, 1848)",
+                "nájemník v Kočíně čp. 18 (1877)", "postavení: chudší – nájemník, bez vlastního domu",
+                "syn † (?) Matěje (?) Marhouna, obecního sluhy (?) z K…in (?), a Kateřiny rozené … (?) z Plané (?) – čtení nejisté"],
+             r=["bila_hurka_krest_katerina_marhounova_1846", "krtenov_krest_josef_bouda_1877"],
+             note="Otec Kateřiny Marhounové (č. 41); podle jejího křtu 1846 a křtu vnuka Josefa 1877. Kmotrem dcery "
+                  "Kateřiny byl Matěj Marhoun, také obecní sluha (?) – nejspíš jeho bratr. Jména Janových rodičů jsou "
+                  "psána drobně a zatím je nečtu jistě, proto nejsou zapsaní jako samostatné osoby."),
     83: dict(n="Marie Trnková", y="", st="doc",
-             f=["z Malého Zablatí"], r=["krtenov_krest_josef_bouda_1877"],
-             note="Matka Kateřiny Marhounové (č. 41); podle křtu vnuka Josefa 1877 („Marie rozená Trnková "
-                  "z Malého Zablatí“)."),
+             f=["z Malého Zablatí", "dcera Vavřince Trnky, podruha v Malém Záblatí, a Marie Anny … (?)",
+                "v Kočíně čp. 21 (1846, 1848)"],
+             r=["bila_hurka_krest_katerina_marhounova_1846", "krtenov_krest_josef_bouda_1877"],
+             note="Matka Kateřiny Marhounové (č. 41); podle jejího křtu 1846 a křtu vnuka Josefa 1877 („Marie rozená "
+                  "Trnková z Malého Zablatí“). Při křtu dcery Rosiny 1848 zapsána jako „M. Anna“ – nejspíš Marie Anna."),
     84: dict(n="Matouš Kadlec", y="† před 1878", st="doc",
              f=["obecní sluha v Malešicích čp. 17 (1839), pastýř (1878), sluha (1879)", "postavení: chudší – obecní sluha",
                 "syn † Šimona Kadlece, obecního sluhy z Malešic, a Alžběty Kovářové (?) z B…šlav (?)",
@@ -1082,17 +1094,30 @@ P = {
                   "„M Anna, dcera Matiege Auhledy, podruha z Malessic No 10“, při jeho sňatku 1878 „Marie rozená "
                   "Ouhleda z Malešic č. 10“ – tím se potvrdilo dřív nejisté čtení příjmení z křtů vnoučat."),
     86: dict(n="Václav Soucha", y="", st="doc",
-             f=["kovář v Dívčicích čp. 11 (1878), čp. 10 (1879, 1881, 1883)", "postavení: řemeslník – kovář"],
-             r=["nakri_snatek_jakub_kadlec_marie_souchova_1878",
+             f=["kovář v Dívčicích čp. 7 (1846), čp. 11 (1878), čp. 10 (1879, 1881, 1883)", "postavení: řemeslník – kovář",
+                "syn Jakuba (?) Souchy, kováře (?) – čtení nejisté"],
+             r=["nakri_krest_marie_souchova_1846", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
                 "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
              note="Otec Marie Souchové (č. 43); podle jejího sňatku 1878 a křtů vnoučat ve Zbudově 1879–1883. Při "
                   "nich ještě žil (bez křížku). Číslo domu kovárny se liší (1878 č. 11, potom č. 10)."),
     87: dict(n="Anna Lakynová (?)", y="", st="doc",
-             f=["z Radomilic (čp. 7 podle křtů vnoučat; okres Netolice)"],
-             r=["nakri_snatek_jakub_kadlec_marie_souchova_1878",
+             f=["z Radomilic (čp. 7 podle křtů vnoučat; okres Netolice)",
+                "dcera Matěje Lakyny (?), sedláka (?) z Radomilic – podle křtu dcery 1846, čtení nejisté"],
+             r=["nakri_krest_marie_souchova_1846", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
                 "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
              note="Matka Marie Souchové (č. 43), žena kováře Václava Souchy (č. 86); podle sňatku dcery 1878 a křtů "
                   "vnoučat 1879–1883. Rodné příjmení čteno nejistě („Lakynová“ ?)."),
+    166: dict(n="Vavřinec Trnka", y="", st="doc",
+              f=["podruh v Malém Záblatí čp. 37 (?) (1846)", "podruh v Dubném (?) čp. 7 (?) (1848)",
+                 "postavení: chudší – podruh", "× Marie Anna … (?) z Malého Záblatí"],
+              r=["bila_hurka_krest_katerina_marhounova_1846"],
+              note="Otec Marie Trnkové (č. 83); podle křtu vnučky Kateřiny 1846 („dcera Lauricze Trnky, Podruha "
+                   "z Malého Záblatj“) a stejně při křtu vnučky Rosiny 1848. Laurenc = Vavřinec."),
+    167: dict(n="Marie Anna (rodné příjmení nečtené)", y="", st="doc",
+              f=["z Malého Záblatí", "× Vavřinec Trnka, podruh"],
+              r=["bila_hurka_krest_katerina_marhounova_1846"],
+              note="Matka Marie Trnkové (č. 83); podle křtů vnuček Kateřiny 1846 a Rosiny 1848 („Matky M. Anny "
+                   "rozený … z Malého Záblatj“). Rodné příjmení je v obou zápisech psáno drobně a zatím ho nečtu."),
     168: dict(n="Šimon Kadlec", y="† před 1839", st="doc",
               f=["obecní sluha v Malešicích", "postavení: chudší – obecní sluha",
                  "× Alžběta Kovářová (?) z B…šlav (?)", "† před 20. 7. 1839 (křest vnuka Jakuba)"],

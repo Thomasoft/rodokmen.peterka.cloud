@@ -4,6 +4,14 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 151 (7. 12. dopoledne) – Marie Souchová a Kateřina Marhounová, obě * 1846:**
+  - **Křest Marie Souchové 2. 10. 1846 v Dívčicích čp. 7** (N Nákří kn. 5, sn. 30): otec Václav Soucha, kovář,
+    matka Anna, dcera Matěje Lakyny (?) z Radomilic. Jména prarodičů jsou psaná drobně – nejistá, osoby nezapsány.
+  - **Křest Kateřiny Marhounové 15. 3. 1846 v Kočíně čp. 21** (N Bílá Hůrka kn. 5, sn. 193): otec Jan Marhoun,
+    obecní sluha (?), matka Marie, dcera **Vavřince Trnky**, podruha z Malého Záblatí. Noví předci **č. 166 Vavřinec
+    Trnka a č. 167 Marie Anna** (rodné příjmení nečtené). Sestra Rosina * 1848. Babička pradědečka Tomáše Boudy
+    (Kateřina Marhounová) i jeho dědeček (Jakub Kadlec) tak pocházeli z rodin obecních sluhů (Kočín a Malešice).
+  - Sňatek Tomáše Boudy a Kateřiny Marhounové v Kočíně 1870–1880 není (O Bílá Hůrka kn. 7, id 2215, sn. 144–146).
 - **Kolo 150 (7. 12. dopoledne) – Kadlecovi z Malešic: tři generace obecních sluhů:**
   - **Svatba Jakuba Kadlece a Marie Souchové 25. 2. 1878 v Nákří** (O Nákří kn. 7, sn. 19): Jakub, sluha ze Zbudova
     čp. 29, 39 let; Marie, kovářova dcera z Dívčic čp. 11, 32 let (* 2. 10. 1846). Otec Matouš byl tehdy „pastýř
@@ -635,7 +643,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 7. 12. 2026 dopoledne):** 202 osob, 379 zápisů, 92 svazků, deník ř. 1–150;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 7. 12. 2026 dopoledne):** 204 osob, 381 zápisů, 94 svazků, deník ř. 1–151;
   - **DigiArchiv 6. 12. (16:05–16:45):** asi 95 snímků za 40 min při 15–20 s mezi snímky bez chyby 429 – tempo
     držet, po takové dávce dát přestávku.
     FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
@@ -651,9 +659,15 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Marianna, dcery Martina Buchtela z Bohunic, ∞ 19. 10. a 2. 11. 1706 (Matěj Haudek, Matěj Mo(r)hauba ?) → ISSUE
     „Matěj Buchtel = Matěj Haudek?“. Dál: oddaní 1695–1701 (sn. ~505–531) pro Pavla/Matěje; křty Matěje Buchtela
     a Pavla Kadlece asi 1675–1685 (8097 od začátku, sn. ~17+); úmrtí Matěje Buchtela (zemřelí NOZ kn. 3, 1724–1751).
-  - **Kadlecovi z Malešic / Souchovi z Dívčic – kolo 150 (ř. 150):** Dál: **křest Marie Souchové 2. 10. 1846**
-    (Dívčice, Nákří N kn. 5 = id 5766, 1814–1859, 394 snímků; rejstřík 5771 narození S) → rodiče Václava Souchy
-    a Anny Lakynové (č. 172–175); **úmrtí Matouše Kadlece** (Malešice, asi 1840–1877, Bílá Hůrka Z – kniha zatím
+  - **Kadlecovi z Malešic / Souchovi z Dívčic / Marhounovi z Kočína – kola 150–151 (ř. 150–151):** Křest Marie
+    Souchové 1846 nalezen (5766 sn. 30), prarodiče Soucha / Lakyna čteni nejistě → ověřit na křtech jejích sourozenců
+    (Dívčice 1847–1859 = 5766 sn. 31–37) nebo na sňatku Václava Souchy a Anny Lakynové (asi 1840–1846; nevěsta
+    z Radomilic = fara Bílá Hůrka, O kn. 7 id 2215, oddíl Radomilice – nenalezen). Marhounovi: rodiče Jana Marhouna
+    čteni nejistě („Matěj (?)“, „z K…in (?)“, matka „z Plané (?)“) – ověřit na křtech sourozenců Kateřiny (Rosina
+    1848 sn. 194, Magdalena 1850 a M. Anna 1852 podle rejstříku 2218 sn. 109) a na sňatku Jan Marhoun × Marie Trnková
+    (asi 1840–1846, O kn. 7 id 2215, oddíl Kočín asi sn. 135–143 nebo Malé Záblatí). Sňatek Tomáš Bouda × Kateřina
+    Marhounová: Kočín 1870–1880 není, Křtěnov podle rejstříku také ne → zkusit Malé Záblatí (O kn. 7) nebo křest
+    Vojtěcha Boudy 10. 4. 1876 (Křtěnov N kn. 10 str. 494, poznámky). **Úmrtí Matouše Kadlece** (Malešice, asi 1840–1877, Bílá Hůrka Z – kniha zatím
     nenalezena) kvůli věku a pak jeho křest (Malešice asi 1800–1815, N kn. 4 oddíl Malešice asi sn. 250–281);
     **sňatek Jana Marhouna a Marie Trnkové** (č. 82, 83 – Kočín / Malé Záblatí, fara Bílá Hůrka). Kniha N kn. 4:
     Malešice 1837–1842 = sn. 279–281, Malé Záblatí 1816–1817 = sn. 296–297, Radomilice 1837–1838 = sn. 340.
