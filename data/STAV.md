@@ -4,6 +4,12 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 160 (7. 12. odpoledne) – Boudovi: bratr Antonín a stopa do Netěchovic:**
+  - Nalezen **křest Antonína Boudy 11. 8. 1834** v Kníně čp. 24 – další Tomášův starší bratr. Zápis zřetelně píše
+    Václavovu matku **Anna rozená Černá z Týna** a u Rozáliiny matky poprvé obec: **Kateřina Hajná z Netěchovic (?)**.
+  - Netěchovice (a Nuzice z křtu 1838) jsou vesnice u Týna nad Vltavou. V Netěchovicích žili kolem 1800 Žemličkové –
+    roku 1805 se tam vdávala **Rozálie, dcera Františka Žemličky, chalupníka z čp. 12** (o generaci starší jmenovkyně).
+    Rodina Rozálie Žemličkové tedy nejspíš pochází odtud. Sňatek Františka s Kateřinou tam 1793–1806 není.
 - **Kolo 159 (7. 12. odpoledne) – Boudovi: sňatek ani úmrtí Václava a Rozálie zatím ne:**
   - Svatba Václava Boudy a Rozálie Žemličkové není v Kolodějích ani v letech 1828 – únor 1832 (prošlé zápis po
     zápisu). V říjnu 1831 se tam vdávala jiná Rozálie Žemličková (dcera Jakuba) – pozor na záměnu.
@@ -718,8 +724,11 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Matěje Boudy ani Žemlička × Hajná není (1805–1806 jen orientačně). **Kolo 159 (ř. 159):** Týn O kn. 25 oddíl
     Koloděje I/1828 – II/1832 (8120 sn. 166–170) s dokladem – sňatek Bouda × Žemličková není; úmrtí Václava a Rozálie
     v Kníně 1848–1875 není (Křtěnov index 5029, Z kn. 12 = 5027), kniha Z 1875–1949 nedigitalizovaná → archivni_dotazy;
-    zápis 1823 (8104 sn. 249) = jiná rodina Žemličků. Dál: najít „Zabrov“, Týn O kn. 24 (8119,
-    1807–1817), úmrtí Františka Žemličky st., křest dítěte Václava 8. 8. 1834 (Knín kn. 7 – František?). Původní tipy z kola 157: před 1794 (N kn. 5), **sňatek** v sousedních
+    zápis 1823 (8104 sn. 249) = jiná rodina Žemličků. **Kolo 160 (ř. 160):** křest Antonína 1834 (5022 sn. 41) →
+    Kateřina Hajná „z Netěchowitz“ (?); Týn O kn. 23 Netěchovice (8118 sn. 54–55, 1793–1806) s dokladem – sňatek
+    Žemlička × Hajná není, ale Žemličkové tam žili (František, chalupník čp. 12, dcera Rozálie * asi 1776). Dál:
+    **Týn N kn. 6/7 (8101/8102) oddíl Netěchovice** – křest naší Rozálie asi 1805–1813; Týn O kn. 24 (8119, 1807–1817)
+    Netěchovice; najít „Zabrov“; úmrtí Františka Žemličky st. Původní tipy z kola 157: před 1794 (N kn. 5), **sňatek** v sousedních
     farách (Hosín, Bílá Hůrka, Temelín, Hluboká), **Václavův křest** ve faře Týn (matka „z Teyna“), úmrtí Františka
     Žemličky st. (Týn Z kn. 31/32 = 8126/8127). Týn N kn. 9 (8104): Koloděje fol. 243–255 = sn. ~247–257, rejstřík
     na konci (sn. 393–395); stopa 24. 11. 1823 Koloděje čp. 61 Jan František Xaver Žemlička (sn. 249).
