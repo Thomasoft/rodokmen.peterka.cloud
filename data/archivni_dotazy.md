@@ -51,3 +51,10 @@ se proto počítá do přímé linie. **Žádost na matriku teď není potřeba.
 - Narození **Anny Ježkové 27. 2. 1903 v Olešníku čp. 23** – kniha N Zahájí 1903–1944 („sv. VI, Olešník, fol. 1“)
   je na **matričním úřadě Zliv**; zápis by měl mít i poznámku o sňatku 1928. Není nutné – údaje už jsou ze sňatku.
 - Sourozenci Tomáše Boudy narození 1908–1912 ve Velici (Josef, František, Jan) – N Nákří 1907–1949, MÚ Dříteň.
+
+## SOA Třeboň (fara Křtěnov – Knín, kniha zatím nedigitalizovaná)
+- **Úmrtí Václava Boudy (č. 80) a Rozálie roz. Žemličkové (č. 81) v Kníně po roce 1875** – v knize zemřelých
+  Křtěnov 1848–1875 (Z kn. 12) ani v jejím rejstříku nejsou; ve křtu vnuka 1877 je Václav uveden jako nájemník v Kníně čp. 23.
+  Kniha **Z Křtěnov 1875–1949 (kn. 12A)** je v DigiArchivu vedená jako „připravováno k digitalizaci“ – buď počkat,
+  nebo napsat archivu. Zápis o úmrtí by měl uvést věk (rok narození) a u Rozálie možná i rodiště – klíč k tomu,
+  odkud Žemličkové přišli („z Labrova“ ?).

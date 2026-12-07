@@ -1068,7 +1068,10 @@ P = {
                   "chalupník v Kníně. Děti mu podle rejstříku fary Křtěnov přicházely na svět od roku 1831, sňatek "
                   "s Rozálií Žemličkovou tedy bude asi z let 1829–1831 – v knize oddaných Knína 1824–1837 není "
                   "(ani v rejstříku oddaných fary Křtěnov 1788–1857) a není ani v rejstříku ženichů Týna nad "
-                  "Vltavou 1818–1840, kam patřily nevěstiny Koloděje. Narodil se asi 1800–1810 mimo Knín "
+                  "Vltavou 1818–1840, kam patřily nevěstiny Koloděje (kolodějský oddíl let 1828 – II/1832 "
+                  "prošlý i přímo, zápis po zápisu). Jeho úmrtí ani Rozáliino není v Kníně v letech 1848–1875 "
+                  "(rejstřík zemřelých fary Křtěnov) – zemřeli tedy nejspíš po roce 1875 a ta kniha zemřelých "
+                  "zatím online není. Narodil se asi 1800–1810 mimo Knín "
                   "(rejstřík narozených fary Křtěnov 1787–1817 žádné Boudy v Kníně nemá); jeho matka byla "
                   "z Týna, takže první tip je fara Týn nad Vltavou."),
     81: dict(n="Rosalie Žemličková", y="", st="doc",
@@ -1083,7 +1086,10 @@ P = {
                   "několik rodin Žemličků). Jistota to ale není. Její křest v Kolodějích není v letech 1794–1819 "
                   "(Týn N kn. 6, 7 a 8) – narodila se tedy jinde a rodina do Kolodějí přišla později. Napovídá "
                   "tomu i „z Labrova“ ve křtu vnuka 1877: v Týně je roku 1817 zapsána jiná žena „z Zabrowa“ (?), "
-                  "taková ves tedy v okolí nejspíš byla – zatím ji nemám ztotožněnou."),
+                  "taková ves tedy v okolí nejspíš byla – zatím ji nemám ztotožněnou. Pozor na jmenovkyni: "
+                  "25. 10. 1831 se v Kolodějích vdávala jiná Rozálie Žemličková, 21letá dcera † Jakuba z čp. 10, "
+                  "za Jakuba Kohouta (Týn O kn. 25, DigiArchiv 8120 sn. 170) – to není ona, naše Rozálie "
+                  "měla s Václavem Boudou dceru už 10. 10. 1831."),
     82: dict(n="Jan Marhoun", y="", st="doc",
              f=["obecní sluha (?) v Kočíně čp. 21 (1846, 1848)",
                 "nájemník v Kočíně čp. 18 (1877)", "postavení: chudší – nájemník, bez vlastního domu",
@@ -1170,9 +1176,10 @@ P = {
                    "chalupník Jakub (syn Jana), šafář Josef a chalupnice Anna Žemličková. František jako otec "
                    "v kolodějské kapitole křtů 1794–1819 není a sňatek s Kateřinou Hajnou není v Kolodějích "
                    "1793–1806 – rodina zřejmě přišla odjinud (Rozáliino „z Labrova“ ?). "
-                   "Stopa: 24. 11. 1823 se v Kolodějích čp. 61 narodil Jan František Xaver Žemlička, syn Františka "
-                   "Žemličky, syna † Františka a Kateřiny (Týn N kn. 9, fol. 245, DigiArchiv 8104 sn. 249; čteno "
-                   "nejistě) – ten František mladší může být Rozáliin bratr."),
+                   "24. 11. 1823 se v Kolodějích čp. 61 narodil Jan František Xaver Žemlička, syn Františka "
+                   "Žemličky, zednického tovaryše, syna † Františka, chalupníka z Dvor… (?), a Kateřiny Lhotákové (?) "
+                   "z Velk… (?) (Týn N kn. 9, fol. 245, DigiArchiv 8104 sn. 249; přečteno ve zvětšení 150 %) – "
+                   "matka se tu jmenuje jinak než Kateřina Hajná, jde tedy nejspíš o jinou rodinu Žemličků."),
     163: dict(n="Kateřina Hajná (?)", y="", st="doc",
               f=["z Nůzů (?) čp. 7, panství Protivín (?)", "× František Žemlička, domkář"],
               r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831"],

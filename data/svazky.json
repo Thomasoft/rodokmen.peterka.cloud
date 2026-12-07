@@ -465,7 +465,7 @@
   "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Týn nad Vltavou",
   "portal": "digi.ceskearchivy.cz",
   "svazek": "O Týn nad Vltavou 1818–1840, kniha 25",
-  "popis": "Kniha oddaných fary Týn nad Vltavou 1818–1840 (Týn s Malou Stranou a vsi fary – mj. Bohunice, Hněvkovice, Koloděje nad Lužnicí, Netěchovice, Předčice, Smilovice, Třitim, Vesce a Zvěrkovice); tištěný formulář přes dvě strany (vlevo ženich, vpravo nevěsta, svědci, kněz, ohlášky), kurent. Číslo strany vpravo nahoře: sn. 233 = str. 229 (Zvěrkovice IX–XI/1838), sn. 234 = str. 230 (X–XI/1840). Na konci rejstřík ženichů podle písmen a let (jméno, strana, rok); písmeno K končí na sn. 256 (1837–1840), L = sn. 257.",
+  "popis": "Kniha oddaných fary Týn nad Vltavou 1818–1840 (Týn s Malou Stranou a vsi fary – mj. Bohunice, Hněvkovice, Koloděje nad Lužnicí, Netěchovice, Předčice, Smilovice, Třitim, Vesce a Zvěrkovice); tištěný formulář přes dvě strany (vlevo ženich, vpravo nevěsta, svědci, kněz, ohlášky), kurent. Číslo strany vpravo nahoře: sn. 233 = str. 229 (Zvěrkovice IX–XI/1838), sn. 234 = str. 230 (X–XI/1840). Snímek = dvoustrana, číslo strany ≈ sn − 4. Malá Strana 1830 = sn. 130; oddíl Koloděje („Kalladey“) sn. 166 = I/1828 – II/1829, 167 = II–IX/1829, 168 = XI/1829 – IX/1830, 169 = I–VIII/1831, 170 = IX/1831 – II/1832. Na konci rejstřík ženichů podle písmen a let (jméno, strana, rok); B = sn. 247, písmeno K končí na sn. 256 (1837–1840), L = sn. 257.",
   "url": "https://digi.ceskearchivy.cz/8120/1"
  },
  "trebon_8103": {
@@ -663,5 +663,19 @@
   "svazek": "O Týn nad Vltavou 1793–1806, kniha 23",
   "popis": "Kniha oddaných fary Týn nad Vltavou 1793–1806 (83 snímků), zápisy po obcích, v každé obci po letech; jeden snímek = jedna strana, kurent, 1805–1806 místy vybledlá němčina; rejstřík není. Oddíly podle poznámek uživatelů DigiArchivu: Týn město sn. 3–26, Malá Strana sn. 28–31, Bohunice sn. 34, Hněvkovice sn. 40, Koloděje („Kallady“) sn. 46–51, Netěchovice sn. 54, Předčice sn. 58, Smilovice sn. 62, další vsi dál.",
   "url": "https://digi.ceskearchivy.cz/8118/1"
+ },
+ "trebon_5027": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Křtěnov",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "Z Křtěnov 1848–1875, kniha 12",
+  "popis": "Kniha zemřelých celé fary Křtěnov (Křtěnov, Knín, Temelín, Temelínec, Březí, Podhájí…) 1848–1875, chronologicky, číslo strany (fol.) odkazuje rejstřík kn. 14 (id 5029). Sn. 139 = str. 272–273 (XII/1867), sn. 140 = str. 274–275. Navazující kniha zemřelých 1875–1949 (kn. 12A) a oddaných 1890–1949 (kn. 11A) je zatím jen „připravováno k digitalizaci“.",
+  "url": "https://digi.ceskearchivy.cz/5027/1"
+ },
+ "trebon_5029": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Křtěnov",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "Index OZ Křtěnov, kniha 14",
+  "popis": "Jmenný rejstřík oddaných a zemřelých fary Křtěnov (obec, číslo domu, jméno, rok, folio). Zemřelí písmeno B: sn. 55–56 = 1787–1826, sn. 57 = 1826–1850, sn. 58 = 1850–1865, sn. 59 = 1866–1875.",
+  "url": "https://digi.ceskearchivy.cz/5029/1"
  }
 }
