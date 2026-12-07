@@ -4,6 +4,13 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 155 (7. 12. dopoledne) – Boudovi z Knína: křest Tomáše Boudy a další generace:**
+  - **Tomáš Bouda (č. 40) * 17. 10. 1838 v Kníně čp. 24** (Knín měl do 1847 vlastní knihu NOZ – fara Křtěnov kn. 7,
+    id 5022, sn. 46). Otec Václav, podruh; Tomášovi sourozenci podle rejstříku: Kateřina 1831, dítě 1834, Jakub 1837.
+  - Noví předci: **Matěj Bouda**, chalupník z Knína (č. 160), a **Anna Černá (?)** (č. 161); **František Žemlička**,
+    domkář z „Kaludy“ (?) čp. 13 (č. 162), a **Kateřina Hajná (?)** (č. 163). Jména obcí babiček čtu nejistě.
+  - Matěj se 3. 2. 1824 v Kníně ženil podruhé jako 51letý výměnkář a vdovec (* asi 1773); jeho první žena Anna zemřela
+    nejspíš 8. 6. 1823 v Kníně čp. 8 (52 let, dušnost). Do Knína Boudové přišli asi kolem 1820 – Václav se narodil jinde.
 - **Kolo 153 (7. 12. dopoledne) – Marhounovi: hledání rodičů Jana Marhouna (č. 82), zatím bez výsledku:**
   - Svatba Jana Marhouna a Marie Trnkové není v Kočíně (1837–1847), v Malém Záblatí (1836–1845) ani ve faře Hosín
     (1829–1847). Janovo úmrtí v Bílé Hůrce 1866–1895 v rejstříku není – asi zemřel jinde.
@@ -675,7 +682,11 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Hůrku. **Kolo 153 (ř. 153):** sňatek Jan × Marie Trnková není v Kočíně 1837–1847, Malém Záblatí 1836–1845 ani
     v Hosíně 1829–1847; Janovo úmrtí v Bílé Hůrce 1866–1895 není. V Hosíně (Dobřejovice) žili Marhounové – Vavřinec
     (syn Jan * 1790 = jiný Jan) a Tomáš (sňatek 1809 s Kateřinou Zemanovou) – vztah k našemu Janovi neprokázán; další
-    stopa: Marhounové v Dříteni (od 1882). Sňatek Tomáš Bouda × Kateřina
+    stopa: Marhounové v Dříteni (od 1882). **Boudovi – kolo 155 (ř. 155):** Tomášův křest 1838 nalezen (Knín kn. 7,
+    id 5022: N do sn. 54, zemřelí sn. 56–72, oddaní sn. 73–84; rejstřík N v indexu kn. 13). Dál: **Václavův křest**
+    (asi 1800–1810, mimo faru Křtěnov – Týn nad Vltavou?, Temelín?), **sňatek Václav × Rozálie Žemličková** (asi
+    1829–1831, farnost nevěsty – ztotožnit „Kaludu“ / „Labrov“), úmrtí Matěje Boudy (Knín Z 1824–1847, sn. 67–72).
+    Sňatek Tomáš Bouda × Kateřina
     Marhounová: Kočín 1870–1880 není, Křtěnov podle rejstříku také ne → zkusit Malé Záblatí (O kn. 7) nebo křest
     Vojtěcha Boudy 10. 4. 1876 (Křtěnov N kn. 10 str. 494, poznámky). **Úmrtí Matouše Kadlece** (Malešice, asi 1840–1877, Bílá Hůrka Z – kniha zatím
     nenalezena) kvůli věku a pak jeho křest (Malešice asi 1800–1815, N kn. 4 oddíl Malešice asi sn. 250–281);

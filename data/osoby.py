@@ -959,13 +959,16 @@ P = {
              note="Matka Růženy Balíkové (č. 15). Narodila se 18. 4. 1877 na chalupě v Rakovicích čp. 7, fara Čimelice "
                   "(N kn. 11, sn. 93). Za Petra Balíka se vdávala ve 20 letech, ještě nezletilá – otec Jan k sňatku "
                   "písemně svolil. V srpnu 1941 ovdověla; její úmrtí zatím nehledáno (Pohoří Z kn. 14A končí 1944)."),
-    40: dict(n="Tomáš Bouda", y="", st="doc",
-             f=["nájemník v Kníně čp. 23 (1877)", "sedník a domkář ve Velici čp. 39 (1905)", "postavení: chudší – nájemník, později domkář",
+    40: dict(n="Tomáš Bouda", y="* 1838", st="doc",
+             f=["* 17. 10. 1838 Knín čp. 24 (fara Křtěnov)", "pokřtěn 18. 10. 1838",
+                "nájemník v Kníně čp. 23 (1877)", "sedník a domkář ve Velici čp. 39 (1905)", "postavení: chudší – nájemník, později domkář",
                 "v prosinci 1905 výměnkář ve Velici čp. 39"],
-             r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
-             note="Děd pradědečka Tomáše Boudy – vnuk dostal jméno po něm. Syn Josef se mu narodil 1877 v Kníně "
-                  "(fara Křtěnov), kde byl Tomáš nájemníkem (bydlel v cizím domě) v čp. 23 jako už jeho otec Václav. "
-                  "V roce 1905 rodina žila ve Velici čp. 39, kde měl Tomáš vlastní domek a předal ho synovi."),
+             r=["krtenov_krest_tomas_bouda_1838", "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
+             note="Děd pradědečka Tomáše Boudy – vnuk dostal jméno po něm. Narodil se 17. 10. 1838 v Kníně čp. 24 "
+                  "jako syn podruha Václava Boudy a Rozálie rozené Žemličkové (Knín měl do roku 1847 vlastní knihu, "
+                  "fara Křtěnov kn. 7). Syn Josef se mu narodil 1877 v Kníně, kde byl Tomáš nájemníkem (bydlel v cizím "
+                  "domě) v čp. 23 jako už jeho otec Václav. V roce 1905 rodina žila ve Velici čp. 39, kde měl Tomáš "
+                  "vlastní domek a předal ho synovi."),
     41: dict(n="Kateřina Marhounová", y="* 1846", st="doc",
              f=["* 15. 3. 1846 Kočín čp. 21 (fara Bílá Hůrka)", "pokřtěna 16. 3. 1846",
                 "z Kočína čp. 18 (okres Týn nad Vltavou)", "dcera Jana Marhouna, nájemníka v Kočíně čp. 18",
@@ -1054,13 +1057,23 @@ P = {
                   "Matka jí zemřela na tyfus 9. 3. 1852, když jí byly čtyři roky; otec se 1853 znovu oženil "
                   "a rodina se přestěhovala do domku čp. 13, kde pak bydlela i Terezie s Vojtěchem Kadlecem."),
     80: dict(n="Václav Bouda", y="", st="doc",
-             f=["nájemník v Kníně čp. 23 (1877)"], r=["krtenov_krest_josef_bouda_1877"],
-             note="Otec Tomáše Boudy (č. 40); podle křtu vnuka Josefa 1877. V rejstříku fary Křtěnov jsou Boudové "
-                  "v Kníně už od 20. let 19. století (Martin Bouda, Knín čp. 8 a 7) – kdo z nich byl Václavův otec, "
-                  "zatím nevíme."),
+             f=["podruh v Kníně čp. 24 (1831–1838)", "nájemník v Kníně čp. 23 (1877)", "postavení: chudší – podruh",
+                "syn Matěje Boudy, chalupníka z Knína, a Anny rozené Černé (?)",
+                "děti v Kníně čp. 24 podle rejstříku fary: Kateřina (* 10. 10. 1831), další dítě (* 8. 8. 1834, jméno "
+                "v rejstříku přepsané), Jakub (* 17. 7. 1837), Tomáš (* 17. 10. 1838)"],
+             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877"],
+             note="Otec Tomáše Boudy (č. 40); podle křtu syna Tomáše 1838 a vnuka Josefa 1877. Byl podruh – bydlel "
+                  "v cizím domě (Knín čp. 24, později čp. 23) a živil se prací pro druhé. Jeho otec Matěj byl "
+                  "chalupník v Kníně. Děti mu podle rejstříku fary Křtěnov přicházely na svět od roku 1831, sňatek "
+                  "s Rozálií Žemličkovou tedy bude asi z let 1829–1831 – v knize oddaných Knína 1824–1837 není, "
+                  "nejspíš byl ve farnosti nevěsty. Narodil se asi 1800–1810 mimo Knín (rejstřík narozených "
+                  "fary Křtěnov 1787–1817 žádné Boudy v Kníně nemá)."),
     81: dict(n="Rosalie Žemličková", y="", st="doc",
-             f=["z Labrova (?)"], r=["krtenov_krest_josef_bouda_1877"],
-             note="Matka Tomáše Boudy (č. 40); podle křtu vnuka Josefa 1877. Rodná obec je špatně čitelná."),
+             f=["z Kaludy (?) čp. 13 (1838), z Labrova (?) (1877) – obec čtena nejistě",
+                "dcera Františka Žemličky, domkáře, a Kateřiny rozené Hajné (?)"],
+             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877"],
+             note="Matka Tomáše Boudy (č. 40); podle křtu syna Tomáše 1838 a vnuka Josefa 1877. Rodná obec je "
+                  "v obou zápisech špatně čitelná („z Kaludy N. 13“ ? a „z Labrova“ ?)."),
     82: dict(n="Jan Marhoun", y="", st="doc",
              f=["obecní sluha (?) v Kočíně čp. 21 (1846, 1848)",
                 "nájemník v Kočíně čp. 18 (1877)", "postavení: chudší – nájemník, bez vlastního domu",
@@ -1108,6 +1121,37 @@ P = {
                 "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
              note="Matka Marie Souchové (č. 43), žena kováře Václava Souchy (č. 86); podle sňatku dcery 1878 a křtů "
                   "vnoučat 1879–1883. Rodné příjmení čteno nejistě („Lakynová“ ?)."),
+    160: dict(n="Matěj Bouda", y="* asi 1773", st="doc",
+              f=["* asi 1773 (při sňatku 1824 51 let)", "chalupník v Kníně čp. 8, v roce 1824 už výměnkář",
+                 "postavení: střední – chalupník (malá usedlost)",
+                 "× Anna Černá (?) z Týna (?) čp. 71", "ovdověl 1823 (?); 3. 2. 1824 se v Kníně znovu oženil s Marií (32 let)"],
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_snatek_matej_bouda_1824", "krtenov_umrti_anna_boudova_1823"],
+              note="Otec Václava Boudy (č. 80); podle křtu vnuka Tomáše 1838 („syn Matiege Baudy, Chalupnjka "
+                   "z Kmjna“). Že je to tentýž „Mathias Bauda“, výměnkář z Knína čp. 8, který se 3. 2. 1824 ženil "
+                   "podruhé jako 51letý vdovec, je velmi pravděpodobné, ale ne výslovně doložené. V čp. 8 žil "
+                   "1823 i Martin Bouda (nejspíš Matějův syn, který chalupu převzal). V rejstříku narozených fary "
+                   "Křtěnov 1787–1817 žádní Boudové v Kníně nejsou – Matěj s rodinou přišel do Knína asi až kolem "
+                   "1820, Václav se tedy narodil jinde."),
+    161: dict(n="Anna Černá (?)", y="asi 1771–1823 (?)", st="doc",
+              f=["z Týna (?) čp. 71", "× Matěj Bouda, chalupník z Knína",
+                 "† 8. 6. 1823 Knín čp. 8 (?), 52 let, dušnost – pokud je to ona"],
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_umrti_anna_boudova_1823"],
+              note="Matka Václava Boudy (č. 80), žena Matěje Boudy (č. 160); podle křtu vnuka Tomáše 1838. "
+                   "Příjmení i obec jsou čteny nejistě („rozš. Černy z Teyne N. 71“ ?). Nejspíš je to Anna, žena "
+                   "chalupníka Matěje z Knína čp. 8, která tam zemřela 8. 6. 1823 ve věku 52 let – tam je ale "
+                   "manželovo příjmení psané nezvykle („W…bůrky“ ?) a ona jako rozená Šimanová (?) z Dyhořic (?), "
+                   "panství Týn (?). Rodné příjmení tedy zůstává nejisté."),
+    162: dict(n="František Žemlička", y="", st="doc",
+              f=["domkář v Kaludě (?) čp. 13", "postavení: chudší – domkář",
+                 "× Kateřina Hajná (?)"],
+              r=["krtenov_krest_tomas_bouda_1838"],
+              note="Otec Rozálie Žemličkové (č. 81); podle křtu vnuka Tomáše Boudy 1838 („dcera Frantiska "
+                   "Žemličky, domkáře z Kaludy N. 13“ – jméno obce čteno nejistě)."),
+    163: dict(n="Kateřina Hajná (?)", y="", st="doc",
+              f=["z Nůzů (?) čp. 7, panství Protivín (?)", "× František Žemlička, domkář"],
+              r=["krtenov_krest_tomas_bouda_1838"],
+              note="Matka Rozálie Žemličkové (č. 81), žena Františka Žemličky (č. 162); podle křtu vnuka Tomáše "
+                   "Boudy 1838. Příjmení i obec jsou čteny nejistě („rozš. Hayny z Nůzů, panstwj Protiwjn N. 7“ ?)."),
     166: dict(n="Vavřinec Trnka", y="", st="doc",
               f=["podruh v Malém Záblatí čp. 37 (?) (1846)", "podruh v Dubném (?) čp. 7 (?) (1848)",
                  "postavení: chudší – podruh", "× Marie Anna … (?) z Malého Záblatí"],
@@ -2932,6 +2976,12 @@ SIDE = [
     dict(k=20, n="Vojtěch Bouda (* 1876)",
          t="Starší bratr Josefa Boudy – podle rejstříku fary Křtěnov narozen 10. 4. 1876 v Kníně čp. 23, otec "
            "Tomáš Bouda (zápis zatím nečten).", r=[]),
+    dict(k=40, n="Kateřina Boudová (* 1831)",
+         t="Starší sestra Tomáše Boudy – podle rejstříku fary Křtěnov narozena 10. 10. 1831 v Kníně čp. 24, otec "
+           "Václav Bouda (zápis v Knínské knize kn. 7 zatím nečten).", r=[]),
+    dict(k=40, n="Jakub Bouda (* 1837)",
+         t="Starší bratr Tomáše Boudy – podle rejstříku fary Křtěnov narozen 17. 7. 1837 v Kníně čp. 24, otec "
+           "Václav Bouda (zápis zatím nečten).", r=[]),
     dict(k=10, n="Josef Bouda (* 1908)",
          t="Mladší bratr pradědečka Tomáše – narozen 17. 1. 1908 ve Velici čp. 39, otec Josef (zatím jen podle "
            "rejstříku fary Nákří; zápis je v knize narozených na MÚ Dříteň).", r=[]),
