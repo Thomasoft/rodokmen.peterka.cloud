@@ -1080,8 +1080,10 @@ P = {
                   "1877 – oba křty jejích dětí shodně jmenují rodiče Františka Žemličku a Kateřinu rozenou Hajnou. "
                   "Obec se v nich píše „Kaladdy“ (1831) a „Kaludy“ (1838): nejspíš Koloděje nad Lužnicí, které "
                   "týnský farář psal „Kalladey“ (rodina Boudů měla k Týnu vazby, v Kolodějích žilo kolem roku 1800 "
-                  "několik rodin Žemličků). Jistota to ale není. Její křest v Kolodějích 1794–1813 (Týn N kn. 6 a 7) "
-                  "není – narodila se tedy jinde nebo po květnu 1813."),
+                  "několik rodin Žemličků). Jistota to ale není. Její křest v Kolodějích není v letech 1794–1819 "
+                  "(Týn N kn. 6, 7 a 8) – narodila se tedy jinde a rodina do Kolodějí přišla později. Napovídá "
+                  "tomu i „z Labrova“ ve křtu vnuka 1877: v Týně je roku 1817 zapsána jiná žena „z Zabrowa“ (?), "
+                  "taková ves tedy v okolí nejspíš byla – zatím ji nemám ztotožněnou."),
     82: dict(n="Jan Marhoun", y="", st="doc",
              f=["obecní sluha (?) v Kočíně čp. 21 (1846, 1848)",
                 "nájemník v Kočíně čp. 18 (1877)", "postavení: chudší – nájemník, bez vlastního domu",
@@ -1144,7 +1146,8 @@ P = {
                    "ale ne výslovně doložené. V čp. 8 žil 1823 i Martin Bouda (nejspíš Matějův syn, který chalupu převzal) "
                    "a také Matěj Blaha († 17. 1. 1825, 64 let) – jiný člověk. V rejstříku narozených fary "
                    "Křtěnov 1787–1817 žádní Boudové v Kníně nejsou – Matěj s rodinou přišel do Knína asi až kolem "
-                   "1820, Václav se tedy narodil jinde."),
+                   "1820, Václav se tedy narodil jinde. První sňatek Matěje s Annou není v knize oddaných Týna "
+                   "nad Vltavou 1793–1806 (Týn město a Malá Strana; 1805–1806 jen orientačně)."),
     161: dict(n="Anna Černá (?)", y="", st="doc",
               f=["z Týna (?) čp. 71", "× Matěj Bouda, chalupník z Knína",
                  "možná † 8. 6. 1823 Knín čp. 8, 52 let, dušnost – nejisté (viz poznámka)"],
@@ -1163,7 +1166,10 @@ P = {
               note="Otec Rozálie Žemličkové (č. 81); podle křtu vnučky Kateřiny Boudové 1831 („dcera Frantiska "
                    "Žemličky, chalupnjka z Kaladdy“) a vnuka Tomáše 1838 („domkáře z Kaludy N. 13“). V Kolodějích "
                    "nad Lužnicí žili kolem roku 1800 Žemličkové Jakub (podruh, čp. 29), Jan (chalupník, čp. 18) "
-                   "a Josef (podruh, čp. 25); František jako otec v kolodějské kapitole křtů 1794–1813 není. "
+                   "a Josef (podruh, čp. 25), v letech 1793–1797 tam byl rychtářem Jan Žemlička a kolem 1815 žili "
+                   "chalupník Jakub (syn Jana), šafář Josef a chalupnice Anna Žemličková. František jako otec "
+                   "v kolodějské kapitole křtů 1794–1819 není a sňatek s Kateřinou Hajnou není v Kolodějích "
+                   "1793–1806 – rodina zřejmě přišla odjinud (Rozáliino „z Labrova“ ?). "
                    "Stopa: 24. 11. 1823 se v Kolodějích čp. 61 narodil Jan František Xaver Žemlička, syn Františka "
                    "Žemličky, syna † Františka a Kateřiny (Týn N kn. 9, fol. 245, DigiArchiv 8104 sn. 249; čteno "
                    "nejistě) – ten František mladší může být Rozáliin bratr."),

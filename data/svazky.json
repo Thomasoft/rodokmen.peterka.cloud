@@ -472,7 +472,7 @@
   "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Týn nad Vltavou",
   "portal": "digi.ceskearchivy.cz",
   "svazek": "N Týn nad Vltavou 1814–1819, kniha 8",
-  "popis": "Kniha narozených fary Týn nad Vltavou 1814–1819 (Týn s Malou Stranou a vsi fary – mj. Bohunice, Hněvkovice, Koloděje nad Lužnicí, Netěchovice, Předčice, Smilovice, Třitim, Vesce a Zvěrkovice); zápisy po obcích, v každé obci po letech; tištěný formulář, kurent; jmenný rejstřík na konci není (záložka Rejstříky v DigiArchivu má jen jedno heslo). Orientace: sn. 60 = Týn 1818, sn. 90–92 = Malá Strana 1819, Bohunice sn. 93 (I–VI/1814), 94 (VIII–XI/1814), 95 (XII/1814 – VII/1815), 96 (VIII/1815 – I/1816), 97 (I–V/1816), 98 (VII–XI/1816), 99 (XII/1816 – V/1817), 100 (VI–IX/1817), 101 (X/1817 – III/1818); sn. 178 = vojenské křty (Militaire). Číslo strany vlevo nahoře je o 1–2 nižší než číslo snímku.",
+  "popis": "Kniha narozených fary Týn nad Vltavou 1814–1819 (Týn s Malou Stranou a vsi fary – mj. Bohunice, Hněvkovice, Koloděje nad Lužnicí, Netěchovice, Předčice, Smilovice, Třitim, Vesce a Zvěrkovice); zápisy po obcích, v každé obci po letech; tištěný formulář, kurent; jmenný rejstřík na konci není (záložka Rejstříky v DigiArchivu má jen jedno heslo). Orientace: sn. 60 = Týn 1818, sn. 90–92 = Malá Strana 1819, Bohunice sn. 93 (I–VI/1814), 94 (VIII–XI/1814), 95 (XII/1814 – VII/1815), 96 (VIII/1815 – I/1816), 97 (I–V/1816), 98 (VII–XI/1816), 99 (XII/1816 – V/1817), 100 (VI–IX/1817), 101 (X/1817 – III/1818); Koloděje („Kallady“) sn. 115 (I/1814) – 137 (VI/1819), dvoustrana = vlevo dítě, vpravo rodiče a kmotři: sn. 117 XI/1814 – III/1815, 120 IX/1815 – I/1816, 123 VII–X/1816, 126 III–IV/1817, 129 VIII–XII/1817, 132 V–VII/1818, 135 I–III/1819; sn. 178 = vojenské křty (Militaire). Číslo strany vlevo nahoře je o 1–2 nižší než číslo snímku.",
   "url": "https://digi.ceskearchivy.cz/8103/1"
  },
  "trebon_8104": {
@@ -656,5 +656,12 @@
   "svazek": "NOZ Knín 1787–1847, fara Křtěnov, kniha 7",
   "popis": "Kniha narozených, oddaných a zemřelých jen pro ves Knín (v indexu fary „N kn. I“, číslo listu = fol.), 85 snímků, 216 stran (ověřeno c. k. okresním úřadem v Týně 25. 1. 1866). Narození chronologicky do sn. 54 (str. 125 = 1847; sn. 45 = str. 106 / 1837, sn. 46 = str. 108 / říjen 1838 – 1839), zemřelí sn. 56–72 (sn. 57 = 1794–1797, sn. 62 = 1808–1810, sn. 66 = str. 198–199 / 1821–1824), oddaní s vlastním stránkováním sn. 73–84 (sn. 75 = 1798–1802, sn. 79 = str. 204 / 1824–1827, sn. 80 = 1828–1831, sn. 81 = 1833–1837). Jmenný rejstřík narozených je v indexu kn. 13 (id 5028; B 1830–1841 na sn. 11). Ostatní vsi fary mají do 1847 vlastní knihy: kn. 3 Křtěnov (5018), kn. 4 Temelín (5019), kn. 5 Březí a Podhájí (5020), kn. 9 Temelínec (5024); kn. 2 (5017) = N 1769–1787 celé fary, kn. 6 (5021) = N 1825–1852 Temelín, Březí a Podhájí. Před rokem 1787 patřil Knín (s Litoradlicemi a Temelíncem) k faře Bílá Hůrka.",
   "url": "https://digi.ceskearchivy.cz/5022/1"
+ },
+ "trebon_8118": {
+  "archiv": "SOA Třeboň – Sbírka matrik, Římskokatolická farnost Týn nad Vltavou",
+  "portal": "digi.ceskearchivy.cz",
+  "svazek": "O Týn nad Vltavou 1793–1806, kniha 23",
+  "popis": "Kniha oddaných fary Týn nad Vltavou 1793–1806 (83 snímků), zápisy po obcích, v každé obci po letech; jeden snímek = jedna strana, kurent, 1805–1806 místy vybledlá němčina; rejstřík není. Oddíly podle poznámek uživatelů DigiArchivu: Týn město sn. 3–26, Malá Strana sn. 28–31, Bohunice sn. 34, Hněvkovice sn. 40, Koloděje („Kallady“) sn. 46–51, Netěchovice sn. 54, Předčice sn. 58, Smilovice sn. 62, další vsi dál.",
+  "url": "https://digi.ceskearchivy.cz/8118/1"
  }
 }

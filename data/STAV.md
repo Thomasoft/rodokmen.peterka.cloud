@@ -4,6 +4,13 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 158 (7. 12. poledne) – Boudovi: Rozálie se v Kolodějích nenarodila:**
+  - Křty v Kolodějích jsou teď prošlé **1794–1819** – Rozálie, dcera Františka Žemličky, tam není a František tam
+    v těch letech žádné dítě nekřtil. Rodina tedy do Kolodějí přišla odjinud. Stopa: v zápise z roku 1817 je
+    matka „z Zabrowa“ – Rozáliino „z Labrova“ (křest vnuka 1877) bude nejspíš skutečná ves u Týna; zatím nevím, která.
+  - První sňatek Matěje Boudy (Václavova otce) není v Týně ani na Malé Straně 1793–1806; sňatek Františka Žemličky
+    s Kateřinou Hajnou není v Kolodějích 1793–1806. V Kolodějích žilo víc Žemličků (rychtář Jan, chalupník Jakub,
+    šafář Josef, chalupnice Anna) – vazba na Františka zatím neprokázaná.
 - **Kolo 157 (7. 12. dopoledne) – Boudovi: „Kaludy“ jsou nejspíš Koloděje nad Lužnicí:**
   - Nalezen **křest Kateřiny Boudové 10. 10. 1831 v Kníně čp. 24** (Knín kn. 7, id 5022, sn. 37) – Tomášova starší
     sestra, nejstarší známé dítě Václava a Rozálie. Zápis potvrzuje Rozáliiny rodiče: **František Žemlička, chalupník
@@ -699,7 +706,11 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     (kolo 156). **Kolo 157 (ř. 157):** křest Kateřiny 1831 (sn. 37) → „Kaladdy“ = nejspíš Koloděje nad Lužnicí (fara
     Týn nad Vltavou). Sňatek Václava v rejstříku ženichů Týn O kn. 25 (8120) 1818–1840 není (s dokladem); Rozáliin křest
     v Kolodějích není 1794–1804 (N kn. 6, 8101, sn. ~149–170, s dokladem) ani 1805–V/1813 (N kn. 7, 8102, sn. 136–156,
-    jen orientačně). Dál: **Koloděje v N kn. 8 (8103, 1814–1819)** a před 1794 (N kn. 5), **sňatek** v sousedních
+    jen orientačně). **Kolo 158 (ř. 158):** Koloděje 1814–VI/1819 (8103 sn. 115–137) s dokladem – Rozálie ani František
+    Žemlička jako otec nejsou → narodila se jinde (ves „Zabrov/Labrov“ ? – v Týně 1817 doložena matka „z Zabrowa“).
+    Týn O kn. 23 (8118, 1793–1806, bez rejstříku): Týn město sn. 3–26, Malá Strana 28–31, Koloděje 46–51 – sňatek
+    Matěje Boudy ani Žemlička × Hajná není (1805–1806 jen orientačně). Dál: najít „Zabrov“, Týn O kn. 24 (8119,
+    1807–1817), úmrtí Františka Žemličky st. (před 1823). Původní tipy z kola 157: před 1794 (N kn. 5), **sňatek** v sousedních
     farách (Hosín, Bílá Hůrka, Temelín, Hluboká), **Václavův křest** ve faře Týn (matka „z Teyna“), úmrtí Františka
     Žemličky st. (Týn Z kn. 31/32 = 8126/8127). Týn N kn. 9 (8104): Koloděje fol. 243–255 = sn. ~247–257, rejstřík
     na konci (sn. 393–395); stopa 24. 11. 1823 Koloděje čp. 61 Jan František Xaver Žemlička (sn. 249).
