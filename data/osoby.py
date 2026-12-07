@@ -970,6 +970,7 @@ P = {
              f=["* 15. 3. 1846 Kočín čp. 21 (fara Bílá Hůrka)", "pokřtěna 16. 3. 1846",
                 "z Kočína čp. 18 (okres Týn nad Vltavou)", "dcera Jana Marhouna, nájemníka v Kočíně čp. 18",
                 "sestra Rosina (* 1848 Kočín čp. 21)",
+                "sestra Magdalena (* 9. 12. 1850 Kočín čp. 21)",
                 "1905 kmotra vnuka Tomáše", "gramotnost: křížky – 1905 jako kmotra vnuka Tomáše; psát neuměla, podepsala se křížky"],
              r=["bila_hurka_krest_katerina_marhounova_1846",
                 "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],

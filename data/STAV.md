@@ -4,6 +4,13 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 153 (7. 12. dopoledne) – Marhounovi: hledání rodičů Jana Marhouna (č. 82), zatím bez výsledku:**
+  - Svatba Jana Marhouna a Marie Trnkové není v Kočíně (1837–1847), v Malém Záblatí (1836–1845) ani ve faře Hosín
+    (1829–1847). Janovo úmrtí v Bílé Hůrce 1866–1895 v rejstříku není – asi zemřel jinde.
+  - Ve faře Hosín (Dobřejovice) žili Marhounové: 10. 12. 1790 se tam narodil Jan, syn domkáře Vavřince a Barbory –
+    jiný Jan (náš měl otce Matěje (?) a matku Kateřinu); 12. 2. 1809 se oženil podruh Tomáš Marhoun, vdovec, 42 let,
+    s Kateřinou Zemanovou. Vztah k našemu Janovi zatím neprokázán.
+  - Sestra Kateřiny **Magdalena * 9. 12. 1850 Kočín čp. 21**; jména Janových rodičů jsou i v jejím zápise špatně čitelná.
 - **Kolo 151 (7. 12. dopoledne) – Marie Souchová a Kateřina Marhounová, obě * 1846:**
   - **Křest Marie Souchové 2. 10. 1846 v Dívčicích čp. 7** (N Nákří kn. 5, sn. 30): otec Václav Soucha, kovář,
     matka Anna, dcera Matěje Lakyny (?) z Radomilic. Jména prarodičů jsou psaná drobně – nejistá, osoby nezapsány.
@@ -663,9 +670,12 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Souchové 1846 nalezen (5766 sn. 30), prarodiče Soucha / Lakyna čteni nejistě → ověřit na křtech jejích sourozenců
     (Dívčice 1847–1859 = 5766 sn. 31–37) nebo na sňatku Václava Souchy a Anny Lakynové (asi 1840–1846; nevěsta
     z Radomilic = fara Bílá Hůrka, O kn. 7 id 2215, oddíl Radomilice – nenalezen). Marhounovi: rodiče Jana Marhouna
-    čteni nejistě („Matěj (?)“, „z K…in (?)“, matka „z Plané (?)“) – ověřit na křtech sourozenců Kateřiny (Rosina
-    1848 sn. 194, Magdalena 1850 a M. Anna 1852 podle rejstříku 2218 sn. 109) a na sňatku Jan Marhoun × Marie Trnková
-    (asi 1840–1846, O kn. 7 id 2215, oddíl Kočín asi sn. 135–143 nebo Malé Záblatí). Sňatek Tomáš Bouda × Kateřina
+    čteni nejistě i na křtu Magdaleny 1850 (2213 sn. 195: „† A…/M… (?) Marhoun, Hauser z K… (?) čp. 11 (?)“, matka
+    „Kateřina roz. …ková (?) z Pl… (?)“, slovo „Zlab…“) – zbývá M. Anna 1852 (Kočín čp. 25) a úmrtí Jana mimo Bílou
+    Hůrku. **Kolo 153 (ř. 153):** sňatek Jan × Marie Trnková není v Kočíně 1837–1847, Malém Záblatí 1836–1845 ani
+    v Hosíně 1829–1847; Janovo úmrtí v Bílé Hůrce 1866–1895 není. V Hosíně (Dobřejovice) žili Marhounové – Vavřinec
+    (syn Jan * 1790 = jiný Jan) a Tomáš (sňatek 1809 s Kateřinou Zemanovou) – vztah k našemu Janovi neprokázán; další
+    stopa: Marhounové v Dříteni (od 1882). Sňatek Tomáš Bouda × Kateřina
     Marhounová: Kočín 1870–1880 není, Křtěnov podle rejstříku také ne → zkusit Malé Záblatí (O kn. 7) nebo křest
     Vojtěcha Boudy 10. 4. 1876 (Křtěnov N kn. 10 str. 494, poznámky). **Úmrtí Matouše Kadlece** (Malešice, asi 1840–1877, Bílá Hůrka Z – kniha zatím
     nenalezena) kvůli věku a pak jeho křest (Malešice asi 1800–1815, N kn. 4 oddíl Malešice asi sn. 250–281);
