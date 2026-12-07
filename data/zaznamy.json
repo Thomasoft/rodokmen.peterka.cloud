@@ -3776,7 +3776,7 @@
   "druh": "O",
   "datum": "3. 2. 1824",
   "nazev": "Druhý sňatek Matěje Boudy, výměnkáře z Knína (nejspíš praděd Tomáše Boudy)",
-  "shrnuti": "Oddáni 3. 2. 1824 (Knín, kniha 7, oddaní fol. 204, první zápis): ženich „Mathias Bauda, Wyminkař“ z Knína čp. 8, katolík, vdovec, 51 let; nevěsta Marie, dcera Tomáše … (?), chalupníka z Knína čp. 17 (?), a Mariany rozené … (?) z Temelínce čp. 9, katolička, svobodná, 32 let. Svědci dva sedláci z Knína, oddával P. Dominik Wirth (?). Matěj Bouda, chalupník z Knína, je dědem Tomáše Boudy (* 1838); že jde o téhož Matěje, je velmi pravděpodobné (stejné jméno, ves a dům čp. 8, kde v roce 1823 umřela Matějova žena Anna a kde žil Martin Bouda), ale zápis to výslovně neříká.",
+  "shrnuti": "Oddáni 3. 2. 1824 (Knín, kniha 7, oddaní fol. 204, první zápis; v rejstříku oddaných fary, index kn. 14, sn. 4: „Kmín 8, Bauda Matěj, 1824 febr 3, fol. 9“): ženich „Mathias Bauda, Wyminkař“ z Knína čp. 8, katolík, vdovec, 51 let; nevěsta Marie, dcera Tomáše … (?), chalupníka z Knína čp. 17 (?), a Mariany rozené … (?) z Temelínce čp. 9, katolička, svobodná, 32 let. Svědci dva sedláci z Knína, oddával P. Dominik Wirth (?). Matěj Bouda, chalupník z Knína, je dědem Tomáše Boudy (* 1838); že jde o téhož Matěje, je velmi pravděpodobné (stejné jméno a ves, jiný Matěj Bouda v Kníně není), ale zápis to výslovně neříká. Pozor: v domě čp. 8 žil zároveň Matěj Blaha (64 let, † 17. 1. 1825) – jiný člověk.",
   "odkaz": "https://digi.ceskearchivy.cz/5022/79/2005/1255/60/0"
  },
  {
@@ -3785,8 +3785,28 @@
   "snimek": 66,
   "druh": "Z",
   "datum": "8. 6. 1823",
-  "nazev": "Úmrtí Anny, ženy chalupníka Matěje z Knína čp. 8 (nejspíš Anny Boudové)",
-  "shrnuti": "Zemřela 8. 6. 1823 v Kníně čp. 8, pohřbena 10. 6. (Knín, kniha 7, zemřelí str. 199 / fol. 20): Anna, manželka Matěje W…bůrky (?) – příjmení psané nezvykle, chalupníka z Knína, rozená Šimanová (?) z Dyhořic (?) čp. 14 (?), panství Týnské (?), katolička, 52 let, příčina dušnost. Že jde o Annu, ženu Matěje Boudy (č. 160), je pravděpodobné: v domě čp. 8 žili v letech 1823–1824 Boudové a Matěj Bouda se v únoru 1824 ženil jako vdovec. Rodné příjmení i obec se ale liší od čtení v křtu vnuka Tomáše 1838 („Černy z Teyne N. 71“ ?) – obojí je čteno nejistě.",
+  "nazev": "Úmrtí Anny, ženy chalupníka Matěje z Knína čp. 8 (možná Anny Boudové – nejisté)",
+  "shrnuti": "Zemřela 8. 6. 1823 v Kníně čp. 8, pohřbena 10. 6. (Knín, kniha 7, zemřelí str. 199 / fol. 20): Anna, manželka Matěje W…bůrky (?) – příjmení psané nezvykle, chalupníka z Knína, rozená Šimanová (?) z Dyhořic (?) čp. 14 (?), panství Týnské (?), katolička, 52 let, příčina dušnost. Může to být Anna, žena Matěje Boudy (č. 160): Matěj Bouda, výměnkář z Knína čp. 8, se v únoru 1824 ženil jako vdovec. V domě čp. 8 ale žil i Matěj Blaha, domkář (?), který tam zemřel 17. 1. 1825 v 64 letech – Anna mohla být i jeho žena. V rejstříku zemřelých fary (index kn. 14) pod písmenem B není. Rodné příjmení i obec se navíc liší od čtení v křtu vnuka Tomáše Boudy 1838 („Černy z Teyne N. 71“ ?). Ztotožnění proto zůstává nejisté.",
   "odkaz": "https://digi.ceskearchivy.cz/5022/66/2700/1367/80/0"
+ },
+ {
+  "klic": "krtenov_umrti_matej_bouda_1836",
+  "svazek": "trebon_5022",
+  "snimek": 69,
+  "druh": "Z",
+  "datum": "17. 9. 1836",
+  "nazev": "Úmrtí Matěje Boudy, výměnkáře z Knína (praděd Tomáše Boudy)",
+  "shrnuti": "Zemřel 17. 9. 1836 v Kníně čp. 8 (Knín, kniha 7, zemřelí pag. 25, levá strana, předposlední zápis; v rejstříku zemřelých fary, index kn. 14, sn. 57: „Kmín 8, Bauda Matěj, 1836 Septbr 17, fol. 25“): Matěj Bauda, výměnkář, katolík, muž, 65 let, příčina horkost (horečka). Věk odpovídá ženichovi „Mathias Bauda“, výměnkáři z Knína čp. 8, kterému bylo při sňatku 3. 2. 1824 51 let. Je to nejspíš Matěj Bouda, chalupník z Knína, kterého křest vnuka Tomáše 1838 uvádí jako Václavova otce (tam bez křížku).",
+  "odkaz": "https://digi.ceskearchivy.cz/5022/69/1500/2395/100/0"
+ },
+ {
+  "klic": "krtenov_umrti_jakub_bouda_1837",
+  "svazek": "trebon_5022",
+  "snimek": 69,
+  "druh": "Z",
+  "datum": "2. 8. 1837",
+  "nazev": "Úmrtí malého Jakuba Boudy, bratra Tomáše",
+  "shrnuti": "Zemřel 2. 8. 1837 v Kníně čp. 24 (Knín, kniha 7, zemřelí pag. 25, pravá strana, 2. zápis): Jakub, syn Václava Boudy, podruha, katolík, chlapec, věk zapsán „1/4“ (narodil se 17. 7. 1837, žil tedy asi dva týdny), příčina psotník (křeče kojenců).",
+  "odkaz": "https://digi.ceskearchivy.cz/5022/69/2600/2165/100/0"
  }
 ]

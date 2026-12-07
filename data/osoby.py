@@ -1121,26 +1121,31 @@ P = {
                 "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
              note="Matka Marie Souchové (č. 43), žena kováře Václava Souchy (č. 86); podle sňatku dcery 1878 a křtů "
                   "vnoučat 1879–1883. Rodné příjmení čteno nejistě („Lakynová“ ?)."),
-    160: dict(n="Matěj Bouda", y="* asi 1773", st="doc",
-              f=["* asi 1773 (při sňatku 1824 51 let)", "chalupník v Kníně čp. 8, v roce 1824 už výměnkář",
+    160: dict(n="Matěj Bouda", y="asi 1771–1836", st="doc",
+              f=["* asi 1771–1773 (při úmrtí 1836 65 let, při sňatku 1824 51 let)",
+                 "chalupník v Kníně, od 20. let výměnkář v čp. 8",
                  "postavení: střední – chalupník (malá usedlost)",
-                 "× Anna Černá (?) z Týna (?) čp. 71", "ovdověl 1823 (?); 3. 2. 1824 se v Kníně znovu oženil s Marií (32 let)"],
-              r=["krtenov_krest_tomas_bouda_1838", "krtenov_snatek_matej_bouda_1824", "krtenov_umrti_anna_boudova_1823"],
+                 "× Anna Černá (?) z Týna (?) čp. 71", "3. 2. 1824 se v Kníně jako vdovec znovu oženil s Marií (32 let)",
+                 "† 17. 9. 1836 Knín čp. 8, výměnkář, 65 let, horkost (horečka)"],
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_snatek_matej_bouda_1824", "krtenov_umrti_matej_bouda_1836",
+                 "krtenov_umrti_anna_boudova_1823"],
               note="Otec Václava Boudy (č. 80); podle křtu vnuka Tomáše 1838 („syn Matiege Baudy, Chalupnjka "
                    "z Kmjna“). Že je to tentýž „Mathias Bauda“, výměnkář z Knína čp. 8, který se 3. 2. 1824 ženil "
-                   "podruhé jako 51letý vdovec, je velmi pravděpodobné, ale ne výslovně doložené. V čp. 8 žil "
-                   "1823 i Martin Bouda (nejspíš Matějův syn, který chalupu převzal). V rejstříku narozených fary "
+                   "podruhé jako 51letý vdovec a 17. 9. 1836 tam zemřel v 65 letech, je velmi pravděpodobné (jiný "
+                   "Matěj Bouda v Kníně není; křest vnuka 1838 ho uvádí bez křížku, což písaři často vynechávali), "
+                   "ale ne výslovně doložené. V čp. 8 žil 1823 i Martin Bouda (nejspíš Matějův syn, který chalupu převzal) "
+                   "a také Matěj Blaha († 17. 1. 1825, 64 let) – jiný člověk. V rejstříku narozených fary "
                    "Křtěnov 1787–1817 žádní Boudové v Kníně nejsou – Matěj s rodinou přišel do Knína asi až kolem "
                    "1820, Václav se tedy narodil jinde."),
-    161: dict(n="Anna Černá (?)", y="asi 1771–1823 (?)", st="doc",
+    161: dict(n="Anna Černá (?)", y="", st="doc",
               f=["z Týna (?) čp. 71", "× Matěj Bouda, chalupník z Knína",
-                 "† 8. 6. 1823 Knín čp. 8 (?), 52 let, dušnost – pokud je to ona"],
+                 "možná † 8. 6. 1823 Knín čp. 8, 52 let, dušnost – nejisté (viz poznámka)"],
               r=["krtenov_krest_tomas_bouda_1838", "krtenov_umrti_anna_boudova_1823"],
               note="Matka Václava Boudy (č. 80), žena Matěje Boudy (č. 160); podle křtu vnuka Tomáše 1838. "
-                   "Příjmení i obec jsou čteny nejistě („rozš. Černy z Teyne N. 71“ ?). Nejspíš je to Anna, žena "
-                   "chalupníka Matěje z Knína čp. 8, která tam zemřela 8. 6. 1823 ve věku 52 let – tam je ale "
-                   "manželovo příjmení psané nezvykle („W…bůrky“ ?) a ona jako rozená Šimanová (?) z Dyhořic (?), "
-                   "panství Týn (?). Rodné příjmení tedy zůstává nejisté."),
+                   "Příjmení i obec jsou čteny nejistě („rozš. Černy z Teyne N. 71“ ?). Možná je to Anna, žena "
+                   "chalupníka Matěje z Knína čp. 8, která tam zemřela 8. 6. 1823 ve věku 52 let – manželovo "
+                   "příjmení je tam ale psané nezvykle („W…bůrky“ ?), ona jako rozená Šimanová (?) z Dyhořic (?), "
+                   "panství Týn (?), a v témž domě žil i Matěj Blaha († 1825, 64 let). Ztotožnění je proto nejisté."),
     162: dict(n="František Žemlička", y="", st="doc",
               f=["domkář v Kaludě (?) čp. 13", "postavení: chudší – domkář",
                  "× Kateřina Hajná (?)"],
@@ -2979,9 +2984,10 @@ SIDE = [
     dict(k=40, n="Kateřina Boudová (* 1831)",
          t="Starší sestra Tomáše Boudy – podle rejstříku fary Křtěnov narozena 10. 10. 1831 v Kníně čp. 24, otec "
            "Václav Bouda (zápis v Knínské knize kn. 7 zatím nečten).", r=[]),
-    dict(k=40, n="Jakub Bouda (* 1837)",
+    dict(k=40, n="Jakub Bouda (1837)",
          t="Starší bratr Tomáše Boudy – podle rejstříku fary Křtěnov narozen 17. 7. 1837 v Kníně čp. 24, otec "
-           "Václav Bouda (zápis zatím nečten).", r=[]),
+           "Václav Bouda (křest zatím nečten). Zemřel už 2. 8. 1837 na psotník (křeče kojenců), asi dva týdny starý.",
+         r=["krtenov_umrti_jakub_bouda_1837"]),
     dict(k=10, n="Josef Bouda (* 1908)",
          t="Mladší bratr pradědečka Tomáše – narozen 17. 1. 1908 ve Velici čp. 39, otec Josef (zatím jen podle "
            "rejstříku fary Nákří; zápis je v knize narozených na MÚ Dříteň).", r=[]),

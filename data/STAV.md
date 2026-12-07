@@ -9,8 +9,11 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     id 5022, sn. 46). Otec Václav, podruh; Tomášovi sourozenci podle rejstříku: Kateřina 1831, dítě 1834, Jakub 1837.
   - Noví předci: **Matěj Bouda**, chalupník z Knína (č. 160), a **Anna Černá (?)** (č. 161); **František Žemlička**,
     domkář z „Kaludy“ (?) čp. 13 (č. 162), a **Kateřina Hajná (?)** (č. 163). Jména obcí babiček čtu nejistě.
-  - Matěj se 3. 2. 1824 v Kníně ženil podruhé jako 51letý výměnkář a vdovec (* asi 1773); jeho první žena Anna zemřela
-    nejspíš 8. 6. 1823 v Kníně čp. 8 (52 let, dušnost). Do Knína Boudové přišli asi kolem 1820 – Václav se narodil jinde.
+  - Matěj se 3. 2. 1824 v Kníně ženil podruhé jako 51letý výměnkář a vdovec (v rejstříku oddaných „Kmín 8, Bauda
+    Matěj“) a **zemřel 17. 9. 1836 v Kníně čp. 8 v 65 letech na horkost** (kolo 156). Tomášův bratříček Jakub
+    (* 17. 7. 1837) zemřel po dvou týdnech na psotník. Úmrtí Anny 8. 6. 1823 v Kníně čp. 8 (52 let) je jen možná její – v témž domě žil i Matěj
+    Blaha († 1825, 64 let). Do Knína Boudové přišli asi kolem 1820 – Václav se narodil jinde; jeho sňatek s Rozálií
+    ve faře Křtěnov 1788–1857 není (rejstřík oddaných).
 - **Kolo 153 (7. 12. dopoledne) – Marhounovi: hledání rodičů Jana Marhouna (č. 82), zatím bez výsledku:**
   - Svatba Jana Marhouna a Marie Trnkové není v Kočíně (1837–1847), v Malém Záblatí (1836–1845) ani ve faře Hosín
     (1829–1847). Janovo úmrtí v Bílé Hůrce 1866–1895 v rejstříku není – asi zemřel jinde.
