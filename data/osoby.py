@@ -1057,23 +1057,31 @@ P = {
                   "Matka jí zemřela na tyfus 9. 3. 1852, když jí byly čtyři roky; otec se 1853 znovu oženil "
                   "a rodina se přestěhovala do domku čp. 13, kde pak bydlela i Terezie s Vojtěchem Kadlecem."),
     80: dict(n="Václav Bouda", y="", st="doc",
-             f=["podruh v Kníně čp. 24 (1831–1838)", "nájemník v Kníně čp. 23 (1877)", "postavení: chudší – podruh",
-                "syn Matěje Boudy, chalupníka z Knína, a Anny rozené Černé (?)",
+             f=["domkář (?) v Kníně čp. 24 (1831)", "podruh v Kníně čp. 24 (1838)",
+                "nájemník v Kníně čp. 23 (1877)", "postavení: chudší – podruh",
+                "syn Matěje Boudy, chalupníka z Knína, a Anny rozené Černé (?) z Týna",
                 "děti v Kníně čp. 24 podle rejstříku fary: Kateřina (* 10. 10. 1831), další dítě (* 8. 8. 1834, jméno "
                 "v rejstříku přepsané), Jakub (* 17. 7. 1837), Tomáš (* 17. 10. 1838)"],
-             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877"],
+             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877", "krtenov_krest_katerina_boudova_1831"],
              note="Otec Tomáše Boudy (č. 40); podle křtu syna Tomáše 1838 a vnuka Josefa 1877. Byl podruh – bydlel "
                   "v cizím domě (Knín čp. 24, později čp. 23) a živil se prací pro druhé. Jeho otec Matěj byl "
                   "chalupník v Kníně. Děti mu podle rejstříku fary Křtěnov přicházely na svět od roku 1831, sňatek "
-                  "s Rozálií Žemličkovou tedy bude asi z let 1829–1831 – v knize oddaných Knína 1824–1837 není, "
-                  "nejspíš byl ve farnosti nevěsty. Narodil se asi 1800–1810 mimo Knín (rejstřík narozených "
-                  "fary Křtěnov 1787–1817 žádné Boudy v Kníně nemá)."),
+                  "s Rozálií Žemličkovou tedy bude asi z let 1829–1831 – v knize oddaných Knína 1824–1837 není "
+                  "(ani v rejstříku oddaných fary Křtěnov 1788–1857) a není ani v rejstříku ženichů Týna nad "
+                  "Vltavou 1818–1840, kam patřily nevěstiny Koloděje. Narodil se asi 1800–1810 mimo Knín "
+                  "(rejstřík narozených fary Křtěnov 1787–1817 žádné Boudy v Kníně nemá); jeho matka byla "
+                  "z Týna, takže první tip je fara Týn nad Vltavou."),
     81: dict(n="Rosalie Žemličková", y="", st="doc",
-             f=["z Kaludy (?) čp. 13 (1838), z Labrova (?) (1877) – obec čtena nejistě",
-                "dcera Františka Žemličky, domkáře, a Kateřiny rozené Hajné (?)"],
-             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877"],
-             note="Matka Tomáše Boudy (č. 40); podle křtu syna Tomáše 1838 a vnuka Josefa 1877. Rodná obec je "
-                  "v obou zápisech špatně čitelná („z Kaludy N. 13“ ? a „z Labrova“ ?)."),
+             f=["z Kaladdy (1831) / Kaludy (1838) čp. 13 – nejspíš Koloděje nad Lužnicí (?), fara Týn nad Vltavou",
+                "z Labrova (?) (1877) – možná Zabrov = Vesce u Týna (?)",
+                "dcera Františka Žemličky, chalupníka (1831) / domkáře (1838), a Kateřiny rozené Hajné"],
+             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877", "krtenov_krest_katerina_boudova_1831"],
+             note="Matka Tomáše Boudy (č. 40); podle křtu dcery Kateřiny 1831, syna Tomáše 1838 a vnuka Josefa "
+                  "1877 – oba křty jejích dětí shodně jmenují rodiče Františka Žemličku a Kateřinu rozenou Hajnou. "
+                  "Obec se v nich píše „Kaladdy“ (1831) a „Kaludy“ (1838): nejspíš Koloděje nad Lužnicí, které "
+                  "týnský farář psal „Kalladey“ (rodina Boudů měla k Týnu vazby, v Kolodějích žilo kolem roku 1800 "
+                  "několik rodin Žemličků). Jistota to ale není. Její křest v Kolodějích 1794–1813 (Týn N kn. 6 a 7) "
+                  "není – narodila se tedy jinde nebo po květnu 1813."),
     82: dict(n="Jan Marhoun", y="", st="doc",
              f=["obecní sluha (?) v Kočíně čp. 21 (1846, 1848)",
                 "nájemník v Kočíně čp. 18 (1877)", "postavení: chudší – nájemník, bez vlastního domu",
@@ -1140,23 +1148,31 @@ P = {
     161: dict(n="Anna Černá (?)", y="", st="doc",
               f=["z Týna (?) čp. 71", "× Matěj Bouda, chalupník z Knína",
                  "možná † 8. 6. 1823 Knín čp. 8, 52 let, dušnost – nejisté (viz poznámka)"],
-              r=["krtenov_krest_tomas_bouda_1838", "krtenov_umrti_anna_boudova_1823"],
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_umrti_anna_boudova_1823", "krtenov_krest_katerina_boudova_1831"],
               note="Matka Václava Boudy (č. 80), žena Matěje Boudy (č. 160); podle křtu vnuka Tomáše 1838. "
-                   "Příjmení i obec jsou čteny nejistě („rozš. Černy z Teyne N. 71“ ?). Možná je to Anna, žena "
+                   "Příjmení i obec jsou čteny nejistě („rozš. Černy z Teyne N. 71“ ?). Křest vnučky Kateřiny 1831 "
+                   "ji uvádí také „z Teyna“, jméno je tam ale psané rychle a spíš začíná „Roz…“ než „Anna“ – "
+                   "rozpor zatím nerozhodnutý. Možná je to Anna, žena "
                    "chalupníka Matěje z Knína čp. 8, která tam zemřela 8. 6. 1823 ve věku 52 let – manželovo "
                    "příjmení je tam ale psané nezvykle („W…bůrky“ ?), ona jako rozená Šimanová (?) z Dyhořic (?), "
                    "panství Týn (?), a v témž domě žil i Matěj Blaha († 1825, 64 let). Ztotožnění je proto nejisté."),
     162: dict(n="František Žemlička", y="", st="doc",
-              f=["domkář v Kaludě (?) čp. 13", "postavení: chudší – domkář",
-                 "× Kateřina Hajná (?)"],
-              r=["krtenov_krest_tomas_bouda_1838"],
-              note="Otec Rozálie Žemličkové (č. 81); podle křtu vnuka Tomáše Boudy 1838 („dcera Frantiska "
-                   "Žemličky, domkáře z Kaludy N. 13“ – jméno obce čteno nejistě)."),
+              f=["chalupník (1831), domkář (1838) v Kaladdy / Kaludy čp. 13 – nejspíš Koloděje nad Lužnicí (?)",
+                 "postavení: chudší – domkář", "× Kateřina Hajná"],
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831"],
+              note="Otec Rozálie Žemličkové (č. 81); podle křtu vnučky Kateřiny Boudové 1831 („dcera Frantiska "
+                   "Žemličky, chalupnjka z Kaladdy“) a vnuka Tomáše 1838 („domkáře z Kaludy N. 13“). V Kolodějích "
+                   "nad Lužnicí žili kolem roku 1800 Žemličkové Jakub (podruh, čp. 29), Jan (chalupník, čp. 18) "
+                   "a Josef (podruh, čp. 25); František jako otec v kolodějské kapitole křtů 1794–1813 není. "
+                   "Stopa: 24. 11. 1823 se v Kolodějích čp. 61 narodil Jan František Xaver Žemlička, syn Františka "
+                   "Žemličky, syna † Františka a Kateřiny (Týn N kn. 9, fol. 245, DigiArchiv 8104 sn. 249; čteno "
+                   "nejistě) – ten František mladší může být Rozáliin bratr."),
     163: dict(n="Kateřina Hajná (?)", y="", st="doc",
               f=["z Nůzů (?) čp. 7, panství Protivín (?)", "× František Žemlička, domkář"],
-              r=["krtenov_krest_tomas_bouda_1838"],
-              note="Matka Rozálie Žemličkové (č. 81), žena Františka Žemličky (č. 162); podle křtu vnuka Tomáše "
-                   "Boudy 1838. Příjmení i obec jsou čteny nejistě („rozš. Hayny z Nůzů, panstwj Protiwjn N. 7“ ?)."),
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831"],
+              note="Matka Rozálie Žemličkové (č. 81), žena Františka Žemličky (č. 162); podle křtu vnučky Kateřiny "
+                   "1831 („M. Kateřiny rozš. Hayne“) a vnuka Tomáše 1838 („rozš. Hayny z Nůzů, panstwj Protiwjn N. 7“ ?). "
+                   "Příjmení Hajná tak potvrzují dva zápisy; obec a panství jsou čteny nejistě."),
     166: dict(n="Vavřinec Trnka", y="", st="doc",
               f=["podruh v Malém Záblatí čp. 37 (?) (1846)", "podruh v Dubném (?) čp. 7 (?) (1848)",
                  "postavení: chudší – podruh", "× Marie Anna … (?) z Malého Záblatí"],
@@ -2982,8 +2998,9 @@ SIDE = [
          t="Starší bratr Josefa Boudy – podle rejstříku fary Křtěnov narozen 10. 4. 1876 v Kníně čp. 23, otec "
            "Tomáš Bouda (zápis zatím nečten).", r=[]),
     dict(k=40, n="Kateřina Boudová (* 1831)",
-         t="Starší sestra Tomáše Boudy – podle rejstříku fary Křtěnov narozena 10. 10. 1831 v Kníně čp. 24, otec "
-           "Václav Bouda (zápis v Knínské knize kn. 7 zatím nečten).", r=[]),
+         t="Starší sestra Tomáše Boudy – narozena a pokřtěna 10. 10. 1831 v Kníně čp. 24 jako dcera Václava Boudy "
+           "a Rozálie rozené Žemličkové; nejstarší známé dítě rodičů. Kmotři stejní jako u Tomáše 1838.",
+         r=["krtenov_krest_katerina_boudova_1831"]),
     dict(k=40, n="Jakub Bouda (1837)",
          t="Starší bratr Tomáše Boudy – podle rejstříku fary Křtěnov narozen 17. 7. 1837 v Kníně čp. 24, otec "
            "Václav Bouda (křest zatím nečten). Zemřel už 2. 8. 1837 na psotník (křeče kojenců), asi dva týdny starý.",

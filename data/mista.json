@@ -432,5 +432,12 @@
   "lat": 49.5664,
   "lon": 13.8753,
   "osm": "Vševily, okres Příbram, Středočeský kraj, Česko"
+ },
+ "Koloděje nad Lužnicí": {
+  "re": "Koloděj",
+  "dotaz": "Koloděje nad Lužnicí, Česko",
+  "lat": 49.251,
+  "lon": 14.4204,
+  "osm": "Koloděje, Týn nad Vltavou, okres České Budějovice, Jihočeský kraj, Česko"
  }
 }

@@ -4,6 +4,15 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kolo 157 (7. 12. dopoledne) – Boudovi: „Kaludy“ jsou nejspíš Koloděje nad Lužnicí:**
+  - Nalezen **křest Kateřiny Boudové 10. 10. 1831 v Kníně čp. 24** (Knín kn. 7, id 5022, sn. 37) – Tomášova starší
+    sestra, nejstarší známé dítě Václava a Rozálie. Zápis potvrzuje Rozáliiny rodiče: **František Žemlička, chalupník
+    z „Kaladdy“, a Kateřina rozená Hajná**. „Kaladdy/Kaludy“ je nejspíš **Koloděje nad Lužnicí** u Týna nad Vltavou
+    (týnský farář psal „Kalladey“); obec je nově na mapě.
+  - Václavova matka je i tady „z Týna“, ale její jméno vypadá spíš na „Roz…“ než na Annu (rozpor s křtem 1838).
+  - V Kolodějích žilo kolem 1800 několik Žemličků (Jakub, Jan, Josef), **Rozáliin křest tam ale 1794–1813 není**
+    (1794–1804 s dokladem, 1805–1813 orientačně). Ani sňatek Václava Boudy není v Týně 1818–1840. Další tipy:
+    Koloděje 1814–1819, sousední fary, Václavův křest v Týně.
 - **Kolo 155 (7. 12. dopoledne) – Boudovi z Knína: křest Tomáše Boudy a další generace:**
   - **Tomáš Bouda (č. 40) * 17. 10. 1838 v Kníně čp. 24** (Knín měl do 1847 vlastní knihu NOZ – fara Křtěnov kn. 7,
     id 5022, sn. 46). Otec Václav, podruh; Tomášovi sourozenci podle rejstříku: Kateřina 1831, dítě 1834, Jakub 1837.
@@ -686,9 +695,14 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     v Hosíně 1829–1847; Janovo úmrtí v Bílé Hůrce 1866–1895 není. V Hosíně (Dobřejovice) žili Marhounové – Vavřinec
     (syn Jan * 1790 = jiný Jan) a Tomáš (sňatek 1809 s Kateřinou Zemanovou) – vztah k našemu Janovi neprokázán; další
     stopa: Marhounové v Dříteni (od 1882). **Boudovi – kolo 155 (ř. 155):** Tomášův křest 1838 nalezen (Knín kn. 7,
-    id 5022: N do sn. 54, zemřelí sn. 56–72, oddaní sn. 73–84; rejstřík N v indexu kn. 13). Dál: **Václavův křest**
-    (asi 1800–1810, mimo faru Křtěnov – Týn nad Vltavou?, Temelín?), **sňatek Václav × Rozálie Žemličková** (asi
-    1829–1831, farnost nevěsty – ztotožnit „Kaludu“ / „Labrov“), úmrtí Matěje Boudy (Knín Z 1824–1847, sn. 67–72).
+    id 5022: N do sn. 54, zemřelí sn. 56–72, oddaní sn. 73–84; rejstřík N v indexu kn. 13). Úmrtí Matěje 1836 nalezeno
+    (kolo 156). **Kolo 157 (ř. 157):** křest Kateřiny 1831 (sn. 37) → „Kaladdy“ = nejspíš Koloděje nad Lužnicí (fara
+    Týn nad Vltavou). Sňatek Václava v rejstříku ženichů Týn O kn. 25 (8120) 1818–1840 není (s dokladem); Rozáliin křest
+    v Kolodějích není 1794–1804 (N kn. 6, 8101, sn. ~149–170, s dokladem) ani 1805–V/1813 (N kn. 7, 8102, sn. 136–156,
+    jen orientačně). Dál: **Koloděje v N kn. 8 (8103, 1814–1819)** a před 1794 (N kn. 5), **sňatek** v sousedních
+    farách (Hosín, Bílá Hůrka, Temelín, Hluboká), **Václavův křest** ve faře Týn (matka „z Teyna“), úmrtí Františka
+    Žemličky st. (Týn Z kn. 31/32 = 8126/8127). Týn N kn. 9 (8104): Koloděje fol. 243–255 = sn. ~247–257, rejstřík
+    na konci (sn. 393–395); stopa 24. 11. 1823 Koloděje čp. 61 Jan František Xaver Žemlička (sn. 249).
     Sňatek Tomáš Bouda × Kateřina
     Marhounová: Kočín 1870–1880 není, Křtěnov podle rejstříku také ne → zkusit Malé Záblatí (O kn. 7) nebo křest
     Vojtěcha Boudy 10. 4. 1876 (Křtěnov N kn. 10 str. 494, poznámky). **Úmrtí Matouše Kadlece** (Malešice, asi 1840–1877, Bílá Hůrka Z – kniha zatím
