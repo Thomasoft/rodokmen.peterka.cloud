@@ -29,8 +29,8 @@ MAPA=$(grep -oE '^[[:space:]]*"[0-9a-f]{64}" 1;' nginx.conf | sed -E 's/^[[:spac
 
 ssh "$HOST" "mkdir -p $DEST/public"
 rsync -a --delete --chmod=D755,F644 dist/ "$HOST:$DEST/public/"
-# API pro příznaky (PHP 8.3) a jeho data mimo public – zapisuje do nich PHP (www-data)
-ssh "$HOST" "mkdir -p $DEST/api $DEST/stav && chown www-data:www-data $DEST/stav && if [ ! -f $DEST/stav/potomci.json ]; then echo '{}' > $DEST/stav/potomci.json; fi && chown www-data:www-data $DEST/stav/potomci.json"
+# API pro příznaky (PHP 8.3) a jeho data mimo public – zapisuje do nich PHP (web-rodokmen)
+ssh "$HOST" "mkdir -p $DEST/api $DEST/stav && chown web-rodokmen:web-rodokmen $DEST/stav && if [ ! -f $DEST/stav/potomci.json ]; then echo '{}' > $DEST/stav/potomci.json; fi && chown web-rodokmen:web-rodokmen $DEST/stav/potomci.json"
 ssh "$HOST" "cat > $DEST/api/potomci.php && chmod 644 $DEST/api/potomci.php" < ../nuc/potomci.php
 printf '%s\n' "$MAPA" | ssh "$HOST" "cat > $DEST/heslo.map && chmod 644 $DEST/heslo.map && nginx -t -q && systemctl reload nginx"
 
