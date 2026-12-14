@@ -497,3 +497,13 @@ později se jim v Přestavlkách narodil syn [Josef](/osoba/josef-peterka-1858/)
 Oselna (dnes Úsilné) a od kterého pochází celý rod Peterků z Úsilného. Prčické matriky vedou jméno Peterka
 v Přestavlkách ještě dál: Janův otec [Jakub](/osoba/jakub-peterka-1765/) si tam 11. listopadu 1792 vzal Magdalenu
 Pobiškovou z nedalekého Rohova a nejspíš sám byl synem dalšího Jana z Přestavlk, pokřtěným v roce 1765.
+
+## Obecní sluhové z Malešic a Zbudova
+Rod [Jakuba Kadlece](/osoba/jakub-kadlec-1839/) sloužil obci tři generace. Dědeček Šimon, kterému se v Malešicích říkalo
+„Kalin“, byl obecním sluhou, stejně jako jeho syn [Matouš](/osoba/matous-kadlec-1801/) – pastýř, který hlídal obecní stádo
+a bydlel v obecním domku čp. 17. Matouš si 13. ledna 1824 vzal [Marii Annu Ouhledovou](/osoba/marie-anna-ouhledova-1796/)
+od sousedů z čp. 10 a měli nejméně sedm dětí. Na stáří odešli za synem Jakubem k Nákří: Matouš zemřel v lednu 1868
+jako sluha v Dubenci, Marie Anna v únoru 1879 ve Zbudově, kde Jakub dělal obecního sluhu. Jakub se oženil až
+v osmatřiceti – 25. února 1878 si vzal kovářovu dceru Marii Souchovou z Dívčic a už 22. března se jim tam narodil
+syn Josef. Babička Marie Anna se vnuka dočkala, chlapec ale v srpnu 1879 zemřel. O čtyři měsíce později se narodila
+[Marie Kadlecová](/osoba/marie-kadlecova-1879/), praprababička, maminka pradědečka Tomáše Boudy.

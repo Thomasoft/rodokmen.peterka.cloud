@@ -183,7 +183,7 @@
  },
  "Přestavlky": {
   "re": "Přestavl",
-  "dotaz": "Přestavlky, Sedlec-Prčice",
+  "dotaz": "Přestavlky, Sedlec-Prčice, Česko",
   "lat": 49.5694,
   "lon": 14.551,
   "osm": "Přestavlky, Sedlec-Prčice, okres Příbram, Středočeský kraj, 257 92, Česko"
@@ -433,6 +433,13 @@
   "lon": 13.8753,
   "osm": "Vševily, okres Příbram, Středočeský kraj, Česko"
  },
+ "Durdice": {
+  "re": "Durdic",
+  "dotaz": "Durdice, Heřmaničky",
+  "lat": 49.621,
+  "lon": 14.584,
+  "osm": "Durdice, Velké Heřmanice, Heřmaničky, okres Benešov, Středočeský kraj, 257 89, Česko"
+ },
  "Koloděje nad Lužnicí": {
   "re": "Koloděj",
   "dotaz": "Koloděje nad Lužnicí, Česko",
@@ -446,5 +453,33 @@
   "lat": 49.2511,
   "lon": 14.4453,
   "osm": "Netěchovice, Týn nad Vltavou, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Nuzice": {
+  "re": "Nuzic|Nužic|Nůz",
+  "dotaz": "Nuzice, Týn nad Vltavou, Česko",
+  "lat": 49.2718,
+  "lon": 14.4551,
+  "osm": "Nuzice, Týn nad Vltavou, okres České Budějovice, Jihočeský kraj, Česko"
+ },
+ "Prčice": {
+  "re": "Prčic",
+  "dotaz": "Prčice, Sedlec-Prčice, Česko",
+  "lat": 49.5821,
+  "lon": 14.5432,
+  "osm": "Prčice, Přestavlky, Sedlec-Prčice, okres Příbram, Středočeský kraj, 257 92, Česko"
+ },
+ "Dubenec": {
+  "re": "Dubenc|Dubenec",
+  "dotaz": "Dubenec, Dívčice, Česko",
+  "lat": 49.1151,
+  "lon": 14.2958,
+  "osm": "Dubenec, Dívčice, okres České Budějovice, Jihočeský kraj, 373 48, Česko"
+ },
+ "Velká Doubrava": {
+  "re": "Velk\\w* Doubrav",
+  "dotaz": "Doubrava, Chrášťany",
+  "lat": 49.2707,
+  "lon": 14.3506,
+  "osm": "Doubrava, Chrášťany, okres České Budějovice, Jihočeský kraj, 373 04, Česko"
  }
 }

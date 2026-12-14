@@ -352,3 +352,31 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
     zastavena (`slusne.py zastav`), na DigiArchivu ten den konec. Předtím za den asi 310 snímků bez potíží, takže 503
     spíš způsobil těžký dotaz fulltextu (filtr datace přes celý archiv) než počet snímků. Fulltext s filtrem datace
     nepoužívat; farnost hledat Průzkumníkem (strom fondu Sbírka matrik) nebo podle id sousedních knih.
+- **7. 12. 2026 – `portafontium.py svazek` přepisuje celý `data/svazky.json`** (`json.dump` celého souboru): při
+  souběžné práci víc sessions může přepsat cizí čerstvou změnu (a mění formát, pokud soubor nemá `indent=1`). Lepší by
+  bylo zapisovat přes `zapis.py svazky` (jen jedna položka). Dál: kniha Čížkov 04 (N 1740–1787) má rejstřík jen pro
+  1740–1756 – `info` to neříká, dobré by bylo upozornit („Index A–Z“ nepokrývá celou knihu). Náhled (`nahled`) stačil
+  k orientačnímu procházení sloupcové matriky (dítě / rodiče / obec), u narativních zápisů (1769–1770) je na hraně.
+- **7. 12. 2026 – DigiArchiv (SOA Třeboň): jak najít faru vesnice a past s čísly snímků.** Fulltext DigiArchivu
+  s typem **„Matriční knihy“** (bez filtru data) hledá i v „Lokalitách a časových rozsazích“ knih – hledání „Nuzice“
+  hned ukázalo, že ves patřila k faře Bechyně, „+Chrášťany +Doubravka“ vypsalo všechny knihy fary Chrášťany. Bez typu
+  (Vše) najde jen přístupové body a vesnici často nezná. Výsledky jsou v iframe – číst přes `contentDocument`, ne
+  `get_page_text`. **Číslo v adrese (`/2058/84`) není pořadí snímku v prohlížeči:** vložený (doskenovaný) snímek má
+  vysoké číslo na konci (pag. 164–165 knihy Bechyně NZ 4 je „Snímek 84“ s adresou `/2058/349`) a od něj je adresa
+  o 1 nižší než pořadí. Do odkazu v datech dávat adresu, kterou prohlížeč ukáže po přiblížení; v `portaly.md` by se
+  hodilo upozornění. Poznámky uživatelů DigiArchivu („Chrášťany od snímku 8, Doubrava od 57…“) jsou nejrychlejší
+  mapa knih po obcích.
+- **7. 12. 2026 – souběžné matriky „po obcích“ a hlavní kniha: obecní knihy nemusí být úplné.** Fara Chrášťany
+  (SOA Třeboň) vedla kolem roku 1800 zároveň hlavní chronologickou knihu narozených (N kn. 3, 1771–1823, sloupce Locus
+  a Nrus) a knihy po obcích (N kn. 5, 1787–1801; N kn. 6, 1796–1829). Oddíl Doubrava v kn. 5 končí XI/1794 a v kn. 6
+  začíná až II/1799 – hledaný křest 1797 byl jen v hlavní knize. Rada do `matriky.md`: když fara vede víc knih
+  narozených se překrývajícími roky, zkontrolovat v POPISu, která je hlavní (všechny obce, chronologicky), a mezery
+  obecních oddílů doplnit z ní; záporný výsledek z obecní knihy bez kontroly hlavní knihy nebrat jako „není“.
+- **7. 12. 2026 – DigiArchiv: čtení latinské matriky oddaných bez stahování.** Hlavní kniha oddaných fary Chrášťany
+  (sloupec Sponsi začíná příjmením ženicha) šla číst přímo z obrazovky: snímek v základním zobrazení (33 %) a nástroj
+  `zoom` na každou stranu zvlášť – příjmení ženichů jsou čitelná, takže na snímek stačí 1 načtení. Hodí se pro hledání
+  konkrétního ženicha; jména rodičů a nevěsty je lepší ověřit přiblížením. U české kurentní knihy (Týn O kn. 25) to už
+  nestačí. Past: některé dvoustrany jsou nasnímané dvakrát (4136 sn. 93 = 94, 96 = 97) – podle stránkování (pag.) poznat,
+  že nic nechybí. Peer session žádala výřez, ale podmínky DigiArchivu zakazují stahování snímků AI nástroji – v návodu
+  by se hodila jasná věta, že u SOA Třeboň se výřez nedělá, dokud uživatel nerozhodne jinak.
+- **7. 12. 2026 (kolo 168) – DigiArchiv: první snímky knihy jsou v okně posunuté.** U 4136 sn. 2–4 (titul + první strany) stojí dvoustrana jinde než u dalších snímků; pevné oblasti pro `zoom` pak uříznou levý okraj strany a nástroj odmítne oblast mimo rámec okna (1522×784). Pomohl rychlý snímek obrazovky v měřítku 0,5 a nové oblasti. Pro záporný výsledek je dobré u každé strany ověřit, že je vidět celý sloupec snoubenců.

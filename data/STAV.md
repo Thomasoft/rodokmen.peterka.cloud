@@ -4,6 +4,320 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Novinky z noci (3.–4. 12. 2026, pro Tomáše)
+- **Kola 234–237 (14. 12. noc) – nová starší kniha Prčice 01 (13056, 1660–1688):** **NALEZEN SŇATEK JAKUBA PETERKY ST.: 15. 8. 1677 Přestavlky × Anna, dcera Petra Lonky (?), družba Vít Peterka** – dva měsíce po pohřbu Matěje starého Peterky († 22. 6. 1677, nejspíš Jakubův otec). Jakub (č. 512) je nejspíš syn Jakuba st. a Anny – ověřit na křtech sourozenců 1678–1685. Křty IX/1677 – XI/1681 prošly (kola 238, 239): dítě Jakuba a Anny zatím ne; 1679 „Jakub Peterka z Kaliště“ kmotrem; **23. 9. 1681 Přestavlky dvojčata Adam a Eva, děti Jiříka Peterky a Mariany (v zápise „Mandaleny“, na okraji opraveno)**; **16. 4. 1684 Vojtěch, syn Jiříka Peterky a Mariany**; **22. 2. 1684 Anna, dcera Víta Peterky, kováře, a Lidmily** (kolo 240). Křty IX/1677 – IV/1688 celé bez dítěte Jakuba st. a Anny (Jakubův křest snad v mezeře VII–IX/1687). Oddaní II/1671 – II/1677 bez Peterky (kolo 242). Zbývá: oddaní 1661–1670 (sn. 138–141), zemřelí 1664–1687 doplnit. **17. 11. 1679 se ženil Vít Peterka, kovář (× Lidmila Duchá; 1685 rychtář přestavlcký)**; 1678 si Jiřík Holeček vzal Voršilu „po † Matějovi Peterkovi“. **22. 6. 1677 pohřben v Přestavlkách Matěj starý Peterka** (nejstarší Peterka). **2. 2. 1684 se v Přestavlkách vdávala Alžběta, vdova po † Václavu Peterkovi**, za Jiříka Kramlíčka (?), Němce → „Jiřík Peterka × Alžběta“ (1688, 1693) je nejspíš on na Peterkově statku a **Václav Peterka († před 1684) je kandidát na otce Jakuba st.** Křest Jakuba (č. 512) v X/1685 – IV/1688 není, ale v křtech je mezera 28. 6. – 15. 9. 1687. Sňatek Jakuba st. 1681–1688 není. Dál: úmrtí Václava, starší sňatky 1660–1681, děti Václava × Alžběty.
+- **Kola 224, 228, 229, 230 a 231 (14. 12. noc) – Peterkové 1688–1705:** v prčických křtech III/1688 – IV/1705 (Prčice 02, sn. 4–76) **žádné dítě Jakuba Peterky st.**, ani pohrobek († 1704) – Jakub (č. 512) i jeho sestra Alžběta (× 1722) se narodili nejspíš před 1688. V Přestavlkách byl ještě **Jiřík Peterka × Alžběta** (děti Mariana 1688, Lidmila 1693) – snad příbuzný. Pozor: 1698 a 1701–1702 místy vybledlé, X–XII/1700 v knize chybí.
+- **Kolo 220 (14. 12. noc) – Heverovi: Anna (č. 101) byla nejspíš dcera pastýře Bartoloměje Marauše z Dožic.** Ve zvětšených snímcích Drahenic čtu u křtů synů 1795 a 1796 „vlastní dcera Bartoloměje, pastýře (?) z Dožic“ (dřívější „Kašpar“ neplatí) a u Martina 1799 „rozená Marauzová (?)“. Bartoloměj Marauš byl obecní pastýř v Dožicích († 1810, 78 let). Osobu č. 202 jsem nezakládal – rozhodni, jestli stačí.
+- **Kola 215, 216, 218 a 219 (14. 12. noc) – bez nálezu:** Mariana Sobíšková (č. 259) v Prčici 1767–1770 nezemřela → „Magdalena“ 1771 je nejspíš omyl písaře; Františka Janouchová (č. 65) není ani v Divišovicích, Chotěticích a na samotách – nejspíš se narodila 1799, kdy Mrákotice v knize chybí; sňatek Václava Janoucha s vdovou Dorotou není ani v Arnoštovicích (Durdice 1785–1804); 4. sňatek Jakuba Peterky (č. 512) není v Arnoštovicích 1723–1725. Nové svazky: Arnoštovice O 1718–1772 (3719) a O 1784–1833 (3722).
+- **Kola 221 a 223 (14. 12. noc):** sňatek Vojtěcha Hevery s Annou není ani v oddílech Drahenice a Ráztely 1792–1795. Křest Jakuba Peterky (č. 512) není v Prčici 1688–1689 (první roky knihy) → narodil se před 1688. Mimochodem 22. 6. 1688 v Přestavlkách pokřtěna Mariana, dcera **Jiříka Peterky a Alžběty**, a 30. 9. 1688 Kateřina, dcera Martina Duška – Jakubova první žena. Dál: Jakubovi sourozenci 1690–1700 (Prčice 02 sn. 13–55) kvůli jménu matky (Anna † 1721 ?).
+- **Kolo 217 (14. 12. noc) – Žemličkové: křest Václava Žemličky 6. 9. 1708** ve Velké Doubravě (tehdy fara Týn nad Vltavou, kniha 1685–1723,
+  snímek 298) – syn Matěje Žemličky a Anny. Václav (č. 324) má tak celý život: * 1708, × 1735, syn František 1744, † 1756. Nová prababička č. 649 Anna.
+- **Kolo 214 (13. 12. noc) – Žemličkové: úmrtí Matěje Žemličky, šenkýře z Doubravy, v únoru 1732** (Chrášťany, kniha 1724–1760, snímek 332).
+  Je to otec Václava (č. 324) – při Václavově svatbě 1735 už byl „zesnulý“. Rod Žemličků z Doubravy je tak doložený o další generaci zpět.
+- **Kolo 213 (13. 12. noc) – Žemličkové: sňatek Václava Žemličky a Voršily 13. 2. 1735** v Chrášťanech – Václav byl syn † Matěje Žemličky
+  z Doubravy, Voršila dcera Václava Würglera (?), pastýře z Doubravy. Dva noví předci o generaci dál (zatím jen v zápisu, osoby nezaložené).
+- **Kolo 212 (13. 12. noc) – Žemličkové: křest Františka Žemličky (č. 162) v říjnu 1744** ve Velké Doubravě – syn Václava Žemličky,
+  chalupníka, a Voršily (Chrášťany, kniha 1724–1760, snímek 97). Tentýž pár jako u úmrtí Václava 1756 → Václav (č. 324) je tím téměř jistě doložený.
+- **Kolo 211 (13. 12. noc) – otec Magdaleny (č. 129) byl nejspíš František SOBÍŠEK:** 26. 4. 1771 pokřtěn v Prčici **Jakub, syn 
+  Františka Sobíška (krejčí ?) a Magdaleny, Rohov čp. 2** (13061 sn. 4) – jméno jasně Sobíšek, ves Rohov. Matka „Magdalena“ místo Marie Anny
+  (druhá žena, nebo omyl). Sobíškové byli ševci v Přestavlkách (Jiří čp. 11, Václav) a v Prčici (Matěj čp. 64). Křty I/1771 – V/1784 prošlé celé (sn. 3–29): jiné dítě
+  Sobíškových v Rohově není, úmrtí 1771 – X/1784 také ne → rodina se nejspíš odstěhovala. Další krok: sňatek Františka s Magdalenou 1763–1771
+  (13060 oddaní od sn. 86) a úmrtí Marie Anny (13060 zemřelí 1763–1770). **Kolo 215:** sňatek není v Prčici VIII/1767 – XI/1770 ani v Sedlci
+  VII/1767 – X/1770 a Mariana nezemřela (IV/1767 – X/1784) → „Magdalena“ 1771 je nejspíš omyl za Marianu. Anna Peterková † 21. 4. 1768 (45 let) byla
+  nejspíš Matějova žena, rozená Sobíšková (syn Vojtěch * IV/1768 † 24. 4. 1769).
+- **Kolo 210 (13. 12. noc) – Žemličkové: nejspíš nalezeno úmrtí Václava Žemličky (č. 324):** 31. 3. 1756 zemřel ve Velké Doubravě
+  Václav Žemlička, manžel Voršily, která ho přežila (Chrášťany, stará kniha 1724–1760, snímek 417). V úmrtích Chrášťan 1756–1774 je jediný
+  toho jména, takže je to téměř jistě otec Františka a Bartoloměje Žemličkových. Zápis nemá věk ani řemeslo, proto zatím „pravděpodobné“.
+- **Kolo 208 (13. 12. noc) – Žemličkové:** úmrtí Václava Žemličky (č. 324) v Chrášťanech není souvisle od IX/1759 do II/1774 – teď prošlý
+  s dokladem i hladomorný rok 1771 (4136 sn. 125–137) a konec 1760 (4125 sn. 436–437). Zbývá jen starší úsek 1736 – VIII/1759 (4125 sn. ~341–431).
+- **Kolo 207 (13. 12. noc) – hladomor 1772: zemřeli Jan Peterka (č. 256) a jeho žena Alžběta (č. 257):**
+  - Nový svazek **Prčice 06 (N/O/Z 1771–1789, eBadatelna 13061)**. **12. 3. 1772 pohřbeni v jeden den Jan Peterka, sedlák, a jeho
+    žena Alžběta, Přestavlky čp. 8** (13061 sn. 79). Z domu zemřeli i Tomáš (17), Anna a Dorota (18) → **Jakub (č. 128) zůstal asi
+    v sedmi letech sirotkem.** Týž měsíc zemřel i Janův bratr Matěj (chalupník, čp. 10, 42 let → potvrzen Matouš * 1730)
+    a Pavel Peterka (čp. 14) se ženou.
+  - Pobiškovi v Rohově 1771 – IX/1779 nezemřeli (kola 207–209). **Sobíškové byli ševci přímo v Přestavlkách** – Jiří Sobíšek,
+    švec, čp. 11 (dcera Marie Magdalena † 1779, žena Veronika † 1772), Václav, švec (dcera Anna × 1755 Matěj Peterka). Otec Magdaleny
+    František „Pobišek“ mohl být z této rodiny. Zemřelí 1771 – X/1784 celé (sn. 74–92) – Pobiškovi nezemřeli; od X/1784 kniha zapisuje jen město Prčici. Další krok: vesnické zemřelé 1784–1790 (jiná kniha), Rohov a Přestavlky v narozených 1771–1789 (13061, str. 137 a 155) – sourozenci Magdaleny, pak narození Rohov/Přestavlky.
+- **Kolo 206 (13. 12. noc) – Rohov 1760–1763 a Sobíškové v Prčici:**
+  - **Pobiškovi před Magdalenou v Rohově děti nemají** (II/1760 – VII/1763) → Magdalena byla nejspíš první dítě. Jediný nejasný
+    zápis: 18. 5. 1762 Rohov, křest v Sedlci, jména přepsaná, matka snad „Mariane“ (13060 sn. 38).
+  - „Catharina Sobiczkowska“ byla **žena prčického kostelníka** (aedituana), ne obyvatelka Rohova. V Prčici žil
+    i **Matěj Sobíšek × Anna** (dcera Anna 1762). Sobíškové = rodina kostelníků v Prčici i v Sedlci (Petr).
+  - **Nové děti Peterků:** Jan Nepomuk * 15. 5. 1760 **v Rohově**, syn Martina Peterky (pastýř?) a Kateřiny; František * 14. 8. 1762,
+    syn Matěje a Anny (Přestavlky). Peterkové tedy měli k Rohovu blízko už 30 let před svatbou Jakuba s Magdalenou.
+- **Kolo 205 (13. 12. večer) – nový sňatek v rodině Peterků a Sobíškové u Prčice:**
+  - **18. 11. 1755 Prčice (dřív jen mimochodem, teď zápis): Matěj (?), syn † Jakuba Peterky, × Anna, dcera ševce Václava Sobíška (?)**, mitroviční poddaní,
+    Přestavlky (13060 sn. 83) – nejspíš syn Jakuba (č. 512, křtěn 1730 jako Matouš), bratr Jana (č. 256). Přidáno k č. 512.
+  - Pobišek × Marie Anna v Prčici XI/1751 – VI/1758 také není (s kolem 203 celé XI/1751 – II/1763). Sobíškové ale žili
+    i mezi mitrovickými poddanými fary Prčice → čtení „Sobíšek“ u Magdaleniny rodiny (č. 129) dostává podporu.
+- **Kolo 204 (13. 12. večer) – fara Sedlec (Sedlec-BN 04, eBadatelna 11714): Pobiškovi ani Jakubův 4. sňatek tam nejsou:**
+  - Oddaní Sedlec X/1755 – I/1763 celé: **František Pobišek (Sobíšek ?) × Marie Anna tam není** (jen František Svatoš 1760,
+    Budil 1761, Rošina (?) 1762 – každý s nějakou Marií Annou, jiná příjmení).
+  - **Petr Sobíšek je sedlecký kostelník** (aedituus) – proto svědkem u mnoha sňatků → stopa „Sobíškové ze Sedlce“ slábne.
+  - Magdalenin křest 14. 8. 1763 v sedlecké knize není (jen v prčické); Jakubův sňatek s Kateřinou 1723–1724 v Sedlci také ne.
+  - Mimochodem 17. 10. 1758 v Sedlci vdovec Matěj Peterka (?) z Dvorců (?) – čtení nejisté.
+- **Kolo 203 (13. 12. večer) – Pobiškovi (Magdalena č. 129): sňatek rodičů v Prčici 1758–1763 není, stopa vede do Sedlce:**
+  - Prčice oddaní IX/1758 – II/1763 (13060 sn. 86–92) celé – František Pobišek × Marie Anna tam není.
+  - Svědci „Petr Sobíšek z městečka Sedlce“ (1760) a „František Wonišek (?) ze Sedlce“ (1762); Magdalena křtěna 1763 v Sedlci
+    → rodina asi ze Sedlce (příjmení spíš Sobíšek). Další krok: matriky fary Sedlec.
+- **Kolo 202 (13. 12. večer) – Františka (č. 65): Rohov a Prčice 1798–1800 bez ní:**
+  - Rohov 1795 – VII/1806 (sn. 60–61) a město Prčice IX/1798 – IV/1800 (sn. 11–12): Františka Václava Janoucha není.
+  - „František * 8. 4. 1801“ v Mrákoticích čp. 8 je opravdu chlapec. V X/1800 byla Dorota Janoušová v Mrákoticích kmotrou.
+  - Dorotě bylo 1801 už 46 let → Františka se spíš narodila 1797–1800; rok 1799 v oddílu Mrákotice úplně chybí.
+  - Ani Přestavlky X/1796 – III/1802 ji nemají; je tam ale Františka * 2. 8. 1798 v čp. 8, dcera Martina Peterky a Kateřiny.
+- **Kolo 201 (13. 12. večer) – Žemličkové:** otevřena starší kniha Chrášťan 1724–1760 (4125, nový svazek); v úmrtích IX/1759 – VII/1760
+  Václav Žemlička není. Zbývá 1736 – VIII/1759 (asi sn. 341–431) a ověřit sn. 435 (ukázal stejnou stranu jako 434).
+- **Kolo 200 (13. 12. večer) – Žemličkové:** úmrtí Václava Žemličky (č. 324) není ani v Chrášťanech 1761–1762 (4126 sn. 149–166);
+  Václav z Doubravy 1762 je pětileté dítě. Kniha zemřelých 1761–1771 je tím celá prošlá a Václav v ní není. Zbývá znovu pečlivě
+  rok 1771 (4136 sn. 125–137, dosud jen orientačně) a starší kniha 4125 (před 1761); jinak zemřel mimo faru.
+- **Kolo 199 (13. 12.) – Františka (č. 65) ve městě Prčici 1801–1804 není:**
+  - Prčice N kn. 7 (13062), oddíl město Prčice sn. 15–19 (VII/1801 – I/1805), všechny Františky.
+  - Dcera Václava Janoucha tam není. Jen **Františka * 3. 4. 1802 v Prčici čp. 19, dcera Jana Janoucha (?), domkáře,
+    a Marie** – nejspíš příbuzná (Janouchovi v čp. 19 už 1798), ne naše Františka. 1 zápis, kontrola bez chyb.
+- **Kolo 198 (13. 12.) – křty Prčice 1741–1748: Jakubovy vnučky Justina, Kateřina Rosalie a Marie Magdalena:**
+  - Prčice 04 (13059), křty VI/1741 – XI/1748 (sn. 37–51 a 90–99) celé → **kniha Prčice 04 je prošlá celá**.
+  - **Martin Petrka (syn Jakuba, č. 512) × Kateřina:** Justina * 14. 5. 1744 (sn. 46), Kateřina Rosalie * 19. 8. 1745
+    (sn. 51, zemřela za pár dní – zápis úmrtí opraven, nebylo jí ¾ roku), Marie Magdalena * 21. 1. 1748 (sn. 96).
+  - **Pavel Petrka × Mariana / Marie Magdalena:** Kateřina * 14. 11. 1744, Veronika * 26. 5. 1746 († 1747), Jan * 13. 5. (?) 1748.
+  - **Václav Petrka (syn Jana) × Anna, Rohov:** dvojčata Adam a Eva * 23. 3. 1747 (sn. 94).
+  - Jakubovy vlastní děti po 1738 ani děti Magdaleny s Janem Boříkem nenalezeny. 7 zápisů, kontrola bez chyb.
+- **Kolo 197 (13. 12.) – zemřelí Prčice 1733–1748: Jakubovy děti Ludmila a Jakub Daniel, vnučka Kateřina Rosalie:**
+  - Prčice 04 (13059), zemřelí I/1733 – XI/1748 (sn. 72–89) celé.
+  - **Ludmila, dcera Jakuba Peterky (č. 512), † 17. 10. 1733** v 7 týdnech (sn. 73) – její křest v knize chybí.
+  - **Jakub Daniel † 26. 8. 1738** ve 4 týdnech (sn. 78).
+  - Magdalenin muž **Jan Bořík** ovdověl v V/1744 (sn. 85); jeho otec byl nejspíš šafář Jan Bořík † 1742 (sn. 83).
+  - **Kateřina Rosalie, dcera Martina, † VIII/1745** (sn. 86); **Veronika, dcera Pavla Peterky, podruha, † 17. 8. 1747** (sn. 88).
+  - **Magdalena Petriková † asi III/1742**, 57 let (sn. 82) – nevíme, čí žena. Kontrola bez chyb.
+- **Kolo 196 (13. 12.) – Jakubovy děti Martin, Magdalena a Mariana; Jan Petrka v Přestavlkách:**
+  - Prčice 04 (13059), oddaní VIII/1739 – XI/1748 (sn. 61–71) celé.
+  - **Martin, syn Jakuba Peterky (č. 512), × 19. 11. 1743 Kateřina Sladká** (sn. 67) – nejspíš syn * 1713 bez jména;
+    svědkyní byla **Mariana, dcera Jakuba Peterky**.
+  - **Magdalena, dcera Jakuba Petrky**, svědkyní 1740 a **× 7. 7. 1744 vdovec Jan Bořík (?) vel Richter** (sn. 63, 68).
+  - **Václav, syn Jana Petrky z Přestavlk, × 15. 7. 1742** Anna Filipová z Rohova (sn. 64) – Jan je nová větev, snad Jakubův bratr.
+  - **Pavel Peterka** se 28. 1. 1744 oženil podruhé jako vdovec (sn. 67). Kontrola bez chyb.
+- **Kolo 195 (13. 12. večer) – Žemličkové:** úmrtí Václava Žemličky (č. 324) není ani v Chrášťanech I – X/1763 (4126 sn. 167–175).
+  Celkem prošlé 1763 – VII/1769; zbývá 1761–1762 (sn. 149–166) a starší kniha 4125.
+- **Kolo 194 (8. 12. v noci) – Žemličkové:** úmrtí Václava Žemličky (č. 324) není ani v Chrášťanech XI/1763 – XII/1764 (4126 sn. 176–185);
+  Václav z Doubravky 1764 je dítě. Celkem prošlé XI/1763 – VII/1769; zbývá 1761 – X/1763 (sn. 149–175) a starší kniha 4125.
+- **Kolo 193 (8. 12. v noci) – Žemličkové:** ani v Chrášťanech XII/1764 – II/1767 (4126 sn. 186–203) úmrtí Václava Žemličky (č. 324) není;
+  oba Václavové z Doubravy v té době jsou malé děti. Zbývá 1761 – XI/1764 (sn. 149–185) a starší kniha 4125.
+- **Kolo 192 (8. 12. v noci) – Žemličkové:** úmrtí Václava Žemličky (č. 324) v Chrášťanech 1767 – VII/1769 (4126 sn. 204–219) není;
+  dva Václavové z Doubravy v roce 1767 jsou děti. Zbývá 1761 – II/1767 (sn. 149–203) a starší kniha 4125.
+- **Kolo 191 (8. 12. v noci) – Marhounové ve Velici:** rejstřík zemřelých fary Nákří ukázal, že se Janovi bratři
+  usadili ve Velici – Josef tam byl obecním sluhou (jeho žena Marie zemřela 1899) a Matěj tam zemřel 1870. Ve Velici zemřel
+  23. 8. 1872 i nějaký Jan Marhoun, nádeník, 66 let; jestli je to náš Jan (č. 82), zatím nevíme (zápis neuvádí rodinu).
+  Sňatek Tomáše Boudy a Kateřiny Marhounové ve farnosti Nákří 1862–1886 není.
+- **Kolo 190 (7. 12. v noci) – Kadlecovi: kde zemřeli Matouš a Marie Anna, a nový bratr Marie Kadlecové:**
+  - **Marie Anna Ouhledová (č. 85) zemřela 13. 2. 1879 ve Zbudově čp. 24**, 83 let, „vdova po † Matoušovi, sluhovi“, rozená
+    Ouhledová z Malešic (Z Nákří kn. 9, sn. 139). Dožila u syna Jakuba – při jeho svatbě 1878 ještě žila (dřívější „† před 1878“ opraveno).
+  - **Matouš (č. 84) zemřel nejspíš 13. 1. 1868 v Dubenci čp. 4** (vedle Zbudova), 67 let, „sluha, manžel pozůstalé vdovy Marie“
+    (Z Nákří kn. 8, sn. 45). Rodiče zápis neuvádí, ale manželka, povolání i věk sedí – vedeno jako velmi pravděpodobné.
+  - **Josef Kadlec * 22. 3. 1878 v Dívčicích čp. 10** (dům kováře Souchy) – první dítě Jakuba (č. 42) a Marie Souchové (č. 43),
+    narozené necelý měsíc po svatbě. Zemřel 19. 8. 1879 ve Zbudově na psotník, čtyři měsíce před narozením sestry Marie (č. 21).
+    Nové svazky Z Nákří kn. 8 (5769) a kn. 9 (5770), Dubenec na mapě.
+- **Kolo 189 (7. 12. v noci) – Kadlecovi: svatba Matouše 1824 a další dvě děti:**
+  - **Matouš (č. 84) a Marie Anna Ouhledová (č. 85) se vzali 13. 1. 1824 v Malešicích** – jemu bylo 21, jí 24 let
+    (O Bílá Hůrka kn. 7, sn. 199). Matouš je tam zapsán jen jako „syn Šimona Kal… (?)“ – zase to druhé jméno rodiny.
+  - Nejstarší děti: **Bartoloměj** zemřel 30. 5. 1826 asi měsíční (otec „Matouš Kalün (?), pastýř“, čp. 16) a **Jiří**
+    se narodil 26. 7. 1827 v čp. 17 (otec už obecní sluha). Jakub (č. 42) měl tedy nejméně 6 sourozenců.
+  - Dědeček Šimon (č. 168) žil ještě v létě 1827 a zemřel do jara 1831, ale ne v Malešicích. Matouš se nenarodil ve farnosti
+    Bílá Hůrka (rejstřík 1800–1803) – rodina přišla odjinud (ves „…šlav“ zatím nepřečtena). Kontrola bez chyb.
+- **Kolo 188 (7. 12. v noci) – Kadlecovi z Malešic: sestra Marie Anna 1831, bratr Matěj 1836 a dědeček „Kalin“:**
+  - **M. Anna * 5. 5. 1831** a **Matěj * 10. 2. 1836** (u jména poznámka „† 29. 11. 1914“), obě děti Matouše (č. 84)
+    a Marie Anny (č. 85) v Malešicích čp. 17 (N Bílá Hůrka kn. 4, sn. 274 a 279) → Jakub (č. 42) měl nejméně 3 sourozence.
+  - **Oprava:** dědeček je ve všech čtyřech křtech vnoučat zapsán jako **„Šimon Kalin“** (ne „Kadlec“), dcera 1831 jako
+    „Kalinová“ – rodina užívala dvě jména (Kalina / Kadlec). Opraveno v zápisech, přepisech a u č. 84, 168, 169; nová otázka v ISSUES.
+  - Sňatek Matouše a Marie Anny v Malešicích 1829–1839 není (O kn. 7 = nový svazek trebon_2215) → vzali se jinde. Kontrola bez chyb.
+- **Kolo 187 (7. 12. pozdě večer) – Kadlecovi z Malešic: bratr Jakuba František (1842–1847):**
+  - Kniha zemřelých Bílé Hůrky, oddíl Malešice 1837 – III/1863 (Z kn. 9, sn. 229–233) **přečtena po jménech**:
+    Matouš Kadlec (č. 84) ani Marie Anna (č. 85) tam nejsou → v Malešicích 1837–1878 nezemřeli, zemřeli jinde.
+  - **František Kadlec * 20. 11. 1842 v Malešicích čp. 17** (obecní pastouška), syn Matouše, obecního sluhy, a M. Anny
+    Ouhledové; **zemřel 3. 5. 1847 ve čtyřech letech** (N kn. 4 sn. 282, Z kn. 9 sn. 230) → nový mladší bratr Jakuba (č. 42).
+  - Příjmení je v obou zápisech psáno zvláštně: dědeček „Šimon Kalün (?)“, otec „Matouš Kalin (?)“ – snad přezdívka
+    rodiny obecních sluhů; čtení nejisté. Kontrola bez chyb.
+- **Kolo 186 (7. 12. večer) – Jakubův syn Jakub Daniel 1738 a další Peterkové v Přestavlkách:**
+  - Prčice 04 (13059), křty XI/1732 – V/1741 (sn. 3–37) a oddaní 1733 – VII/1739 (sn. 54–61).
+  - **Jakub Daniel * 20. 7. 1738** (sn. 27) – syn Jakuba Petrky (č. 512) a Kateřiny (č. 513), mladší bratr Jana (č. 256).
+    Jiné Jakubovo dítě v letech 1732–1741 není.
+  - Jakub Peterka byl asi 12. 8. 1736 svědkem na svatbě Václava Karáska v Přestavlkách (sn. 58).
+  - Ve vsi dále **Pavel Peterka × Marie Magdalena** (dcera 1736) a **Matěj Petrka „na Dušovém“ × Kateřina**
+    (dcera Lucie Otilie 1737) – „na Dušovém“ je grunt po Duškových, odkud byla Jakubova 1. žena.
+  - eBadatelna se na sn. 63 zastavila (obrázek se nenačetl) – pauza do 8. 12. 0:22. Kontrola bez chyb.
+- **Kolo 185 (7. 12. noc) – Jakubovy děti 1708–1713: Pavel † 1709 nebyl Peterka, s Annou Marie 1712 a syn 1713:**
+  - Prčice 02 (13057), křty I/1709 – XII/1713 (sn. 92–95, 127–139). **Oprava kola 182:** dítě Pavel (* 12. 1., † 5. 3. 1709)
+    je „z otce Jakuba **Šišky**, z matky Anny“ – v Přestavlkách žil i Jakub Šiška × Anna (dcera 1710, dítě 1712).
+  - Jakub Peterka × Anna: **Marie * 31. 8. 1712** (sn. 136) a **syn * 7. 7. 1713**, jméno písař nevyplnil (sn. 139) →
+    sňatek s Annou nejpozději 1711; s první ženou Kateřinou (× 1707) žádné dítě, její pohřeb (asi 1708–1711) je ve vybledlých stránkách.
+  - **Martin Peterka (Jakubův bratr, † 1724) × Eva – dcera Marie * 10. 7. 1710** (sn. 129).
+  - Sn. 131–132 jsou vybledlé a zčásti opakují rok 1710. Kontrola bez chyb.
+- **Kolo 184 (7. 12. noc) – Jakubovy děti 1715–1723: druhá žena Anna potvrzena, s Marianou tři děti:**
+  - Prčice 02 (13057), křty I/1714 – IV/1723 (sn. 140–169): **Anna * 1. 4. 1715 (matka Anna)**, s Marianou **Václav * 23. 9. 1718**,
+    **Anna * VI/1720** a **Jiřík * III/1723** – Mariana zemřela 7. 4. 1723 nejspíš po porodu. Roční „Jan“ pohřbený 2. 10. 1719
+    je nejspíš Václav (křest Jana v knize není). Anna 1720 a Jiřík v zemřelých do IV/1723 nejsou – možná přežili.
+  - V Přestavlkách žil i **Matěj Petrka, chalupník, × Eva** (dcera Kateřina IX/1716) – nejspíš Matěj Petrák st., snad Jakubův bratr.
+  - Křty IV–VI/1722 v knize chybí. Kontrola bez chyb.
+- **Kolo 183 (7. 12. noc) – Václav Žemlička ani 1769–1770 nezemřel:** Chrášťany NOZ kn. 2 (1761–1771), zemřelí VII/1769 – I/1771
+  prošlé po okrajích (obec + jméno zemřelého): Václav Žemlička (č. 324) tam není. Zbývá 1761 – VI/1769 a starší kniha.
+- **Kolo 182 (7. 12. noc) – matkou Jana (č. 256) je opravdu Kateřina; Jakub Peterka st. † 1704; Jakub měl 4 ženy:**
+  - Prčice 02 (13057): zemřelí 1689 – IV/1723 a oddaní 1718–1723 prošlé celé (Přestavlky vždy ve zvětšení).
+  - **„Marjána manželka Jakuba Petrky z Přestawlk“ † 7. 4. 1723, 35 let** → „Kateřina“ u Janova křtu 1727 platí,
+    „Mariana“ u Matouše 1730 je omyl. Č. 513 Kateřina = Jakubova 4. žena (sňatek IV/1723 – IX/1724 v Prčici není).
+  - **Jakub Petrka st. pohřben 12. 5. 1704** (věk na ořezaném okraji „4…“); **Anna Peterková, stará selka, † 17. 10. 1721,
+    asi 68 let** – snad jeho vdova; **sestra Alžběta × 4. 10. 1722** (ženich nečitelný).
+  - Jakubovy ženy a děti: Kateřina × 1707 (Pavel † 1709 byl podle kola 185 syn Jakuba Šišky); nejspíš **Anna, selka, † 25. 7. 1716 ve 25 letech** (dcera Anna
+    † 1717, 2 r.); Mariana × 1717 († 1723; syn Jan † 1719, 1 r.); Kateřina (č. 513). Do osob zapsáno u č. 512, 513, 256;
+    Jakub st. (č. 1024) a Anna zatím jen v poznámkách. Kontrola bez chyb.
+- **Kolo 181 (7. 12. večer) – Žemličkové z Velké Doubravy za hladomoru 1772:**
+  - Fara Chrášťany, kniha zemřelých 1772–1774: **Václav Žemlička (č. 324) tam II/1772 – I/1774 nezemřel** – zemřel tedy nejspíš
+    už před rokem 1771 (starší kniha 1761–1771).
+  - Smutný nález u příbuzných: tkadlec **Matěj Žemlička z Velké Doubravy čp. 17** (nejspíš bratr Františka, č. 162) přišel za
+    hladomoru 1772 o ženu Kateřinu (28 let, † 12. 2.) a dvě malé dcery, Rozálii a Barboru (duben). V červnu 1772 se znovu oženil.
+    Mrtvé tehdy pohřbívali na novém hřbitově u Chlumu. Bez výřezů (podmínky DigiArchivu).
+- **Kolo 180 (7. 12. večer) – úmrtí Václava Hajného: v Bechyni 1784–1800 není:**
+  - Fara Bechyně (DigiArchiv): další kniha zemřelých (1800–1814) začíná lednem 1800 – Václav Hajný (č. 326) v ní do 16. 6. 1800
+    není. Rejstřík zemřelých 1784–1802 má Hajné jen v oddílu Nuzice (ty jsem prošel v kole 179) a ani první strany knihy
+    (V–IX/1784, všechny obce) ho nemají.
+  - → Zemřel nejspíš **před květnem 1784** (starší kniha bez rejstříku zemřelých), případně v krátkých mezerách X–XII/1784
+    nebo IX–XII/1799, nebo mimo faru. Bez výřezů (podmínky DigiArchivu).
+- **Kolo 179 (7. 12. večer) – Hajní z Nuzic: dům čp. 23 a možný první sňatek Kateřiny Hajné:**
+  - Fara Bechyně (DigiArchiv): **Václav Hajný (č. 326) v Nuzicích 1785 – VIII/1799 nezemřel** (kniha zemřelých 1784–1802,
+    oddíl Nuzice prošlý celý; další roky jsou v jiné, zatím nenalezené knize). Zemřel tedy před 1785, v letech 1799–1800, nebo jinde.
+  - **Nuzice čp. 23 byl sedlácký dům Hajných** – zemřeli tam 1785–1798 Jan, Václav (14 let), Rozálie, Jan, selka Anna (38 let)
+    a Josef (18 let). Selka Anna je na Kateřininu matku mladá – hospodařil tam asi už další Hajný (Matěj ?).
+  - **Možný první sňatek Kateřiny:** 4. 11. 1792 (?) si v oddílu Hvožďany Martin Šiška, 32 let, vzal „… Hajnou“ z Nuzic (?),
+    23 let; svědkem Matěj Hajný z Nuzic. Křestní jméno nevěsty je nečitelné, proto jen „možná“. V Nuzicích se 1786 vdávala
+    i Marina Hajná (snad sestra).
+  - Sňatek Václava s Annou v Bechyni 1738–1784 není (jen 1742 Václav × Dorota a 1771 jiný Václav) → hledat ve farnosti nevěsty.
+    Bez výřezů (podmínky DigiArchivu).
+- **Kolo 178 (7. 12. večer) – Jakub Peterka (č. 512) se ženil 1707 a 1717; jeho otec byl Jakub st.:**
+  - Prčice 02 (eBadatelna 13057, 1688–1723), oddaní 1707 – V/1719: **3. 8. 1707 „poctivý mládenec Jakub Peterka“ × Kateřina,
+    dcera Martina Duška (?)**; **IX/1717 „viduus Jacobus Peterka, filius defuncti Jacobi Peterka ex pago Přestawlk“ × Mariana**.
+  - → Další generace: **Jakub Peterka st., † před 1717** (do osob zatím nezapsán, jen v poznámce č. 512).
+    Domněnka z kola 177 o Matějovi Petrákovi padá.
+  - Matka Jana (č. 513): u jeho křtu 1727 „Kateřina“, ale Jakub měl od 1717 Marianu (i u Matouše 1730) → buď omyl, nebo
+    třetí sňatek 1719–1723. Nedokončeno: rozšíření Chrome opakovaně ztrácelo spojení (ne limit archivu). Kontrola bez chyb.
+- **Kolo 177 (7. 12. večer) – Peterkové v Prčici 1724–1732: křest Jana 1727, matka Kateřina, Martin Peterka † 1724:**
+  - Celá kniha Prčice 03 (N/O/Z IX/1724 – XII/1732, eBadatelna 13058) prošlá. **4. 9. 1727 pokřtěn v Přestavlkách Jan Matouš,
+    syn Jakuba Petrky a Kateřiny** (sn. 16) → Jan (č. 256) * 1727, nová **č. 513 Kateřina** (nejspíš † 1766 v 70 letech).
+  - Jakubovy děti: Jakub († 1726, 2 roky), Jan 1727, Matouš 1730 (matka tu zapsána „Mariana“ – nejspíš omyl).
+  - **Martin Peterka † 29. 11. 1724, 39 let** – nejstarší doložený Peterka (* asi 1685), nejspíš Jakubův bratr.
+  - Matěj, „syn po neb. Matějovi Petrákovi z Přestavlk“, se 1731 oženil (syn Tomáš 1732 „Matěje Petrky“) → Matěj Petrák st. je jiná
+    větev (otcem Jakuba byl podle kola 178 Jakub st.). Pavel Petrka s Marianou měl 1731 dceru Barboru.
+  - Dvořák (č. 514): Jan Dvořák × 1728 Johana v Prčici, děti 1729 a 1732 – Alžběta ne, poddaní Prčice, ne Mitrovic → nejisté.
+    Kontrola bez chyb.
+- **Kolo 176 (7. 12. večer) – Kadlecovi: Matouš a Marie Anna v Malešicích 1859–1878 nezemřeli:**
+  - Kniha zemřelých Bílé Hůrky, oddíl Malešice IV/1863 – 1879 (Z kn. 9, sn. 234–239) **přečtena po jménech**, 1859–1863 orientačně:
+    Matouš Kadlec (č. 84) ani jeho žena Marie Anna Ouhledová (č. 85) tam nejsou, přestože oba zemřeli před únorem 1878.
+    Obecní sluhové se stěhovali za službou (syn Jakub byl 1878 sluhou ve Zbudově) – nejspíš zemřeli jinde. Kontrola bez chyb.
+- **Kolo 175 (7. 12. večer) – Marhounovi: Jan a Marie v Kočíně 1874–1896 nezemřeli; čp. 21 = domek obecního sluhy:**
+  - Kniha zemřelých Bílé Hůrky, oddíl Kočín 1874 – I/1897 (Z kn. 9, sn. 158–168), **přečtena po jménech**: Jan Marhoun (č. 82)
+    ani jeho žena Marie Trnková (č. 83) tam nejsou. Jan žil ještě 1877 → zemřel jinde (snad u dcery Kateřiny v Kníně nebo
+    ve Velici), nebo po roce 1896 (Kočín pokračuje v další knize).
+  - **Kočín čp. 21 byl domek obecního sluhy:** v letech 1874–1892 v něm žil obecní sluha Tomáš Kučera. Je to dům, kde jako
+    obecní sluha bydlel 1846–1850 Jan Marhoun a odkud pocházel jeho otec Matouš – rodina Marhounů tedy sloužila obci
+    nejméně dvě generace. Kontrola bez chyb, necommitováno, bez výřezu.
+- **Kolo 174 (7. 12. podvečer) – Marhounovi z Kočína: sestra Magdalena a kniha zemřelých Bílé Hůrky:**
+  - Našel jsem knihu zemřelých fary Bílá Hůrka 1797–1906 (Z kn. 9, DigiArchiv 2217, po vesnicích; Kočín od str. 263).
+  - **Magdalena Marhounová, sestra Kateřiny (č. 41), zemřela 9. 12. 1850 v Kočíně čp. 21** – týž den, kdy se narodila,
+    „na psotník“ (křeče novorozenců). Otec je tu čitelně **„Jan Marhaun, obecní slauha“** → Janovo povolání obecního sluhy
+    potvrzeno (dřív jen s otazníkem). Zápis `bila_hurka_umrti_magdalena_marhounova_1850`.
+  - **Úmrtí Matouše Marhouna (č. 164) v Kočíně 1833–1850 jsem nenašel** (jen orientačně). Domnělá stopa „Matouš … v. Mař…,
+    domkář, † 1845 Kočín čp. 20“ je ve zvětšení „Kunáš vulgo Mareš“ – jiná rodina.
+  - **Pozor na rejstřík Bílé Hůrky (2218):** úmrtí v něm jsou značená jen asi do roku 1830, potom už jen narození. Dřívější
+    závěr „úmrtí Jana Marhouna 1866–1895 v Bílé Hůrce není“ (kolo 153) proto platí jen napůl – je třeba ho ověřit přímo
+    v knize zemřelých. Kontrola bez chyb, necommitováno, bez výřezu.
+- **Kolo 173 (7. 12. podvečer) – Janouchovi v úmrtích 1759–1770: rodiče v Prčici nezemřeli; Peterkové z Přestavlk:**
+  - Prčice N kn. 5 (13060), **zemřelí sn. 111–133 (XII/1758 – XII/1770) celé**: z Janouchů jen děti – **Kateřina † asi
+    6. 3. 1760 Mrákotice** (¾ r., „Januach“) a **Tomáš ml. † 22. 12. 1763 Prčice** (3 r., „in casa Dominicali“ = v panském
+    domku). **Tomáš st. ani Dorota do konce 1770 nezemřeli** → jejich věk a původ odsud nezjistíme.
+  - Nejisté stopy: Marie Anna „Janauschkowa“ † 23. 1. 1763 Přestavlky, 81 let (sn. 117); Josef a Anna, děti „Antonii
+    Janaut (?)“, † 5.–6. 2. 1767 Prčice (sn. 127) – Anna v prčických křtech I/1767 není, rodina asi přišla odjinud.
+  - **Peterkové:** Martin, podruh, † 11. 12. 1761 Prčice, 50 let (vdova Kateřina † 29. 5. 1770 Přestavlky, 50);
+    **Kateřina, hospodyně, † 6. 2. 1766 Přestavlky, 70 let – snad vdova po Jakubovi (č. 512)**; Anna Petrková † 21. 4. 1768
+    Přestavlky, 45; Matěj 1769 „casarius“ (chalupník). Jan (č. 256) žil ještě V/1769 – „Jan“ bez příjmení † 1764 není on.
+    5 nových zápisů (úmrtí 1760, 1761, 1763, 1766, 1770). Sňatek Matěje 1755 (sn. 83): „honestus“, bez „viduus“.
+- **Kolo 172 (7. 12. podvečer) – Boudovi: bratr Josefa Vojtěch (1876) a další podoba vsi „Zabrov“:**
+  - Křtěnov N kn. 10 (5025, sn. 509, str. 494): **Vojtěch Bouda * 15. 4. 1876 Knín čp. 23**, pokřtěn 16. 4., zemřel 12. 6. 1876
+    (rejstřík má chybně 10. 4.). Je zapsaný jako manželský a bez poznámky o legitimaci, takže **Tomáš Bouda a Kateřina
+    Marhounová byli sezdáni před dubnem 1876**. Zápis `krtenov_krest_vojtech_bouda_1876`, SIDE u Josefa (č. 20).
+  - Babička Rosalie Žemličková je tu zřetelně **„z Cabrova“** (1877 „z Labrova“, 1795 a 1826 „Zabrov“) – ves pořád neztotožněná.
+    Václav Bouda, nájemník v Kníně čp. 23, je v roce 1876 bez křížku – nejspíš ještě žil.
+  - Souchovi (Dívčice, Nákří N kn. 5): sloupce rodičů jsou husté a vybledlé a kniha nemá dobrovolnický rejstřík –
+    hledání sourozenců Marie po zápisech jsem odložil. Kontrola bez chyb, necommitováno.
+- **Kolo 171 (7. 12. podvečer) – Marhounovi z Kočína: Janovi rodiče Matouš a Kateřina Hrádková (?):**
+  - Bílá Hůrka N kn. 5 (2213, sn. 197): **křest Vojtěcha Marhouna 20. 4. 1852 v Kočíně čp. 20** – mladší bratr Kateřiny
+    Marhounové (č. 41). Otec Jan Marhoun je tu zapsán jako **syn † Matouše (?) Marhouna z Kočína čp. 21 a Kateřiny rozené
+    Hrádkové (?) z Plané (?)**. Stejné rodiče má o řádek výš **Josef Marhoun** při křtu dcery M. Anny 15. 2. 1852 (Kočín čp. 25),
+    takže Josef je Janův bratr. → **noví předci č. 164 Matouš Marhoun a č. 165 Kateřina Hrádková (?)** (jména s otazníkem,
+    dřívější čtení „Matěj“ bylo nejspíš chybné). Zápisy: `bila_hurka_krest_vojtech_marhoun_1852`, `bila_hurka_krest_marie_anna_marhounova_1852`.
+  - Slovo „Zlab…“ ze starších čtení je **„Hluboká“** – Kočín, Malešice i Dříteň patřily k panství Hluboká.
+  - Janův vlastní křest v rejstříku Bílé Hůrky 1801–1826 **není**. Jediný Jan Marhoun (* 25. 7. 1824 Dříteň čp. 12) je nemanželský
+    syn M. Anny Marhounové – podle rodičů z 1852 to náš Jan není. V Malém Záblatí žila rodina **„Marhoun neb Moravec“** (čp. 9,
+    děti 1809–1823, mezi nimi Josef 22. 1. 1822 – otec ale Jan Moravec, ne Matouš) – možná příbuzní.
+  - Kontrola bez chyb. Necommitováno, bez výřezu (DigiArchiv bez stahování).
+- **Kolo 170 (7. 12. odpoledne) – Janouchovi před rokem 1759 v Prčici nejsou, ale Peterkové o generaci starší:**
+  - Prčice N kn. 5 (13060): **křty 1749 – IX/1758 celé**, sňatky 1749–1751 a úmrtí 1749 – VIII/1759 – **žádný Janouch**.
+    Janouchovi se v Prčici objevují až v IV/1759 (Tomáš a Dorota v Mrákoticích) – přišli odjinud. Václav (č. 130, * asi 1763)
+    v Prčici pokřtěný není vůbec (1749–1770).
+  - **22. 11. 1750 se v Prčici oženil Jan Peterka (č. 256), syn Jakuba Peterky, s Alžbětou, dcerou Jana Dvořáka** (sn. 78).
+    Příjmení se tehdy psalo **„Petrka“**.
+  - **Jakub Peterka st. (nový č. 512), hospodář v Přestavlkách, † v dubnu 1752 ve věku 65 let** (sn. 107) → * asi 1687 –
+    nejstarší známý Peterka. Nový je i **Jan Dvořák (č. 514)**, otec Alžběty.
+  - Další děti Jana a Alžběty: **Dorota 1751, Dorota 1755, Tomáš 1757** (s těmi z 1760–1768 už sedm), kmotři vždy Charvátová,
+    Justovi a Křepelka. V Přestavlkách žili i Pavel a Matěj Petrkovi – nejspíš Janovi bratři.
+- **Kolo 169 (7. 12. odpoledne) – Boudovi a Žemličkovi: dvě negativní hledání ve faře Chrášťany:**
+  - **Matěj Bouda** (č. 160) se ve faře Chrášťany v letech 1770 – IV/1774 **nenarodil** – Boudové z Host tam v těch letech
+    nemají žádné dítě. Pochází tedy nejspíš odjinud (Týn, Knín a fara Křtěnov, okolní fary).
+  - Úmrtí **Václava Žemličky** (č. 324) v Chrášťanech I/1771 – I/1772 není. Roky 1771–1772 byly rokem hladomoru, zemřelých
+    je v knize velmi mnoho; zbývá II/1772 – I/1774 a starší kniha 1761–1771. Bez výřezů (podmínky DigiArchivu).
+- **Kolo 168 (7. 12. odpoledne) – Žemličkovi: první svatba Františka Žemličky a jeho otec Václav, tkadlec z Doubravy:**
+  - V hlavní knize oddaných fary Chrášťany se **29. 1. 1774 oženil František Žemlička, syn zemřelého Václava Žemličky,
+    tkadlce z Doubravy**, s Kateřinou, dcerou zemřelého sedláka Tomáše Vrchotického (?) z Doubravy. Je to nejspíš
+    Františkovo první manželství (s touž Kateřinou měl 1793 dceru Alžbětu, 1795 už byl vdovec) – Rozálie je až z druhého.
+  - Nový pravděpodobný předek **č. 324 Václav Žemlička**, tkadlec z Velké Doubravy, Rozáliin dědeček; v roce 1774 už nežil.
+  - Ve stejné knize: **1772 se ženil Matěj Žemlička, vdovec, také tkadlec z Velké Doubravy** (snad Václavův syn nebo bratr),
+    1781 Jakub Žemlička a **1782 Bartoloměj, další syn zemřelého Václava** – nejspíš Františkův bratr.
+  - Stopa k Boudům: v 70. letech 18. století žili **Boudové v Hostech** u Týna (fara Chrášťany) – odtud mohl pocházet
+    Matěj Bouda (* asi 1771–1773). Bez výřezů (podmínky DigiArchivu).
+- **Kolo 167 (7. 12. odpoledne) – Žemličkovi: svatby v Chrášťanech zatím ne, ale nový Matěj Žemlička z Doubravy:**
+  - Sňatek **Václava Boudy a Rozálie Žemličkové** v hlavní knize oddaných fary Chrášťany (O kn. 12) **v letech 1819–1831
+    není**. Spolu s dřívějším hledáním v Kníně a Týně to znamená, že se brali nejspíš v jiné okolní faře.
+  - První sňatek **Františka Žemličky** (s Kateřinou Vrbštickou ?) tam v letech 1784–1792 také není.
+  - Stopa: **13. 2. 1787 se vdávala Marie Magdalena, dcera Matěje Žemličky z Velké Doubravy** – Matěj může být Františkův
+    otec nebo bratr. Roku 1828 se v Doubravě ženil Jan Žemlička, syn zemřelého Jakuba z Kolodějí („Kalladay“).
+  - Osada **Zabrov** (Rozáliino „z Labrova“) je v knize doložená i roku 1826. Výřezy z DigiArchivu dál nedělám – podmínky
+    archivu zakazují stahování snímků AI nástroji (rozhodnutí o nich je na Tomášovi).
+- **Kolo 166 (7. 12. odpoledne) – Rozálie Žemličková nalezena: * 9. 10. 1797 ve faře Chrášťany:**
+  - **Křest Rozálie (č. 81): narozena 9. 10. 1797, pokřtěna 10. 10.** v hlavní knize narozených fary Chrášťany
+    (N kn. 3, DigiArchiv 4127, snímek 173). Otec František Žemlička, chalupník, matka Kateřina „Hagnowa“ (Hajná),
+    místo „z Novin“ u Doubravy (?) čp. 33 (?), kmotra Marie Anna Syrovátková, selka z Malé Doubravy.
+  - **Stejné číslo domu 33 jako u ženicha při sňatku v Bechyni 1795** → svatba Františka a Kateřiny je teď téměř jistá.
+  - Doubrava patřila k **panství Koloděje** – odtud nejspíš „z Kaladdy/Kaludy“ ve křtech Rozáliiných dětí. V knize je
+    i kmotr „z Zabrowa“ (1795) → Rozáliino „z Labrova“ (1877) je nejspíš „z Zabrova“, osada u Doubravy.
+  - Nejspíš i **první manželství Františka**: 25. 4. 1793 mu ve Velké Doubravě čp. 32 a Kateřině Vrbštické (?)
+    se narodila dcera Alžběta – Rozáliina nevlastní sestra. V Doubravě žili i další Žemličkové (Bartoloměj, Jakub, Václav).
+- **Kolo 165 (7. 12. odpoledne) – Žemličkovi a Hajní: Nuzice patřily k Bechyni, Kateřina Hajná * 1765 a nová předkyně Anna:**
+  - Nuzice (asi 5 km severně od Týna, teď i na mapě) patřily k faře **Bechyně** (SOA Třeboň, DigiArchiv).
+  - **Křest Kateřiny Hajné: * 7. 8. 1765 v Nuzicích**, pokřtěna druhý den v Bechyni, **dcera Václava Hajného a Anny**,
+    poddaných panství Bechyně → nová předkyně **Anna (č. 327)**, Kateřinina matka (rodné příjmení zatím neznám).
+  - **Nejspíš i svatba rodičů Rozálie: 10. 2. 1795 v bechyňské faře** si František Žemlička, chalupník z Chrášťan (?),
+    50 let, vdovec, vzal 30letou Kateřinu „Hagny“ (Hajnou), podruhyni z Hvožďan – jediný Žemlička v rejstříku ženichů
+    1784–1800, věk i jméno sedí. Nevěsta je ale zapsaná jako **vdova**, proto zatím „pravděpodobně“, ne jistě.
+  - Fara **Chrášťany** (u Týna) zahrnuje **Velkou a Malou Doubravu** – odtud byli kmotři Barbory 1800 („z malý Zaubrawy“)
+    a nejspíš i Rozáliino „z Labrova“. Rozáliin křest teď hledat tam (1801–1813).
+- **Kolo 163 (7. 12. odpoledne) – Václav Janouch: v Prčici pokřtěný není, ale v Mrákoticích žili Janouchovi už 1759:**
+  - Křty Prčice 1758–1770 (N kn. 5, 13060) prošlé celé, roky 1762–1765 podruhé – **Václav Janouch (č. 130) mezi nimi není.**
+  - Nalezena rodina **Tomáše Janoucha („Janauch“) a Doroty**: **Kateřina * 9. 4. 1759 v Mrákoticích**, Tomáš 1760
+    a František 1765 už z města Prčice (vždy titíž kmotři – Pištková z Prčice, Walašek a Petrák z Dobřichovic). Václav
+    mohl být jejich (starší?) syn – jejich sňatek v Prčici 1752–1759 ale není, oddali se asi jinde.
+  - „Ondřej Janandl“ z roku 1765 je ve skutečnosti **Ondřej Tomandl** – s Janouchy nesouvisí.
+  - Mimochodem: **asi XI/1755 se v Přestavlkách oženil Matěj, syn zemřelého Jakuba Peterky**, s Annou Šobíškovou (?) →
+    v Přestavlkách žil už před 1755 **Jakub Peterka st.** – snad otec Jana (č. 256) a děd Jakuba (č. 128).
+- **Kolo 162 (7. 12. odpoledne) – Heverovi: odkud byla Anna, matka Martina Hevery (Porta fontium, fara Čížkov):**
+  - Dožice u Mladého Smolivce patří k faře **Čížkov** (SOA Plzeň). **Sňatek Vojtěcha Hevery s Annou tam 1789–1798
+    není** (ani v ostatních obcích fary 1793–1795) a Annin křest ve faře 1770–1778 jsme nenašli.
+  - Silná stopa: v Dožicích žil **Bartoloměj Marauš, obecní pastýř** (děti Kateřina 1773, Jakub 1775, Vojtěch 1777;
+    oženil se 1771 s dcerou pastýře z Budislavic; † 1810 v 78 letech). Nejisté „Bartoloměje Kašpara“ z roku 1795 může
+    být „Bartoloměje pastýře“ a „…zová“ z roku 1799 „Maraušová“ – rozhodne čtení zápisů z Drahenic v plném rozlišení.
 - **Kolo 161 (7. 12. odpoledne) – Žemličkovi z Netěchovic a nový předek Václav Hajný z Nuzic:**
   - Nalezen **křest Barbory Žemličkové 14. 6. 1800 v Netěchovicích čp. 20** – starší sestry Rozálie. Otec František
     Žemlička, chalupník, matka **Kateřina, dcera zemřelého Václava Hajného z Nuzic** (ves u Týna, odtud „z Nůzů“ 1838).
@@ -48,6 +362,15 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     (* 17. 7. 1837) zemřel po dvou týdnech na psotník. Úmrtí Anny 8. 6. 1823 v Kníně čp. 8 (52 let) je jen možná její – v témž domě žil i Matěj
     Blaha († 1825, 64 let). Do Knína Boudové přišli asi kolem 1820 – Václav se narodil jinde; jeho sňatek s Rozálií
     ve faře Křtěnov 1788–1857 není (rejstřík oddaných).
+- **Kolo 154 (7. 12. odpoledne) – Dorotin křest nalezen:**
+  - **Dorota Nevařilová (č. 131) pokřtěna 13. 1. 1755 v Arnoštovicích** (N kn. 4, id 3718, sn. 80): otec Tomáš Newařil,
+    matka Anna, poddaní smilkovští z Durdic; kmotra Dorota Spalenková z Durdic. **Anna (č. 263) je tedy doložená
+    matka** (`doc`). Dorotě bylo při úmrtí 1831 76 let, ne 80 – Františka (č. 65, * asi 1803) by se jí narodila
+    ve 48 letech, proto zůstává sporná.
+  - Sourozenci Doroty: Jan 1757 († 1758), Matěj 1759, Václav 1760, Kateřina 1761 († 1764), pak František (?) 1764,
+    Magdalena 1766, Anna 1769, Kateřina 1771. Sňatek rodičů před dubnem 1754 v Arnoštovicích není – asi u nevěsty.
+  - **Tomášův křest v Arnoštovicích 1719–1745 není** (N kn. 3, id 3728, prošlá celá). Petr a Kateřina Nevařilovi jsou
+    v Durdicích doloženi až od 1737 (kmotři u Hrubých, sn. 164 a 186) – Tomáš je tedy odjinud.
 - **Kolo 153 (7. 12. dopoledne) – Marhounovi: hledání rodičů Jana Marhouna (č. 82), zatím bez výsledku:**
   - Svatba Jana Marhouna a Marie Trnkové není v Kočíně (1837–1847), v Malém Záblatí (1836–1845) ani ve faře Hosín
     (1829–1847). Janovo úmrtí v Bílé Hůrce 1866–1895 v rejstříku není – asi zemřel jinde.
@@ -55,6 +378,13 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     jiný Jan (náš měl otce Matěje (?) a matku Kateřinu); 12. 2. 1809 se oženil podruh Tomáš Marhoun, vdovec, 42 let,
     s Kateřinou Zemanovou. Vztah k našemu Janovi zatím neprokázán.
   - Sestra Kateřiny **Magdalena * 9. 12. 1850 Kočín čp. 21**; jména Janových rodičů jsou i v jejím zápise špatně čitelná.
+- **Kolo 152 (7. 12. odpoledne) – Nevařilovi z Durdic (rodina Doroty, č. 131):**
+  - Ves „Durdiz / Dürdig“ jsou **Durdice u Heřmaniček**, fara Arnoštovice. **Svatba 16. 7. 1776:** Jakub Wistrkovský
+    z Mrákotic × Dorota, dcera **Tomáše Nevařila, sedláka z Durdic čp. 5** (č. 262 je tedy Tomáš, ne Jan).
+  - Tomášova žena **Anna** (nová **č. 263**, rodným jménem snad Baštová – „nata Bastiana (?)“): křty dětí 1764 a 1771
+    v Arnoštovicích, † 27. 3. 1797 Durdice čp. 5 jako selka, 62 let. Dorotinou matkou je jen pravděpodobně (`prob`).
+  - V Durdicích † 1756 hospodář **Petr Nevařil** (63 let) a 1764 jeho vdova **Kateřina** (60 let) – asi Tomášovi rodiče,
+    zatím nezapsáni jako osoby. Tomášovo úmrtí v Durdicích do 1833 není.
 - **Kolo 151 (7. 12. dopoledne) – Marie Souchová a Kateřina Marhounová, obě * 1846:**
   - **Křest Marie Souchové 2. 10. 1846 v Dívčicích čp. 7** (N Nákří kn. 5, sn. 30): otec Václav Soucha, kovář,
     matka Anna, dcera Matěje Lakyny (?) z Radomilic. Jména prarodičů jsou psaná drobně – nejistá, osoby nezapsány.
@@ -75,6 +405,17 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     Marhounovi a Trnkovi (č. 82, 83).
   - Vojtěch Bodlák (č. 738) v Týně kn. 2 až do konce křtů 1721 orientačně není. Ves Martina Lišáka čtena znovu:
     „Kr(u)menic / Krumanic (?)“ – zatím neztotožněna.
+- **Kolo 148 (7. 12. ráno) – Janouchovi z Mrákotic a Magdalena Pobišková:**
+  - **Magdalena Pobišková (č. 129) se nejspíš narodila 13. 8. 1763 v Rohově** (pokřtěna 14. 8. v Sedlci), dcera
+    **Františka Pobiška (?) a Marie Anny** – noví předci č. 258 a 259 (`prob`). Jiná Magdalena Pobišková v Rohově
+    1762–1770 není; věk při sňatku (24) a úmrtí (90) je tedy nepřesný.
+  - **Dorota Nevařilová (č. 131) byla vdova:** první muž **Jakub Wistrkovský, sedlák v Mrákoticích čp. 8, † 3. 1. 1795**
+    (42 let); děti Marie, Jan (1792–1794) a Dorota (* 1794). U Doroty 1794 „Newařilowa z Dürdig (?)“ – ves „Durdiz“
+    zatím neztotožněna. Václav Janouch (č. 130) se na grunt přiženil, sňatek (1795–1797) ve farnosti Prčice zapsaný není.
+  - **Václav Janouch † 19. 1. 1843** Mrákotice čp. 2, sedlák na výminku, 80 let (* asi 1763); **Dorota † 19. 7. 1831**
+    čp. 8, 80 let (nadsazeno). Nový předek **č. 262 Jan Nevařil (?)**, sedlák.
+  - Nenalezeno: křest Františky (č. 65) – Mrákotice 1790–1812 a Divišovice 1801–1804 bez ní; křest Václava
+    v Prčici I/1762 – VII/1765. Stopy: Janouchovi v Prčici (čp. 19 roku 1798; Ondřej a Barbora 1765).
 - **Kolo 146 (6. 12. večer) – svatba Bodláků 1695, další generace na Smilovicích:**
   - **Matěj Bodlák (č. 1476) se 26. 1. 1695 v Týně oženil s Dorotou, dcerou Ondřeje Hladečka (?) ze Smilovic.**
     Matěj byl „vlastní syn Jana Bodláka z Březnice (?)“ – do Smilovic se tedy přiženil. Noví předci (pravděpodobní):
@@ -694,10 +1035,50 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
 - Snímek z FamilySearch je stejný pramen jako matrika (mikrofilm téže knihy); v `svazky.json` uvést, odkud snímek je.
 
 ## Rozpracováno (aktualizovat průběžně)
-- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 7. 12. 2026 dopoledne):** 204 osob, 381 zápisů, 94 svazků, deník ř. 1–151;
+- **➜ PŘÍŠTĚ NAVÁZAT TADY (stav 7. 12. 2026 dopoledne):** 205 osob, 387 zápisů, 98 svazků, deník ř. 1–152;
   - **DigiArchiv 6. 12. (16:05–16:45):** asi 95 snímků za 40 min při 15–20 s mezi snímky bez chyby 429 – tempo
     držet, po takové dávce dát přestávku.
     FamilySearch 5. 12. ve 4:45 chtěl nové přihlášení (Tomáš).
+  - **Janouchovi / Nevařilovi / Pobiškovi (Prčice) – ř. 148, 7. 12. ráno:** Dál: **křest Václava Janoucha (č. 130,
+    * asi 1763)** – Prčice N kn. 5 (13060) prošlé X/1758 – XII/1770 – **není tam** (ř. 163); stopa: **Tomáš
+    a Dorota Janouchovi, 1759 v Mrákoticích** (děti Kateřina 1759, Tomáš 1760, František 1765) – Václav snad jejich syn
+    narozený jinde; křty 1749 – IX/1758, sňatky 1749–1751 a úmrtí 1749–1758 prošlé – **nic** (ř. 170) → Janouchovi přišli
+    do Mrákotic asi 1758–1759 odjinud; úmrtí Prčice 1759–1770 prošlé (ř. 173) – Tomáš st. ani Dorota nezemřeli, jen
+    děti 1760 a 1763; dál úmrtí Prčice po 1770 (N kn. 6?), okolní fary (Sedlec, Arnoštovice, Červený Újezd);
+    Jan čp. 19 1798; „Antonín Janaut (?)“ 1767 (sn. 127). „Ondřej Janandl“ 1765 = Tomandl (nesouvisí).
+    **Peterkové (ř. 170):** sňatek Jana (č. 256) × Alžběta Dvořáková 22. 11. 1750 nalezen, otec **Jakub (č. 512) † 4/1752,
+    65 let**; Matěj († syn Vojtěch 1749) se asi XI/1755 ženil jako „honestus“, bez „viduus“ (sn. 83 ověřeno ř. 173) – možná dva Matějové. Kniha 1724–1732 (13058) prošlá (ř. 177):
+    Jan * 4. 9. 1727, Martin Peterka † 1724; Prčice 02 (13057) oddaní 1707–V/1719 prošlé (ř. 178): Jakub × 1707 Kateřina,
+    × IX/1717 jako vdovec Mariana; zemřelí 1689–1723 a oddaní do 1723 prošlé (ř. 182): Mariana † 1723 → matka Jana = Kateřina
+    (č. 513, 4. žena), Jakub st. † 12. 5. 1704, sestra Alžběta × 1722. Dál: **Jakubův 4. sňatek IV/1723 – IX/1724** (okolní fary –
+    Kateřinino rodné příjmení), křty 13057 XII/1707 – IV/1723 prošlé (ř. 184–185: s Annou Marie 1712, syn 1713, Anna 1715; s Marianou Václav 1718,
+    Anna 1720, Jiřík 1723; bratr Martin × Eva – Marie 1710; Pavel 1709 = Šiška; úmrtí 1. ženy Kateřiny ve vybledlých pohřbech nenalezeno), Prčice 04 (13059): křty XI/1732 – V/1741 a oddaní
+    1733 – VII/1739 prošlé (ř. 186: syn Jakub Daniel 1738; Pavel × Marie Magdalena, Matěj „na Dušovém“ × Kateřina) –
+    oddaní do XI/1748 prošlé (ř. 196: Martin × 1743, Magdalena × 1744, Václav syn Jana × 1742, Pavel × 1744 podruhé) –
+    zemřelí do XI/1748 prošlí (ř. 197: Ludmila † 1733, Jakub Daniel † 1738, Kateřina Rosalie † 1745, Veronika † 1747) –
+    křty VI/1741 – XI/1748 prošlé (ř. 198: Martin – Justina 1744, Kateřina Rosalie 1745, Marie Magdalena 1748; Pavel –
+    Kateřina 1744, Veronika 1746, Jan 1748; Václav v Rohově – dvojčata 1747) → **Prčice 04 (13059) prošlá celá**;
+    Ludmilin křest VIII/1733 jen nejistý (24. 8. 1733, otec „Mar(e)k“?, sn. 8). Dál u Peterků hlavně **Jakubův 4. sňatek
+    s Kateřinou (č. 513) asi 1723–1724** v okolních farách (Kateřinino rodné příjmení) – **Sedlec 1723–1724 prošlý, není (ř. 204)**; **Arnoštovice IV/1723 – IV/1725 také ne (ř. 219)**. **Křest Františky (č. 65)**
+    – město Prčice 1801 – I/1805 prošlé (ř. 199: jen Františka Jana Janoucha (?) * 3. 4. 1802, čp. 19 – spíš příbuzná); dál
+    Přestavlky s Mitrovicemi IV/1802 – VII/1804 (sn. 53) také bez ní; **Rohov 1795 – VII/1806 (sn. 60–61) a Prčice IX/1798 – IV/1800
+    (sn. 11–12) taky ne (ř. 202)**; František 8. 4. 1801 ověřen jako chlapec. Dorota (* 1755) → Františka spíš * 1797–1800,
+    Mrákotice nemají rok 1799; Přestavlky X/1796 – III/1802 (sn. 52) také bez ní → **Divišovice 1794–1801 a Chotětice (?) 1793–1804 prošlé (kolo 216) – není; Mrákotice nemají
+    rok 1799 ani jako dodatek → Františka se nejspíš narodila 1799 a zápis chybí** (zbývá duplikát matriky). Stopa: Martin Peterka × Kateřina, Přestavlky čp. 8 (1797–1798). **Nevařilovi z Durdic (ř. 152, 154):** ves ztotožněna, sňatek 1776 a **Dorotin křest 13. 1. 1755** nalezeny, matka
+    č. 263 Anna doložena; N kn. 4 (3718) prošlá IV/1754 – II/1762. Dál: **sňatek Tomáše a Anny** (asi 1753–1754, v O kn. 9
+    Arnoštovic 1749–1758 není → farnost nevěsty, „Bastiana“?), **Tomášův křest** (asi 1720–1735, rodiče snad Petr
+    a Kateřina): **Arnoštovice 03 (N 1719–1745, id 3728) prošlá celá – Tomášův křest tam není**; Nevařilovi jsou v Durdicích
+    poprvé 22. 4. 1737 (Kateřina kmotrou, sn. 164) a 5. 7. 1740 (Petr svědkem, sn. 186), dítě tam do 1745 nekřtí →
+    Tomáš se narodil jinde (odkud přišli, zatím nevíme). Kmotra „Anna Bartová / Bartička z Heřmanic“ (1737–1744)
+    jako stopa k Anně spíš ne – zápis 1771 má zřetelně „Baſ-tiana“. A Tomášovo úmrtí jinde než v Durdicích. Pobiškovi: Rohov 1760–1761 (sourozenci Magdaleny), sňatek František × Marie Anna – **v Prčici IX/1758 – II/1763 není (ř. 203)**; ani **v Sedlci X/1755 – I/1763 (ř. 204)**; Petr Sobíšek byl jen sedlecký kostelník → stopa Sobíškové slábne. Prčice XI/1751 – VI/1758 také ne (ř. 205) – tam ale 1755 Anna, dcera ševce **Václava Sobíška (?)**, × Matěj Peterka (Sobíškové i mezi mitrovickými poddanými). Rohov 1760 – VII/1763 bez starších sourozenců (ř. 206); Sobíškové = kostelníci v Prčici a Sedlci, Matěj Sobíšek × Anna v Prčici 1762. Zbývá: okolní fary (Mitrovice, Kosova Hora, Jistebnice).
+  - **Heverovi – Anna (č. 101) z Dožic – kolo 162 (ř. 162), Porta fontium:** Dožice = fara Čížkov; Čížkov 05 (O/N/Z
+    1787–1815 po obcích, rejstříky; oddaní Dožice sn. 32–41, levá pag. = 2 × snímek + 3 (sn. 35 = pag. 73–74); zemřelí Dožice sn. 254–269),
+    Čížkov 04 (N 1740–1787, sn. 199 = XI/1769, sn. 220 = XII/1776, asi 3 snímky na rok; rejstřík jen 1740–1756),
+    Čížkov 11 (O 1751–1786, sn. 34 = 1771). Hotovo: oddaní Dožice 1789–1798 s dokladem (Hevera není), křty 1770–1778
+    orientačně (Anna, dcera Bartoloměje z Dožic, není); sňatek 1793–1795 není v žádném oddílu fary Čížkov. Dál:
+    (1) ~~ověřit Drahenice N kn. 1 sn. 89, 91, 94~~ **hotovo (ř. 220): 1795 a 1796 „Bartoloměje pastýře (?) z Dožic“, 1799 „rozená
+    Marauzová (?)“ → otec Anny nejspíš Bartoloměj Marauš, pastýř v Dožicích**; dál její křest před 1771 (Čížkov 04 sn. ~185–198) nebo tam, kde pásl; (2) ~~sňatek v celé faře Drahenice 1793–1795~~ **není ani v oddílech Drahenice a Ráztely (ř. 221)**. Ř. 164: Bartoloměj
+    Marauš (× 1771) má v Čížkově 1772 – VIII/1781 jen děti 1773, 1775, 1777, Anna mezi nimi není. **Ř. 226:** ani v Čížkově X/1766 – XI/1769 (sn. 185–198, orientačně) Anna není; stopa Matěj Marauš × Juliana, Dožice, syn Jakub 1. 7. 1768. **Ř. 227:** Bartoloměj Marauš se 1771 ženil jako svobodný (syn † Šimona z Dožic), nevěsta Marie Anna Křivonožková panna → Anna z 1. manželství nepřipadá v úvahu; jeho křest **23./24. 8. 1741 Dožice** (Čížkov 04 sn. 21, rodiče Šimon Marauš a Apolena) – zatím jen v deníku, osoba č. 202 nezaložena; bratři asi Matěj (* 1736) a Jakub (* 1756). Jiný pastýř Bartoloměj Uhlík (?) v Čížkově 1775.
   - **Kadlecovi / Buchtelovi / Bodlákovi – kolo 136 (ř. 137):** NOZ Týn kn. 2 (8097) **orientačně sn. 212–292
     (1703 – IV/1708)**. Nalezeno: **Ludmila 16. 9. 1707** (sn. 282, matka Anna → nová č. 1475 `doc`), **Tomáš Kadlec
     9. 12. 1707** (sn. 286, matka Alžběta → č. 1473 `doc`), sestra Marianna 8. 12. 1705 (sn. 252). Vojtěch Bodlák
@@ -719,7 +1100,7 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     Hůrku. **Kolo 153 (ř. 153):** sňatek Jan × Marie Trnková není v Kočíně 1837–1847, Malém Záblatí 1836–1845 ani
     v Hosíně 1829–1847; Janovo úmrtí v Bílé Hůrce 1866–1895 není. V Hosíně (Dobřejovice) žili Marhounové – Vavřinec
     (syn Jan * 1790 = jiný Jan) a Tomáš (sňatek 1809 s Kateřinou Zemanovou) – vztah k našemu Janovi neprokázán; další
-    stopa: Marhounové v Dříteni (od 1882). **Boudovi – kolo 155 (ř. 155):** Tomášův křest 1838 nalezen (Knín kn. 7,
+    stopa: Marhounové v Dříteni (od 1882). **Kolo 171 (ř. 171):** Janovi rodiče přečteni na křtu syna Vojtěcha 20. 4. 1852 (2213 sn. 197) a bratra Josefa (křest dcery M. Anny 15. 2. 1852) → **č. 164 Matouš Marhoun, č. 165 Kateřina Hrádková (?) z Plané (?)**. Janův křest v rejstříku M Bílé Hůrky (2218 sn. 104–107, 1801–1826) není (Jan 1824 Dříteň = jiný, nemanželský). Dál: rejstřík M 1790–1800 (2218 sn. 103), úmrtí Matouše 1822–1852 (Bílá Hůrka Z – kniha zatím nenalezena), Janův sňatek s Marií Trnkovou mimo dosud prošlé farnosti, Planá; rodina „Marhoun neb Moravec“ v Malém Záblatí čp. 9 (2212 sn. 300). **Kolo 174 (ř. 174):** kniha zemřelých Bílé Hůrky = **Z kn. 9 (2217)**, Kočín str. 263–334 (sn. 147 = 1833–1835, 148 = 1835–1839, 149 = 1839–1843, 150 = 1843–1850, 151 = 1850–1851). Sestra Magdalena † 9. 12. 1850 nalezena; Matoušovo úmrtí v Kočíně 1833–1850 orientačně není → zbývá Kočín 1831–1832 (sn. 146), Matoušovo úmrtí jinde a **ověřit Janovo úmrtí 1866–1895 přímo v Z kn. 9** (rejstřík 2218 úmrtí po 1830 neznačí). **Kolo 175 (ř. 175):** Kočín Z 1874 – I/1897 (sn. 158–168) s dokladem – Jan ani Marie Marhounovi nejsou → hledat v Kníně (Křtěnov Z) a ve Velici (Nákří Z), případně Kočín po 1897 (další kniha) a 1851–1873 (sn. 152–157, jen pro Marii). **Kolo 176 (ř. 176):** Kadlecovi (č. 84, 85) v Malešicích Z IV/1863 – II/1878 s dokladem nejsou (1859–1863 orientačně) → hledat ve Zbudově (fara ?) a okolí, případně Malešice 1839–1858 (2217 sn. ~226–232). **Kolo 187 (ř. 187):** Malešice Z 1837 – III/1863 (sn. 229–233) s dokladem – nejsou (v Malešicích tedy 1837 – II/1878 není); syn **František * 20. 11. 1842 † 3. 5. 1847** (2212 sn. 282, 2217 sn. 230) → SIDE; dědeček při křtu „Šimon Kalün (?)“, otec při úmrtí „Matouš Kalin (?)“ (přezdívka ?). Dál: úmrtí Matouše a M. Anny ve Zbudově / Nákří 1863–1878, Matoušův sňatek (Bílá Hůrka O kn. 7 = 2215, oddíl Malešice asi 1835–1839) a křest (rejstřík K 2218 sn. ~79–86, „17 Kadlec Matouš“). **Kolo 188 (ř. 188):** sestra **M. Anna „Kalinová“ * 5. 5. 1831** a bratr **Matěj * 10. 2. 1836 († 29. 11. 1914 podle poznámky)** (2212 sn. 274, 279) → SIDE; dědeček ve všech křtech „Šimon Kalin“ (opraveno, ISSUE Kadlec × Kalin); sňatek Matouše v Malešicích X/1829 – VII/1839 není (2215 sn. 201–204) → asi v jiné farnosti před V/1831; zbývá úmrtí ve Zbudově/Nákří a Matoušův křest (rejstřík K ~1795–1805 i pod „Kalin“). **Kolo 189 (ř. 189):** sňatek Matouše a M. Anny **13. 1. 1824 Malešice** (2215 sn. 199); děti **Bartoloměj † 30. 5. 1826** (2217 sn. 225) a **Jiří * 26. 7. 1827** (2212 sn. 271) → SIDE; Šimon † 1827–1831 mimo Malešice; Matoušův křest mimo farnost (rejstřík K 1800–1803 orientačně). Zbývá: ves „…šlav“ (Šimonův původ), úmrtí Matouše a M. Anny ve Zbudově/Nákří 1863–1878. **Kolo 190 (ř. 190):** **M. Anna † 13. 2. 1879 Zbudov čp. 24** (5770 sn. 139), **Matouš † 13. 1. 1868 Dubenec čp. 4** (5769 sn. 45, prob), syn Jakuba **Josef * 22. 3. 1878 Dívčice čp. 10 † 19. 8. 1879 Zbudov** (5767 sn. 30, 5770 sn. 140) → SIDE k=21. Rejstřík zemřelých Nákří = 5771 sn. 146–218 (K sn. 174, 208–211). Zbývá: ves „…šlav“ (Šimonův původ), Matoušův křest ~1800–1803 (i pod „Kalin“), úmrtí Šimona (č. 168) 1827–1831. **Kolo 191 (ř. 191):** Marhounové ve Velici (rejstřík Z Nákří M = 5771 sn. 180): **stopa Jan Marhoun † 23. 8. 1872 Velice čp. 43, 66 let** (5769 sn. 221; sebevražda podle úředního šetření – citlivé, nedoloženo, že jde o č. 82); žena bratra Josefa † 1899 Velice čp. 10; Jan ani Marie Trnková jinak v Nákří 1860–1907 nejsou; sňatek Bouda × Marhounová v Nákří 1862–1886 není (rejstřík O 5771 sn. 108). Dál: sňatek Tomáše a Kateřiny jinde (Křtěnov O, Bílá Hůrka O Kočín ~1870–1876) – rozhodne i o Janovi (živ/†). **Boudovi – kolo 155 (ř. 155):** Tomášův křest 1838 nalezen (Knín kn. 7,
     id 5022: N do sn. 54, zemřelí sn. 56–72, oddaní sn. 73–84; rejstřík N v indexu kn. 13). Úmrtí Matěje 1836 nalezeno
     (kolo 156). **Kolo 157 (ř. 157):** křest Kateřiny 1831 (sn. 37) → „Kaladdy“ = nejspíš Koloděje nad Lužnicí (fara
     Týn nad Vltavou). Sňatek Václava v rejstříku ženichů Týn O kn. 25 (8120) 1818–1840 není (s dokladem); Rozáliin křest
@@ -736,14 +1117,34 @@ Tomáš je přihlášený v Chromu (Claude in Chrome): „https://www.familysear
     **Týn N kn. 6/7 (8101/8102) oddíl Netěchovice** – křest naší Rozálie asi 1805–1813; Týn O kn. 24 (8119, 1807–1817)
     Netěchovice; najít „Zabrov“; úmrtí Františka Žemličky st. **Kolo 161 (ř. 161):** Netěchovice N 1794–1812 (8101 sn.
     173–182, 8102 sn. 158–169) – Rozálie není, ale křest sestry Barbory 14. 6. 1800 (čp. 20) → Kateřina = dcera † Václava
-    Hajného z Nuzic (č. 326). Dál: **fara a knihy Nuzic** (sňatek Žemlička × Hajná asi 1799, Hajní), ves „Zaubrava/Labrov“
-    (Doubrava u Týna ?) a její fara – Rozáliin křest asi 1801–1813. Původní tipy z kola 157: před 1794 (N kn. 5), **sňatek** v sousedních
+    Hajného z Nuzic (č. 326). **Kolo 165 (ř. 165):** Nuzice = fara **Bechyně**; křest Kateřiny * 7. 8. 1765 (Bechyně
+    NZ kn. 4, id 2058, snímek 84 = adresa /2058/349, pag. 164) → Anna (č. 327); sňatek 10. 2. 1795 František Žemlička
+    × Kateřina „Hagny“, vdova (O kn. 18, id 2072, adresa sn. 24, pag. 99) – pravděpodobný. Fara **Chrášťany** (N kn. 6
+    1796–1829, id 4130: Chrášťany sn. 8–56, Doubrava 57–102, Doubravka = Malá Doubrava 103–131, Dražíč 132, Hosty 191,
+    Koloměřice 249, Nemějice 288, Nepomuk 311, Pašovice 316) – Chrášťany VIII/1798 – 1801 (sn. 8–10) bez Žemličky
+    (orientačně). **Kolo 166 (ř. 166):** Rozáliin křest **nalezen – 9./10. 10. 1797**, „ex Novin“ (u Doubravy ?) čp. 33 (?),
+    v hlavní chronologické knize **Chrášťany N kn. 3** (id 4127, 1771–1823, sn. 149 = XI/1794, sn. 173 = pag. 334–335,
+    X–XI/1797). Obecní knihy N kn. 5 (4129, 1787–1801: Chrášťany sn. ~6–23, Doubrava sn. 23–30 jen do XI/1794) a N kn. 6
+    (4130: Velká Doubrava „a Nowiny“ sn. 63–, Malá Doubrava sn. 103–) prošlé orientačně 1794–1813 – jiné dítě Františka
+    tam není. Stopa: Alžběta * 25. 4. 1793 Velká Doubrava čp. 32 (kn. 5 sn. 28), otec František Žemlička, chalupník,
+    matka Kateřina Vrbštická (?) – nejspíš Františkovo 1. manželství. Dál: **úmrtí 1. ženy Kateřiny 1793–1795**
+    a Františkův 1. sňatek (Chrášťany Z a O – knihy zatím nevyhledány), ztotožnit **Noviny a Zabrov**, **sňatek Rozálie
+    × Václav Bouda** (asi 1820–1831; Chrášťany O nebo Týn), Kateřinin první sňatek (Bechyně O kn. 18, 1784–1794); úmrtí
+    Václava Hajného (Bechyně Z kn. 4, Z kn. 23 1784–1802) a sňatek Václav × Anna (Bechyně O kn. 3, před 1765).
+    **Kolo 167 (ř. 167):** knihy fary Chrášťany: O+Z kn. 12 (**4136**, 1771–1834, oddaní sn. 1–123, zemřelí od sn. 124;
+    sn. 28 = XI/1784, 42 = IX/1792, 84 = IX/1819, 114 = VIII/1831), O kn. 13 (4137, 1784–1796), O kn. 14 (4138, 1796–1842),
+    Z kn. 18 (4142, 1784–1794), N kn. 7 (4131, 1828–1846). **Sňatek Bouda × Žemličková v O kn. 12 IX/1819 – VIII/1831 není**
+    a **Františkův 1. sňatek XI/1784 – IX/1792 také ne** (obojí orientačně, každý ženich přečten). Stopa: 13. 2. 1787 Marie
+    Magdalena, dcera **Matěje Žemličky z Velké Doubravy** × Matěj Sypal (sn. 32); XI/1828 Jan Žemlička, syn † Jakuba
+    z „Kalladay“ (sn. 106). Dál: sňatek Bouda × Žemličková v okolních farách (Hosín, Bílá Hůrka, Temelín, Hluboká, Bechyně);
+    úmrtí Františka Žemličky (Týn Z kn. 31/32 = 8126/8127, nebo Chrášťany Z); Matěj Žemlička – úmrtí / děti v Doubravě
+    (Chrášťany N kn. 3 před 1787, Z v kn. 12 od sn. 124). **Kolo 168 (ř. 168):** O kn. 12 (4136) prošlá orientačně i **I/1771 – XI/1784 (sn. 2–27)** → celkem I/1771 – IX/1792 a IX/1819 – VIII/1831. **Nalezeno: 29. 1. 1774 (sn. 9, pag. 15) František Žemlička, syn † Václava Žemličky, tkadlce z Doubravy × Kateřina, dcera † Tomáše Vrchotického (?)** (Velká Doubrava, číslo 18) – nejspíš Františkův 1. sňatek; nová **č. 324 Václav Žemlička (`prob`)**, SIDE Kateřina Vrchotická (?) a Bartoloměj. Stopy: 2. 6. 1772 Matěj Žemlička, vdovec, tkadlec z Velké Doubravy × Marie Magdalena Marková (číslo 17; sn. 5); 13. 5. 1781 Jakub Žemlička, vdovec, podruh (sn. 22); 22. 10. 1782 Bartoloměj, syn † Václava (sn. 24); Boudové v Hostech 1775 a 1781 (sn. 12, 22). Dál: **Františkův křest asi 1740–1750** a **Václavovo úmrtí** (Chrášťany NOZ kn. 1 = 4125, N sn. 3–240, Z od sn. 319, bez rejstříku; NOZ kn. 2 1761–1771); úmrtí 1. ženy Kateřiny 1793–1795 (Chrášťany Z kn. 12 od sn. 124 nebo Z kn. 18 = 4142); **křest Matěje Boudy asi 1771–1773** v Chrášťanech N kn. 3 (4127, sn. ~1–20; Boudové z Host). **Kolo 169 (ř. 169):** křest Matěje Boudy v Chrášťanech **I/1770 – IV/1774 není** (N kn. 3 sn. 3–18 a NOZ kn. 2 = **4126** sn. 101–112; orientačně) → hledat v Týně nebo ve faře Křtěnov. Úmrtí Václava Žemličky v Z kn. 12 **I/1771 – I/1772 (sn. 125–137) není**; zbývá II/1772 – I/1774 (od sn. 137, hladomor = hodně zápisů) a 4126 Z sn. 149–230 (1761–1771). **Kolo 179 (ř. 179):** Hajní – Bechyně OZ kn. 3 (**2057**, rejstřík oddaných H sn. 136): sňatek Václav × Anna není (jen 1742 × Dorota sn. 16, 1771 jiný Václav sn. 98). Bechyně Z kn. 23 (**2077**): Nuzice adresa sn. 76–82 (I/1785 – VIII/1799, konec oddílu) s dokladem – Václav není; Nuzice čp. 23 = sedlácký dům Hajných (6 úmrtí 1785–1798). O kn. 18 (2072): Nuzice sn. 28–29 (pag. 169–170, 1784 – IX/1795), Hvožďany sn. 22–23 – kandidát na Kateřinin 1. sňatek 4. 11. 1792 (?) Martin Šiška × „… Hagna“ z Nuzic (?) (sn. 23, pag. 98); Marina Hajná × 1786 (sn. 28). Dál: pokračování Nuzic Z od IX/1799 (jiná kniha Bechyně Z), Václavovo úmrtí 1752–1784 v NZ kn. 4 (2058, bez rejstříku zemřelých), úmrtí Martina Šišky 1792–1795 (Bechyně město, Radětice, Senožaty), křty dětí v čp. 23 1776–1794 (Bechyně N kn. 7, 1784–1802 – rodiče sedláka). **Kolo 180 (ř. 180):** Bechyně Z kn. 24 (**2078**, 1800–1814, chronologicky) sn. 1 a 3: Václav I – 16. VI/1800 není; rejstřík zemřelých kn. 23 (adresa 93) – Hajní jen v oddílu Nuzice (už prošlý); pag. 1–2 (V–IX/1784) bez Hajného. Zbývá NZ kn. 4 (2058) zemřelí 1765 – IV/1784 bez rejstříku, mezery X–XII/1784 a IX–XII/1799. **Kolo 181 (ř. 181):** Chrášťany Z kn. 12 (4136) sn. 138–153 (II/1772 – II/1774) s dokladem pro Doubravu: Václav Žemlička (č. 324) není; Matěj Žemlička, tkadlec, Velká Doubrava čp. 17: † žena Kateřina 12. 2. 1772 (sn. 139), dcery Rozálie 18. 4. a Barbora 26. 4. 1772 (sn. 145). Dál: 4126 Z sn. 149–230 (1761–1771), případně znovu 4136 sn. 125–137 (I/1771 – I/1772, zatím orientačně). **Kolo 183 (ř. 183):** 4126 (nový svazek trebon_4126) zemřelí sn. 220–228 (VII/1769 – I/1771) po okrajích (obec + jméno): Václav Žemlička není; zbývá sn. 149–219 (1761 – VI/1769) a NOZ kn. 1 (4125). **Kolo 192 (ř. 192):** 4126 Z sn. 204–219 (III/1767 – VII/1769) po okrajích s dokladem – Václav Žemlička není (Václavové z Doubravy 1767 = dvě děti, sn. 206); zbývá sn. 149–203 (1761 – II/1767) a 4125. **Kolo 193 (ř. 193):** 4126 Z sn. 186–203 (XII/1764 – II/1767) po okrajích s dokladem – Václav Žemlička není (Václavové z Doubravy 1765 a z Doubravky 1767 = děti, sn. 194, 203); zbývá sn. 149–185 (1761 – XI/1764) a 4125. **Kolo 194 (ř. 194):** sn. 176–185 (XI/1763 – XII/1764) po okrajích s dokladem – Václav Žemlička není (Václav z Doubravky 12. 1. 1764 = dítě, sn. 177); zbývá sn. 149–175 (1761 – X/1763) a 4125. **Kolo 195 (ř. 195):** sn. 167–175 (I – X/1763) po okrajích s dokladem – Václav Žemlička není; zbývá sn. 149–166 (1761–1762) a 4125. **Kolo 200 (ř. 200):** sn. 149–166 (I/1761 – XII/1762) po okrajích s dokladem – Václav Žemlička není (Václav z Doubravy 17. 4. 1762 = dítě 5 let, sn. 161). Celá kniha zemřelých 4126 (1761 – I/1771) prošlá; zbývá 4136 sn. 125–137 (I/1771 – I/1772) s dokladem a NOZ kn. 1 (4125, před 1761). **Kolo 201 (ř. 201):** 4125 (nový svazek trebon_4125, N/O/Z 1724–1760) – zemřelí sn. 432–434 (IX/1759 – VII/1760) s dokladem: Václav Žemlička není; zbývá 4125 Z sn. ~341–431 (1736 – VIII/1759), ověřit sn. 435 a 4136 sn. 125–137. **Kolo 208 (ř. 208):** 4136 sn. 125–137 (I/1771 – I/1772) a 4125 sn. 435–437 (sn. 435 = dvojí snímek, VIII–XII/1760) s dokladem – Václav Žemlička není; v Chrášťanech tedy není IX/1759 – II/1774. Zbývá 4125 Z sn. ~341–431 (1736 – VIII/1759). **Kolo 210 (ř. 210):** 4125 sn. 417–431 (IV/1756 – IX/1759) s dokladem – **31. 3. 1756 Václav Žemlička, manžel Voršily, Doubrava (sn. 417)** → zápis chrastany_umrti_vaclav_zemlicka_1756, č. 324 `prob`. Dál: Františkův křest asi 1740–1750 v 4125 (matka Voršila?) – potvrdí ztotožnění; sňatek Václava a Voršily. **Kolo 212 (ř. 212):** křest Františka X/1744 nalezen (4125 sn. 97: otec Václav Žemlička, chalupník z Doubravy, matka Voršila) → zápis chrastany_krest_frantisek_zemlicka_1744. Dál: sňatek Václava a Voršily (asi 1735–1744, 4125 oddaní) a další děti (Matěj, Bartoloměj). **Kolo 213 (ř. 213):** sňatek nalezen 13. 2. 1735 (4125 sn. 257) – otec Václava † Matěj Žemlička, otec Voršily Václav Würgler (?), pastýř; založit osoby Voršila, Matěj, Václav W. (čísla podle Kekulé: 325, 648, 650). **Kolo 214 (ř. 214):** † Matěje Žemličky II/1732 nalezen (4125 sn. 332, šenkýř z Doubravy) → zápis chrastany_umrti_matej_zemlicka_1732 u č. 648. Dál: zemřelí 1724 – III/1731 neprošlí (kdyby šlo o jiného Matěje), Voršilino úmrtí po 1756, Würglerové. **Kolo 217 (ř. 217):** Václavův křest 6. 9. 1708 nalezen (Týn 8097 sn. 298, rodiče Matěj Žemlička a Anna) → zápis tyn_krest_vaclav_zemlicka_1708, nová č. 649 Anna. Stopa Pavel Žemlička × Anna (syn Jan 1712, sn. 344). Dál: sňatek Matěje a Anny (Týn 8097 oddaní asi 1695–1708) a křty 1700–1707. **Kolo 222 (ř. 222):** sňatek Matěje a Anny v Týně 1700 – I/1708 není (oddaní sn. 524–567 orientačně podle poznámek A R) → asi ve farnosti nevěsty nebo před 1700. **Kolo 225 (ř. 225):** křty 1706 – IX/1708 bez dalšího dítěte Matěje Žemličky (orientačně) → Václav asi první dítě. **Kolo 232 (ř. 232):** ani křty 1700–1705 (orientačně) – v Týně 1700–1713 jen Václav; rodiče se brali asi 1707 jinde (farnost nevěsty neznámá). **Ř. 233:** Matějův křest v Týně 1685 – asi VI/1687 není (orientačně); zbývá 1687–1699. Původní tipy z kola 157: před 1794 (N kn. 5), **sňatek** v sousedních
     farách (Hosín, Bílá Hůrka, Temelín, Hluboká), **Václavův křest** ve faře Týn (matka „z Teyna“), úmrtí Františka
     Žemličky st. (Týn Z kn. 31/32 = 8126/8127). Týn N kn. 9 (8104): Koloděje fol. 243–255 = sn. ~247–257, rejstřík
     na konci (sn. 393–395); stopa 24. 11. 1823 Koloděje čp. 61 Jan František Xaver Žemlička (sn. 249).
     Sňatek Tomáš Bouda × Kateřina
     Marhounová: Kočín 1870–1880 není, Křtěnov podle rejstříku také ne → zkusit Malé Záblatí (O kn. 7) nebo křest
-    Vojtěcha Boudy 10. 4. 1876 (Křtěnov N kn. 10 str. 494, poznámky). **Úmrtí Matouše Kadlece** (Malešice, asi 1840–1877, Bílá Hůrka Z – kniha zatím
+    Vojtěcha Boudy 10. 4. 1876 (Křtěnov N kn. 10 str. 494, poznámky) – **kolo 172: přečten, * 15. 4. 1876, manželský, bez legitimace → sňatek před IV/1876; matka Rosalie „z Cabrova“**. Sňatek tedy asi 1870 – III/1876 jinde než v Kočíně a Kníně (Malé Záblatí – Bílá Hůrka O kn. 7, nebo Temelín). **Úmrtí Matouše Kadlece** (Malešice, asi 1840–1877, Bílá Hůrka Z – kniha zatím
     nenalezena) kvůli věku a pak jeho křest (Malešice asi 1800–1815, N kn. 4 oddíl Malešice asi sn. 250–281);
     **sňatek Jana Marhouna a Marie Trnkové** (č. 82, 83 – Kočín / Malé Záblatí, fara Bílá Hůrka). Kniha N kn. 4:
     Malešice 1837–1842 = sn. 279–281, Malé Záblatí 1816–1817 = sn. 296–297, Radomilice 1837–1838 = sn. 340.

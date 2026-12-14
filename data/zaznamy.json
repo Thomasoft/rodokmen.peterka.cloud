@@ -3576,7 +3576,7 @@
   "druh": "N",
   "datum": "30. 10. 1799",
   "nazev": "Křest Martina Hevery, Draheničky",
-  "shrnuti": "Narozen 30. 10. 1799 v Draheničkách čp. 4 (fara Drahenice; N kn. 1, sn. 94); pokřtil ho lokalista Jakub Ston… (?). Otec Vojtěch Hevera, chalupník, matka Anna rozená …zová (?) z Po…žic (?). Kmotři Josef Pudig (?) z Drahenic a Alžběta Marvilová (?), dva svědci podepsáni křížky. Je to Martin Hevera (č. 50): otec Vojtěch, chalupník v čp. 4, sedí na křest dcery Františky 1852 a věk při sňatku 1837 (36) i při úmrtí 1856 (58) zhruba odpovídá. Matčino příjmení se se zápisem 1852 („Kudějová z Dožic“ ?) neshoduje – viz nejasnosti.",
+  "shrnuti": "Narozen 30. 10. 1799 v Draheničkách čp. 4 (fara Drahenice; N kn. 1, sn. 94); pokřtil ho lokalista Jakub Ston… (?). Otec Vojtěch Hevera, chalupník, matka Anna rozená …zová (?) z Po…žic (?) – kolo 220 ve zvětšeném snímku „Anna roz-/ena ?arowa-/zowa z Po-/žic“: nejspíš „Marau-zowa“ = Maraušová (kurentové M, au a ow si jsou podobné) a „Po-žic“ = Dožice (jiný písař než 1795–1796). Kmotři Josef Pudig (?) z Drahenic a Alžběta Marvilová (?), dva svědci podepsáni křížky. Je to Martin Hevera (č. 50): otec Vojtěch, chalupník v čp. 4, sedí na křest dcery Františky 1852 a věk při sňatku 1837 (36) i při úmrtí 1856 (58) zhruba odpovídá. Matčino příjmení se se zápisem 1852 („Kudějová z Dožic“ ?) neshoduje – viz nejasnosti.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/5261/94"
  },
  {
@@ -3606,7 +3606,7 @@
   "druh": "N",
   "datum": "14. 5. 1795",
   "nazev": "Křest Jana Nepomuka Hevery, Draheničky",
-  "shrnuti": "Narozen 14. 5. 1795 v Draheničkách čp. 1 (Drahenice N kn. 1, Draheničky pag. 5 = sn. 89): Jan Nepomuk, manželský syn. Otec Vojtěch Hevera (psáno „Hewerra“ ?), chalupník, matka Anna, vlastní dcera Bartoloměje Kašpara (?) z Dožic (?). Pokřtil lokalista P. Ferdinand Pezold; kmotry čteme jen zčásti (svědkyně Rozálie … ová ?). Nejstarší známé dítě Vojtěcha a Anny – rodina tehdy bydlela v čp. 1, od roku 1796 v čp. 4. Starší bratr Martina (č. 50).",
+  "shrnuti": "Narozen 14. 5. 1795 v Draheničkách čp. 1 (Drahenice N kn. 1, Draheničky pag. 5 = sn. 89): Jan Nepomuk, manželský syn. Otec Vojtěch Hevera (psáno „Hewerra“ ?), chalupník, matka Anna, vlastní dcera Bartoloměje, pastýře (?) z Dožic (?) – kolo 220 ve zvětšeném snímku: „Bartolo-/měje Pa(s)týře (?) / z Do(ž)ic“, dřívější čtení „Kašpara“ nesedí (první písmeno je P). Pokřtil lokalista P. Ferdinand Pezold; kmotry čteme jen zčásti (svědkyně Rozálie … ová ?). Nejstarší známé dítě Vojtěcha a Anny – rodina tehdy bydlela v čp. 1, od roku 1796 v čp. 4. Starší bratr Martina (č. 50).",
   "odkaz": "https://ebadatelna.soapraha.cz/d/5261/89"
  },
  {
@@ -3616,7 +3616,7 @@
   "druh": "N",
   "datum": "1. 8. 1796",
   "nazev": "Křest Josefa Hevery, Draheničky",
-  "shrnuti": "Narozen 1. 8. 1796 v Draheničkách čp. 4 (Drahenice N kn. 1, Draheničky pag. 7 = sn. 91): Josef, manželský syn. Otec Vojtěch Hevera, chalupník, matka Anna, vlastní dcera Bartoloměje … (?) z Dožic (?) – příjmení jejího otce tu nepřečteno. Pokřtil lokalista P. Ferdinand Pezold; kmotr Josef K… (?), svědkyně Marie … ová (?). Starší bratr Martina (č. 50).",
+  "shrnuti": "Narozen 1. 8. 1796 v Draheničkách čp. 4 (Drahenice N kn. 1, Draheničky pag. 7 = sn. 91): Josef, manželský syn. Otec Vojtěch Hevera, chalupník, matka Anna, vlastní dcera Bartoloměje, pastýře (?) z Dožic – kolo 220 ve zvětšeném snímku: „Bartolo-/měje / Pastý(ře) (?) / z Do-/žic“; obec Dožice tu je zřetelně. Pokřtil lokalista P. Ferdinand Pezold; kmotr Josef K… (?), svědkyně Marie … ová (?). Starší bratr Martina (č. 50).",
   "odkaz": "https://ebadatelna.soapraha.cz/d/5261/91"
  },
  {
@@ -3720,13 +3720,63 @@
   "odkaz": "https://digi.ceskearchivy.cz/8097/132/1700/1250/100/0"
  },
  {
+  "klic": "prcice_krest_dorota_wistrkovska_1794",
+  "svazek": "ebad_13062",
+  "snimek": 45,
+  "druh": "N",
+  "datum": "26. 12. 1794",
+  "nazev": "Křest Doroty Wistrkovské, Mrákotice",
+  "shrnuti": "Mrákotice čp. 8, 26. 12. 1794 (Prčice N kn. 7, oddíl Mrákotice, pag. 85): Dorota, … (?) v Prčici, katolička, děvče, manželská. Otec Jakub Wistrkovský, sedlák; matka Dorota Nevařilová z D… (?). Kmotři Josefa Halínková (?), mlynářová (?), a Martin Barta, sedlák. Na téže stránce je i Jan Wistrkovský, * 6. 1792 v čp. 8 (otec Jakub, sedlák, matka Dorota). Dokládá, že Dorota Nevařilová (č. 131) byla nejdřív vdaná za Jakuba Wistrkovského, sedláka na Mrákoticích čp. 8; Jakub zemřel 3. 1. 1795 a Václav Janouch (č. 130) se pak na grunt přiženil – proto ji křest syna Jana Nepomuka roku 1797 jmenuje „Dorota rozená Wistrková (?)“, tj. podle prvního muže.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13062/45"
+ },
+ {
+  "klic": "prcice_umrti_jakub_wistrkovsky_1795",
+  "svazek": "ebad_13068",
+  "snimek": 43,
+  "druh": "Z",
+  "datum": "3. 1. 1795",
+  "nazev": "Úmrtí Jakuba Wistrkovského, Mrákotice",
+  "shrnuti": "Mrákotice čp. 8, 3. 1. 1795 (Prčice Z kn. 13, oddíl Mrákotice, fol. 89): zemřel Jakub Wistrkovský, katolík, muž, 42 let, nemoc kolika (?). Řádek nad ním: 22. 12. 1794 tamtéž syn Jan Wistrkovský, 2½ roku. Jakub byl sedlák na čp. 8 a první muž Doroty Nevařilové (č. 131); po jeho smrti se vdova vdala za Václava Janoucha (č. 130), který je na čp. 8 sedlákem od roku 1797. Sňatek Václava a Doroty v oddílech farnosti Prčice (O kn. 11) za 1795–1796 není – oddíl Mrákotice tam má mezeru II/1792 – XI/1801.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13068/43"
+ },
+ {
+  "klic": "prcice_umrti_dorota_janouchova_1831",
+  "svazek": "ebad_13069",
+  "snimek": 62,
+  "druh": "Z",
+  "datum": "19. 7. 1831",
+  "nazev": "Úmrtí Doroty Janouchové, Mrákotice",
+  "shrnuti": "Mrákotice čp. 8, zemřela 19. 7. 1831, pohřbena 21. 7. v Prčici (Prčice Z kn. 14, oddíl Mrákotice, pag. 61): Dorota Janouchová, hospodyně na výminku (?), katolička, žena, 80 let, na stáří (?); číslo ohledacího lístku 22; zaopatřil a pohřbil děkan Desiderius Procházka. Matka Františky Janouchové (č. 65), rozená Nevařilová, v prvním manželství Wistrkovská. Věk 80 (tj. * asi 1751) je spíš nadsazený – syna Františka porodila 1801.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13069/62"
+ },
+ {
+  "klic": "prcice_umrti_vaclav_janouch_1843",
+  "svazek": "ebad_13069",
+  "snimek": 64,
+  "druh": "Z",
+  "datum": "19. 1. 1843",
+  "nazev": "Úmrtí Václava Janoucha, Mrákotice",
+  "shrnuti": "Mrákotice čp. 2, zemřel 19. 1. 1843, pohřben 22. 1. v Prčici (Prčice Z kn. 14, oddíl Mrákotice, pag. 63): Václav Janouch, sedlák na výminku, katolík, muž, 80 let, nemoc … (?); číslo ohledacího lístku 1; zaopatřil P. Antonín Burian, kaplan, pohřbil děkan Desiderius Procházka. Otec Františky Janouchové (č. 65). Věk 80 → * asi 1763. Čp. 2 souhlasí se zápisem sňatku vnuka 1856 („Václava Janoucha, výminkáře z Mrákotic č. d. 2“).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13069/64"
+ },
+ {
+  "klic": "prcice_krest_magdalena_pobiskova_1763",
+  "svazek": "ebad_13060",
+  "snimek": 43,
+  "druh": "N",
+  "datum": "14. 8. 1763",
+  "nazev": "Křest Magdaleny Pobiškové, Rohov",
+  "shrnuti": "Pokřtěna 14. 8. 1763 v kostele sv. Jeronýma v Sedlci kaplanem Vojtěchem Čechem (Prčice N/O/Z kn. 5, fol. 80): Magdalena, manželská dcera Františka Pobiška (Sobíška ?) a jeho manželky Marie Anny, poddaných panství Mitrovice ze vsi Rohov, narozená 13. 8. Kmotra Magdalena Bernatková (?) z Prčice, svědci Anna Wolfinková (?) z Malé Lhoty a Jakub Jost z Prčice. Jediná Magdalena Pobišková v Rohově v letech I/1762 – VII/1765 a VIII/1765 – VIII/1770; rodiče František a Mariana mají v Rohově 1767 syna Josefa. Nejspíš Magdalena Pobišková (č. 129), od 1792 žena Jakuba Peterky z Přestavlk – věk při sňatku 1792 (24) by ukazoval na 1768, při úmrtí 1843 (90) na 1753; rok 1763 leží mezi.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/43"
+ },
+ {
   "klic": "nakri_snatek_jakub_kadlec_marie_souchova_1878",
   "svazek": "trebon_5768",
   "druh": "O",
   "snimek": 19,
   "datum": "25. 2. 1878",
   "nazev": "Sňatek Jakuba Kadlece a Marie Souchové, Nákří",
-  "shrnuti": "Oddáni 25. 2. 1878 v Nákří (O Nákří kn. 7, oddíl Dívčice, sn. 19 = pag. 24, první zápis; v rejstříku NOZ kn. 10, id 5771, sn. 124). Ženich Jakub Kadlec, sluha ze Zbudova čp. 29, syn † Matouše Kadlece, pastýře z Malešic čp. 17, a Marie rozené Ouhledové z Malešic čp. 10, katolík, 39 let, svobodný (svisle „nar. 20/7 1838“). Nevěsta Marie Souchová, dcera Václava Souchy, kováře z Dívčic čp. 11, a Anny rozené Lakynové z Radomilic, katolička, 32 let, svobodná (svisle „nar. 2/10 1846“). Svědci Josef Ostrander (?) a Jan Dvořák (?), rolníci ze Zbudova čp. 4 a 24; oddával P. František Šilený (?), beneficiát. Ženich předložil křestní list z Bílé Hůrky „ode dne 1. srpna 187?“ (poslední číslice nejistá – podle poznámky u křtu nejspíš 1877). Křest ve farní matrice Bílé Hůrky je ale zapsán pod rokem 1839, ne 1838. Jsou to rodiče Marie Kadlecové (č. 21); jejich první dítě se narodilo v prosinci 1879.",
+  "shrnuti": "Oddáni 25. 2. 1878 v Nákří (O Nákří kn. 7, oddíl Dívčice, sn. 19 = pag. 24, první zápis; v rejstříku NOZ kn. 10, id 5771, sn. 124). Ženich Jakub Kadlec, sluha ze Zbudova čp. 29, syn † Matouše Kadlece, pastýře z Malešic čp. 17, a Marie rozené Ouhledové z Malešic čp. 10, katolík, 39 let, svobodný (svisle „nar. 20/7 1838“). Nevěsta Marie Souchová, dcera Václava Souchy, kováře z Dívčic čp. 11, a Anny rozené Lakynové z Radomilic, katolička, 32 let, svobodná (svisle „nar. 2/10 1846“). Svědci Josef Ostrander (?) a Jan Dvořák (?), rolníci ze Zbudova čp. 4 a 24; oddával P. František Šilený (?), beneficiát. Ženich předložil křestní list z Bílé Hůrky „ode dne 1. srpna 187?“ (poslední číslice nejistá – podle poznámky u křtu nejspíš 1877). Křest ve farní matrice Bílé Hůrky je ale zapsán pod rokem 1839, ne 1838. Jsou to rodiče Marie Kadlecové (č. 21). Jejich první dítě Josef se narodilo 22. 3. 1878 v Dívčicích čp. 10, necelý měsíc po svatbě (zemřel 19. 8. 1879), Marie pak v prosinci 1879. Ženichův otec Matouš je zapsán jako zemřelý (zemřel nejspíš 13. 1. 1868 v Dubenci), matka Marie ještě žila (zemřela 13. 2. 1879 ve Zbudově čp. 24).",
   "odkaz": "https://digi.ceskearchivy.cz/5768/19/2550/1300/75/0"
  },
  {
@@ -3736,7 +3786,7 @@
   "snimek": 280,
   "datum": "20. 7. 1839",
   "nazev": "Křest Jakuba Kadlece, Malešice čp. 17",
-  "shrnuti": "Narozen a pokřtěn 20. 7. 1839 v Malešicích čp. 17 (N Bílá Hůrka kn. 4, oddíl Malešice, sn. 280, pravá strana, pod nadpisem „Anno Domini 1839“; v rejstříku NOZ kn. 10, id 2218, sn. 91: „17 Kadlec Jakub 839 Malešicích“). Otec Matouš Kadlec, obecní sluha z Malešic, syn † Šimona Kadlece, obecního sluhy z Malešic, a † (?) Alžběty rozené Kovářové (?) z B…šlav (?). Matka Marie Anna, dcera Matěje Ouhledy, podruha z Malešic čp. 10, a Anny rozené Kmílové (?) z Malešic. Kmotr Jan … (?) z Malešic. Na okraji: křestní list vydán 23. 10. 1940, podruhé 12. 3. 1942 a potřetí 23. 2. 1944 (nejspíš kvůli dokladům o původu za protektorátu) a starší „Ditto 1 Aug 8?? (?)“ – nejspíš list z 1. 8. 1877, který ženich předložil při sňatku 1878. Oddací zápis 1878 uvádí narození 20. 7. 1838 a věk 39 let; matrika i rejstřík mají rok 1839. Je to Jakub Kadlec (č. 42). Obecními sluhy v Malešicích byli jeho otec i dědeček.",
+  "shrnuti": "Narozen a pokřtěn 20. 7. 1839 v Malešicích čp. 17 (N Bílá Hůrka kn. 4, oddíl Malešice, sn. 280, pravá strana, pod nadpisem „Anno Domini 1839“; v rejstříku NOZ kn. 10, id 2218, sn. 91: „17 Kadlec Jakub 839 Malešicích“). Otec Matouš Kadlec, obecní sluha z Malešic, syn † Šimona Kalina (psáno „Kalin“; dřív chybně čteno „Kadlece“, opraveno v kole 188), obecního sluhy z Malešic, a † (?) Alžběty rozené Kovářové (?) z B…šlav (?). Matka Marie Anna, dcera Matěje Ouhledy, podruha z Malešic čp. 10, a Anny rozené Kmílové (?) z Malešic. Kmotr Jan … (?) z Malešic. Na okraji: křestní list vydán 23. 10. 1940, podruhé 12. 3. 1942 a potřetí 23. 2. 1944 (nejspíš kvůli dokladům o původu za protektorátu) a starší „Ditto 1 Aug 8?? (?)“ – nejspíš list z 1. 8. 1877, který ženich předložil při sňatku 1878. Oddací zápis 1878 uvádí narození 20. 7. 1838 a věk 39 let; matrika i rejstřík mají rok 1839. Je to Jakub Kadlec (č. 42). Obecními sluhy v Malešicích byli jeho otec i dědeček.",
   "odkaz": "https://digi.ceskearchivy.cz/2212/280/2550/2140/150/0"
  },
  {
@@ -3758,6 +3808,116 @@
   "nazev": "Křest Kateřiny Marhounové, Kočín čp. 21",
   "shrnuti": "Narozena 15. 3. 1846 v Kočíně čp. 21, pokřtěna 16. 3. (N Bílá Hůrka kn. 5, oddíl Kočín, sn. 193 = str. 180, první zápis roku 1846; v rejstříku NOZ kn. 10, id 2218, sn. 109: „Marhaun Kateřina 846 Kočín“). Otec Jan Marhoun, obecní sluha (?), syn † (?) Matěje (?) Marhouna, obecního sluhy (?) z K…in (?), a Kateřiny rozené … (?) z Plané (?). Matka Marie, dcera Vavřince Trnky, podruha z Malého Záblatí čp. 37 (?), a Marie Anny rozené … (?) z Malého Záblatí. Kmotři Matěj Marhoun, obecní sluha (?) – nejspíš strýc – a Anna Mráz… (?), oba se podepsali křížky. Na okraji: křestní list vydán 25. 11. 1941. Je to Kateřina Marhounová (č. 41), babička Josefa Boudy. Sestra Rosina se narodila 1848 také v Kočíně čp. 21 (sn. 194) – zápis opakuje jména prarodičů (dědeček Vavřinec Trnka tehdy podruh v Dubném (?) čp. 7 (?)).",
   "odkaz": "https://digi.ceskearchivy.cz/2213/193/1550/840/150/0"
+ },
+ {
+  "klic": "arnostovice_snatek_jakub_wistrkovsky_dorota_nevarilova_1776",
+  "svazek": "ebad_3717",
+  "snimek": 8,
+  "druh": "O",
+  "datum": "16. 7. 1776",
+  "nazev": "Sňatek Jakuba Wistrkovského a Doroty Nevařilové, Durdice",
+  "shrnuti": "16. července 1776 (Arnoštovice O kn. 10, fol. 6v; v rejstříku na sn. 23 oddíl Durdice: „Wystrkowsky Jakub – Newařilowa Dorota, 1776, Julii 16, list 6“, dům čp. 5): oddal kaplan Ferdinand Langer. Ženich Jakub Wistrkovský, poctivý sedlák (rusticus) z Mrákotic; nevěsta Dorota, dcera Tomáše Nevařila, sedláka z Durdic, oba poddaní panství Prčice. Svědkové Matěj Dub, sedlák z Mašova (?), poddaný prčický, a Jakub Mazan, hajný z Heřmaniček, poddaný smilkovský. Katolíci, místo Durdice čp. 5. Tím je ztotožněna ves „Durdiz / Dürdig“ z pozdějších zápisů – Durdice u Heřmaniček (fara Arnoštovice). Dorota se vdávala 1776, takže se narodila nejpozději kolem roku 1758; věk 80 při úmrtí 1831 (* asi 1751) je tedy věrohodný.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3717/8"
+ },
+ {
+  "klic": "arnostovice_umrti_petr_nevaril_1756",
+  "svazek": "ebad_3729",
+  "snimek": 11,
+  "druh": "Z",
+  "datum": "30. 12. 1756",
+  "nazev": "Úmrtí Petra Nevařila, Durdice",
+  "shrnuti": "Durdice 30. 12. 1756 (Arnoštovice Z kn. 15, fol. 9r; rejstřík sn. 90: „Newařil Petr, 63, 1756, Xbris 30, list 9“): zemřel Petr Nevařil, 63 let (* asi 1693), zaopatřen svátostmi, pohřben v Arnoštovicích; pohřbil P. Bernard Hole (?), farář. Vztah k rodině neuveden. Jeho vdova Kateřina zemřela 1764 a zápis ji jmenuje vdovou po hospodáři (pater familias) Petru Nevařilovi z Durdic – Petr tedy na gruntu v Durdicích hospodařil. Pravděpodobně otec Tomáše Nevařila (č. 262), sedláka v Durdicích čp. 5 roku 1776 – přímý doklad zatím chybí.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3729/11"
+ },
+ {
+  "klic": "arnostovice_umrti_katerina_nevarilova_1764",
+  "svazek": "ebad_3729",
+  "snimek": 34,
+  "druh": "Z",
+  "datum": "24. 7. 1764",
+  "nazev": "Úmrtí Kateřiny Nevařilové, vdovy po Petrovi, Durdice",
+  "shrnuti": "Durdice 24. 7. 1764 (Arnoštovice Z kn. 15, fol. 31v–32r; rejstřík sn. 90: „Newařilowa Kateřina, 60, 1764, Julii 24, list 31“): zemřela Kateřina, vdova po hospodáři Petru Nevařilovi z Durdic, v témže domě, 60 let (* asi 1704), zaopatřena svátostmi, pohřbena 26. 7. v Arnoštovicích; pohřbil P. Josef Fabian, kaplan. Snad matka Tomáše Nevařila (č. 262) – přímý doklad chybí. V rejstříku Durdic jsou dále děti Nevařilovy: Jan († 7. 2. 1758, 1 rok), Martin († 8. 9. 1759, 1 rok) a Kateřina († 1. 2. 1764, 2 roky) – nejspíš Tomášovy, tedy sourozenci Doroty (č. 131).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3729/34"
+ },
+ {
+  "klic": "arnostovice_umrti_anna_nevarilova_1797",
+  "svazek": "ebad_3723",
+  "snimek": 29,
+  "druh": "Z",
+  "datum": "27. 3. 1797",
+  "nazev": "Úmrtí Anny Nevařilové, Durdice čp. 5",
+  "shrnuti": "Zemřela 27. 3. 1797 v Durdicích čp. 5 (fara Arnoštovice, Z kn. 16, oddíl Durdice, sn. 29 vlevo): Anna Nevařilová, selka (?), katolička, 62 let (* asi 1735), na souchotiny; pohřbil farář Antonín Kraffer. Dům čp. 5 je grunt Tomáše Nevařila (sňatek dcery Doroty 1776), Anna je tak nejspíš Tomášova žena a Dorotina matka – přímý doklad chybí (mohla by být i snachou). Ve stejném oddílu u čp. 5 umírají jen malé děti Nevařilovy: 18. 6. 1789 (2 roky), 1795 dítě sedláka (1 rok), 15. ? 1799 Tomáš, dítě sedláka Pavla (?) (1 rok, neštovice), 13. 6. 1806 Barbora, dítě sedláka (4 roky) – grunt tedy držel další Nevařil, snad Pavel. Dospělý muž Nevařil v Durdicích 1784–1833 nezemřel (pag. 29–31 prošlé, jedno číslo domu 1821 nečitelné).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3723/29"
+ },
+ {
+  "klic": "arnostovice_krest_frantisek_nevaril_1764",
+  "svazek": "ebad_3720",
+  "snimek": 14,
+  "druh": "N",
+  "datum": "25. 5. 1764",
+  "nazev": "Křest Františka (?) Nevařila, Durdice",
+  "shrnuti": "Pokřtěn 25. 5. 1764 v kostele sv. Šimona a Judy v Arnoštovicích farářem Bernardem Hollem (?) (N kn. 5, fol. 12, sn. 14 vpravo): Franciscus (?), manželský syn Tomáše Nevařila a jeho manželky Anny, rodičů ze vsi Durdice, poddaných hraběte Jana Jindřicha … na Smilkově. Narozen týž den (?). Kmotr Tomáš Spalenka z Durdic (?); svědci Jan Tunocha (?) ze Smilkova a Magdalena Skaláková ze mlýna. Spalenkovi a Nevařilovi z Durdic si kmotřili navzájem – 11. 12. 1757 byli Tomáš Nevařil a Dorota Spalenková, oba z Durdic, svědky při křtu Tomáše, syna Jana Spalenky (N kn. 4, sn. 94). Jméno dítěte je čteno nejistě – rejstřík (sn. 118) ho lze číst i jako Tomáš. Hlavní přínos: Tomášova žena se jmenovala Anna. František Nevařil, sedlák z Du…, jde roku 1809 za kmotra v Mrákoticích – snad tento syn.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3720/14"
+ },
+ {
+  "klic": "arnostovice_krest_katerina_nevarilova_1771",
+  "svazek": "ebad_3720",
+  "snimek": 52,
+  "druh": "N",
+  "datum": "22. 10. 1771",
+  "nazev": "Křest Kateřiny Nevařilové, Durdice čp. 5",
+  "shrnuti": "Pokřtěna 22. 10. 1771 kaplanem Antonínem Krafferem (N kn. 5, fol. 50, sn. 52 vpravo): Kateřina, manželská dcera Tomáše Nevařila, sedláka (rusticus) z Durdic, a Anny, rozené Bastiana (?) – snad Baštové; oba poddaní panství Smilkov. Kmotři Magdalena, žena Tomáše Skaláka, mlynáře z Bez… (?), a Jan Tmeich (?), sedlák ze Smilkova. Katolička, Durdice čp. 5. Potvrzuje, že Tomášova žena Anna žila s ním na gruntu čp. 5 a dává její rodné jméno (čtení nejisté). Rejstřík knihy uvádí u Tomáše z čp. 5 ještě dceru Magdalenu (1766, fol. 27) a Annu (28. 6. 1769, fol. 43).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3720/52"
+ },
+ {
+  "klic": "arnostovice_krest_matej_nevaril_1759",
+  "svazek": "ebad_3718",
+  "snimek": 98,
+  "druh": "N",
+  "datum": "11. 2. 1759",
+  "nazev": "Křest Matěje Nevařila, Durdice",
+  "shrnuti": "Narozen a pokřtěn 11. 2. 1759 farářem Bernardem Hollem (Arnoštovice N kn. 4, sn. 98 vlevo, vlepený list, pod nadpisem Februarius po lednu 1759): Matěj, syn Tomáše Nevařila a Anny, poddaných panství Smilkov, Durdice. Kmotr Tomáš Spalenka z Durdic, svědci Matěj Kramer (?) z Heřmanic a Dorota Ruhrová (?) ze Smilkova. Nejstarší dosud nalezený křest dítěte Tomáše a Anny – Anna byla Tomášovou ženou už v roce 1758. Rejstřík zemřelých Durdic 1753–1784 má Nevařilovo dítě † 1759 ve věku 1 roku (čteno „Martin“) – snad tento Matěj. Rok 1759 je odvozen z pořadí (konec sn. 97 = „Anno 1759, Januarius“).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3718/98"
+ },
+ {
+  "klic": "arnostovice_krest_vaclav_nevaril_1760",
+  "svazek": "ebad_3718",
+  "snimek": 103,
+  "druh": "N",
+  "datum": "17. 8. 1760",
+  "nazev": "Křest Václava Nevařila, Durdice",
+  "shrnuti": "Pokřtěn 17. 8. 1760 v kostele sv. Šimona a Judy v Arnoštovicích fundovaným kaplanem Františkem Duchkem (N kn. 4, sn. 103 vpravo, poslední zápis): Václav, manželský syn Tomáše Nevařila a jeho manželky Anny, rodičů ze vsi Durdice, poddaných hraběte Jana Jindřicha z Bissingenu (?) na panství Smilkov. Narozen týž den. Kmotr Tomáš Spalenka z Durdic, svědkyně Kateřina Junková (?) z Choletic (?). Na okraji pozdější poznámka „A° 1760 Durditio – Wenceslaus Nevařil 17 Augusti“. O měsíc dřív (24. 7. 1760) byla v Durdicích pokřtěna Anna, dcera Tomáše Spalenky a Doroty – kmotrovská rodina Nevařilových.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3718/103"
+ },
+ {
+  "klic": "arnostovice_krest_katerina_nevarilova_1761",
+  "svazek": "ebad_3718",
+  "snimek": 111,
+  "druh": "N",
+  "datum": "25. 11. 1761",
+  "nazev": "Křest Kateřiny Nevařilové (st.), Durdice",
+  "shrnuti": "Pokřtěna 25. 11. 1761 v kostele sv. Šimona a Judy v Arnoštovicích farářem Bernardem Hollem (N kn. 4, fol. 104, sn. 111 vpravo nahoře): Kateřina, manželská dcera Tomáše Nevařila a jeho manželky Anny ze vsi Durdice, poddaných hraběte Jana Jindřicha z Bissingenu (?); narozena 24. 11. Kmotra Dorota Spalenková z Durdic, svědci Magdalena Skaláková (?) a Jan Tunka (?) ze Smilkova. Tato Kateřina zemřela 1764 ve dvou letech (rejstřík zemřelých Durdic) – proto další dcera Kateřina 1771. Dorota Spalenková byla kmotrou i dalším dětem v Durdicích; po ní dostala jméno nejspíš i Dorota Nevařilová (č. 131).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3718/111"
+ },
+ {
+  "klic": "arnostovice_krest_jan_nevaril_1757",
+  "svazek": "ebad_3718",
+  "snimek": 93,
+  "druh": "N",
+  "datum": "16. 5. 1757",
+  "nazev": "Křest Jana Nevařila, Durdice",
+  "shrnuti": "Narozen a týž den pokřtěn 16. 5. 1757 kaplanem Františkem Duchkem (Arnoštovice N kn. 4, fol. 86, sn. 93 vpravo, pod květnem 1757): Jan, syn Tomáše Nevařila a Anny, poddaných panství Smilkov, Durdice. Kmotr Václav Kramer (?) z Heřmanic, svědci Jan Timesch ze Smilkova a Dorota Spalenková z Durdic. Jan zemřel 1758 jako roční (rejstřík zemřelých Durdic). Starší sestra Dorota (č. 131) byla pokřtěna 13. 1. 1755 (sn. 80).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3718/93"
+ },
+ {
+  "klic": "arnostovice_krest_dorota_nevarilova_1755",
+  "svazek": "ebad_3718",
+  "snimek": 80,
+  "druh": "N",
+  "datum": "13. 1. 1755",
+  "nazev": "Křest Doroty Nevařilové, Durdice",
+  "shrnuti": "Pokřtěna 13. 1. 1755 kaplanem Františkem Duchkem (Arnoštovice N kn. 4, sn. 80 vpravo, leden 1755 – levá strana má nadpis 1755 a 9. ledna, sn. 81 pokračuje 31. ledna): Dorota, dcera Tomáše Nevařila a Anny, poddaných panství Smilkov, z Durdic. Kmotra Dorota Spalenková z Durdic, svědci Mariana (?) Kramerová (?) z Velkých Heřmanic (?) a Jan Tymeš ze Smilkova. Je to křest Doroty (č. 131), pozdější manželky Jakuba Wistrkovského a Václava Janoucha v Mrákoticích; potvrzuje, že její matkou je Anna (č. 263). Nejstarší nalezené dítě Tomáše a Anny – sňatek tedy před dubnem 1754.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3718/80"
  },
  {
   "klic": "krtenov_krest_tomas_bouda_1838",
@@ -3838,5 +3998,895 @@
   "nazev": "Křest Barbory Žemličkové, sestry Rozálie Žemličkové",
   "shrnuti": "Barbora se narodila a byla pokřtěna 14. 6. 1800 v Netěchovicích čp. 20 (fara Týn nad Vltavou), manželská dcera Františka Žemličky, chalupníka, a Kateřiny, dcery † Václava Hajného z Nuzic. Kmotři Marianna Šimonová (?), selka (?) z „Malé Zaubravy“ (?), a František Kohlíček (?) ze „Zaubravy“ (?) – snad Doubrava u Týna; křtil kaplan Josef Wollmann, bába Anna Šimáková (?). Zápis potvrzuje Rozáliiny rodiče z křtů jejích dětí v Kníně (1831, 1834, 1838) a ukazuje, že rodina žila roku 1800 v Netěchovicích a Kateřina byla z Nuzic (1838 „z Nůzů“).",
   "odkaz": "https://digi.ceskearchivy.cz/8101/178/2050/1500/100/0"
+ },
+ {
+  "klic": "bechyne_snatek_frantisek_zemlicka_katerina_hajna_1795",
+  "svazek": "trebon_2072",
+  "snimek": 24,
+  "druh": "O",
+  "datum": "10. 2. 1795",
+  "nazev": "Sňatek Františka Žemličky a Kateřiny Hajné (?) v Bechyni – nejspíš Rozáliini rodiče",
+  "shrnuti": "10. 2. 1795 se ve faře Bechyně (oddíl Hvožďany, pag. 99) oženil František Žemlička, chalupník z Chrášťan (?) čp. 33 (?), 50 let, vdovec, s Kateřinou „Hagny“ (?) (Hajnou), podruhyní (?) z Hvožďan, 30 let, vdovou; oddával kaplan, svědci Jan Šimůnek (?), podruh z Chrášťan (?), a Josef Kouba (?), sedlák z Hvožďan. Je to jediný sňatek Žemličky v bechyňské knize 1784–1800 (podle rejstříku ženichů). Že jde o rodiče Rozálie Žemličkové, je pravděpodobné: Kateřina, dcera Václava Hajného z Nuzic (Nuzice patřily k faře Bechyně), se narodila 7. 8. 1765, takže jí bylo 29–30 let, a kmotři Barbory 1800 byli z Malé Doubravy z fary Chrášťany, odkud byl ženich. Silně to podporuje křest Rozálie 9. 10. 1797 ve faře Chrášťany: otec František Žemlička, chalupník, matka Kateřina „Hagnowa“, číslo domu 33 (?). Nejasné zůstává, proč je nevěsta zapsaná jako vdova (první manžel zatím neznámý).",
+  "odkaz": "https://digi.ceskearchivy.cz/2072/24/900/575/100/0"
+ },
+ {
+  "klic": "bechyne_krest_katerina_hajna_1765",
+  "svazek": "trebon_2058",
+  "snimek": 84,
+  "druh": "N",
+  "datum": "8. 8. 1765",
+  "nazev": "Křest Kateřiny Hajné, matky Rozálie Žemličkové",
+  "shrnuti": "Kateřina se narodila 7. 8. 1765 v Nuzicích a druhý den byla pokřtěna v děkanském kostele sv. Matěje v Bechyni; manželská dcera Václava Hajného („Haynet“ ?) a Anny, poddaných panství Bechyně. Kmotrou byla Terezie Pichlová z Bechyně, svědky Uršula Faberová z Hodonic a Vavřinec Flora z Nuzic; křtil kaplan František Gratzl. Věk i otec sedí na Kateřinu, dceru † Václava Hajného z Nuzic, z křtu její dcery Barbory 1800 a na 30letou nevěstu Františka Žemličky z roku 1795. V rejstříku knihy je zapsaná jako „Hagna Kateřina, pag. 164“.",
+  "odkaz": "https://digi.ceskearchivy.cz/2058/349/1250/1915/100/0"
+ },
+ {
+  "klic": "chrastany_krest_rozalie_zemlickova_1797",
+  "svazek": "trebon_4127",
+  "snimek": 173,
+  "druh": "N",
+  "datum": "10. 10. 1797",
+  "nazev": "Křest Rozálie Žemličkové, matky Tomáše Boudy",
+  "shrnuti": "Rozálie se narodila 9. 10. 1797 a 10. 10. ji pokřtil kaplan Josef Schubert; zápis je v hlavní knize narozených fary Chrášťany (pag. 334, říjen 1797). Otec František Žemlička, chalupník, matka Kateřina rozená Hajná („Hagnowa“); bába Marie Anna Vitoušková (?) z Doubravy. Kmotrou byla Marie Anna Syrovátková, selka z Doubravky (Malé Doubravy), svědkyní Anna Zobišková (?), chalupnice z Hladné. Místo narození zapsané jako „ex Novin“ (Noviny u Doubravy ?) s číslem domu 33 (?) – stejné číslo jako u Františka Žemličky při sňatku v Bechyni 1795. Zápis potvrzuje rodiče Rozálie známé z křtů jejích dětí (1831, 1834, 1838) a silně podporuje, že sňatek Františka Žemličky a Kateřiny „Hagny“ v Bechyni 1795 patří právě jim.",
+  "odkaz": "https://digi.ceskearchivy.cz/4127/173/1400/1075/100/0"
+ },
+ {
+  "klic": "chrastany_snatek_frantisek_zemlicka_katerina_vrchoticka_1774",
+  "svazek": "trebon_4136",
+  "snimek": 9,
+  "druh": "O",
+  "datum": "29. 1. 1774",
+  "nazev": "Sňatek Františka Žemličky s Kateřinou Vrchotickou (?) – jeho první manželství (nejspíš)",
+  "shrnuti": "V hlavní knize oddaných fary Chrášťany (pag. 15, leden 1774) se 29. 1. 1774 oženil František Žemlička, syn † Václava Žemličky, tkadlce z Doubravy, s Kateřinou, dcerou † Tomáše Vrchotického (?), sedláka z Doubravy; oba z Doubravy a poddaní panství Koloděje („ad Kaladiey“). Oddával kaplan Matěj Beringer, svědci Jiří Bílý, sedlák, a Martin Kohout, rybář, oba z Doubravy. Obec Velká Doubrava, číslo 18. Nejspíš je to první manželství Františka Žemličky, otce Rozálie (č. 81): 25. 4. 1793 se Františkovi Žemličkovi, chalupníkovi ve Velké Doubravě, a Kateřině „Vrbštické“ (?) narodila dcera Alžběta a v roce 1795 se František oženil podruhé jako padesátiletý vdovec. Zápis tak nejspíš jmenuje Rozáliina dědečka Václava Žemličku (č. 324).",
+  "odkaz": "https://digi.ceskearchivy.cz/4136/9"
+ },
+ {
+  "klic": "bila_hurka_krest_vojtech_marhoun_1852",
+  "svazek": "trebon_2213",
+  "snimek": 197,
+  "druh": "N",
+  "datum": "20. 4. 1852",
+  "nazev": "Křest Vojtěcha Marhouna, Kočín čp. 20 – bratr Kateřiny",
+  "shrnuti": "Narozen a pokřtěn 20. 4. 1852 (den křtu čten nejistě) v Kočíně čp. 20 (N Bílá Hůrka kn. 5, oddíl Kočín, sn. 197, rok 1852; dobrovolnický index u snímku „Marhaun Vojtěch [1852] Kočín“). Otec Jan Marhoun, domkář (?) („Hauſer“), syn † Matouše (?) Marhouna z Kočína čp. 21 a Kateřiny rozené Hrádkové (?) z Plané (?); matka M. Anna, dcera † (?) Vavřince Trnky, podruha z Kočína (?) čp. 21 (?), a † (?) M. Anny rozené Čermákové (?) z Chval…ovic (?) (snad Chvalešovice). Kmotři Matěj Marhoun, domkář (?) z Kočína (?), a Anna Mráz… (?), podepsaní křížky; křtil kaplan Václav Bezděka (?). U jmen dětí na straně je poznámka „… Hluboka“ – Kočín patřil k panství Hluboká. Je to bratr Kateřiny Marhounové (č. 41): stejní rodiče jako při jejím křtu 1846 (Jan Marhoun a Marie / M. Anna, dcera Vavřince Trnky). Zápis jmenuje Janovy rodiče čitelněji než křty 1846–1850; jejich jména potvrzuje křest sestřenice M. Anny 15. 2. 1852 o řádek výš (otec Josef Marhoun).",
+  "odkaz": "https://digi.ceskearchivy.cz/2213/197/1510/1570/150/0"
+ },
+ {
+  "klic": "bila_hurka_krest_marie_anna_marhounova_1852",
+  "svazek": "trebon_2213",
+  "snimek": 197,
+  "druh": "N",
+  "datum": "15. 2. 1852",
+  "nazev": "Křest M. Anny Marhounové, Kočín čp. 25 – dcera Josefa, Janova bratra",
+  "shrnuti": "Narozena 15. 2. 1852, pokřtěna 16. 2. v Kočíně čp. 25 (N Bílá Hůrka kn. 5, oddíl Kočín, sn. 197, rok 1852; index u snímku „Marhaunová Marie Anna [1852] Kočín“). Otec Josef Marhoun, nádeník (?), syn † Matouše Marhouna, obecního … (?) z Kočína (?) čp. 21 (?), a Kateřiny rozené Hrádkové (?) z Plané (?); matka M. Anna, dcera † (?) Ignáce (?) Kujaly (?), podruha z Malešic čp. 11 (?), a Ludmily (?) rozené Hruš… (?) z Malešic. Kmotra Magdalena Sla… (?) z Malešic; křtil kaplan Václav Bezděka (?). Josef má stejné rodiče jako Jan Marhoun (č. 82) při křtu syna Vojtěcha o řádek níž – je to tedy Janův bratr a zápis nezávisle potvrzuje jména Janových rodičů Matouše a Kateřiny Hrádkové (?).",
+  "odkaz": "https://digi.ceskearchivy.cz/2213/197/1450/1390/150/0"
+ },
+ {
+  "klic": "prcice_snatek_jan_peterka_alzbeta_dvorakova_1750",
+  "svazek": "ebad_13060",
+  "snimek": 78,
+  "druh": "O",
+  "datum": "22. 11. 1750",
+  "nazev": "Sňatek Jana Peterky a Alžběty Dvořákové, Přestavlky",
+  "shrnuti": "Oddáni 22. 11. 1750 v kostele sv. Vavřince v Prčici po ohláškách (Prčice N kn. 5, oddaní pag. 155 = sn. 78 vpravo, na okraji Přestavlky); oddával kaplan P. Tobiáš Mikovec. Ženich Jan, vlastní syn Jakuba Petrky (= Peterky), nevěsta Alžběta, vlastní dcera Jana Dvořáka, „poctivá panna“; oba farníci prčičtí a poddaní panství Mitrovice. Svědci Jakub Charvát z Prčice, syn (?) Jiřího Richtera (?) a Marie Magdalena …, z domácnosti tehdejšího šafáře v Přestavlkách (?). Jde o Jana a Alžbětu (č. 256, 257), rodiče Jakuba (č. 128), pokud je jeho křest z roku 1765 ten pravý. Jejich první známé dítě, Dorota, se narodilo v prosinci 1751. Otec Jakub tu ještě není uveden jako zemřelý – zemřel v dubnu 1752 (sn. 107).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/78"
+ },
+ {
+  "klic": "prcice_umrti_jakub_peterka_1752",
+  "svazek": "ebad_13060",
+  "snimek": 107,
+  "druh": "Z",
+  "datum": "21 (?). 4. 1752",
+  "nazev": "Úmrtí Jakuba Peterky st., Přestavlky",
+  "shrnuti": "Zemřel v dubnu 1752 v Přestavlkách; den je čitelný jen jako 2? – nejspíš 21. (Prčice N kn. 5, zemřelí pag. 226 = sn. 107 vlevo). Zápis zní „Jacobus Petrka oeconomus provisus omnibus“: Jakub Petrka (= Peterka), hospodář, zaopatřený všemi svátostmi, 65 let (→ * asi 1687). Nejspíš je to otec Jana (č. 256), který se 22. 11. 1750 ženil jako „syn Jakuba Petrky“, i Matěje, který se asi v listopadu 1755 ženil jako „syn zemřelého Jakuba Peterky“ (sn. 83). V Přestavlkách žili v letech 1749–1758 ještě Pavel Petrka s Marií Magdalenou (děti 1749–1758) a podruh Matěj Petrka (syn Vojtěch † 1749) – snad další Jakubovi synové.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/107"
+ },
+ {
+  "klic": "prcice_krest_dorota_peterkova_1751",
+  "svazek": "ebad_13060",
+  "snimek": 10,
+  "druh": "N",
+  "datum": "27. 12. 1751",
+  "nazev": "Křest Doroty Peterkové, Přestavlky",
+  "shrnuti": "Pokřtěna 27. 12. 1751 v kostele v Prčici prčickým kurátem (Prčice N kn. 5, pag. 14 = sn. 10 vlevo, na okraji Přestavlky). Vlastní dcera Jana Petrky (= Peterky) a Alžběty, poddaných panství Mitrovice. Kmotra Marie Magdalena Charvátová, pekařka; svědci Kateřina Justová a … (oba z Prčice) a Václav Křepelka, krejčí z Přestavlk. Nejstarší známé dítě Jana a Alžběty (č. 256, 257), rok po jejich sňatku; tíž kmotři jsou i u Doroty 1755, Tomáše 1757 a Marie Magdaleny 1760. Že se roku 1755 křtila znovu Dorota, ukazuje, že tato první Dorota zřejmě zemřela malá (její úmrtí jsme zatím nehledali).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/10"
+ },
+ {
+  "klic": "prcice_krest_dorota_peterkova_1755",
+  "svazek": "ebad_13060",
+  "snimek": 17,
+  "druh": "N",
+  "datum": "6. 1. 1755",
+  "nazev": "Křest Doroty Peterkové, Přestavlky",
+  "shrnuti": "Pokřtěna 6. 1. 1755 v Prčici kaplanem P. Joachimem Schmelzerem (Prčice N kn. 5, pag. 29 = sn. 17 vpravo, na okraji Přestavlky). Vlastní dcera Jana Petrky (= Peterky) a matky zapsané nezřetelně – nejspíš Alžběty (stejní kmotři jako u Doroty 1751). Rodiče byli poddaní panství Mitrovice. Kmotra Magdalena Charvátová, pekařka; svědci Kateřina Justová, barvířka (obě z Prčice), a Václav Křepelka, krejčí z Přestavlk. Druhá Dorota Jana a Alžběty (č. 256, 257) – první z roku 1751 zřejmě zemřela.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/17"
+ },
+ {
+  "klic": "prcice_krest_tomas_peterka_1757",
+  "svazek": "ebad_13060",
+  "snimek": 24,
+  "druh": "N",
+  "datum": "29. 11. 1757",
+  "nazev": "Křest Tomáše Peterky, Přestavlky",
+  "shrnuti": "Pokřtěn 29. 11. 1757 v kostele v Prčici (Prčice N kn. 5, pag. 43 = sn. 24 vpravo, na okraji Přestavlky). Vlastní syn Jana Petrky (= Peterky) a Alžběty, poddaných panství Mitrovice. Kmotr Jakub Just, barvíř z Prčice, svědci Václav Křepelka, krejčí z Přestavlk, a Marie Magdalena Charvátová, pekařka. Křtil Antonín Brož, řeholní kanovník sv. Augustina z pražského Karlova, který byl tehdy „za války“ (sedmiletá válka) se svým prelátem Josefem Poklopem v Prčici. Týž křest je zapsán podruhé mezi dubnovými zápisy 1758 (pag. 45 = sn. 25 vpravo) s poznámkou „NB factum hoc anno 1757 die 29 Novembris“. Syn Jana a Alžběty (č. 256, 257), starší bratr Jakuba (č. 128).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/24"
+ },
+ {
+  "klic": "krtenov_krest_vojtech_bouda_1876",
+  "svazek": "trebon_5025",
+  "snimek": 509,
+  "druh": "N",
+  "datum": "15. 4. 1876",
+  "nazev": "Křest Vojtěcha Boudy, Knín čp. 23 – starší bratr Josefa",
+  "shrnuti": "Narozen 15. 4. 1876 v Kníně čp. 23, pokřtěn 16. 4. 1876 (N Křtěnov kn. 10, str. 494 = sn. 509, poslední zápis na straně; v rejstříku fary uveden jako 10. 4. 1876). Manželský syn Tomáše Boudy, nájemníka z Knína čp. 23, hejtmanství Vltavotýnské, syna Václava Boudy, nájemníka v Kníně čp. 23, a Rosalie rodem Žemličkové z Cabrova (?) (číslo domu nevyplněné), a Kateřiny, dcery Jana Marhouna, nájemníka z Kočína čp. 18, a Marie rodem Trnkové z Malého Záblatí. Kmotři Vojtěch Řezanka, rolník z Kočína čp. 6, a jeho žena Kateřina; bába Anna Mikšátková, nezkoušená, z Knína; křtil administrátor P. František Svoboda. Pod jménem dítěte: † 12. června 1876. Zápis je manželský a bez poznámky o legitimaci – Tomáš a Kateřina tedy byli sezdáni už před dubnem 1876. Je to starší bratr Josefa Boudy (č. 20). Rosaliino rodiště je tu „z Cabrova“, roku 1877 „z Labrova“ – obojí nejspíš táž ves „Zabrov“ (zatím neztotožněná).",
+  "odkaz": "https://digi.ceskearchivy.cz/5025/509"
+ },
+ {
+  "klic": "bila_hurka_umrti_magdalena_marhounova_1850",
+  "svazek": "trebon_2217",
+  "snimek": 151,
+  "druh": "Z",
+  "datum": "9. 12. 1850",
+  "nazev": "Úmrtí Magdaleny Marhounové, Kočín čp. 21 – sestra Kateřiny",
+  "shrnuti": "Magdalena, dceruška Jana Marhouna, obecního sluhy, zemřela 9. 12. 1850 v Kočíně čp. 21 ve věku půl dne na psotník (křeče novorozenců; ohledací list č. 99), pohřbena 11. 12. 1850 (Z Bílá Hůrka kn. 9, oddíl Kočín, str. 298, poslední zápis roku 1850). Pohřbíval děkan Antonín Dvořák. Narodila se týž den 9. 12. 1850 (N Bílá Hůrka kn. 5, sn. 195). Je to sestra Kateřiny Marhounové (č. 41); povolání otce je tu napsané čitelně – „obecního slauhy“.",
+  "odkaz": "https://digi.ceskearchivy.cz/2217/151/700/2560/150/0"
+ },
+ {
+  "klic": "prcice_umrti_katerina_janouchova_1760",
+  "svazek": "ebad_13060",
+  "snimek": 112,
+  "druh": "Z",
+  "datum": "6 (?). 3. 1760",
+  "nazev": "Úmrtí Kateřiny Janouchové, Mrákotice",
+  "shrnuti": "Zemřela v březnu 1760 (den asi 6.) v Mrákoticích (Prčice N kn. 5, zemřelí sn. 112 vpravo, tabulkový zápis „Ibidem“ = Mrákotice). Zápis zní „Catharina fil. leg. Thomae Januach“: Kateřina, vlastní dcera Tomáše Janoucha, ¾ roku. Je to tedy dcera pokřtěná 9. 4. 1759 (sn. 28) – nejstarší známé dítě Tomáše a Doroty Janouchových v Prčici. Rodina ještě žila v Mrákoticích, další děti (Tomáš 1760, František 1765) už jsou z města Prčice.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/112"
+ },
+ {
+  "klic": "prcice_umrti_tomas_janouch_1763",
+  "svazek": "ebad_13060",
+  "snimek": 119,
+  "druh": "Z",
+  "datum": "22. 12. 1763",
+  "nazev": "Úmrtí Tomáše Janoucha ml., Prčice",
+  "shrnuti": "Zemřel 22. 12. 1763 v Prčici (městě), pohřben 23. 12. (Prčice N kn. 5, zemřelí sn. 119 vpravo): „filiolus Thomas, Thomae Janauch ex Oppido Prčice“, 3 roky, „in casa Dominicali“ – v panském domku. Je to syn Tomáše a Doroty pokřtěný 15. 11. 1760 (sn. 33). Rodina tedy 1763 bydlela v Prčici v panské chalupě; otec Tomáš mohl být panský čeledín nebo hajný (?). V zemřelých 1759–1770 jsou z Janouchů jen tato dvě děti – rodiče Tomáš a Dorota do konce 1770 v Prčici nezemřeli.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/119"
+ },
+ {
+  "klic": "prcice_umrti_martin_peterka_1761",
+  "svazek": "ebad_13060",
+  "snimek": 114,
+  "druh": "Z",
+  "datum": "11. 12. 1761",
+  "nazev": "Úmrtí Martina Peterky, Prčice",
+  "shrnuti": "Zemřel 11. 12. 1761 v Prčici (městě), pohřben 13. 12. (Prčice N kn. 5, zemřelí sn. 114 vpravo): Martin Peterka, podruh, 50 let (→ * asi 1711), v domě svého švagra (affinis), zaopatřen svátostmi. Podle věku snad další syn Jakuba Peterky st. († 1752, č. 512) a bratr Jana (č. 256), který dal roku 1768 synovi jméno Martin. Jeho vdova Kateřina zemřela 29. 5. 1770 v Přestavlkách, 50 let (sn. 133).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/114"
+ },
+ {
+  "klic": "prcice_umrti_katerina_peterkova_1766",
+  "svazek": "ebad_13060",
+  "snimek": 123,
+  "druh": "Z",
+  "datum": "6. 2. 1766",
+  "nazev": "Úmrtí Kateřiny Peterkové, Přestavlky",
+  "shrnuti": "Zemřela 6. 2. 1766 v Přestavlkách, pohřbena 8. 2. (Prčice N kn. 5, zemřelí sn. 123 vlevo): „Mater familias Catharina Peterkova ex pago Přestawlk aetatis 70 annorum in Casa propria“ – hospodyně, 70 let (→ * asi 1696), ve vlastní chalupě, zaopatřena. Podle věku nejspíš vdova po Jakubovi Peterkovi st. († 1752, č. 512) a tedy matka Jana (č. 256), Matěje a Pavla – to je ale jen hypotéza, zápis manžela neuvádí.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/123"
+ },
+ {
+  "klic": "prcice_umrti_katerina_peterkova_1770",
+  "svazek": "ebad_13060",
+  "snimek": 133,
+  "druh": "Z",
+  "datum": "29. 5. 1770",
+  "nazev": "Úmrtí Kateřiny Peterkové, vdovy po Martinovi, Přestavlky",
+  "shrnuti": "Zemřela 29. 5. 1770 v Přestavlkách, pohřbena 31. 5. (Prčice N kn. 5, zemřelí sn. 133 vlevo): „Catharina superstes uxor post Martinum Peterka apud Paniek (?) in Přestawlk aetatis 50 annorum“ – Kateřina, vdova po Martinu Peterkovi († 11. 12. 1761, sn. 114), u … Paňka (?) v Přestavlkách, 50 let (→ * asi 1720), zaopatřena všemi svátostmi.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/133"
+ },
+ {
+  "klic": "prcice_krest_jan_matous_petrka_1727",
+  "svazek": "ebad_13058",
+  "snimek": 16,
+  "druh": "N",
+  "datum": "4. 9. 1727",
+  "nazev": "Křest Jana Matouše Petrky, Přestavlky",
+  "shrnuti": "Pokřtěn 4. 9. 1727 (Prčice N kn. 3, pag. 27 = sn. 16 vpravo, na okraji Přestavlky): „Jan Matouš z otce Jakuba Petrky, Kateřiny manželky jeho, poddaných k statku Mitrovickému“. Kmotr (levans) pan František Charvát, soused a radní prčický; svědci Pavel Šuttr, mlynář mitrovický, a Ludmila Mistrová (?) z Mitrovic. Věk sedí na Jana Peterku (č. 256), který se 22. 11. 1750 ženil jako syn Jakuba Petrky ve 23 letech – nejspíš tedy jeho křest. Matka Kateřina odpovídá Kateřině Peterkové, hospodyni v Přestavlkách († 6. 2. 1766, 70 let).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13058/16"
+ },
+ {
+  "klic": "prcice_krest_matous_petrka_1730",
+  "svazek": "ebad_13058",
+  "snimek": 34,
+  "druh": "N",
+  "datum": "27. 8. 1730",
+  "nazev": "Křest Matouše Petrky, Přestavlky",
+  "shrnuti": "Pokřtěn 27. 8. 1730 (Prčice N kn. 3, pag. 63 = sn. 34 vpravo, na okraji Přestavlky): Matouš „z rodičův Jakuba Petrky a Mariany matky, poddaných k statku Mitrovickému“. Kmotři tíž jako u Jana Matouše 1727 – pan František Charvát z Prčice, Pavel Šuttr, mlynář mitrovický, a Ludmila (Rychtrová?) z Mitrovic – takže jde o téhož Jakuba (č. 512). Matka zapsaná jako Mariana je **omyl**: Jakubova žena Mariana zemřela už 7. 4. 1723 (Prčice N kn. 2, sn. 171) a matkou je Kateřina (č. 513), uvedená u Jana 1727; zapisovatel ji nejspíš zaměnil se ženou Pavla Petrky, která se jmenovala Mariana. Matouš / Matěj (* 1730) je nejspíš Matěj Peterka z Přestavlk, který se asi XI/1755 ženil jako syn zemřelého Jakuba.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13058/34"
+ },
+ {
+  "klic": "prcice_umrti_jakub_petrka_1726",
+  "svazek": "ebad_13058",
+  "snimek": 67,
+  "druh": "Z",
+  "datum": "12. 7. 1726",
+  "nazev": "Úmrtí Jakuba Petrky (dítě), Přestavlky",
+  "shrnuti": "Pohřben 12. 7. 1726 (Prčice N kn. 3, zemřelí pag. 129 = sn. 67 vlevo, na okraji Přestavlky): „pochováno dítě jménem Jakub, otce Jakuba Petrky, stáří 2 léta“ (* asi 1724, před začátkem knihy). Starší bratr Jana (č. 256) – dokládá, že Jakub Petrka (č. 512) měl v Přestavlkách rodinu už kolem roku 1724.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13058/67"
+ },
+ {
+  "klic": "prcice_umrti_martin_peterka_1724",
+  "svazek": "ebad_13058",
+  "snimek": 64,
+  "druh": "Z",
+  "datum": "29. 11. 1724",
+  "nazev": "Úmrtí Martina Peterky, Přestavlky",
+  "shrnuti": "Pohřben 29. 11. 1724 (Prčice N kn. 3, zemřelí pag. 122 = sn. 64 vlevo, na okraji Přestavlky): „item hujus Martin Peterka omnibus provisus pochován stáří 39 let“ (* asi 1685). Nejstarší doložený Peterka z Přestavlk a první zápis, kde se příjmení píše „Peterka“ (jinak 1724–1758 „Petrka“). Vrstevník Jakuba (č. 512, * asi 1687) – nejspíš jeho bratr; rodiče ani manželku zápis neuvádí. Martin Peterka † 1761 (* asi 1711) mohl dostat jméno po něm.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13058/64"
+ },
+ {
+  "klic": "prcice_snatek_matej_petrak_1731",
+  "svazek": "ebad_13058",
+  "snimek": 60,
+  "druh": "O",
+  "datum": "30. 10. 1731",
+  "nazev": "Sňatek Matěje Petráka (Petrky), Přestavlky",
+  "shrnuti": "Oddáni 30. 10. 1731 (Prčice N kn. 3, oddaní pag. 114 = sn. 60 vlevo, na okraji Přestavlky): „Matěj syn po neb. Matějovi Petrákovi z Přestavlk vzal sobě Kateřinu, pozůstalou vdovu po neb. Janovi Krotunovi (?), též z Přestavlk. Obě osoby poddaný k statku Mitrovickému.“ Svědci Lukáš Mrva (?), Václav a Anna Vošťálovi (?), všichni z Kosova. Týž Matěj je 6. 12. 1732 zapsán jako „Matěj Petrka“ při křtu syna Tomáše (matka Kateřina, sn. 47) – Petrák a Petrka jsou tu tatáž rodina. 23. 3. 1732 mu zemřela dvouletá Anna (sn. 74). Otec Matěj Petrák († před X/1731) není otcem Jakuba (č. 512) – ten byl podle sňatku 1717 synem Jakuba Peterky st. – takže jde o jinou větev Peterků v Přestavlkách.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13058/60"
+ },
+ {
+  "klic": "prcice_krest_barbora_petrkova_1731",
+  "svazek": "ebad_13058",
+  "snimek": 41,
+  "druh": "N",
+  "datum": "29. 11. 1731",
+  "nazev": "Křest Barbory Petrkové, Přestavlky",
+  "shrnuti": "Pokřtěna 29. 11. 1731 (Prčice N kn. 3, pag. 77 = sn. 41 vpravo, na okraji Přestavlky): Barbora „z rodičův Pavla Petrky a Matky Mariany, poddaných k statku Mitrovickému“. Kmotra Mariana Poláčková (?) ze Sedlce, svědci Kateřina Vazalová (?), šafářka kvašťovská, a Václav Vršal (?), soused sedlecký; křtil P. Šimon Lazar, kurát sedlecký a administrátor prčický. Pavel Petrka tedy byl ženatý už 1731 (* nejpozději asi 1710) – spíš bratr než syn Jakuba (č. 512); jeho žena Mariana vysvětluje snad i „Marianu“ u Matouše Jakuba Petrky 1730. Pavel s Marií Magdalenou a dětmi 1749–1758 je buď týž po druhém sňatku, nebo mladší Pavel.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13058/41"
+ },
+ {
+  "klic": "prcice_snatek_jakub_peterka_katerina_1707",
+  "svazek": "ebad_13057",
+  "snimek": 114,
+  "druh": "O",
+  "datum": "3. 8. 1707",
+  "nazev": "Sňatek Jakuba Peterky a Kateřiny, Přestavlky",
+  "shrnuti": "Oddáni 3. 8. 1707 (Prčice N kn. 2, oddaní pag. 220 = sn. 114 vlevo, na okraji Přestavlky) administrátorem arnoštovským a prčickým P. Ignácem …: „poctivý mládenec Jakub Peterka s poctivou pannou Kateřinou, vlastní dcerou Martina Dušeho (Duška?)“. Družba Václav, syn Matěje Zemana z Přestavlk, družička Anna, dcera Jana Bělohlávka z Přestavlk, prokurátor Jan Kašpar (?) z Přestavlk. Jakub (č. 512, * asi 1687) tu byl dvacetiletý mládenec; otec Jakub st. byl už mrtev († 1704), ale zápis ho neuvádí. Dítě z tohoto manželství v křtech XII/1707 – 1713 nalezeno není (Pavel † 1709, dříve připisovaný Jakubovi, byl syn Jakuba Šišky – kolo 185; křty III–VII/1708 v knize chybí, 1711 jsou vybledlé). Od 1712 má Jakub děti s Annou († 1716) – Kateřina tedy zemřela asi 1708–1711 (pohřby VIII–XII/1708 a 1710–1711 jsou místy vybledlé), pokud to nebyla tatáž žena pod dvojím jménem. Matkou Jana (* 1727, č. 256) není.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/114"
+ },
+ {
+  "klic": "prcice_snatek_jakub_peterka_mariana_1717",
+  "svazek": "ebad_13057",
+  "snimek": 122,
+  "druh": "O",
+  "datum": "1?. 9. 1717",
+  "nazev": "Druhý sňatek Jakuba Peterky (vdovce) a Mariany, Přestavlky",
+  "shrnuti": "Oddáni v září 1717 (den 11. nebo 19., Prčice N kn. 2, oddaní pag. 237 = sn. 122 vpravo, na okraji „Ex Pago Přestawlk“): „sponsum viduum Jacobum Peterkam … filium defuncti Jacobi Peterka ex pago Přestawlk et sponsam caelibem Marianam filiam defuncti Jacobi … ex pago Dworecz (?)“. Svědci Jan Jeník, syn Matěje Jeníka z Přestavlk, a Kateřina, dcera Jiřího Holečka z Přestavlk. Dokládá, že Jakub (č. 512) byl roku 1717 vdovec a že **jeho otec se jmenoval také Jakub Peterka a byl už mrtev** (pohřben 12. 5. 1704). Před Marianou měl Jakub ženy Kateřinu (× 1707) a Annu († 25. 7. 1716, 25 let, dcera Anna * 1715). Děti s Marianou (kolo 184): Václav * 23. 9. 1718 (nejspíš ten, kdo byl 2. 10. 1719 pohřben jako roční „Jan“), Anna * VI/1720, Jiřík * III/1723; **Mariana zemřela 7. 4. 1723 ve 35 letech** (sn. 171) – matkou Jana (* 1727, č. 256) tedy není, tou je další Jakubova žena Kateřina (č. 513).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/122"
+ },
+ {
+  "klic": "bechyne_snatek_martin_siska_hajna_1792",
+  "svazek": "trebon_2072",
+  "snimek": 23,
+  "druh": "O",
+  "datum": "4. 11. 1792 (?)",
+  "nazev": "Sňatek Martina Šišky a nevěsty Hajné (?) z Nuzic – snad první sňatek Kateřiny Hajné",
+  "shrnuti": "4. listopadu 1792 (?) oddal děkan v bechyňské faře (oddíl Hvožďany, pag. 98) Martina Šišku, 32 let, svobodného, s nevěstou „… Hagna“ (Hajnou ?) z Nuzic (?), 23 let, svobodnou; svědky byli Josef Mikšovský z Hvožďan a Matěj Hajný z Nuzic. Zápis psala jiná, neobratná ruka a je těžko čitelný: příjmení ženicha je jisté jen díky rejstříku ženichů („Šiška Martin 98“), křestní jméno nevěsty čtu jen jako „Ka…“ (?) a druhý řádek snad jako „Wacla(va) z Nužic“. Rok podle vlepeného lístku „1792“ u předchozího zápisu (další zápis je 28. 1. 1793). Kromě Mariny Hajné (× 24. 11. 1786 v Nuzicích, 23 let) je to jediná Hajná mezi nevěstami v oddílech Nuzice a Hvožďany 1784 – I/1795 – proto možná první sňatek Kateřiny Hajné (* 1765), která se 1795 vdávala jako vdova a podruhyně z Hvožďan. Věk 23 neodpovídá (Kateřině bylo 27) a jistotu to nedává; jinou kandidátkou je její sestra.",
+  "odkaz": "https://digi.ceskearchivy.cz/2072/23/1500/1290/100/0"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 180,
+  "druh": "Z",
+  "datum": "12. 5. 1704",
+  "nazev": "Úmrtí Jakuba Petrky st., Přestavlky",
+  "shrnuti": "Pohřben 12. 5. 1704 (Prčice N kn. 2, zemřelí pag. 347 = sn. 180 vpravo, na okraji „z Přestawlk“): „dne 12. May pohřben jest při chrámu Páně Prčickém Jakub Petrka, věku svého jest měl 4…“ – věk je na ořezaném okraji listu, čitelná jen první číslice. Podle sňatku syna 1717 („filius defuncti Jacobi Peterka ex pago Přestawlk“) je to otec Jakuba (č. 512) – Jakub Peterka st. Jiný Jakub Peterka v Přestavlkách 1689–1717 nezemřel. Při věku 40–49 let * asi 1655–1664; manželkou nejspíš Anna Peterková, „senex rustica“, † 17. 10. 1721.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/180",
+  "klic": "prcice_umrti_jakub_peterka_st_1704"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 181,
+  "druh": "Z",
+  "datum": "5. 3. 1709",
+  "nazev": "Úmrtí Pavla, syna Jakuba Šišky, Přestavlky (s Peterky nesouvisí)",
+  "shrnuti": "Pohřben 5. 3. 1709 (Prčice N kn. 2, zemřelí 1709 = sn. 181 vpravo, na okraji „z Přestawlk“): „Dne 5. Martij pohřbeno jest dítě Pavel, otce Jakuba Šišky z Přestawlk.“ Věk neuveden. V kole 182 jsem příjmení mylně četl „Petrky“; v kole 185 ho porovnání s křtem téhož Pavla 12. 1. 1709 (sn. 92, „z otce Jakuba ſiſſky z matky Anny“) a s křtem jeho sestry 11. 2. 1710 (sn. 127, jasně „Jakuba Šiſſky, Matky Anny“) ukázalo jako **Šiška** – písař píše „P“ jako kulatou smyčku („Pater“, „Petra“), kdežto tady stojí dlouhé ſ. Pavel byl tedy syn Jakuba Šišky a Anny z Přestavlk, ne Jakuba Peterky (č. 512); klíč zápisu zůstal z doby omylu.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/181",
+  "klic": "prcice_umrti_pavel_petrka_1709"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 187,
+  "druh": "Z",
+  "datum": "25. 7. 1716",
+  "nazev": "Úmrtí Anny Peterkové, selky z Přestavlk (25 let)",
+  "shrnuti": "Pohřbena 25. 7. 1716 (Prčice N kn. 2, zemřelí pag. 359 = sn. 187 vpravo, latinsky, „Ex Pago Přestawlk“): „Anna Peterkova rustica Přestavlensis aetatis annorum 25“ – zaopatřena jen posledním pomazáním, protože ji náhle přepadlo silné blouznění (phrenesis) a nemohla se vyzpovídat; pohřbil administrátor František Jiří Beraunský. * asi 1691. Manžel tu neuveden, ale je to **druhá žena Jakuba (č. 512)**: děti „otce Jakuba Peterky (Petrky), matky Anny“ – Marie * 31. 8. 1712 (sn. 136), syn * 7. 7. 1713 (sn. 139) a Anna * 1. 4. 1715 (sn. 145, † I/1717); Jakub se pak v IX/1717 ženil jako vdovec. Jejich sňatek (nejpozději 1711) v Prčici zapsán není.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/187",
+  "klic": "prcice_umrti_anna_peterkova_1716"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 188,
+  "druh": "Z",
+  "datum": "20. 1. 1717",
+  "nazev": "Úmrtí Anny, dcery Jakuba Peterky, Přestavlky (2 roky)",
+  "shrnuti": "Pohřbena 20. 1. 1717 (Prčice N kn. 2, zemřelí pag. 361 = sn. 188 vpravo, latinsky, „Ex Pago Přestawlk“): „sepulta est infans nomine Anna duorum annorum … progenita a Jacobo Peterka, rustico Přestavlensi.“ Dcera Jakuba (č. 512) a Anny († 25. 7. 1716), pokřtěná 1. 4. 1715 (sn. 145, kolo 184).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/188",
+  "klic": "prcice_umrti_anna_peterkova_1717"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 191,
+  "druh": "Z",
+  "datum": "2. 10. 1719",
+  "nazev": "Úmrtí „Jana“ (nejspíš Václava), syna Jakuba Peterky, Přestavlky (1 rok)",
+  "shrnuti": "Pohřben 2. 10. 1719 (Prčice N kn. 2, zemřelí pag. 367 = sn. 191 vpravo, latinsky; ověřeno znovu v kole 184): „sepultus est unius anni infans nomine Joannes progenitus a Jacobo Peterka rustico Přestavlensi.“ Syn Jakuba (č. 512) a Mariany (× IX/1717). Křest Jana 1717–1719 v knize není, ale **23. 9. 1718 byl pokřtěn Václav, syn Jakuba Peterky a Mariany** (sn. 156) – tomu byl při tomto pohřbu přesně rok, takže jde nejspíš o něj a jméno Jan je omyl zapisovatele. Jan (č. 256, * 1727) je pozdější syn.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/191",
+  "klic": "prcice_umrti_jan_peterka_1719"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 193,
+  "druh": "Z",
+  "datum": "17. 10. 1721",
+  "nazev": "Úmrtí Anny Peterkové, staré selky z Přestavlk",
+  "shrnuti": "Pohřbena 17. 10. 1721 (Prčice N kn. 2, zemřelí pag. 371 = sn. 193 vpravo, latinsky): „Anna Peterkowa senex rustica Přestawlensis annorum 68 (?)“, zaopatřena svátostmi; věk na okraji, druhá číslice nejistá. * asi 1653. Manžel neuveden – podle věku nejspíš vdova po Jakubovi Peterkovi st. († 12. 5. 1704) a matka Jakuba (č. 512), Martina († 1724) a Alžběty (× 1722). Jen domněnka.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/193",
+  "klic": "prcice_umrti_anna_peterkova_1721"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 171,
+  "druh": "O",
+  "datum": "4. 10. 1722",
+  "nazev": "Sňatek Alžběty, dcery † Jakuba Petrky z Přestavlk",
+  "shrnuti": "Oddáni 4. 10. 1722 (Prčice N kn. 2, oddaní 1722 pag. 331 = sn. 171 vpravo, česky): „potvrzen jest v stav svatý manželský … mládenec … syn po neb. Jiřím (?) … s poctivou … Alžbětou, dcerou po neb. Jakubovi Petrkovi z Přestawlk. Družba Matěj Kyšta (?) z Mitrovic (?)“. Jméno a bydliště ženicha nečitelné. Alžběta je dcera Jakuba Peterky st. († 1704), tedy sestra Jakuba (č. 512); * asi 1695–1704.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/171",
+  "klic": "prcice_snatek_alzbeta_petrkova_1722"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 171,
+  "druh": "Z",
+  "datum": "7. 4. 1723",
+  "nazev": "Úmrtí Mariany, manželky Jakuba Petrky, Přestavlky",
+  "shrnuti": "Pohřbena 7. 4. 1723 (Prčice N kn. 2, zemřelí I–IV/1723 pag. 330 = sn. 171 vlevo, česky): „Dne 7. April pochována Marjána, manželka Jakuba Petrky z Přestawlk, stáří 35 let.“ Třetí žena Jakuba (č. 512), × IX/1717 jako panna, dcera † Jakuba … z Dvorců (?); * asi 1688. Děti: Václav * 23. 9. 1718 († 1719), Anna * VI/1720 a **Jiřík * III/1723** (sn. 169) – Mariana tedy zemřela nejspíš na následky tohoto porodu (kolo 184). Matkou Jana (č. 256, * 1727) není – tou je Kateřina (č. 513), Jakubova další žena; „Mariana“ u Matouše 1730 je omyl zapisovatele.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/171",
+  "klic": "prcice_umrti_mariana_petrkova_1723"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 145,
+  "druh": "N",
+  "datum": "1. 4. 1715",
+  "nazev": "Křest Anny, dcery Jakuba Peterky a Anny, Přestavlky",
+  "shrnuti": "Pokřtěna 1. 4. 1715 (Prčice N kn. 2, pag. 283 = sn. 145 vpravo, na okraji Přestavlky): dcera Anna „otce Jakuba Peterky, matky Anny“; kmotři Zuzana (Fiřtová?) z Prčice, svědci Anna (Hurajzová?) a Jan (Hornat?), oba z Prčice; křtil administrátor František Beraunský. Potvrzuje, že druhou ženou Jakuba (č. 512) byla **Anna** († 25. 7. 1716, 25 let). Starší děti téhož páru: Marie * 31. 8. 1712 (sn. 136) a syn bez zapsaného jména * 7. 7. 1713 (sn. 139, kolo 185) – sňatek byl tedy nejpozději 1711 (v Prčici zapsán není). Tato Anna zemřela 20. 1. 1717 jako dvouletá.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/145",
+  "klic": "prcice_krest_anna_peterkova_1715"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 156,
+  "druh": "N",
+  "datum": "23. 9. 1718",
+  "nazev": "Křest Václava, syna Jakuba Peterky a Mariany, Přestavlky",
+  "shrnuti": "Pokřtěn 23. 9. 1718 (Prčice N kn. 2, pag. 305 = sn. 156 vpravo, latinsky, na okraji Přestavlky): Václav, „ex conjugibus Parente Jacobo Peterka rustico ex Pago Přestawlk, Matre Mariana“; kmotr Matouš (Baužbel?), šafář, svědci Pavel (Šauzar?), šafář z Kvašťova, a Markéta, kuchařka na zámku Mitrovice. První dítě Jakuba (č. 512) a třetí ženy Mariany (× IX/1717). Dítě pohřbené 2. 10. 1719 jako „Joannes“, roční, syn Jakuba Peterky, je nejspíš on – křest Jana 1717–1719 v knize není a Václavovi byl tehdy přesně rok.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/156",
+  "klic": "prcice_krest_vaclav_peterka_1718"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 160,
+  "druh": "N",
+  "datum": "VI/1720",
+  "nazev": "Křest Anny, dcery Jakuba Peterky a Mariany, Přestavlky",
+  "shrnuti": "Pokřtěna v červnu 1720, mezi 16. a 25. 6. (číslo dne „2…“ zakryté tahem, Prčice N kn. 2, pag. 313 = sn. 160 vpravo, latinsky, na okraji „Ex Přestavlk“): Anna, „ex conjugibus Parente Jacobo Peterka rustico Přestavlcensi, Matre Mariana“; kmotra Dorota Kopidlanská, měšťka prčická, svědci Kateřina Baukalová, šafářka přestavlcká, a Jan Grögr, myslivec přestavlcký. Dcera Jakuba (č. 512) a Mariany († 1723). V zemřelých do IV/1723 není – nejspíš přežila; další osud neznámý.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/160",
+  "klic": "prcice_krest_anna_peterkova_1720"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 169,
+  "druh": "N",
+  "datum": "III/1723",
+  "nazev": "Křest Jiříka, syna Jakuba Petrky a Mariany, Přestavlky",
+  "shrnuti": "Pokřtěn v březnu 1723 (číslo dne nečitelné, Prčice N kn. 2, pag. 327 = sn. 169 vpravo dole, česky, jiná ruka – zápisy VII/1722 – IV/1723): „dítě Jiřík otce Jakuba Petrky z Přestawlk, Mat. Marjjana“; kmotři pan Jakub Kopidlanský a pan František Charvát z Prčice, kmotra Mariana (Vaňačka?) z Přestavlk. Syn Jakuba (č. 512) a Mariany, která **zemřela 7. 4. 1723 – asi po tomto porodu**. Jiříkova smrt do IV/1723 zapsána není; další osud neznámý.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/169",
+  "klic": "prcice_krest_jirik_petrka_1723"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 151,
+  "druh": "N",
+  "datum": "IX/1716",
+  "nazev": "Křest Kateřiny, dcery Matěje Petrky, chalupníka z Přestavlk, a Evy",
+  "shrnuti": "Pokřtěna v září 1716 mezi 15. a 24. 9. („eadem die“ jako předchozí zápis, Prčice N kn. 2, pag. 294 = sn. 151 vlevo, latinsky, „Ex Pago Přestawlk“): Kateřina, „ex conjugibus Parente Mathia Petrka casario Přestavlcensi, Matre Eva“; kmotra Dorota (Kopidlanská?), žena prčického řezníka, svědci Zuzana (Folta?) a Jiří Koch, obyvatel Prčice. Vedle Jakuba (č. 512) tedy v Přestavlkách žil i **Matěj Petrka, chalupník**, s ženou Evou – nejspíš Matěj Petrák st. (jeho syn Matěj se 1731 ženil jako „syn po neb. Matějovi Petrákovi z Přestavlk“); snad Jakubův bratr nebo bratranec. Pozor: 10. 7. 1710 je v Přestavlkách pokřtěna Marie „z otce **Martina** Peterky, z matky Evy“ (sn. 129, kolo 185) – „Mathias“ tu tedy může být omyl za Martina († 1724), nebo měli dva bratři manželky Evy.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/151",
+  "klic": "prcice_krest_katerina_petrkova_1716"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 92,
+  "druh": "N",
+  "datum": "12. 1. 1709",
+  "nazev": "Křest Pavla, syna Jakuba Šišky a Anny, Přestavlky (s Peterky nesouvisí)",
+  "shrnuti": "Pokřtěn 12. 1. 1709 (Prčice N kn. 2, sn. 92 vlevo, na okraji Přestavlky): syn Pavel „z otce Jakuba Šišky (ſiſſky), z matky Anny“; kmotr Jan … Smrčovský (?) z L(?)idkovic, svědci pan Jiří Dušek, kuchmistr prčický (kmotrem u mnoha dětí), a Marie, dcera Magdaleny Fergrové (?); křtil páter Alexius, františkán. Týž Pavel byl pohřben 5. 3. 1709 (sn. 181). Příjmení jsem nejdřív váhal číst jako „Petrky“; srovnání s křtem dcery téhož páru 11. 2. 1710 (sn. 127, jasně „Jakuba Šiſſky, Matky Anny“) a s kulatým „P“ téže ruky („Pater“, „Petra“) rozhodlo pro **Šišku**. S Jakubem Peterkou (č. 512) tedy nesouvisí – v Přestavlkách žili dva Jakubové s manželkou Annou (Šiška 1709–1710, Peterka asi 1714–1716). Klíč zápisu zůstal z doby omylu.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/92",
+  "klic": "prcice_krest_pavel_petrka_1709"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 129,
+  "druh": "N",
+  "datum": "10. 7. 1710",
+  "nazev": "Křest Marie, dcery Martina Peterky a Evy, Přestavlky",
+  "shrnuti": "Pokřtěna 10. 7. 1710 (Prčice N kn. 2, pag. 251 = sn. 129 vpravo, na okraji Přestavlky): dítě Marie „z otce Martina Peterky, z matky Evy“; kmotra Kateřina, manželka Pavla Charváta z V(?)líze (?), svědci Alžběta, dcera po neb. Václavovi (?) Hodinářová (?), a pan Ludvík Kounický, primas sedlecký; křtil P. Jiří Vondráček, farář sedlecký. Příjmení je psáno zřetelně „Peterky“ (pozdější rukou podtrženo červeně). Martin Peterka († 29. 11. 1724, 39 let, * asi 1685) byl nejspíš bratr Jakuba (č. 512) – tady poprvé doložen s manželkou **Evou**. „Matěj Petrka, chalupník, × Eva“ u křtu Kateřiny 1716 (sn. 151) je proto možná tentýž Martin (zapsaný jako Matěj), nebo jiný příbuzný.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/129",
+  "klic": "prcice_krest_marie_peterkova_1710"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 136,
+  "druh": "N",
+  "datum": "31. 8. 1712",
+  "nazev": "Křest Marie, dcery Jakuba Peterky a Anny, Přestavlky",
+  "shrnuti": "Pokřtěna 31. 8. 1712 (Prčice N kn. 2, pag. 264 = sn. 136 vlevo, na okraji Přestavlky; stránka vybledlá): dcera Marie „z otce Jakuba Peterky, matky Anny“ (příjmení pozdější rukou podtrženo červeně); kmotra …, manželka Zikmunda (?) …, svědci Anna, manželka Fridricha (?) …, a Václav Berger; křtil P. Joannes Anais (?), administrátor prčický. Nejstarší dosud nalezené dítě Jakuba (č. 512) s druhou ženou **Annou** († 25. 7. 1716, 25 let) – sňatek s ní byl tedy nejpozději 1711 (v Prčici nezapsán) a první žena Kateřina (× 1707) zemřela asi 1708–1711. V zemřelých 1712–1723 (kolo 182) Marie není – osud neznámý.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/136",
+  "klic": "prcice_krest_marie_peterkova_1712"
+ },
+ {
+  "svazek": "ebad_13057",
+  "snimek": 139,
+  "druh": "N",
+  "datum": "7. 7. 1713",
+  "nazev": "Křest syna Jakuba Petrky a Anny, Přestavlky (jméno nezapsáno)",
+  "shrnuti": "Pokřtěn 7. 7. 1713 (Prčice N kn. 2, pag. 270 = sn. 139 vlevo, na okraji Přestavlky): „pokřtěn gest Syn gmenem ___ z otce Jakuba Petrky, Matky Anny“ – místo pro jméno zůstalo prázdné; kmotr František Charvát, svědci Matěj Zajíček (?) a Kateřina, dcera Fridricha Fusta (?); křtil P. Joannes Anais (?), administrátor prčický. Druhé známé dítě Jakuba (č. 512) a Anny (po Marii 1712). V zemřelých do 1723 (kolo 182) žádný jeho syn tohoto věku není – mohl to být Martin Peterka, podruh, † 11. 12. 1761 v Prčici „50 let“ (sn. 114 kn. 5), nebo Pavel Petrka (× Mariana, dcera Barbora 1731); jméno ale zápis nedává.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13057/139",
+  "klic": "prcice_krest_syn_petrka_1713"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 27,
+  "druh": "N",
+  "datum": "20. 7. 1738",
+  "nazev": "Křest Jakuba Daniela, syna Jakuba Petrky a Kateřiny, Přestavlky",
+  "shrnuti": "Pokřtěn 20. 7. 1738 (Prčice N kn. 4, pag. 49 = sn. 27 vlevo, na okraji Přestavlky; den čten jako „20“): Jakub Daniel, manželský syn Jakuba Petrky a matky Kateřiny, poddaných mitrovických; kmotr Matěj Müller, t. č. šafář ve Františk… (?), svědci Jiří Richter, t. č. ovčák ve Vísce, a Alžběta, vdova po p. Františku Charvátovi, bývalém prčickém primátorovi; křtil kaplan. Jediné dítě Jakuba (č. 512) a Kateřiny (č. 513) v křtech XI/1732 – V/1741 – mladší bratr Jana (č. 256). Otci bylo asi 51, matce asi 42 let. Osud neznámý.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/27",
+  "klic": "prcice_krest_jakub_daniel_petrka_1738"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 18,
+  "druh": "N",
+  "datum": "28. 8. 1736",
+  "nazev": "Křest Marie Magdaleny, dcery Pavla Peterky a Marie Magdaleny, Přestavlky",
+  "shrnuti": "Pokřtěna 28. 8. 1736 (Prčice N kn. 4, pag. 31 = sn. 18 vlevo, na okraji Přestavlky): Marie Magdalena, manželská dcera Pavla Peterky a matky Marie Magdaleny, poddaných mitrovických; kmotra Kateřina Kninková (?) ze Sedlce, svědci Kateřina Marková z Vísky (?) a Václav Bochdal ze Sedlce; křtil P. Václav Wodka (?), kaplan sedlecký. Pavel Peterka z Přestavlk měl 1731 dceru Barboru s „Marianou“ a 1749–1758 děti s Marií Magdalenou – tady je Marie Magdalena už 1736. Pavel je snad syn nebo synovec Jakuba (č. 512).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/18",
+  "klic": "prcice_krest_marie_magdalena_peterkova_1736"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 24,
+  "druh": "N",
+  "datum": "8. (18.?) 12. 1737",
+  "nazev": "Křest Lucie Otilie, dcery Matěje Petrky „na Dušovém“ a Kateřiny, Přestavlky",
+  "shrnuti": "Pokřtěna v prosinci 1737 (Prčice N kn. 4, pag. 43 = sn. 24 vlevo, na okraji Přestavlky; den „8“, možná „18“ – Lucie i Otilie mají svátek 13. 12.): Lucie Otilie, manželská dcera Matěje Petrky „na Dušovém“ a matky Kateřiny, poddaných mitrovických; kmotra Kateřina Richterová, ovčačka mitrovická, svědci Mariana Čermáčková (?) a Václav Burkhrubý (?) z Rohova (?); křtil farář sedlecký. Matěj je nejspíš ten, který se 30. 10. 1731 oženil s vdovou Kateřinou jako syn † Matěje Petráka. „Na Dušovém“ = na gruntu po Duškových; z Duškových (Dušových) byla i první žena Jakuba Peterky (× 1707).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/24",
+  "klic": "prcice_krest_lucie_otilie_petrkova_1737"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 58,
+  "druh": "O",
+  "datum": "12. 8. (?) 1736",
+  "nazev": "Sňatek Václava Karáska s Dorotou Kuželkovou, Přestavlky (svědek Jakub Peterka)",
+  "shrnuti": "Oddáni 12. dne, nejspíš v srpnu 1736 – zápis stojí mezi 7. 8. a říjnem (Prčice O kn. 4, pag. 109 = sn. 58 vlevo, na okraji Přestavlky; čteno v náhledu): Václav Karásek, vdovec, a Dorota, dcera † Jiřího Kuželky, poddaní mitroviční; oddával P. Václav Wodka (?), kaplan; svědci Josef Bořík, **Jakub Peterka** a Eva Novotná (?). Dokládá, že Jakub (č. 512) žil 1736 v Přestavlkách. Týž den se v Přestavlkách oddával i Václav, syn Matěje Filipa (?), s vdovou Annou.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/58",
+  "klic": "prcice_snatek_vaclav_karasek_dorota_1736"
+ },
+ {
+  "klic": "bila_hurka_krest_frantisek_kadlec_1842",
+  "svazek": "trebon_2212",
+  "druh": "N",
+  "snimek": 282,
+  "datum": "20. 11. 1842",
+  "nazev": "Křest Františka Kadlece, Malešice čp. 17 – bratr Jakuba",
+  "shrnuti": "Narozen a pokřtěn 20. 11. 1842 v Malešicích čp. 17 (N Bílá Hůrka kn. 4, oddíl Malešice, sn. 282, str. 504, levá strana, třetí zápis; v rejstříku NOZ kn. 10, id 2218, sn. 92: „17 Kadlec František 842 Malešicích 504“). Otec Matouš Kadlec, obecní sluha, syn † Šimona Kalina (psáno „Kalin“, stejně jako při křtech sourozenců 1831, 1836 a 1839), obecního sluhy z Malešic čp. 17, a † Alžběty rozené Kovářové (?) z Bišlav (?). Matka M. Anna, dcera † (?) Matěje Ouhledy, podruha z Malešic čp. 10, a Anny rozené Kmálové (?) z Malešic. Kmotři Jiří … (?), sedlák z Malešic, a Eva … (?). Je to mladší bratr Jakuba Kadlece (č. 42); zemřel 3. 5. 1847 ve čtyřech letech.",
+  "odkaz": "https://digi.ceskearchivy.cz/2212/282/1500/1365/100/0"
+ },
+ {
+  "klic": "bila_hurka_umrti_frantisek_kadlec_1847",
+  "svazek": "trebon_2217",
+  "druh": "Z",
+  "snimek": 230,
+  "datum": "3. 5. 1847",
+  "nazev": "Úmrtí Františka Kadlece, Malešice čp. 17 – bratr Jakuba",
+  "shrnuti": "František, synáček Matouše, obecního sluhy, zemřel 3. 5. 1847 v Malešicích čp. 17 (obecní pastouška ?) ve věku 4 let, na psotník (?), pohřben 5. 5. 1847 na Bílé Hůrce, pohřbíval kaplan Václav Bezděka (Z Bílá Hůrka kn. 9, oddíl Malešice, sn. 230, str. 463, první zápis). Příjmení otce je tu psáno „Kalin (?)“ (čte se nejistě), ne Kadlec – stejné příjmení „Kalin“ má dědeček Šimon ve všech křtech Matoušových dětí (1831–1842) a dcera 1831 je zapsaná jako „Kalinová“. Dům čp. 17, povolání otce i věk (narozen 20. 11. 1842) ale ukazují, že jde o Františka Kadlece, bratra Jakuba (č. 42). Rodina tedy užívala obě jména, Kadlec i Kalin (Kalina).",
+  "odkaz": "https://digi.ceskearchivy.cz/2217/230/2975/925/100/0"
+ },
+ {
+  "klic": "bila_hurka_krest_marie_anna_kalinova_1831",
+  "svazek": "trebon_2212",
+  "druh": "N",
+  "snimek": 274,
+  "datum": "5. 5. 1831",
+  "nazev": "Křest Marie Anny Kalinové (Kadlecové), Malešice čp. 17 – sestra Jakuba",
+  "shrnuti": "Narozena 5. 5. a pokřtěna 6. 5. 1831 v Malešicích čp. 17 (N Bílá Hůrka kn. 4, oddíl Malešice, sn. 274, str. 489, poslední zápis; v rejstříku NOZ kn. 10, id 2218, sn. 90: „17 Kalinová M. Anna 831 Malešicích“). Dítě je zapsané jako „M. Anna Kalinová“. Otec Matouš Kadlec, obecní sluha z Malešic, syn † Šimona Kalina (psáno „Kalin“), obecního sluhy z B…šlav (?), a † Alžběty rozené Kovářové (?) z B…šlav (?). Matka M. Anna, dcera † Matěje Ouhledy, podruha z Malešic čp. 10, a Anny rozené Kmílové (?) z Malešic. Kmotři Jiří … (?), sedlák z Malešic, a Eva … (?). Nejstarší známé dítě Matouše a Marie Anny, starší sestra Jakuba (č. 42).",
+  "odkaz": "https://digi.ceskearchivy.cz/2212/274/3215/2575/100/0"
+ },
+ {
+  "klic": "bila_hurka_krest_matej_kadlec_1836",
+  "svazek": "trebon_2212",
+  "druh": "N",
+  "snimek": 279,
+  "datum": "10. 2. 1836",
+  "nazev": "Křest Matěje Kadlece, Malešice čp. 17 – bratr Jakuba",
+  "shrnuti": "Narozen a pokřtěn 10. 2. 1836 v Malešicích čp. 17 (N Bílá Hůrka kn. 4, oddíl Malešice, sn. 279, str. 498, první zápis roku 1836; rejstřík 2218 sn. 91: „17 Kadlec Matěj 836 Malešicích 498“). Otec Matouš Kadlec, obecní sluha z Malešic, syn † Šimona Kalina (psáno „Kalin“), obecního sluhy, a † Alžběty rozené … (?) z B…šlav (?). Matka M. Anna, dcera † Matěje Ouhledy, podruha z Malešic čp. 10, a Anny rozené Kmílové (?) z Malešic. Kmotři Jiří … (?), sedlák z Malešic, a Eva … (?). U jména pozdější poznámka „† 1914. 29/11.“ – Matěj tedy zemřel nejspíš 29. 11. 1914. Starší bratr Jakuba (č. 42).",
+  "odkaz": "https://digi.ceskearchivy.cz/2212/279/1450/1355/100/0"
+ },
+ {
+  "klic": "bila_hurka_snatek_matous_kadlec_marie_anna_ouhledova_1824",
+  "svazek": "trebon_2215",
+  "druh": "O",
+  "snimek": 199,
+  "datum": "13. 1. 1824",
+  "nazev": "Sňatek Matouše (Kadlece) a Marie Anny Ouhledové, Malešice 1824",
+  "shrnuti": "Oddáni 13. 1. 1824 v Malešicích (O Bílá Hůrka kn. 7, oddíl Malešice, sn. 199, str. 490–491). Ženich Matouš z Malešic čp. 17, katolík, 21 let, svobodný – „Syn Šimona Kal… (?)“ (příjmení tu psáno nezřetelně, snad „Kalo/Kalin“; sám Matouš je zapsán jen křestním jménem), obecního sluhy (?) v H…šlav… (?), a matky Alžběty rozené Frontlíkové (?) z … (?), panství Hluboká. Nevěsta M. Anna z Malešic čp. 10, katolička, 24 let, svobodná – dcera Matěje Ouhledy, podruha z Malešic, a Anny rozené Kmílové (?) z Malešic, panství Hluboká. Svědci Jan … (?), rychtář (?) z Malešic, a Tomáš … (?); oddával … (?). Otec nevěsty i ženicha jsou ještě bez křížku – v lednu 1824 tedy žili. Ženich se tedy narodil asi 1802–1803, nevěsta asi 1799–1800.",
+  "odkaz": "https://digi.ceskearchivy.cz/2215/199/1580/2285/100/0"
+ },
+ {
+  "klic": "bila_hurka_krest_jiri_kadlec_1827",
+  "svazek": "trebon_2212",
+  "druh": "N",
+  "snimek": 271,
+  "datum": "26. 7. 1827",
+  "nazev": "Křest Jiřího Kadlece, Malešice čp. 17 – bratr Jakuba",
+  "shrnuti": "Narozen a pokřtěn 26. 7. 1827 v Malešicích čp. 17 (N Bílá Hůrka kn. 4, oddíl Malešice, sn. 271, str. 483, druhý zápis na straně). Otec Matouš Kadlec, obecní sluha z Malešic, syn Šimona Kalina (psáno „Kalin“, tentokrát bez křížku – v roce 1827 tedy ještě žil), obecního sluhy z …šlav (?), a Alžběty rozené Kovářové (?) z …šlav (?). Matka M. Anna, dcera † Matěje Ouhledy, podruha z Malešic čp. 10, a Anny rozené Kmílové (?) z Malešic. Kmotři Jiří … (?), sedlák z Malešic, a … (?) z Malešic; porodní bába Anna Ouhledová z Malešic (snad babička dítěte). Pod jménem dítěte nejasný přípisek „3 Th:“ (?). V rejstříku NOZ kn. 10 (2218 sn. 88) „17 … Jiří 827 Malešicích“. Nejstarší známé dítě Matouše a Marie Anny po Bartolomějovi (1826).",
+  "odkaz": "https://digi.ceskearchivy.cz/2212/271/2850/1135/100/0"
+ },
+ {
+  "klic": "bila_hurka_umrti_bartolomej_kadlec_1826",
+  "svazek": "trebon_2217",
+  "druh": "Z",
+  "snimek": 225,
+  "datum": "30. 5. 1826",
+  "nazev": "Úmrtí Bartoloměje, syna Matouše „Kalüna“ (Kadlece), Malešice 1826",
+  "shrnuti": "Zemřel 30. 5. 1826 v Malešicích čp. 16 a byl pohřben 1. 6. na Bílé Hůrce (Z Bílá Hůrka kn. 9, oddíl Malešice, sn. 225, str. 452, třetí zápis roku 1826): „Bartolomaj, Syn Matauše Kalün (?), Pastýře“, panství Hluboká, katolík, chlapec, 1 měsíc (?), nemoc nejistě čtena (snad psotník). Otec je tu pastýř jako při sňatku syna Jakuba 1878 – jde o Matouše (č. 84), nejstarší známé dítě. Křest Bartoloměje v Malešicích 1826 (N kn. 4, sn. 270) není – narodil se asi jinde.",
+  "odkaz": "https://digi.ceskearchivy.cz/2217/225/1350/1305/100/0"
+ },
+ {
+  "klic": "nakri_krest_josef_kadlec_1878",
+  "svazek": "trebon_5767",
+  "druh": "N",
+  "snimek": 30,
+  "datum": "22. 3. 1878",
+  "nazev": "Křest Josefa Kadlece, Dívčice 1878",
+  "shrnuti": "Narodil se 22. 3. 1878 v Dívčicích čp. 10 (v domě kováře Souchy, děda z matčiny strany) a druhý den ho v Nákří pokřtil farář P. Jan Martinec (N Nákří kn. 6, oddíl Dívčice, sn. 30, druhý zápis roku 1878). Otec Jakub Kadlec, sluha ze Zbudova čp. 24, syn † Matouše Kadlece, pastýře z Malešic čp. 17, a Marie rozené Ouhledové z Malešic čp. 10; matka Marie, dcera Václava Souchy, kováře z Dívčic čp. 10, a Anny rozené Lakynové z Radomilic. Kmotři Šimon (?) Dvořák (?), zedník z Malého Záblatí čp. 14, a jeho manželka Marie. U jména je pozdější poznámka „† 19/8 1879“. Josef se narodil necelý měsíc po svatbě rodičů (25. 2. 1878) – je to první známé dítě Jakuba (č. 42) a Marie (č. 43), starší bratr Marie Kadlecové (č. 21). Zemřel 19. 8. 1879 ve Zbudově čp. 29.",
+  "odkaz": "https://digi.ceskearchivy.cz/5767/30/1900/1965/100/0"
+ },
+ {
+  "klic": "nakri_umrti_matous_kadlec_1868",
+  "svazek": "trebon_5769",
+  "druh": "Z",
+  "snimek": 45,
+  "datum": "13. 1. 1868",
+  "nazev": "Úmrtí Matouše Kadlece, sluhy v Dubenci 1868",
+  "shrnuti": "Zemřel 13. 1. 1868 v Dubenci čp. 4 a 16. 1. byl pohřben v Nákří (Z Nákří kn. 8, oddíl Dubenec, sn. 45 = fol. 44; v rejstříku NOZ kn. 10, id 5771, sn. 209: „Kadlec Matouš manžel Marie 1868 13. ledna Dubenec č. 4 III 44“). Zápis: „Matauš Kadlec, sluha v Dubenci č. 4, manžel pozůstalé vdovy Marie“, katolík, 67 let, zemřel sešlostí věkem (prohlížecí lístek č. 1/1868), zaopatřen 12. 1., pohřbil farář P. František Vaclík. Ztotožnění s Matoušem (č. 84) je velmi pravděpodobné, ale ne přímo doložené: shoduje se jméno, manželka Marie, povolání sluhy a věk (67 let → * asi 1800–1801, při sňatku 1824 udáno 21 let); vdova Marie zemřela 1879 ve Zbudově jako „vdova po † Matoušovi, sluhovi“ a rozená Ouhledová z Malešic. Rodiče ani místo narození zápis neuvádí.",
+  "odkaz": "https://digi.ceskearchivy.cz/5769/45/1620/2415/100/0"
+ },
+ {
+  "klic": "nakri_umrti_marie_kadlecova_1879",
+  "svazek": "trebon_5770",
+  "druh": "Z",
+  "snimek": 139,
+  "datum": "13. 2. 1879",
+  "nazev": "Úmrtí Marie Kadlecové, roz. Ouhledové, Zbudov 1879",
+  "shrnuti": "Zemřela 13. 2. 1879 ve Zbudově čp. 24 a 15. 2. byla pohřbena v Nákří (Z Nákří kn. 9, oddíl Zbudov, sn. 139 = fol. 157). Zápis: „Maria Kadlec, slouhová a vdova po † Matoušovi, sluhy ze Zbudova č. 24, roz. Ouhledová z Malešic č. 11“, katolička, 83 let, zemřela sešlostí věkem, zaopatřena 10. 2. Je to matka Jakuba Kadlece (č. 42) a babička Marie Kadlecové (č. 21) – Marie Anna Ouhledová (č. 85). Věk 83 let dává narození asi 1795–1796 (při sňatku 1824 udáno 24 let). V čp. 24 bydlel v březnu 1878 i syn Jakub (křest vnuka Josefa); ve Zbudově tedy dožila u syna.",
+  "odkaz": "https://digi.ceskearchivy.cz/5770/139/1380/2495/100/0"
+ },
+ {
+  "klic": "nakri_umrti_josef_kadlec_1879",
+  "svazek": "trebon_5770",
+  "druh": "Z",
+  "snimek": 140,
+  "datum": "19. 8. 1879",
+  "nazev": "Úmrtí Josefa Kadlece (dítě), Zbudov 1879",
+  "shrnuti": "Zemřel 19. 8. 1879 ve Zbudově čp. 29 a 21. 8. byl pohřben v Nákří (Z Nákří kn. 9, oddíl Zbudov, sn. 140 = fol. 158): „Josef Kadlec, dítě Jakuba Kadlece, sluhy ze Zbudova č. 29, a Marie roz. Soucha z Dívčic č. 10“, 1 rok 6 měsíců, na psotník (křeče malých dětí). Narodil se 22. 3. 1878 v Dívčicích čp. 10 (N Nákří kn. 6, sn. 30, s poznámkou „† 19/8 1879“) – byl to starší bratr Marie Kadlecové (č. 21), která se narodila o čtyři měsíce později.",
+  "odkaz": "https://digi.ceskearchivy.cz/5770/140/3160/2815/100/0"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 63,
+  "druh": "O",
+  "datum": "13. 11. 1740",
+  "nazev": "Sňatek Jakuba Šroydy (?) s Alžbětou Černochovou, Přestavlky (svědkyně Magdalena, dcera Jakuba Peterky)",
+  "shrnuti": "13. 11. 1740 (ohlášky 23. a 30. 10. a 6. 11.) oddal v Sedlci P. Otto Mojžíš (?), františkán z Votic, Jakuba, syna Jakuba Šroydy (?), s Alžbětou, dcerou † Václava Černocha, oba poddaní mitroviční (Prčice O kn. 4, pag. 119–120 = sn. 63, na okraji Přestavlky). Svědci František Němec (?), Ondřej Dějov (?) a **Magdalena, manželská dcera Jakuba Peterky** – dosud neznámá dcera Jakuba (č. 512).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/63",
+  "klic": "prcice_snatek_jakub_sroyda_alzbeta_1740"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 64,
+  "druh": "O",
+  "datum": "15. 7. 1742",
+  "nazev": "Sňatek Václava Petrky, syna Jana z Přestavlk, s Annou Filipovou z Rohova",
+  "shrnuti": "15. 7. 1742 (ohlášky 24. 6., 1. a 8. 7.) oddal v Sedlci P. Šimon Lazar, farář a administrátor Prčice, **Václava, manželského syna Jana Petrky z Přestavlk**, s Annou, dcerou † Petra Filipa z Rohova; oba farníci prčičtí a poddaní mitroviční (Prčice O kn. 4, pag. 122 = sn. 64 vpravo). Svědci Václav Kegval (?), **Martin Petrka** a Ludmila Procházková z Přestavlk. Jan Petrka je nová větev v Přestavlkách – snad bratr Jakuba (č. 512).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/64",
+  "klic": "prcice_snatek_vaclav_petrka_anna_1742"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 67,
+  "druh": "O",
+  "datum": "19. 11. 1743",
+  "nazev": "Sňatek Martina Peterky, syna Jakuba, s Kateřinou Sladkou, Přestavlky",
+  "shrnuti": "19. 11. 1743 oddal v Prčici P. Šimon Lazar **Martina, manželského syna Jakuba Peterky**, farníka prčického, s Kateřinou, dcerou Jakuba Sladkého (z poddanství? „ex libertati in subditam Mitrovicensem“), rovněž farnicí prčickou (Prčice O kn. 4, pag. 125 = sn. 67 vlevo, na okraji Přestavlky). Svědci Josef Kozmanek z Prčice, Matěj Wobora a **Mariana, manželská dcera Jakuba Peterky**. Jakub bez křížku – žil. Martin je nejspíš syn * 7. 7. 1713 bez zapsaného jména (kolo 185).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/67",
+  "klic": "prcice_snatek_martin_peterka_katerina_1743"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 67,
+  "druh": "O",
+  "datum": "28. 1. 1744",
+  "nazev": "Druhý sňatek Pavla Peterky, vdovce z Přestavlk, s vdovou po Martinu Pazderníkovi",
+  "shrnuti": "28. 1. 1744 oddán v Prčici (týmž knězem jako předchozí zápisy) **Pavel Peterka z Přestavlk, vdovec**, s vdovou po † Martinu Pazderníkovi (její jméno nečitelné); oba farníci a poddaní mitroviční (Prčice O kn. 4, pag. 126 = sn. 67 vpravo). Svědci František Neužil, Václav Křepelka a Kateřina, dcera † Karla Křepelky. Pavlova první žena Marie Magdalena (dcera 1736) tedy zemřela mezi 1736 a 1744.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/67",
+  "klic": "prcice_snatek_pavel_peterka_1744"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 68,
+  "druh": "O",
+  "datum": "7. 7. 1744",
+  "nazev": "Sňatek Magdaleny Petrkové, dcery Jakuba, s vdovcem Janem Boříkem (?) vel Richterem, Přestavlky",
+  "shrnuti": "7. 7. 1744 (týž den jako předchozí sňatek vdovce Jiřího Richtera z Rohova; ohlášky 14. a 21. 6. a 5. 7.) oddán v Prčici vdovec **Jan Bořík (?) vel Richter** s **Magdalenou, manželskou dcerou Jakuba Petrky**; oba farníci prčičtí a poddaní mitroviční (Prčice O kn. 4, pag. 127 = sn. 68 vlevo, na okraji „Eadem, Přestavlk“). Svědci Martin Hejduk, František Neužil a Kateřina, dcera Jana Kramera. Magdalena byla už 1740 svědkyní (sn. 63).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/68",
+  "klic": "prcice_snatek_magdalena_petrkova_1744"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 73,
+  "druh": "Z",
+  "datum": "17. 10. 1733",
+  "nazev": "Pohřeb Ludmily, dcery Jakuba Peterky, Přestavlky",
+  "shrnuti": "17. 10. 1733 „pohřbeno jest dítě Lydmila, z otce **Jakuba Peterky**, stáří 7 neděl“ (Prčice Z kn. 4, česky, pag. 144 = sn. 73 vpravo, na okraji Přestavlky). Narodila se tedy asi koncem srpna 1733. V křtech (Prčice N kn. 4, pag. 12 = sn. 8 vpravo) je jediná Ludmila z Přestavlk v té době pokřtěna **24. 8. 1733**, ale jako „filia legitima Matthaei Mar(e)k (?), matris Mariae Magdalenae, subditorum Mitrovicensium“ (kmotra Dorota Zajíčková z Prčice) – buď jiné dítě, nebo je v jednom ze zápisů chybně otec. Matkou Jakubovy dcery by byla Kateřina (č. 513).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/73",
+  "klic": "prcice_umrti_ludmila_peterkova_1733"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 78,
+  "druh": "Z",
+  "datum": "26. 8. 1738",
+  "nazev": "Pohřeb Jakuba Daniela, syna Jakuba Peterky, Přestavlky",
+  "shrnuti": "26. 8. 1738 Přestavlky: „Jacobus Daniel fil. leg. Jacobi Peterka, sept. 4“ – **Jakub Daniel**, manželský syn Jakuba Peterky, zemřel ve věku 4 týdnů (Prčice Z kn. 4, pag. 154 = sn. 78 vpravo). Pokřtěn 20. 7. 1738 (sn. 27).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/78",
+  "klic": "prcice_umrti_jakub_daniel_peterka_1738"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 82,
+  "druh": "Z",
+  "datum": "asi III/1742",
+  "nazev": "Úmrtí Magdaleny Petrikové, Přestavlky",
+  "shrnuti": "Asi v březnu 1742 (den neuveden, mezi 17. 2. a 29. 3.) Přestavlky: „Magdalena Petrikova provisa omnibus, An. 57“ – zaopatřená všemi svátostmi, 57 let, tedy * asi 1685 (Prčice Z kn. 4, pag. 162 = sn. 82 vpravo nahoře). Čí byla žena, zápis neříká. Pavlova žena Marie Magdalena to být nemůže (1736 ještě rodila) – snad žena Jana Petrky (otce Václava × 1742) nebo jiná vdova z rodu.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/82",
+  "klic": "prcice_umrti_magdalena_petrikova_1742"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 85,
+  "druh": "Z",
+  "datum": "V/1744",
+  "nazev": "Úmrtí Anny, ženy Jana Boříka, Přestavlky",
+  "shrnuti": "V květnu 1744 (mezi 15. a 25. 5., den neuveden) Přestavlky: „Anna uxor Joannis Bořík, Annorum 28“ (Prčice Z kn. 4, pag. 167 = sn. 85 vlevo). Vdovec Jan Bořík si už 7. 7. 1744 vzal **Magdalenu, dceru Jakuba Peterky** (sn. 68) – zápis potvrzuje čtení jména Bořík. Šafář přestavelského dvora Jan Bořík († V/1742, 48 let, sn. 83) byl nejspíš jeho otec.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/85",
+  "klic": "prcice_umrti_anna_borikova_1744"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 86,
+  "druh": "Z",
+  "datum": "VIII/1745",
+  "nazev": "Úmrtí Kateřiny Rosalie, dcery Martina Petrky, Přestavlky",
+  "shrnuti": "Koncem srpna 1745 (den nezapsán, mezi 24. 8. a zářím) Přestavlky: „Catharina Rosalia fil. leg. Martini Petrka“, věk zapsán nejasně („a di 13 …“?) – podle křtu 19. 8. 1745 (N sn. 51) jen několik dní (Prčice Z kn. 4, pag. 169 = sn. 86 vlevo; pag. 170 začíná „Anno Domini 1746“). Dcera **Martina Peterky**, syna Jakuba, × 19. 11. 1743 Kateřina Sladká – Jakubova vnučka.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/86",
+  "klic": "prcice_umrti_katerina_rosalie_petrkova_1745"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 88,
+  "druh": "Z",
+  "datum": "17. 8. 1747",
+  "nazev": "Úmrtí Veroniky, dcery Pavla Peterky, Přestavlky",
+  "shrnuti": "17. 8. 1747 Přestavlky: „Veronica fil. leg. Pauli Peterka inquilini“, 1 rok 3 měsíce (Prčice Z kn. 4, pag. 173 = sn. 88 vlevo). **Pavel Peterka** byl tedy podruh. Veronika se narodila asi v květnu 1746, nejspíš z jeho druhého manželství (× 28. 1. 1744).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/88",
+  "klic": "prcice_umrti_veronika_peterkova_1747"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 46,
+  "druh": "N",
+  "datum": "14. 5. 1744",
+  "nazev": "Křest Justiny, dcery Martina Petrky a Kateřiny, Přestavlky",
+  "shrnuti": "Pokřtěna 14. 5. 1744 v Prčici (Prčice N kn. 4, pag. 87 = sn. 46 vlevo, na okraji Přestavlky): Justina, manželská dcera **Martina Petrky** a Kateřiny, poddaných mitrovických; kmotra Dorota Kašičková (?), mlynářka z Nahlíku (?), svědci Ludmila Richterová, ovčačka, a František Charvát, pekař z Prčice; křtil kaplan. První dítě Martina, syna Jakuba (č. 512), × 19. 11. 1743 Kateřina Sladká – necelých 6 měsíců po svatbě. Jakubova vnučka. V zemřelých do XI/1748 není.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/46",
+  "klic": "prcice_krest_justina_petrkova_1744"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 49,
+  "druh": "N",
+  "datum": "14. 11. 1744",
+  "nazev": "Křest Kateřiny, dcery Pavla Petrky a Mariany, Přestavlky",
+  "shrnuti": "Pokřtěna 14. 11. 1744 (Prčice N kn. 4, pag. 91 = sn. 49 vlevo, na okraji Přestavlky): Kateřina, manželská dcera **Pavla Petrky** a Mariany (?), poddaných mitrovických; kmotra Veronika Filipová ze Dvorců, svědci Anna Kučerová, hrnčířka z Prčice, a Zikmund Bruner, zahradník v Mitrovicích; křtil kaplan P. Tobiáš Mikovec v kostele v Sedlci. První známé dítě z Pavlova druhého manželství (× 28. 1. 1744 s vdovou po Martinu Pazderníkovi, sn. 67). V zemřelých do XI/1748 není.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/49",
+  "klic": "prcice_krest_katerina_petrkova_1744"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 51,
+  "druh": "N",
+  "datum": "19. 8. 1745",
+  "nazev": "Křest Kateřiny Rosalie, dcery Martina Petrky a Kateřiny, Přestavlky",
+  "shrnuti": "Pokřtěna 19. 8. 1745 (Prčice N kn. 4, pag. 95 = sn. 51 vlevo, na okraji Přestavlky): Kateřina Rosalie, manželská dcera **Martina Petrky** a Kateřiny, poddaných mitrovických; kmotra Dorota Kašičková, mlynářka z Nahlíku (?), svědci Ludmila Richterová z Vísky a František Charvát, pekař z Prčice – titíž jako u sestry Justiny 1744; křtil kaplan v Prčici. Zemřela koncem srpna 1745 jako novorozeně (Z sn. 86). Jakubova (č. 512) vnučka.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/51",
+  "klic": "prcice_krest_katerina_rosalie_petrkova_1745"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 92,
+  "druh": "N",
+  "datum": "26. 5. 1746",
+  "nazev": "Křest Veroniky, dcery Pavla Petrky a Marie Magdaleny, Přestavlky",
+  "shrnuti": "Pokřtěna 26. 5. 1746 (Prčice N kn. 4, pag. 183 = sn. 92 vlevo, na okraji Přestavlky): Veronika, manželská dcera **Pavla Petrky** a Marie Magdaleny (u dětí 1744 a 1748 je matka „Mariana“), poddaných mitrovických; kmotra Veronika Richterová ze Dvorců, svědci Anna Kučerová, hrnčířka z Prčice, a Zikmund Bruner, zahradník v Mitrovicích; křtil farář v Prčici. Zemřela 17. 8. 1747 ve věku 1 r. 3 m. (Z sn. 88) – věk sedí.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/92",
+  "klic": "prcice_krest_veronika_petrkova_1746"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 94,
+  "druh": "N",
+  "datum": "23. 3. 1747",
+  "nazev": "Křest dvojčat Adama a Evy, dětí Václava Petrky a Anny, Rohov",
+  "shrnuti": "Pokřtěna 23. 3. 1747 (Prčice N kn. 4, pag. 187–188 = sn. 94, na okraji Rohov): dvojčata **Adam a Eva**, manželské děti **Václava Petrky** a Anny, poddaných mitrovických; kmotr chlapce Jakub Jušt (?), barvíř, kmotra dívky Kateřina Charvátová, komornice; svědci František Charvát, pekař, Magdalena Nováková a Václav Křepelka, krejčí; křtil farář v Prčici. Václav, syn Jana Petrky z Přestavlk, se 15. 7. 1742 oženil s Annou Filipovou z Rohova (sn. 64) a usadil se v Rohově. V zemřelých do XI/1748 dvojčata nejsou.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/94",
+  "klic": "prcice_krest_adam_eva_petrkovi_1747"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 96,
+  "druh": "N",
+  "datum": "21. 1. 1748",
+  "nazev": "Křest Marie Magdaleny, dcery Martina Petrky a Kateřiny, Přestavlky",
+  "shrnuti": "Pokřtěna 21. 1. 1748 (Prčice N kn. 4, pag. 192 = sn. 96 vpravo, na okraji Přestavlky): Marie Magdalena, manželská dcera **Martina Petrky** a Kateřiny, poddaných mitrovických; kmotra Magdalena Charvátová z Prčice, svědci Ludmila Richterová z Vísky a Mikuláš Kašička, mlynář z Nahlíku (?); křtil kaplan v Prčici. Třetí známé dítě Martina (syn Jakuba, č. 512) – Jakubova vnučka. V zemřelých do XI/1748 není.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/96",
+  "klic": "prcice_krest_marie_magdalena_petrkova_1748"
+ },
+ {
+  "svazek": "ebad_13059",
+  "snimek": 97,
+  "druh": "N",
+  "datum": "13. 5. 1748 (?)",
+  "nazev": "Křest Jana, syna Pavla Petrky a Mariany, Přestavlky",
+  "shrnuti": "Pokřtěn 13. 5. (?) 1748 (Prčice N kn. 4, pag. 194 = sn. 97 vpravo, na okraji Přestavlky; měsíc odvozen – předchozí stránka končí 12. a 13. 5., hlavička července je až níže): Jan, manželský syn **Pavla Petrky** a Mariany, poddaných mitrovických; kmotr Martin Kučera, hrnčíř z Prčice, svědci Josef Ctibor (?), mlynář, a Anna Gilenová (?) z Prčice; křtil farář v kostele v Sedlci.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13059/97",
+  "klic": "prcice_krest_jan_petrka_1748"
+ },
+ {
+  "svazek": "ebad_13062",
+  "snimek": 15,
+  "druh": "N",
+  "datum": "3. 4. 1802",
+  "nazev": "Křest Františky, dcery Jana Janoucha (?), domkáře, Prčice čp. 19",
+  "shrnuti": "Pokřtěna 3. 4. 1802 v Prčici, čp. 19 (Prčice N kn. 7, oddíl město Prčice, pag. 525 = sn. 15 vpravo): Františka, katolická, manželská; otec „Jan Janauch (?)“, domkář; matka Marie, dcera Josefa S… (?) (čtení nejisté); kmotři Václav Pištěk (?) a Anna …; křtil kaplan Bernard Vaňáček (?). **Kandidátka na Františku (č. 65) spíš ne** – nevěsta 1821 i matka 1856 je výslovně dcera **Václava** Janoucha z Mrákotic. Jde ale o Janouchy v Prčici čp. 19 (tam 1798), tedy nejspíš o příbuznou (sestřenici?). Jiná Františka Václava Janoucha ve městě Prčici 1801 – I/1805 (sn. 15–19) není.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13062/15",
+  "klic": "prcice_krest_frantiska_janouchova_1802"
+ },
+ {
+  "klic": "prcice_snatek_matej_peterka_anna_sobiskova_1755",
+  "svazek": "ebad_13060",
+  "snimek": 83,
+  "druh": "O",
+  "datum": "18. 11. 1755",
+  "nazev": "Sňatek Matěje Peterky a Anny Sobíškové (?), Přestavlky",
+  "shrnuti": "Oddáni 18. 11. 1755 v Prčici (Prčice N/O/Z kn. 5, sn. 83 vlevo, fol. 164; zápis „Dito“ za sňatkem z 18. 11., oddával kaplan Tobiáš Mikovec): Matěj (Mathias, ?), pozůstalý manželský syn † Jakuba Peterky, a panna Anna, manželská dcera Václava Sobíška (?), ševce; oba farníci prčičtí a poddaní panství Mitrovice, na okraji „Přestawlk“. Svědci Antonín Krampera z Bolechovic (?), Václav Dvořák z Přestavlk a Kateřina, dcera Pavla Kramperu. Nejspíš syn Jakuba Peterky (č. 512, † 1752) – v křtech zapsán 1730 jako Matouš (Matthaeus) – a bratr Jana (č. 256). Zajímavé kvůli Magdaleně Pobiškové (č. 129): její otec se v zápisech 1763 a 1767 dá číst Pobišek i Sobíšek.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/83"
+ },
+ {
+  "klic": "prcice_krest_jan_nepomuk_peterka_1760",
+  "svazek": "ebad_13060",
+  "snimek": 30,
+  "druh": "N",
+  "datum": "15. 5. 1760",
+  "nazev": "Křest Jana Nepomuka Peterky, syna Martina, Rohov",
+  "shrnuti": "Pokřtěn 15. 5. 1760 v Prčici (Prčice N kn. 5, sn. 30 vpravo nahoře, fol. 55, oddíl Rohov; křtil mitrovický kaplan František Knotek): Jan Nepomuk, manželský syn Martina Peterky, pastýře (?) („p. t. Pastoris“ ?), a Kateřiny, poddaní panství Mitrovice. Kmotr Václav Křepelka, krejčí z Přestavlk; svědci Matěj Richter, ovčák z Vísky (?), a Kateřina Benková (?) z Přestavlk. Martin je nejspíš syn Jakuba Peterky (č. 512), × 1743 Kateřina Sladká; zemřel 11. 12. 1761 v Prčici jako podruh (50 let). V roce 1760 tedy žil v Rohově – ve vsi, odkud pocházela Magdalena Pobišková (č. 129). Dřívější průchod (ř. 145) zápis přehlédl, hledal Peterky jen v Přestavlkách.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/30"
+ },
+ {
+  "klic": "prcice_krest_frantisek_peterka_1762",
+  "svazek": "ebad_13060",
+  "snimek": 39,
+  "druh": "N",
+  "datum": "15. 8. 1762",
+  "nazev": "Křest Františka Peterky, syna Matěje, Přestavlky",
+  "shrnuti": "Pokřtěn 15. 8. 1762 v Prčici (Prčice N kn. 5, sn. 39 vpravo nahoře, fol. 73; křtil kaplan Vojtěch Pech), narozen 14. 8.: František, manželský syn Matěje Peterky a Anny, poddaných panství Mitrovice, z Přestavlk. Kmotr Jan Waněk (?) z městečka Sedlce; svědci Martin Charvát a Františka Nováková (?) z Prčice. Matěj je nejspíš syn Jakuba Peterky (č. 512), oddaný 18. 11. 1755 s Annou, dcerou ševce Václava Sobíška (?). Dosud známé děti Dorota 1757, Jan 1760, Magdalena 1765, Vojtěch 1768 – František je nový.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13060/39"
+ },
+ {
+  "klic": "prcice_umrti_jan_peterka_alzbeta_1772",
+  "svazek": "ebad_13061",
+  "snimek": 79,
+  "druh": "Z",
+  "datum": "12. 3. 1772",
+  "nazev": "Úmrtí Jana Peterky a jeho ženy Alžběty, Přestavlky čp. 8 (hladomor)",
+  "shrnuti": "Pohřbeni 12. 3. 1772 v Prčici (Prčice 06, zemřelí fol. 331 = sn. 79 vlevo, dva řádky pod sebou; pohřbil i zaopatřil kurát): „Peterka Joannes rusticus“, Přestavlky čp. 8, 40 let, a „Peterková Elisabetha uxor Joannis rustici“, Přestavlky čp. 8, 40 let. Je to Jan Peterka (č. 256, * 1727, věk zapsán nízko) a Alžběta roz. Dvořáková (č. 257), rodiče Jakuba (č. 128). Zemřeli během hladomoru 1772; ze stejného domu čp. 8 předtím syn Tomáš, 17 let (15. 2., sn. 78) a dcera Anna, 6 (?) let (26. 2., sn. 78), potom dcera Dorota, 18 let (22. 4., „dcera † Jana Peterky“, sn. 80). Jakub (č. 128), tehdy asi sedmiletý, zůstal sirotkem.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13061/79"
+ },
+ {
+  "klic": "prcice_umrti_peterkove_1772",
+  "svazek": "ebad_13061",
+  "snimek": 78,
+  "druh": "Z",
+  "datum": "I–V/1772",
+  "nazev": "Další úmrtí Peterků v Přestavlkách v hladomoru 1772",
+  "shrnuti": "Prčice 06, zemřelí 1772 (sn. 77–80): 10. 1. Marie Magdalena, žena Pavla Peterky, chalupníka, čp. 14, 40 let (sn. 77); 15. 2. Tomáš, syn Jana Peterky, sedláka, čp. 8, 17 let (sn. 78); 26. 2. Anna, dcera Jana Peterky, sedláka, čp. 8, 6 (?) let (sn. 78); 29. 2. **Pavel Peterka, chalupník, čp. 14, 80 (?) let** (sn. 78); 30. 3. **Matěj Peterka, chalupník, čp. 10, 42 let** (sn. 79 vpravo → * asi 1730 = Matouš, syn Jakuba č. 512); 22. 4. Dorota, dcera † Jana Peterky, čp. 8, 18 let (sn. 80); 6. 5. Veronika, dcera † Matěje Peterky, chalupníka, čp. 10, 1 rok (sn. 80). V Rohově 1771 – VI/1773 žádný Pobišek ani Sobíšek nezemřel.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13061/78"
+ },
+ {
+  "klic": "chrastany_umrti_vaclav_zemlicka_1756",
+  "svazek": "trebon_4125",
+  "snimek": 417,
+  "druh": "Z",
+  "datum": "31. 3. 1756",
+  "nazev": "Úmrtí Václava Žemličky z Doubravy – nejspíš Rozáliina pradědečka",
+  "shrnuti": "Ve staré knize fary Chrášťany (NOZ kn. 1, pag. 1473, březen 1756) je zapsáno, že 31. 3. 1756 zemřel Václav Žemlička z Doubravy, manžel Voršily (Ursula), která ho přežila. Před smrtí přijal svátosti a pochován byl u sv. Bartoloměje v Chrášťanech; pohřbíval týž kněz jako u předchozího zápisu. Věk ani řemeslo zápis neuvádí. V úmrtích Chrášťan 1756 – II/1774 je to jediný Václav Žemlička, takže je to nejspíš otec Františka Žemličky (sňatek 1774: „syn † Václava Žemličky, tkadlce z Doubravy“) a Bartoloměje (sňatek 1782), tedy Václav Žemlička č. 324.",
+  "odkaz": "https://digi.ceskearchivy.cz/4125/417"
+ },
+ {
+  "klic": "prcice_krest_jakub_sobisek_1771",
+  "svazek": "ebad_13061",
+  "snimek": 4,
+  "druh": "N",
+  "datum": "26. 4. 1771",
+  "nazev": "Křest Jakuba Sobíška, syna Františka, Rohov čp. 2",
+  "shrnuti": "Pokřtěn 26. 4. 1771 v Prčici (Prčice 06, narození 1771, sn. 4 vlevo; křtil kaplan Vojtěch Pech): Jakub, rodiče „Sobíšek Franciscus Sartor (?) – Magdalena uxor, subditi Mitrovicenses“, Rohov čp. 2. Kmotr Jakub Primas (?) z Prčice, svědkyně Marie Bernardová z Prčice. Příjmení je tu jasně Sobíšek a jde o Františka z Rohova – nejspíš tentýž František jako otec Magdaleny (č. 129, * 1763, zapsaný „Pobišek ?“) a Josefa (* 1767, „Pobišek ?, čti i Sobíšek“). Matka je ale Magdalena, ne Marie Anna (Mariana): buď druhá manželka, nebo omyl písaře. Řemeslo „sartor“ (krejčí) – čtení nejisté, Sobíškové v Přestavlkách a Prčici byli ševci (sutor).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13061/4"
+ },
+ {
+  "klic": "chrastany_krest_frantisek_zemlicka_1744",
+  "svazek": "trebon_4125",
+  "snimek": 97,
+  "druh": "N",
+  "datum": "X/1744",
+  "nazev": "Křest Františka Žemličky, syna Václava a Voršily z Doubravy – nejspíš Rozáliin dědeček",
+  "shrnuti": "Ve staré knize fary Chrášťany (NOZ kn. 1, pag. 197, říjen 1744) je zapsán křest Františka, syna Václava Žemličky, chalupníka (gazarius) z Doubravy, a Voršily; rodiče byli poddaní panství Koloděje. Kmotři: Tomáš Kříž (?) z Chrášťan a Marie Anna Laušová (?) z Doubravy. Den je schovaný ve hřbetu knihy; předchozí zápisy jsou z 29. 9. 1744. Zápis spojuje oba konce: Václav Žemlička s manželkou Voršilou zemřel v Doubravě 31. 3. 1756 (sn. 417) a František, syn † Václava Žemličky, tkadlce z Doubravy, se ženil 1774 – a v roce 1795 byl padesátiletý vdovec, tedy narozený kolem 1745. Je to tedy téměř jistě křest Františka Žemličky (č. 162), otce Rozálie.",
+  "odkaz": "https://digi.ceskearchivy.cz/4125/97"
+ },
+ {
+  "klic": "chrastany_snatek_vaclav_zemlicka_vorsila_1735",
+  "svazek": "trebon_4125",
+  "snimek": 257,
+  "druh": "O",
+  "datum": "13. 2. 1735",
+  "nazev": "Sňatek Václava Žemličky a Voršily z Doubravy – rodiče Františka",
+  "shrnuti": "Ve staré knize fary Chrášťany (NOZ kn. 1, pag. 913, rok 1735) je zapsáno, že 13. 2. 1735 se po třech ohláškách a se svolením vrchnosti panství Koloděje oženil Václav Žemlička, syn † Matěje Žemličky z Doubravy, s Voršilou, dcerou Václava Würglera (?), pastýře z Doubravy. Oba byli poddaní panství Koloděje. Svědci: Pavel Žemlička (snad příbuzný), mládenec z Netěchovic (?), Anna (?) Dvořáková z Doubravy a Tomáš Burian (?) z Doubravy. Jsou to tentýž Václav a Voršila, jejichž syn František se narodil v říjnu 1744 a Václav zemřel 1756 – tedy rodiče Františka Žemličky (č. 162). Zápis přidává dva nové předky: Matěje Žemličku a pastýře Václava Würglera (?).",
+  "odkaz": "https://digi.ceskearchivy.cz/4125/257"
+ },
+ {
+  "klic": "chrastany_umrti_matej_zemlicka_1732",
+  "svazek": "trebon_4125",
+  "snimek": 332,
+  "druh": "Z",
+  "datum": "II/1732",
+  "nazev": "Úmrtí Matěje Žemličky, šenkýře z Doubravy",
+  "shrnuti": "Ve staré knize fary Chrášťany (NOZ kn. 1, pag. 1303) je v únoru 1732 zapsáno úmrtí Matěje Žemličky, šenkýře (caupo) z Doubravy. Zemřel zaopatřen svátostmi a byl pohřben v Chrášťanech u sv. Bartoloměje. Den je schovaný ve hřbetu knihy a věk zápis neuvádí. Je to nejspíš otec Václava Žemličky, který se 13. 2. 1735 ženil jako syn „zesnulého Matěje Žemličky z Doubravy“; jiný dospělý Matěj Žemlička v úmrtích IV/1731 – IV/1735 není.",
+  "odkaz": "https://digi.ceskearchivy.cz/4125/332"
+ },
+ {
+  "klic": "tyn_krest_vaclav_zemlicka_1708",
+  "svazek": "trebon_8097",
+  "snimek": 298,
+  "druh": "N",
+  "datum": "6. 9. 1708",
+  "nazev": "Křest Václava Žemličky ve Velké Doubravě",
+  "shrnuti": "V matriční knize fary Týn nad Vltavou (1685–1723), pod nadpisem „Z Welké Daubrawy“, je 6. září 1708 zapsán křest Václava, syna Matěje Žemličky a Anny. Kmotrem (levans) byl pan Ondřej Kraus (?) z Koloděj, svědky Jakub Lukeš (?) a Anna Zyndulaková (Šindelářová ?). Velká Doubrava tehdy patřila k týnské faře (Chrášťany mají vlastní matriky až od 1724). Je to Václav Žemlička (č. 324), který se 1735 ženil jako syn † Matěje Žemličky z Doubravy, 1744 mu tam se ženou Voršilou pokřtili syna Františka a zemřel 1756.",
+  "odkaz": "https://digi.ceskearchivy.cz/8097/298"
  }
 ]

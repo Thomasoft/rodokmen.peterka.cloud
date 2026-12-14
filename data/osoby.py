@@ -190,14 +190,22 @@ P = {
                 "× 20. 11. 1821 Mrákotice (fara Prčice), Jan Peterka z Přestavlk",
                 "žena chalupníka v Přestavlkách čp. 20 (1830, 1832)",
                 "dcera Václava Janoucha, výminkáře v Mrákoticích čp. 2, panství Prčice (1856)"],
-             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_josef_peterka_1858", "prcice_krest_frantisek_janouch_1801", "prcice_krest_jan_nepomuk_janouch_1797"],
+             r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_josef_peterka_1858", "prcice_krest_frantisek_janouch_1801", "prcice_krest_jan_nepomuk_janouch_1797", "prcice_krest_frantiska_janouchova_1802"],
              note="Matka Františka Peterky (č. 32). Narodila se v Mrákoticích čp. 8 asi v roce 1803 (při sňatku "
                   "20. 11. 1821 jí bylo 18; Prčice O kn. 11, sn. 42). Křest v oddílu Mrákotice knihy N 1790–1812 "
                   "(sn. 46–47, roky 1796 – II/1808) není – jsou tam bratři Jan Nepomuk (* 16. 5. 1797) a František "
                   "(* 8. 4. 1801), oba v čp. 8; v letech 1803 a 1806 už v čp. 8 křtí sedlák Josef … (?). Hledat "
                   "v jiných oddílech knihy (Prčice, Rohov) nebo před rokem 1796. Ze sňatku syna 1856 "
                   "(„matky Františky, dcery Václava Janoucha, výminkáře z Mrákotic č. d. 2, bývalé panství Prčice“). "
-                  "Mrákotice jsou dnes část Sedlce-Prčice."),
+                  "Mrákotice jsou dnes část Sedlce-Prčice. **Město Prčice 1801 – I/1805 (N kn. 7, sn. 15–19, kolo 199):** "
+                  "Františka Václava Janoucha tam není; jen **Františka * 3. 4. 1802 v Prčici čp. 19, dcera Jana "
+                  "Janoucha (?), domkáře, a Marie** – spíš příbuzná (Janouchovi v čp. 19 roku 1798) než ona. Ani v oddílu "
+                  "Přestavlky s Mitrovicemi IV/1802 – VII/1804 (sn. 53) není. Není ani v Rohově 1795 – VII/1806 (sn. 60–61) a ve městě "
+                  "Prčici IX/1798 – IV/1800 (sn. 11–12); zápis 8. 4. 1801 je opravdu chlapec František (kolo 202). Matce Dorotě "
+                  "(* 1755) bylo 1801 už 46 let, takže Františka se spíš narodila 1797–1800 a věk 18 při sňatku je podhodnocený; "
+                  "oddíl Mrákotice v N kn. 7 nemá rok 1799 vůbec. Kolo 216: není ani v Divišovicích 1794–1801 a Chotěticích (?) "
+                  "1793–1804, ani na samotách (mlýn, Mitrovice ?) a rok 1799 není dopsán ani na konci oddílu Mrákotice → nejspíš "
+                  "se narodila 1799 a zápis v knize chybí (zbývá duplikát matriky)."),
     66: dict(n="Jan Pešek", y="* asi 1783", st="doc",
              f=["* asi 1783 (při sňatku 1824 41 let)",
                 "× před 1808, Rozárie Hrubalová (?) (1. sňatek; z Ra…dešic (?), zemřela před 1824)",
@@ -355,7 +363,7 @@ P = {
                  "výminkář (?) v Přestavlkách čp. 20 (1833)",
                  "† 15. (?) 10. 1833 Přestavlky čp. 20, pohřben 17. 10.; 72 (?) let, stářím (?)",
                  "postavení: střední – sedlák, později chalupník"],
-              r=["prcice_krest_jakub_peterka_1765", "prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_umrti_jakub_peterka_1833", "prcice_krest_marie_magdalena_peterkova_1760"],
+              r=["prcice_krest_jakub_peterka_1765", "prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_umrti_jakub_peterka_1833", "prcice_krest_marie_magdalena_peterkova_1760", "prcice_umrti_jan_peterka_alzbeta_1772"],
               note="Otec Jana Peterky (č. 64). Oženil se 11. 11. 1792 v Prčici s Magdalenou Pobiškovou (Prčice O kn. 11, "
                    "sn. 45; ženich 30 let, nevěsta 24). Při křtu syna Jana 1800 „Peterka Jakub, sedlák, poddaný "
                    "mitrowský“, při Janově sňatku 1821 a křtu vnuka 1832 chalupník. Křest: v Přestavlkách je v letech "
@@ -368,12 +376,13 @@ P = {
                    "syna Jana – jako výminkář (?), podle zápisu 72 let (Prčice Z kn. 1831–1846, sn. 66). I tento věk "
                    "ukazuje na narození asi 1761; pokud je správný, narodil se snad jinde a křest z roku 1765 patří "
                    "jinému Jakubovi."),
-    129: dict(n="Magdalena Pobišková", y="asi 1768 – 1843", st="doc",
-              f=["* asi 1768 (24 let při sňatku 1792; při úmrtí zapsáno 90 let)", "z Rohova (fara Prčice, 1800)",
+    129: dict(n="Magdalena Pobišková", y="1763 (?) – 1843", st="doc",
+              f=["* 13. 8. 1763 (?) Rohov, pokřtěna 14. 8. v Sedlci – dcera Františka Pobiška (?) a Marie Anny "
+                 "(pravděpodobný křest; 24 let při sňatku 1792, při úmrtí zapsáno 90 let)", "z Rohova (fara Prčice, 1800)",
                  "× 11. 11. 1792 Přestavlky (fara Prčice), Jakub Peterka",
                  "v křtech vnuků 1830 a 1832 i při úmrtí 1843 zapsaná jako Marie – nejspíš Marie Magdalena",
                  "† 19. 8. 1843 Přestavlky čp. 20, pohřbena 21. 8., vdova po chalupníkovi Jakubu Peterkovi; stářím"],
-              r=["prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_umrti_marie_peterkova_1843"],
+              r=["prcice_snatek_jakub_peterka_magdalena_pobiskova_1792", "prcice_krest_jan_peterka_1800", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_umrti_marie_peterkova_1843", "prcice_krest_magdalena_pobiskova_1763"],
               note="Matka Jana Peterky (č. 64). Sňatek 1792 a křest syna Jana 1800 („Magdalena rozená Pobiškowa "
                    "z Rohowa“) ji jmenují Magdalena, křty vnuků Františka 1830 a Jakuba 1832 Marie – nejspíš omyl "
                    "pozdějšího písaře (viz nejasnosti). Rohov je ves u Sedlce-Prčice, dnes část Sedlce-Prčice. "
@@ -381,29 +390,65 @@ P = {
                    "chalupníkowi“ (Prčice Z kn. 1831–1846, sn. 75) – i úmrtní zápis ji jmenuje Marie, takže to "
                    "nejspíš byla Marie Magdalena. Věk 90 je proti sňatku 1792 silně nadsazený. Křest v Rohově "
                    "VIII/1765 – VIII/1770 (Prčice N kn. 5, sn. 54–71) nenalezen; jediný Pobišek (?) tam je František "
-                   "s Marianou – syn Josef pokřtěn 27. 6. 1767 (sn. 61), příjmení se dá číst i Sobíšek."),
-    130: dict(n="Václav Janouch", y="", st="doc",
+                   "s Marianou – syn Josef pokřtěn 27. 6. 1767 (sn. 61), příjmení se dá číst i Sobíšek. Týmž rodičům "
+                   "(„Franciscus Pobissek et uxor Maria Anna ex pago Rohow“) se 13. 8. 1763 narodila Magdalena, "
+                   "pokřtěná 14. 8. v Sedlci (sn. 43) – nejspíš ona; věk při sňatku (24) i při úmrtí (90) je pak "
+                   "nepřesný, ale rok 1763 leží mezi nimi. Jméno Marie dostala až v pozdějších zápisech."),
+    130: dict(n="Václav Janouch", y="asi 1763 – 1843", st="doc",
               f=["z Mrákotic čp. 8 – tam se narodila dcera Františka (zápis jejího sňatku 1821 má také čp. 8)",
                  "sedlák v Mrákoticích čp. 8 (1797, 1801)",
                  "děti: Jan Nepomuk (* 16. 5. 1797), František (* 8. 4. 1801), Františka (* asi 1803)",
                  "výminkář (?) (1830), sedlák (?) (1832)",
                  "výminkář v Mrákoticích čp. 2, panství Prčice (1856)", "postavení: na výměnku – bývalý hospodář",
-                 "manželka Dorota Nevařilová (?)"],
-              r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_frantisek_janouch_1801", "prcice_krest_jan_nepomuk_janouch_1797"],
+                 "† 19. 1. 1843 Mrákotice čp. 2, pohřben 22. 1. v Prčici; sedlák na výminku, 80 let",
+                 "na grunt čp. 8 se přiženil – vdova Dorota po sedlákovi Jakubu Wistrkovském († 3. 1. 1795)",
+                 "× mezi 1795 a 1797, Dorota Nevařilová (?), vdova Wistrkovská"],
+              r=["chysky_snatek_frantisek_peterka_barbora_davidkova_1856", "prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_frantisek_janouch_1801", "prcice_krest_jan_nepomuk_janouch_1797", "prcice_umrti_jakub_wistrkovsky_1795", "prcice_umrti_vaclav_janouch_1843", "prcice_umrti_katerina_janouchova_1760", "prcice_umrti_tomas_janouch_1763"],
               note="Otec Františky Janouchové (č. 65), děd Františka Peterky. Zápis sňatku dcery 20. 11. 1821 "
                    "uvádí Mrákotice čp. 8, kde se Františka podle křtů vnuků 1830 a 1832 i narodila. Výminkář = "
                    "hospodář, který už předal statek a žil na výměnku – v roce 1856 v Mrákoticích čp. 2. Jako sedlák "
-                   "v čp. 8 ho uvádějí křty synů Jana Nepomuka 1797 a Františka 1801 (Prčice N kn. 7, sn. 46)."),
-    131: dict(n="Dorota Nevařilová (?)", y="", st="doc",
-              f=["dcera Jana Nevařila (?), sedláka (1801)",
-                 "× Václav Janouch, Mrákotice čp. 8",
-                 "děti: Jan Nepomuk (* 1797), František (* 1801), Františka (* asi 1803)"],
-              r=["prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_frantisek_janouch_1801", "prcice_krest_jan_nepomuk_janouch_1797"],
-              note="Matka Františky Janouchové (č. 65). Při sňatku dcery 1821 jen „Dorota z Mrákotic“, při křtech "
+                   "v čp. 8 ho uvádějí křty synů Jana Nepomuka 1797 a Františka 1801 (Prčice N kn. 7, sn. 46). Grunt čp. 8 "
+                   "předtím držel Jakub Wistrkovský († 3. 1. 1795), první muž Doroty. Sňatek Václava s vdovou 1795–1797 "
+                   "v Prčice O kn. 11 (13066) není: oddíl Mrákotice má mezeru II/1792 – XI/1801 a ostatní oddíly farnosti "
+                   "(Prčice, Chotětice, Divišovice, Kvašťov, Přestavlky, Rohov) ho za 1794–1797 nemají – snad se oddávali "
+                   "jinde (ve farnosti ženicha?). Odkud Václav pocházel, zatím nevíme – podle věku 80 při úmrtí 1843 * asi 1763. "
+                   "V Prčici (městě) čp. 19 žil 1798 Jan Janouch s manželkou Magdalenou roz. Schleiferovou (?) (křest syna "
+                   "Václava 14. 9. 1798, N kn. 7 sn. 11) – snad příbuzný. Křest Václava v Prčici X/1758 – XII/1770 není "
+                   "(N kn. 5, 13060, prošlé celé, 1762–1765 dvakrát). V Mrákoticích ale žila už 1759 rodina Tomáše Janoucha "
+                   "(„Janauch“) a Doroty – dcera Kateřina pokřtěna 9. 4. 1759 (sn. 28), další děti Tomáš 1760 a František 1765 "
+                   "už z města Prčice (sn. 33, 53), vždy s týmiž kmotry. Václav mohl být jejich syn narozený před 1759 nebo "
+                   "jinde; jejich sňatek v Prčici 1752–1759 není. Zemřelí 1759–1770 (sn. 111–133, prošlé celé): z Janouchů "
+                   "jen Kateřina († asi 6. 3. 1760 Mrákotice, ¾ roku, „Januach“) a Tomáš ml. († 22. 12. 1763 Prčice, 3 roky, "
+                   "„in casa Dominicali“ – rodina bydlela v panském domku); Tomáš st. ani Dorota do konce 1770 v Prčici "
+                   "nezemřeli, takže jejich věk a původ z úmrtí zatím nevíme. Dále 23. 1. 1763 Přestavlky † Marie Anna "
+                   "„Janauschkowa“, hospodyně, 81 let (sn. 117) a 5.–6. 2. 1767 Prčice † Josef (1½ r.) a Anna (4 týdny), "
+                   "děti „Antonii Janaut (?)“ (sn. 127; čtení J/D nejisté, Anna v prčických křtech I/1767 není) – souvislost nejistá."),
+    131: dict(n="Dorota Nevařilová", y="1755 – 1831", st="doc",
+              f=["* 1/1755 Durdice u Heřmaniček (fara Arnoštovice), pokřtěna 13. 1. 1755; dcera Tomáše Nevařila, sedláka z Durdic čp. 5, a Anny (č. 263); kmotra Dorota Spalenková z Durdic",
+                 "1. manžel Jakub Wistrkovský z Mrákotic – oddáni 16. 7. 1776 (Arnoštovice, Durdice čp. 5); sedlák v Mrákoticích čp. 8 († 3. 1. 1795, 42 let); děti mj. Marie, Jan (* 6. 1792, † 22. 12. 1794) a Dorota (* 26. 12. 1794)",
+                 "× mezi 1795 a 1797, Václav Janouch – jako vdova; přivdal se na grunt čp. 8 v Mrákoticích",
+                 "děti: Jan Nepomuk (* 1797), František (* 1801), Františka (* asi 1803)",
+                 "† 19. 7. 1831 Mrákotice čp. 8, pohřbena 21. 7. v Prčici; hospodyně na výminku (?), zapsáno 80 let (podle křtu 76)"],
+              r=["prcice_snatek_jan_peterka_frantiska_janouchova_1821", "prcice_krest_frantisek_peterka_1830", "prcice_krest_jakub_peterka_1832", "prcice_krest_frantisek_janouch_1801", "prcice_krest_jan_nepomuk_janouch_1797", "prcice_krest_dorota_wistrkovska_1794", "prcice_umrti_jakub_wistrkovsky_1795", "prcice_umrti_dorota_janouchova_1831", "arnostovice_snatek_jakub_wistrkovsky_dorota_nevarilova_1776", "arnostovice_krest_dorota_nevarilova_1755"],
+              note="Matka Františky Janouchové (č. 65). **Sňatek 16. 7. 1776** v oddací knize fary Arnoštovice "
+                   "(O kn. 10, fol. 6v, sn. 8; rejstřík sn. 23): Jakub Wistrkovský, sedlák z Mrákotic, a Dorota, dcera "
+                   "Tomáše Nevařila, sedláka z Durdic, oba poddaní panství Prčice, místo Durdice čp. 5. Ves „D… / "
+                   "Durdiz / Dürdig“ z prčických zápisů jsou tedy Durdice (dnes část Heřmaniček, okr. Benešov), farou "
+                   "k Arnoštovicím. Při sňatku dcery 1821 jen „Dorota z Mrákotic“, při křtech "
                    "vnuků Františka 1830 a Jakuba 1832 „Doroty Newařilowy (?) z Mrákotic“. Příjmení potvrzuje křest "
                    "syna Františka 8. 4. 1801: „Dorothea, dcera Jana Newařila (?), sedláka z …“ (odkud, nečteno). "
-                   "Křest staršího syna Jana Nepomuka 1797 ji ale píše „rozená Wistrkowa (?)“ – čtení nejisté, "
-                   "snad omyl písaře."),
+                   "Křest staršího syna Jana Nepomuka 1797 ji píše „rozená Wistrkowa (?)“ – to je příjmení jejího "
+                   "prvního muže: křest dcery Doroty 26. 12. 1794 v Mrákoticích čp. 8 uvádí otce Jakuba Wistrkovského, "
+                   "sedláka, a matku „Dorotu Newařilowu z D… (?)“; Jakub zemřel 3. 1. 1795 ve 42 letech (Prčice Z kn. 13, "
+                   "sn. 43). Sňatek s Václavem (1795–1797) v O kn. 11 farnosti Prčice není (mezera v oddílu Mrákotice), "
+                   "v Arnoštovicích (O kn. 11, oddíl Durdice, 1785–1792) také ne. Křest z roku 1801 jí dává otce „Jana“ "
+                   "Nevařila – sňatek 1776 má Tomáše; Jan byl snad bratr, který v Durdicích hospodařil po otci. "
+                   "**Křest nalezen:** 13. 1. 1755 (Arnoštovice N kn. 4, sn. 80 vpravo): „Pokřtěno jest dítě Dorota, "
+                   "otec Tomáš Newařil, m[atka] Anna, podd[aní] smilkovští“, z Durdic; kmotra Dorota Spalenková "
+                   "z Durdic, křtil kaplan František Duchek. Je nejstarším nalezeným dítětem Tomáše a Anny. Při sňatku "
+                   "1776 jí bylo 21 let, při úmrtí 1831 76 (zapsáno 80). Syny Jana Nepomuka (1797) a Františka (1801) "
+                   "rodila ve 42 a 46 letech – Františka (* asi 1803, tj. ve 48) je proto jako její dcera sporná "
+                   "(viz nejasnosti); spíš se narodila dřív, než udává odhad."),
     132: dict(n="Václav Pešek", y="", st="doc",
               f=["šafář na panském dvoře v Kvašťově (fara Chyšky)", "zemřel před únorem 1831",
                  "postavení: střední – panský šafář (správce dvora)"],
@@ -808,8 +853,9 @@ P = {
                   "(„Růžena Češková, roz. Balíková 1901 – 1970“)."),
     20: dict(n="Josef Bouda", y="1877–1950", st="doc",
              f=["* 8. 3. 1877 Knín čp. 23", "pokřtěn 9. 3. 1877 v Křtěnově", "domkář ve Velici čp. 39 (1905)", "postavení: chudší – domkář ve Velici čp. 39",
-                "× 11. 7. 1905 Nákří, Marie Kadlecová", "† 1. 8. 1950 Praha"],
-             r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877", "zahaji_snatek_tomas_bouda_anna_jezkova_1928"],
+                "× 11. 7. 1905 Nákří, Marie Kadlecová", "† 1. 8. 1950 Praha",
+                "starší bratr Vojtěch (* 15. 4. 1876 Knín čp. 23, † 12. 6. 1876)"],
+             r=["nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877", "zahaji_snatek_tomas_bouda_anna_jezkova_1928", "krtenov_krest_vojtech_bouda_1876"],
              note="Otec pradědečka Tomáše Boudy (č. 10). Narozen v Kníně čp. 23 (fara Křtěnov u Temelína, tehdy okres "
                   "Týn nad Vltavou); křest v matrice Křtěnov potvrzuje datum ze sňatku 1905. Po otci převzal "
                   "domek ve Velici čp. 39. Úmrtí 1. 8. 1950 v Praze II farář připsal ke křtu podle oznámení "
@@ -819,7 +865,8 @@ P = {
              r=["nakri_krest_marie_kadlecova_1879", "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "zahaji_snatek_tomas_bouda_anna_jezkova_1928"],
              note="Matka pradědečka Tomáše Boudy (č. 10). Křest 15. 12. 1879 je v knize narozených Nákří kn. 6 na "
                   "fol. 476 (poznámka u sňatku 1905 uváděla list 426). Narodila se ve Zbudově čp. 29, kde otec "
-                  "Jakub sloužil jako obecní sluha; po ní tam přišli na svět sourozenci Jakub (1881) a Anna (1883)."),
+                  "Jakub sloužil jako obecní sluha; po ní tam přišli na svět sourozenci Jakub (1881) a Anna (1883). Starší bratr "
+                  "Josef (* 22. 3. 1878 Dívčice) zemřel v srpnu 1879, čtyři měsíce před jejím narozením."),
     22: dict(n="František Ježek", y="* 1877", st="doc",
              f=["* 10. 2. 1877 Olešník čp. 4", "pokřtěn 11. 2. 1877 v Zahájí", "čeledín v Olešníku čp. 14 (1900)", "postavení: chudší – čeledín, později dělník",
                 "× 6. 11. 1900 Zahájí, Marie Kadlecová", "dělník v Olešníku čp. 30 (1928)"],
@@ -961,53 +1008,59 @@ P = {
                   "písemně svolil. V srpnu 1941 ovdověla; její úmrtí zatím nehledáno (Pohoří Z kn. 14A končí 1944)."),
     40: dict(n="Tomáš Bouda", y="* 1838", st="doc",
              f=["* 17. 10. 1838 Knín čp. 24 (fara Křtěnov)", "pokřtěn 18. 10. 1838",
-                "nájemník v Kníně čp. 23 (1877)", "sedník a domkář ve Velici čp. 39 (1905)", "postavení: chudší – nájemník, později domkář",
+                "nájemník v Kníně čp. 23 (1876, 1877)", "sedník a domkář ve Velici čp. 39 (1905)", "postavení: chudší – nájemník, později domkář",
                 "v prosinci 1905 výměnkář ve Velici čp. 39"],
-             r=["krtenov_krest_tomas_bouda_1838", "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
+             r=["krtenov_krest_tomas_bouda_1838", "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877", "krtenov_krest_vojtech_bouda_1876"],
              note="Děd pradědečka Tomáše Boudy – vnuk dostal jméno po něm. Narodil se 17. 10. 1838 v Kníně čp. 24 "
                   "jako syn podruha Václava Boudy a Rozálie rozené Žemličkové (Knín měl do roku 1847 vlastní knihu, "
                   "fara Křtěnov kn. 7). Syn Josef se mu narodil 1877 v Kníně, kde byl Tomáš nájemníkem (bydlel v cizím "
                   "domě) v čp. 23 jako už jeho otec Václav. V roce 1905 rodina žila ve Velici čp. 39, kde měl Tomáš "
-                  "vlastní domek a předal ho synovi."),
+                  "vlastní domek a předal ho synovi. Kolo 172: první známé dítě s Kateřinou Marhounovou je syn Vojtěch "
+                  "(* 15. 4. 1876 Knín čp. 23, † 12. 6. 1876) – zapsaný jako manželský a bez poznámky o legitimaci, "
+                  "takže sňatek byl před dubnem 1876 (v Kočíně 1870–1880 ani podle rejstříku Křtěnova není)."),
     41: dict(n="Kateřina Marhounová", y="* 1846", st="doc",
              f=["* 15. 3. 1846 Kočín čp. 21 (fara Bílá Hůrka)", "pokřtěna 16. 3. 1846",
                 "z Kočína čp. 18 (okres Týn nad Vltavou)", "dcera Jana Marhouna, nájemníka v Kočíně čp. 18",
                 "sestra Rosina (* 1848 Kočín čp. 21)",
-                "sestra Magdalena (* 9. 12. 1850 Kočín čp. 21)",
+                "sestra Magdalena (* 9. 12. 1850 Kočín čp. 21, † týž den, půl dne stará, na psotník)",
+                "bratr Vojtěch (* 20. 4. 1852 Kočín čp. 20)",
                 "1905 kmotra vnuka Tomáše", "gramotnost: křížky – 1905 jako kmotra vnuka Tomáše; psát neuměla, podepsala se křížky"],
              r=["bila_hurka_krest_katerina_marhounova_1846",
-                "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877"],
+                "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "krtenov_krest_josef_bouda_1877", "bila_hurka_krest_vojtech_marhoun_1852", "krtenov_krest_vojtech_bouda_1876", "bila_hurka_umrti_magdalena_marhounova_1850"],
              note="Babička pradědečka Tomáše Boudy; v matrikách „Kateřina rozená Marhoun z Kočína č. 18“. Narodila se "
                   "1846 v Kočíně v rodině obecního sluhy (?) – stejně jako její budoucí snacha Marie Kadlecová, vnučka "
                   "obecního sluhy z Malešic. Křestní list si někdo vyžádal 25. 11. 1941 (nejspíš doklad o původu)."),
     42: dict(n="Jakub Kadlec", y="* 1839", st="doc",
              f=["* 20. 7. 1839 Malešice čp. 17 (fara Bílá Hůrka)", "pokřtěn týž den",
                 "× 25. 2. 1878 Nákří, Marie Souchová",
-                "sluha ve Zbudově čp. 29 (1878, 1879, 1881, 1883), obecní sluha (1905)", "postavení: chudší – obecní sluha",
+                "sluha ve Zbudově čp. 29 (1878, 1879, 1881, 1883), čp. 24 (III/1878, křest syna Josefa), obecní sluha (1905)", "postavení: chudší – obecní sluha",
                 "syn Matouše Kadlece, obecního sluhy (1839) a pastýře (1878) v Malešicích čp. 17, a Marie Anny "
                 "Ouhledové z Malešic čp. 10",
-                "děti: Marie (* 1879), Jakub (* 1881), Anna (* 1883)"],
+                "děti: Josef (1878–1879), Marie (* 1879), Jakub (* 1881), Anna (* 1883)"],
              r=["bila_hurka_krest_jakub_kadlec_1839", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
                 "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883",
-                "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
+                "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "nakri_krest_josef_kadlec_1878", "nakri_umrti_josef_kadlec_1879", "nakri_umrti_marie_kadlecova_1879", "nakri_umrti_matous_kadlec_1868"],
              note="Otec Marie Kadlecové (č. 21). Narodil se 20. 7. 1839 v Malešicích čp. 17 (fara Bílá Hůrka) v rodině "
                   "obecního sluhy – obecními sluhy v Malešicích byli jeho otec Matouš i dědeček Šimon a později jím "
                   "byl i on ve Zbudově, takže služba obci se v rodině držela tři generace. Oženil se až v 38 letech: "
                   "25. 2. 1878 si v Nákří vzal o sedm let mladší Marii Souchovou, kovářovu dceru z Dívčic; v oddacím "
                   "zápisu je jako rok narození uveden 1838 a věk 39 let, farní matrika Bílé Hůrky i její rejstřík ho "
                   "ale mají pod rokem 1839. Ke křtu je připsáno, že si jeho křestní list v letech 1940, 1942 a 1944 "
-                  "vyžádali znovu – nejspíš potomci, kteří za protektorátu dokládali svůj původ. V době sňatku i křtů "
-                  "dětí už byli oba jeho rodiče po smrti."),
+                  "vyžádali znovu – nejspíš potomci, kteří za protektorátu dokládali svůj původ. Otec Matouš zemřel už "
+                  "1868 (nejspíš v Dubenci čp. 4), matka Marie žila u Jakuba ve Zbudově čp. 24 a zemřela tam 13. 2. 1879. "
+                  "Prvorozený syn Josef se narodil 22. 3. 1878 v Dívčicích čp. 10 u matčiných rodičů, necelý měsíc po svatbě, "
+                  "a zemřel ve Zbudově 19. 8. 1879 na psotník – o čtyři měsíce později se narodila Marie (č. 21)."),
     43: dict(n="Marie Souchová", y="* 1846", st="doc",
              f=["* 2. 10. 1846 Dívčice čp. 7 (fara Nákří)", "pokřtěna týž den",
                 "× 25. 2. 1878 Nákří, Jakub Kadlec",
-                "z Dívčic čp. 11 (1878), čp. 10 (1879–1883)",
+                "z Dívčic čp. 11 (II/1878), čp. 10 (III/1878, 1879–1883)",
                 "dcera Václava Souchy, kováře v Dívčicích, a Anny Lakynové (?) z Radomilic"],
              r=["nakri_krest_marie_souchova_1846", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
                 "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883",
-                "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905"],
+                "nakri_krest_tomas_bouda_1905", "nakri_snatek_josef_bouda_marie_kadlecova_1905", "nakri_krest_josef_kadlec_1878", "nakri_umrti_josef_kadlec_1879"],
              note="Matka Marie Kadlecové (č. 21); v matrikách „Marie rozená Soucha z Dívčic č. 10“. Byla dcerou "
-                  "kováře – kovárna v Dívčicích čp. 10 (podle křtů jejích dětí 1879–1883)."),
+                  "kováře – kovárna v Dívčicích čp. 10 (podle křtů jejích dětí 1879–1883). Prvního syna Josefa porodila "
+                  "22. 3. 1878 v rodném domě v Dívčicích čp. 10, necelý měsíc po svatbě; zemřel 19. 8. 1879 (kolo 190)."),
     45: dict(n="Terezie Ježková", y="", st="doc",
              f=["z Olešníku čp. 4", "dcera Johanny Ježkové, podruhyně v Olešníku čp. 4",
                 "služka v Olešníku čp. 4 (1875)",
@@ -1058,11 +1111,11 @@ P = {
                   "a rodina se přestěhovala do domku čp. 13, kde pak bydlela i Terezie s Vojtěchem Kadlecem."),
     80: dict(n="Václav Bouda", y="", st="doc",
              f=["domkář (?) v Kníně čp. 24 (1831)", "podruh v Kníně čp. 24 (1838)",
-                "nájemník v Kníně čp. 23 (1877)", "postavení: chudší – podruh",
+                "nájemník v Kníně čp. 23 (1876, 1877)", "postavení: chudší – podruh",
                 "syn Matěje Boudy, chalupníka z Knína, a Anny rozené Černé (?) z Týna",
                 "děti v Kníně čp. 24: Kateřina (* 10. 10. 1831), Antonín (* 11. 8. 1834), Jakub (* 17. 7. 1837), "
                 "Tomáš (* 17. 10. 1838)"],
-             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834"],
+             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834", "krtenov_krest_vojtech_bouda_1876"],
              note="Otec Tomáše Boudy (č. 40); podle křtu syna Tomáše 1838 a vnuka Josefa 1877. Byl podruh – bydlel "
                   "v cizím domě (Knín čp. 24, později čp. 23) a živil se prací pro druhé. Jeho otec Matěj byl "
                   "chalupník v Kníně. Děti mu podle rejstříku fary Křtěnov přicházely na svět od roku 1831, sňatek "
@@ -1074,11 +1127,12 @@ P = {
                   "zatím online není. Narodil se asi 1800–1810 mimo Knín "
                   "(rejstřík narozených fary Křtěnov 1787–1817 žádné Boudy v Kníně nemá); jeho matka byla "
                   "z Týna, takže první tip je fara Týn nad Vltavou."),
-    81: dict(n="Rosalie Žemličková", y="", st="doc",
-             f=["z Kaladdy (1831) / Kaludy (1838) čp. 13 – nejspíš Koloděje nad Lužnicí (?), fara Týn nad Vltavou",
-                "z Labrova (?) (1877) – možná Doubrava u Týna (?)",
+    81: dict(n="Rosalie Žemličková", y="* 1797", st="doc",
+             f=["* 9. 10. 1797 v Novinách u Doubravy (?) čp. 33 (?), fara Chrášťany (u Týna nad Vltavou), pokřtěna 10. 10. 1797",
+                "z Kaladdy (1831) / Kaludy (1838) čp. 13 – nejspíš Koloděje nad Lužnicí (?), fara Týn nad Vltavou",
+                "z Cabrova (1876) / z Labrova (?) (1877) – nejspíš „z Zabrova“, osada u Novin a Doubravy ve faře Chrášťany (?)",
                 "dcera Františka Žemličky, chalupníka (1831) / domkáře (1838), a Kateřiny rozené Hajné"],
-             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834"],
+             r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_josef_bouda_1877", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834", "chrastany_krest_rozalie_zemlickova_1797", "krtenov_krest_vojtech_bouda_1876"],
              note="Matka Tomáše Boudy (č. 40); podle křtu dcery Kateřiny 1831, syna Tomáše 1838 a vnuka Josefa "
                   "1877 – oba křty jejích dětí shodně jmenují rodiče Františka Žemličku a Kateřinu rozenou Hajnou. "
                   "Obec se v nich píše „Kaladdy“ (1831) a „Kaludy“ (1838): nejspíš Koloděje nad Lužnicí, které "
@@ -1092,53 +1146,109 @@ P = {
                   "měla s Václavem Boudou dceru už 10. 10. 1831. Křest syna Antonína 1834 uvádí její matku "
                   "„z Netěchowitz“ (?) – a opravdu: 14. 6. 1800 se jejím rodičům v Netěchovicích čp. 20 narodila "
                   "dcera Barbora, Rozáliina starší sestra (Týn N kn. 6, 8101 sn. 178). Rozálie sama tam v letech "
-                  "1794–1812 pokřtěná není. „Z Labrova“ (1877) a „z Zabrowa“ (1817) by mohla být ves, odkud byli "
-                  "kmotři Barbory 1800 („z malý Zaubrawy“ ?) – snad Doubrava u Týna; ověřit."),
+                  "1794–1812 pokřtěná není. Kolo 166: křest nalezen – 9. 10. 1797 se narodila a 10. 10. byla "
+                  "pokřtěna „Žemličkowa Rosalia“, dcera Františka Žemličky, chalupníka (casarius), a Kateřiny "
+                  "„Hagnowé“ (Hajné), „ex Novin“ (Noviny u Doubravy ?) čp. 33 (?) – v hlavní knize narozených "
+                  "fary Chrášťany (N kn. 3, DigiArchiv 4127 sn. 173, pag. 334); kmotra Marie Anna Syrovátková, "
+                  "selka z Doubravky (Malé Doubravy). Rodiče i číslo domu 33 sedí na sňatek v Bechyni 1795. "
+                  "Velká a Malá Doubrava patřily k panství Koloděje („subditi Kaladegenses“) – odtud nejspíš "
+                  "„z Kaladdy“ v křtech jejích dětí. V téže knize se roku 1795 objevuje kmotr „z Zabrowa“ – "
+                  "„z Labrova“ (1877) je tedy nejspíš „z Zabrova“, osada u Novin a Doubravy; přesně zatím "
+                  "neztotožněno. Měla nejspíš starší nevlastní sestru Alžbětu (* 25. 4. 1793 Velká Doubrava čp. 32, "
+                  "z prvního manželství otce) a vlastní sestru Barboru (* 1800 Netěchovice). Kolo 167: sňatek "
+                  "s Václavem Boudou není v hlavní knize oddaných fary Chrášťany (O kn. 12, DigiArchiv 4136) "
+                  "IX/1819 – VIII/1831 (orientačně, všichni ženiši přečteni). Osada „Zabrov“ je v téže knize "
+                  "doložená i roku 1826 (matka nevěsty „ex Zabrov“, panství Bechyně ?). Kolo 172: při křtu vnuka Vojtěcha "
+                  "16. 4. 1876 (Křtěnov N kn. 10, str. 494) zřetelně „Rosalie rodem Žemlička-ovy z Cabrova“ – třetí podoba "
+                  "téhož jména (Zabrov / Cabrov / Labrov); manžel Václav tu je bez křížku, oba tedy nejspíš ještě žili."),
     82: dict(n="Jan Marhoun", y="", st="doc",
-             f=["obecní sluha (?) v Kočíně čp. 21 (1846, 1848)",
+             f=["obecní sluha v Kočíně čp. 21 (1846, 1848, 1850)",
+                "domkář (?) v Kočíně čp. 20 (1852)",
                 "nájemník v Kočíně čp. 18 (1877)", "postavení: chudší – nájemník, bez vlastního domu",
-                "syn † (?) Matěje (?) Marhouna, obecního sluhy (?) z K…in (?), a Kateřiny rozené … (?) z Plané (?) – čtení nejisté"],
-             r=["bila_hurka_krest_katerina_marhounova_1846", "krtenov_krest_josef_bouda_1877"],
+                "syn † Matouše (?) Marhouna z Kočína čp. 21 a Kateřiny rozené Hrádkové (?) z Plané (?) – podle křtů 1846 a 1852"],
+             r=["bila_hurka_krest_katerina_marhounova_1846", "bila_hurka_krest_vojtech_marhoun_1852", "krtenov_krest_josef_bouda_1877", "krtenov_krest_vojtech_bouda_1876", "bila_hurka_umrti_magdalena_marhounova_1850"],
              note="Otec Kateřiny Marhounové (č. 41); podle jejího křtu 1846 a křtu vnuka Josefa 1877. Kmotrem dcery "
                   "Kateřiny byl Matěj Marhoun, také obecní sluha (?) – nejspíš jeho bratr. Jména Janových rodičů jsou "
-                  "psána drobně a zatím je nečtu jistě, proto nejsou zapsaní jako samostatné osoby."),
+                  "psána drobně a zatím je nečtu jistě, proto nejsou zapsaní jako samostatné osoby. "
+                  "Kolo 171: křest syna Vojtěcha 20. 4. 1852 (Kočín čp. 20, sn. 197) je psán čitelněji – „Jan Marhaun "
+                  "Hauſer (domkář ?), syn † Ma-touše Marhauna … z Kočína čís. 21, Matky Kateřiny rozené Hrádkowy (?) "
+                  "z Plany (?)“. Stejné rodiče má o řádek výš Josef Marhoun při křtu dcery M. Anny 15. 2. 1852 (Kočín "
+                  "čp. 25) – Josef je tedy Janův bratr. Proto jsou Janovi rodiče zapsáni jako č. 164 a 165 (jména s otazníkem). "
+                  "„Matěj (?)“ z křtu 1846 bylo nejspíš špatné čtení. Kmotrem Vojtěcha byl opět Matěj Marhoun, domkář (?) "
+                  "z Kočína – nejspíš další bratr. Kolo 173: v zápisu o úmrtí dcery Magdaleny 9. 12. 1850 (Z Bílá Hůrka kn. 9, "
+                  "sn. 151) je Jan čitelně „obecní slauha“ v Kočíně čp. 21 – „obecní sluha (?)“ z křtů 1846 a 1848 tím potvrzeno. "
+                  "Kolo 175: v Kočíně 1874 – I/1897 nezemřel (Z kn. 9, sn. 158–168, každý zápis přečten). Čp. 21 byl nejspíš obecní "
+                  "domek pro obecního sluhu – v letech 1874–1892 v něm žil obecní sluha Tomáš Kučera. "
+                  "Kolo 191 (stopa, ne doklad): Janovi bratři se usadili ve Velici (fara Nákří) – Josef tam byl obecním sluhou, "
+                  "Matěj Marhoun tam zemřel 6. 11. 1870. Ve Velici zemřel 23. 8. 1872 také „Jan Marhoun, nádeník ve Velici č. 43“, "
+                  "66 let (Z Nákří kn. 8, sn. 221, pag. 230). Zápis neuvádí rodinu, takže není jisté, že jde o našeho Jana – "
+                  "v křtech vnuků v Kníně 1876 a 1877 je Jan uveden jako nájemník z Kočína čp. 18 bez křížku. Jinak v rejstříku "
+                  "zemřelých Nákří 1860–1907 Jan ani jeho žena Marie nejsou."),
     83: dict(n="Marie Trnková", y="", st="doc",
              f=["z Malého Zablatí", "dcera Vavřince Trnky, podruha v Malém Záblatí, a Marie Anny … (?)",
-                "v Kočíně čp. 21 (1846, 1848)"],
-             r=["bila_hurka_krest_katerina_marhounova_1846", "krtenov_krest_josef_bouda_1877"],
+                "v Kočíně čp. 21 (1846, 1848)", "v Kočíně čp. 20 (1852)"],
+             r=["bila_hurka_krest_katerina_marhounova_1846", "bila_hurka_krest_vojtech_marhoun_1852", "krtenov_krest_josef_bouda_1877", "krtenov_krest_vojtech_bouda_1876"],
              note="Matka Kateřiny Marhounové (č. 41); podle jejího křtu 1846 a křtu vnuka Josefa 1877 („Marie rozená "
-                  "Trnková z Malého Zablatí“). Při křtu dcery Rosiny 1848 zapsána jako „M. Anna“ – nejspíš Marie Anna."),
-    84: dict(n="Matouš Kadlec", y="† před 1878", st="doc",
-             f=["obecní sluha v Malešicích čp. 17 (1839), pastýř (1878), sluha (1879)", "postavení: chudší – obecní sluha",
-                "syn † Šimona Kadlece, obecního sluhy z Malešic, a Alžběty Kovářové (?) z B…šlav (?)",
-                "× Marie Anna Ouhledová z Malešic čp. 10",
-                "† před 25. 2. 1878 (sňatek syna Jakuba)"],
+                  "Trnková z Malého Zablatí“). Při křtu dcery Rosiny 1848 zapsána jako „M. Anna“ – nejspíš Marie Anna. "
+                  "Kolo 175: v Kočíně 1874 – I/1897 nezemřela (Z Bílá Hůrka kn. 9, sn. 158–168). Kolo 191: ani ve farnosti Nákří "
+                  "1860–1907 (rejstřík zemřelých, jen orientačně) – Marie Marhounová † 1899 ve Velici byla žena Josefa Marhouna."),
+    84: dict(n="Matouš Kadlec", y="asi 1801 – 1868", st="doc",
+             f=["* asi 1800–1803 (při sňatku 13. 1. 1824 21 let, při úmrtí 1868 67 let), nejspíš mimo farnost Bílá Hůrka",
+                "pastýř v Malešicích čp. 16 (1826), obecní sluha v Malešicích čp. 17 (1827, 1831–1847), sluha v Dubenci čp. 4 (1868), pastýř (1878), sluha (1879)", "postavení: chudší – obecní sluha",
+                "syn † Šimona Kalina (psáno „Kalin“), obecního sluhy, a Alžběty Kovářové (?) z B…šlav (?)",
+                "× 13. 1. 1824 Malešice, Marie Anna Ouhledová z Malešic čp. 10 (O Bílá Hůrka kn. 7, sn. 199)",
+                "† 13. 1. 1868 Dubenec čp. 4, 67 let, sešlost věkem (velmi pravděpodobně – zápis neuvádí rodiče; shoduje se manželka Marie, povolání sluhy a věk)"],
              r=["bila_hurka_krest_jakub_kadlec_1839", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
-                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883", "bila_hurka_krest_frantisek_kadlec_1842", "bila_hurka_umrti_frantisek_kadlec_1847", "bila_hurka_krest_marie_anna_kalinova_1831", "bila_hurka_krest_matej_kadlec_1836", "bila_hurka_snatek_matous_kadlec_marie_anna_ouhledova_1824", "bila_hurka_krest_jiri_kadlec_1827", "bila_hurka_umrti_bartolomej_kadlec_1826", "nakri_umrti_matous_kadlec_1868", "nakri_umrti_marie_kadlecova_1879", "nakri_krest_josef_kadlec_1878"],
              note="Otec Jakuba Kadlece (č. 42); podle Jakubova křtu 1839 („Matauš Kadlec, obecní sluha z Malessic“), "
                   "jeho sňatku 1878 („pastýře z Malešic č. 17“) a křtů vnoučat ve Zbudově 1879–1883. Obecním sluhou "
                   "v Malešicích byl už jeho otec Šimon a později i syn Jakub ve Zbudově. Obecní sluha (pastýř) "
-                  "hlídal obecní stádo a vykonával drobné služby pro ves, bydlel často v obecní pastoušce."),
-    85: dict(n="Marie Anna Ouhledová", y="† před 1878", st="doc",
-             f=["z Malešic čp. 10", "dcera Matěje Ouhledy, podruha v Malešicích čp. 10, a Anny Kmílové (?)",
-                "† před 25. 2. 1878 (sňatek syna Jakuba)"],
+                  "hlídal obecní stádo a vykonával drobné služby pro ves, bydlel často v obecní pastoušce. "
+                  "Kolo 176: v Malešicích IV/1863 – II/1878 nezemřel (Z Bílá Hůrka kn. 9, sn. 234–239, každý zápis přečten; "
+                  "1859–1863 orientačně) – zemřel nejspíš jinde. Kolo 187: ani v Malešicích 1837 – III/1863 nezemřel (Z kn. 9, "
+                  "sn. 229–233, každý zápis ve zvětšení) – v Malešicích tedy 1837 – II/1878 není. Syn František * 20. 11. 1842 "
+                  "(N kn. 4, sn. 282) † 3. 5. 1847 v čp. 17. Dědeček Šimon je při křtu Františka zapsán jako „Kalin“, otec při Františkově úmrtí 1847 jako „Matouš Kalin (?)“. "
+                  "Kolo 188: další děti – M. Anna „Kalinová“ * 5. 5. 1831 (N kn. 4, sn. 274) a Matěj Kadlec * 10. 2. 1836 "
+                  "(sn. 279, pozdější poznámka † 29. 11. 1914). Ve všech čtyřech křtech dětí (1831, 1836, 1839, 1842) je "
+                  "dědeček zapsán jako „Šimon Kalin“ – dřívější čtení „Šimona Kadlece“ (1839) bylo chybné. Rodina tedy "
+                  "užívala dvě jména, Kadlec i Kalin (Kalina). Sňatek Matouše s Marií Annou není v Malešicích X/1829 – "
+                  "VII/1839 (O Bílá Hůrka kn. 7, sn. 201–204; 1832–1834 jen orientačně). Kolo 189: vzali se dřív – 13. 1. 1824 "
+                  "v Malešicích (sn. 199): ženich „Matauš, Syn Šimona Kal… (?)“ z čp. 17, 21 let, nevěsta M. Anna, dcera "
+                  "Matěje Ouhledy, 24 let. Další děti: Bartoloměj † 30. 5. 1826 v čp. 16, asi měsíční („Syn Matauše Kalün (?), "
+                  "Pastýře“, Z kn. 9 sn. 225; jeho křest v Malešicích 1826 není), a Jiří * 26. 7. 1827 v čp. 17 (N kn. 4, sn. 271). "
+                  "Matoušův křest v rejstříku K 1800–1803 (2218 sn. 81) není – narodil se nejspíš mimo farnost, odkud přišel otec Šimon. "
+                  "Kolo 190: z Malešic odešel za synem k Nákří – zemřel 13. 1. 1868 v Dubenci čp. 4 jako „Matauš Kadlec, sluha "
+                  "v Dubenci č. 4, manžel pozůstalé vdovy Marie“, 67 let, sešlostí věkem (Z Nákří kn. 8, sn. 45 = fol. 44; rejstřík "
+                  "5771 sn. 209). Rodiče zápis neuvádí, ztotožnění proto jen velmi pravděpodobné: vdova Marie zemřela 1879 ve Zbudově "
+                  "jako „vdova po † Matoušovi, sluhovi“, rozená Ouhledová z Malešic."),
+    85: dict(n="Marie Anna Ouhledová", y="asi 1796 – 1879", st="doc",
+             f=["z Malešic čp. 10 (čp. 11 podle zápisu o úmrtí)", "* asi 1795–1800 (při sňatku 1824 24 let, při úmrtí 1879 83 let)", "dcera Matěje Ouhledy, podruha v Malešicích čp. 10, a Anny Kmílové (?)",
+                "× 13. 1. 1824 Malešice, Matouš (Kadlec), syn Šimona Kal… (?)",
+                "† 13. 2. 1879 Zbudov čp. 24, 83 let, sešlost věkem (jako vdova po Matoušovi, sluhovi)"],
              r=["bila_hurka_krest_jakub_kadlec_1839", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
-                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883", "bila_hurka_krest_frantisek_kadlec_1842", "bila_hurka_umrti_frantisek_kadlec_1847", "bila_hurka_krest_marie_anna_kalinova_1831", "bila_hurka_krest_matej_kadlec_1836", "bila_hurka_snatek_matous_kadlec_marie_anna_ouhledova_1824", "bila_hurka_krest_jiri_kadlec_1827", "nakri_umrti_marie_kadlecova_1879", "nakri_umrti_matous_kadlec_1868", "nakri_krest_josef_kadlec_1878"],
              note="Matka Jakuba Kadlece (č. 42), žena Matouše Kadlece (č. 84). Při křtu syna 1839 je zapsána jako "
                   "„M Anna, dcera Matiege Auhledy, podruha z Malessic No 10“, při jeho sňatku 1878 „Marie rozená "
-                  "Ouhleda z Malešic č. 10“ – tím se potvrdilo dřív nejisté čtení příjmení z křtů vnoučat."),
+                  "Ouhleda z Malešic č. 10“ – tím se potvrdilo dřív nejisté čtení příjmení z křtů vnoučat. "
+                  "Kolo 176: v Malešicích IV/1863 – II/1878 nezemřela (Z Bílá Hůrka kn. 9, sn. 234–239). Kolo 187: ani 1837 – III/1863 "
+                  "(sn. 229–233). Při křtu syna Františka 1842 je zapsána jako „M. Anna, dcera † (?) Matěje Auhledy, podruha "
+                  "z Malešic No 10, Matky Anny rozené Kmálové (?)“ – otec Matěj tedy možná už nežil. "
+                  "Kolo 190: dožila u syna Jakuba ve Zbudově – zemřela tam 13. 2. 1879 v čp. 24 („Maria Kadlec, slouhová a vdova "
+                  "po † Matoušovi, sluhy ze Zbudova č. 24, roz. Ouhledová z Malešic č. 11“), 83 let, sešlostí věkem (Z Nákří kn. 9, "
+                  "sn. 139). Při sňatku syna v únoru 1878 tedy ještě žila; v čp. 24 bydlel v březnu 1878 i Jakub. "
+                  "Dočkala se vnuka Josefa (* 22. 3. 1878), vnučku Marii (č. 21, * prosinec 1879) už ne."),
     86: dict(n="Václav Soucha", y="", st="doc",
              f=["kovář v Dívčicích čp. 7 (1846), čp. 11 (1878), čp. 10 (1879, 1881, 1883)", "postavení: řemeslník – kovář",
                 "syn Jakuba (?) Souchy, kováře (?) – čtení nejisté"],
              r=["nakri_krest_marie_souchova_1846", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
-                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883", "nakri_krest_josef_kadlec_1878"],
              note="Otec Marie Souchové (č. 43); podle jejího sňatku 1878 a křtů vnoučat ve Zbudově 1879–1883. Při "
                   "nich ještě žil (bez křížku). Číslo domu kovárny se liší (1878 č. 11, potom č. 10)."),
     87: dict(n="Anna Lakynová (?)", y="", st="doc",
              f=["z Radomilic (čp. 7 podle křtů vnoučat; okres Netolice)",
                 "dcera Matěje Lakyny (?), sedláka (?) z Radomilic – podle křtu dcery 1846, čtení nejisté"],
              r=["nakri_krest_marie_souchova_1846", "nakri_snatek_jakub_kadlec_marie_souchova_1878",
-                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883"],
+                "nakri_krest_marie_kadlecova_1879", "nakri_krest_jakub_kadlec_1881", "nakri_krest_anna_kadlecova_1883", "nakri_krest_josef_kadlec_1878"],
              note="Matka Marie Souchové (č. 43), žena kováře Václava Souchy (č. 86); podle sňatku dcery 1878 a křtů "
                   "vnoučat 1879–1883. Rodné příjmení čteno nejistě („Lakynová“ ?)."),
     160: dict(n="Matěj Bouda", y="asi 1771–1836", st="doc",
@@ -1157,7 +1267,16 @@ P = {
                    "a také Matěj Blaha († 17. 1. 1825, 64 let) – jiný člověk. V rejstříku narozených fary "
                    "Křtěnov 1787–1817 žádní Boudové v Kníně nejsou – Matěj s rodinou přišel do Knína asi až kolem "
                    "1820, Václav se tedy narodil jinde. První sňatek Matěje s Annou není v knize oddaných Týna "
-                   "nad Vltavou 1793–1806 (Týn město a Malá Strana; 1805–1806 jen orientačně)."),
+                   "nad Vltavou 1793–1806 (Týn město a Malá Strana; 1805–1806 jen orientačně). Kolo 168 (stopa): Boudové žili "
+                   "ve faře Chrášťany v Hostech – 25. 7. 1775 se oženil Josef Bouda, syn Františka Boudy, sedláka z Host, "
+                   "s Annou, dcerou † Václava Selníčka (?) z Host (O kn. 12, DigiArchiv 4136 sn. 12, pag. 20), a 26. 2. 1781 "
+                   "František Bouda, syn † Františka Boudy, chalupníka z Host (?), s Alžbětou, vdovou z Chrášťan (sn. 22, "
+                   "pag. 40). Matěj (* asi 1771–1773) mohl pocházet odtud – jeho křest hledat v Chrášťanech N kn. 3 "
+                   "(DigiArchiv 4127, 1771–1823) nebo NOZ kn. 2 (1761–1771). Kolo 169: ve faře Chrášťany se I/1770 – IV/1774 "
+                   "žádný Matěj Bouda nenarodil (N kn. 3, 4127 sn. 3–18, I/1771 – IV/1774, přečten otec u každého dítěte – "
+                   "Boudové tam v těch letech nemají vůbec žádné dítě; NOZ kn. 2, 4126 sn. 101–111, I–XII/1770, prošlí všichni "
+                   "Matějové; vše orientačně). Jediný Matěj z Doubravy 1770 je syn Vojtěcha Bubly. Matěj se tedy narodil "
+                   "nejspíš jinde (Týn, Knín – fara Křtěnov, nebo jiná okolní fara)."),
     161: dict(n="Anna Černá (?)", y="", st="doc",
               f=["z Týna (1831, 1834, 1838; čp. 71 ?)", "× Matěj Bouda, chalupník z Knína",
                  "možná † 8. 6. 1823 Knín čp. 8, 52 let, dušnost – nejisté (viz poznámka)"],
@@ -1171,11 +1290,17 @@ P = {
                    "příjmení je tam ale psané nezvykle („W…bůrky“ ?), ona jako rozená Šimanová (?) z Dyhořic (?), "
                    "panství Týn (?), a v témž domě žil i Matěj Blaha († 1825, 64 let). Ztotožnění je proto nejisté."),
     162: dict(n="František Žemlička", y="", st="doc",
-              f=["chalupník v Netěchovicích čp. 20 (1800)",
+              f=["* X/1744 Velká Doubrava (fara Chrášťany), syn Václava Žemličky, chalupníka, a Voršily – nejspíš (den ve hřbetu knihy nečitelný)",
+                 "syn † Václava Žemličky, tkadlce z Velké Doubravy (1774) – nejspíš, viz poznámka",
+                 "nejspíš × 1. 29. 1. 1774 Velká Doubrava (fara Chrášťany), Kateřina, dcera † Tomáše Vrchotického (?), sedláka z Doubravy (viz poznámka)",
+                 "nejspíš chalupník ve Velké Doubravě (1793) – křest dcery Alžběty s Kateřinou „Vrbštickou“ (?), zápis nepřepsaný",
+                 "chalupník v Novinách u Doubravy (?) čp. 33 (?), fara Chrášťany (1795, 1797)",
+                 "chalupník v Netěchovicích čp. 20 (1800)",
                  "chalupník (1831, 1834), domkář (1838) v Kaladdy / Kaladay / Kaludy čp. 13 – nejspíš Koloděje nad Lužnicí (?)",
                  "postavení: chudší – domkář", "× Kateřina Hajná (z Nuzic)",
-                 "děti: Barbora (* 14. 6. 1800 Netěchovice), Rozálie"],
-              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834", "tyn_krest_barbora_zemlickova_1800"],
+                 "nejspíš × 10. 2. 1795 fara Bechyně (Hvožďany), tehdy chalupník z Chrášťan (?) čp. 33 (?), 50 let, vdovec – velmi pravděpodobné (viz poznámka)",
+                 "děti: Alžběta (* 25. 4. 1793 Velká Doubrava, z 1. manželství – nejspíš), Rozálie (* 9. 10. 1797 Noviny ?), Barbora (* 14. 6. 1800 Netěchovice)"],
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834", "tyn_krest_barbora_zemlickova_1800", "bechyne_snatek_frantisek_zemlicka_katerina_hajna_1795", "chrastany_krest_rozalie_zemlickova_1797", "chrastany_snatek_frantisek_zemlicka_katerina_vrchoticka_1774", "chrastany_krest_frantisek_zemlicka_1744"],
               note="Otec Rozálie Žemličkové (č. 81); podle křtů jejích dětí v Kníně 1831, 1834 a 1838 („Frantiska "
                    "Žemličky, chalupnjka z Kaladdy“, „domkáře z Kaludy N. 13“). Nejstarší doklad: 14. 6. 1800 mu "
                    "s Kateřinou, dcerou † Václava Hajného z Nuzic, byla v Netěchovicích čp. 20 pokřtěna dcera "
@@ -1186,57 +1311,215 @@ P = {
                    "Žemličkové žili kolem roku 1800 v Netěchovicích (chalupník František v čp. 12, jehož 29letá "
                    "dcera Rozálie se vdávala 26. 11. 1805 – snad otec nebo příbuzný našeho Františka; sedlák Václav, "
                    "chalupník Josef v čp. 4, Matěj) i v Kolodějích (rychtář Jan 1793–1797, Jakub, Josef, Anna). "
-                   "Sňatek s Kateřinou Hajnou není v Netěchovicích ani v Kolodějích 1793–1806 – byl nejspíš "
-                   "kolem 1799 v nevěstině obci Nuzice. Jan František Xaver Žemlička * 24. 11. 1823 v Kolodějích "
+                   "Sňatek s Kateřinou Hajnou není v Netěchovicích ani v Kolodějích 1793–1806. "
+                   "Kolo 165: Nuzice patřily k faře Bechyně a v bechyňské knize oddaných 1784–1800 (O kn. 18, "
+                   "DigiArchiv 2072) je podle rejstříku jediný sňatek Žemličky: 10. 2. 1795 (oddíl Hvožďany, pag. 99) "
+                   "„Frantissek Žemlička, Chalup. z Chrasstian (?)“, čp. 33 (?), 50 let, vdovec, × „Katerzina Hagny (?)“, "
+                   "podruhyně (?) z Hvožďan, 30 let, vdova. Nejspíš jsou to naši: jména sedí, Kateřina Hajná "
+                   "z Nuzic, dcera Václava, se narodila 7. 8. 1765 (věk 30 sedí) a kmotři Barbory 1800 byli "
+                   "z Malé Doubravy, která patří k faře Chrášťany, odkud byl ženich. Jisté to ale není: nevěsta je "
+                   "tu vdova z Hvožďan a příjmení je psané nezřetelně. Pokud ano, narodil se František kolem 1745 "
+                   "a Kateřina bylo jeho druhé manželství (mohl to být i chalupník František z Netěchovic čp. 12 "
+                   "s dcerou Rozálií * asi 1776). V Chrášťanech (N kn. 6, 4130, oddíl Chrášťany sn. 8–10 = 1798 – "
+                   "1801, orientačně) Žemlička jako otec není. Jan František Xaver Žemlička * 24. 11. 1823 v Kolodějích "
                    "čp. 61 (syn zednického tovaryše Františka a Kateřiny Lhotákové (?), Týn N kn. 9, 8104 sn. 249) "
-                   "patří nejspíš k jiné rodině."),
-    163: dict(n="Kateřina Hajná", y="", st="doc",
-              f=["dcera † Václava Hajného z Nuzic u Týna nad Vltavou (1800)",
+                   "patří nejspíš k jiné rodině. Kolo 166 (fara Chrášťany, DigiArchiv): 9. 10. 1797 se mu "
+                   "s Kateřinou „Hagnowou“ narodila Rozálie, „ex Novin“ (Noviny u Doubravy ?) čp. 33 (?), on "
+                   "chalupník (N kn. 3, 4127 sn. 173) – stejné číslo domu jako při sňatku 1795, takže sňatek "
+                   "v Bechyni patří téměř jistě jim. Nejspíš jemu (stejné jméno, chalupník ve stejné faře; 1795 byl vdovec) se 25. 4. 1793 ve Velké Doubravě čp. 32 "
+                   "se ženou Kateřinou Vrbštickou (?) (první manželka, zemřela asi 1793–1795) narodila dcera Alžběta (N kn. 5, "
+                   "4129 sn. 28; čtení příjmení nejisté). V Doubravě žili i další Žemličkové: Bartoloměj (čp. 17 "
+                   "a 36, děti 1788–1794), později Jakub (čp. 17, děti 1804–1813) a Václav (čp. 34, děti 1808, "
+                   "1811) – nejspíš příbuzní. Doubrava patřila k panství Koloděje, odtud možná pozdější „Kaladdy“. "
+                   "Kolo 167 (Chrášťany O kn. 12, DigiArchiv 4136): Františkův první sňatek tam není XI/1784 – IX/1792 "
+                   "(orientačně, sn. 28–42). Stopy: 13. 2. 1787 si Matěj Sypal z Doubravy vzal Marii Magdalenu, dceru "
+                   "Matěje Žemličky z Velké Doubravy (sn. 32, pag. 61) – Matěj může být Františkův otec nebo bratr; "
+                   "v XI/1828 se ve Velké Doubravě ženil Jan Žemlička, syn † Jakuba Žemličky, chalupníka "
+                   "„z Kalladay“, a Anny Suchanové (?) z Hvožďan (sn. 106, pag. 205). "
+                  "Kolo 168 (Chrášťany O kn. 12, 4136, I/1771 – XI/1784, orientačně): nejspíš jeho první sňatek – "
+                  "29. 1. 1774 si „Franciscus † Wenceslai Žemlička textoris ex Daubrava filius“ vzal Kateřinu, dceru "
+                  "† Tomáše Vrchotického (?), sedláka z Doubravy; Velká Doubrava, číslo 18 (sn. 9, pag. 15). Jméno nevěsty "
+                  "sedí na matku Alžběty 1793 („Vrbštická“ ? – nejspíš tatáž Vrchotická) a v roce 1795 byl František vdovec, "
+                  "takže je to téměř jistě on. Jeho otcem byl tedy nejspíš Václav Žemlička, tkadlec z Velké Doubravy "
+                  "(č. 324), který v roce 1774 už nežil. Další Žemličkové v knize: 2. 6. 1772 Matěj, vdovec, tkadlec "
+                  "z Velké Doubravy × Marie Magdalena, dcera Tomáše Marka, sedláka z Velké Doubravy (číslo 17; sn. 5, "
+                  "pag. 6); 13. 5. 1781 Jakub, vdovec, podruh z Doubravy × Anna, dcera † Václava Šimka (?) (číslo 14; "
+                  "sn. 22, pag. 40); 22. 10. 1782 Bartoloměj, syn † Václava Žemličky z Doubravy × Veronika, dcera "
+                  "† Jana Pro…hatky (?) z Milkovic (?) (sn. 24, pag. 45) – nejspíš Františkův bratr."),
+    163: dict(n="Kateřina Hajná", y="* 1765", st="doc",
+              f=["* 7. 8. 1765 Nuzice, pokřtěna 8. 8. 1765 v Bechyni – dcera Václava Hajného a Anny, poddaných panství Bechyně",
+                 "dcera † Václava Hajného z Nuzic u Týna nad Vltavou (1800)",
                  "z Netěchovic (?) (1834) / z Nůzů (?) čp. 7, panství Protivín (?) (1838)",
-                 "× František Žemlička, chalupník, domkář"],
-              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834", "tyn_krest_barbora_zemlickova_1800"],
+                 "× František Žemlička, chalupník, domkář",
+                 "nejspíš × 10. 2. 1795 fara Bechyně jako „Katerzina Hagny“ (?), podruhyně (?) z Hvožďan, 30 let, vdova – velmi pravděpodobné (viz poznámka)",
+                 "v Novinách u Doubravy (?) čp. 33 (?), fara Chrášťany (1797)",
+                 "možná 1. sňatek 4. 11. 1792 (?) fara Bechyně (oddíl Hvožďany) s Martinem Šiškou, 32 let – nevěsta „… Hagna“ z Nuzic (?), 23 let; nejisté (viz poznámka)"],
+              r=["krtenov_krest_tomas_bouda_1838", "krtenov_krest_katerina_boudova_1831", "krtenov_krest_antonin_bouda_1834", "tyn_krest_barbora_zemlickova_1800", "bechyne_snatek_frantisek_zemlicka_katerina_hajna_1795", "bechyne_krest_katerina_hajna_1765", "chrastany_krest_rozalie_zemlickova_1797", "bechyne_snatek_martin_siska_hajna_1792"],
               note="Matka Rozálie Žemličkové (č. 81), žena Františka Žemličky (č. 162). Křest dcery Barbory "
                    "14. 6. 1800 v Netěchovicích ji zřetelně jmenuje „Katařina dcera po † Wáclawowi Haynym z Nužic“ "
                    "(Týn N kn. 6, DigiArchiv 8101 sn. 178) – Nuzice jsou ves u Týna nad Vltavou, dnes jeho část; "
                    "to vysvětluje „z Nůzů“ ve křtu vnuka Tomáše 1838. Příjmení Hajná potvrzují i křty vnoučat "
-                   "1831 a 1834 (1834 „z Netěchowitz“ – tam žila po svatbě)."),
+                   "1831 a 1834 (1834 „z Netěchowitz“ – tam žila po svatbě). Kolo 165: nejspíš její sňatek – "
+                   "10. 2. 1795 v bechyňské faře (O kn. 18, DigiArchiv 2072 sn. 24, oddíl Hvožďany) si František "
+                   "Žemlička, chalupník z Chrášťan (?), 50 let, vdovec, vzal „Katerzinu Hagny“ (?), podruhyni (?) "
+                   "z Hvožďan, 30 let (* asi 1765), vdovu. Její křest se našel: 8. 8. 1765 v Bechyni Kateřina, "
+                   "* 7. 8. 1765 v Nuzicích, dcera Václava Hajného („Haynet“ ?) a Anny (Bechyně NZ kn. 4, "
+                   "DigiArchiv 2058, snímek 84 = adresa /2058/349, pag. 164; rejstřík „Hagna Kateřina 164“) – otec "
+                   "i věk sedí na zápis z roku 1800 i na nevěstu z roku 1795, Hajná je tedy její rodné příjmení. "
+                   "Nevěsta 1795 je ale zapsaná jako vdova – Kateřina byla nejspíš už jednou vdaná a písař ji "
+                   "zapsal rodným příjmením (první sňatek asi 1784–1794, nehledán). Sňatek 1795 proto vedu jako "
+                   "pravděpodobný, ne jistý. Kolo 166: křest dcery Rozálie 10. 10. 1797 ve faře Chrášťany ji "
+                   "jmenuje „Mater Catharina Hagnowa“ u Františka Žemličky, chalupníka, „ex Novin“ čp. 33 (?) – "
+                   "stejné číslo domu jako u ženicha 1795, sňatek je tedy téměř jistě její. Kolo 179: první sňatek – "
+                   "v oddílech Nuzice (DigiArchiv 2072 sn. 28–29, 1784 – IX/1795) a Hvožďany (sn. 22–23, 1784 – I/1795) "
+                   "je mezi nevěstami jen jedna další Hajná: 4. 11. 1792 (?) si Martin Šiška (příjmení podle rejstříku "
+                   "ženichů), 32 let, vzal „… Hagnu“ (?) z Nuzic (?), 23 let, svobodnou, snad dceru sedláka Václava (?); "
+                   "svědkem byl Matěj Hajný z Nuzic (sn. 23, pag. 98, jiná neobratná ruka, křestní jméno nevěsty "
+                   "nečitelné). Může to být Kateřina (věk nesedí – bylo jí 27), nebo její sestra. Úmrtí Martina Šišky "
+                   "XI/1792 – III/1795 není ve Hvožďanech, v Nuzicích ani v Haškovcově Lhotě (II/1793 – 1795) – "
+                   "Bechyně Z kn. 23 (2077); zbývá Bechyně město, Radětice, Senožaty, Hodonice (v knize chybí). "
+                   "V Nuzicích se 24. 11. 1786 vdávala Marina Hajná, 23 let (2072 sn. 28, pag. 169) – snad sestra."),
+    324: dict(n="Václav Žemlička", y="1708 – 1756 (?)", st="prob",
+              f=["* 6. 9. 1708 Velká Doubrava (křest, fara Týn nad Vltavou), syn Matěje Žemličky a Anny",
+                 "tkadlec z Velké Doubravy, fara Chrášťany (u Týna nad Vltavou), poddaný panství Koloděje",
+                 "syn † Matěje Žemličky z Doubravy (1735)",
+                 "× 13. 2. 1735 Velká Doubrava (fara Chrášťany), Voršila, dcera Václava Würglera (?), pastýře z Doubravy",
+                 "manželka Voršila (Ursula), přežila ho (1756)",
+                 "† 31. 3. 1756 Velká Doubrava, pohřben v Chrášťanech u sv. Bartoloměje (nejspíš on – zápis je bez věku a řemesla, viz poznámka)"],
+              r=["chrastany_snatek_frantisek_zemlicka_katerina_vrchoticka_1774", "chrastany_umrti_vaclav_zemlicka_1756", "chrastany_krest_frantisek_zemlicka_1744", "chrastany_snatek_vaclav_zemlicka_vorsila_1735", "tyn_krest_vaclav_zemlicka_1708"],
+              note="Otec Františka Žemličky (č. 162) – nejspíš. Sňatek 29. 1. 1774 ve faře Chrášťany jmenuje ženicha "
+                   "„Franciscus † Wenceslai Žemlička textoris ex Daubrava filius“ (O kn. 12, DigiArchiv 4136 sn. 9, pag. 15). "
+                   "Že je ženich náš František, je velmi pravděpodobné, ne jisté: nevěsta Kateřina, dcera † Tomáše "
+                   "Vrchotického (?), odpovídá matce Alžběty (* 1793 Velká Doubrava, „Vrbštická“ ?) a František se 1795 "
+                   "ženil podruhé jako padesátiletý vdovec. Tkadlec byl i Matěj Žemlička z Velké Doubravy, vdovec, který "
+                   "se 2. 6. 1772 oženil s Marií Magdalenou, dcerou Tomáše Marka, sedláka z Velké Doubravy (sn. 5, pag. 6) – "
+                   "snad Václavův syn nebo bratr. Syn † Václava Žemličky z Doubravy byl i Bartoloměj, ženil se 22. 10. 1782 "
+                   "(sn. 24, pag. 45) – nejspíš Františkův bratr. Dál: Václavovo úmrtí (Chrášťany NOZ kn. 1 a 2, 1724–1771, "
+                   "nebo Z kn. 12 1771–1774) a Františkův křest asi 1740–1750 (NOZ kn. 1, DigiArchiv 4125, bez rejstříku). "
+                   "Kolo 169: v Chrášťanech Z kn. 12 (4136 sn. 125–137, I/1771 – I/1772, orientačně) jeho úmrtí není; "
+                   "1771–1772 byl hladomor a zemřelých je velmi mnoho (leden 1772 zabírá tři snímky). Zbývá II/1772 – I/1774 "
+                   "(od sn. 137) a NOZ kn. 2 (DigiArchiv 4126: narození sn. 1–113, oddaní 114–148, zemřelí 149–230, "
+                   "1761–1771)."
+                   " Kolo 181: ve 4136 sn. 138–153 (II/1772 – II/1774, každý zápis z Doubravy ve zvětšení) jeho úmrtí není → zemřel nejspíš před 1771 (4126). Tkadlec Matěj Žemlička z Velké Doubravy čp. 17 přišel za hladomoru o ženu Kateřinu (28 let, † 12. 2. 1772, sn. 139) a dcery Rozálii (18. 4. 1772) a Barboru (26. 4. 1772, obě sn. 145); 2. 6. 1772 se znovu oženil."
+                   " Kolo 183: ani v 4126 zemřelí VII/1769 – I/1771 (sn. 220–228, po okrajích) není → 1761 – VI/1769 nebo dřív."
+                   " Kola 200, 201, 208, 210: zemřelí Chrášťan prošlí s dokladem IV/1756 – II/1774 (4125 sn. 417–437, 4126 sn. 149–228, "
+                   "4136 sn. 125–153) – jediný Václav Žemlička je 31. 3. 1756: „Obiit in Dno Wenceslaus Zemlička maritus Ursulae adhuc "
+                   "superstitis“, obec Doubrava (4125 sn. 417, pag. 1473). Věk ani řemeslo zápis nemá, proto zůstává `prob`; sedí ale "
+                   "jméno, obec, „†“ u synů v letech 1774 a 1782 a věk Františka (* asi 1745). Ověřit lze křtem Františka (asi 1740–1750, "
+                   "4125, matka Voršila?) nebo sňatkem Václava s Voršilou."
+                   " Kolo 212: nalezen křest Františka X/1744 – „Franciscus, patris Wenceslai Zemlička gazarii ex Daubrava, matris "
+                   "Ursulae“ (4125 sn. 97, pag. 197). Tentýž pár Václav + Voršila jako v úmrtí 1756 a František narozený kolem 1745 jako "
+                   "padesátiletý vdovec 1795 – ztotožnění úmrtí 1756 s naším Václavem je tím velmi silné. V roce 1744 chalupník "
+                   "(gazarius), 1774 uveden jako tkadlec."),
+    325: dict(n="Voršila Würglerová (?)", y="† po 1756", st="prob",
+              f=["z Velké Doubravy, fara Chrášťany, poddaná panství Koloděje",
+                 "dcera Václava Würglera (?), pastýře z Doubravy",
+                 "× 13. 2. 1735 Velká Doubrava, Václav Žemlička",
+                 "přežila manžela († 31. 3. 1756)"],
+              r=["chrastany_snatek_vaclav_zemlicka_vorsila_1735", "chrastany_krest_frantisek_zemlicka_1744", "chrastany_umrti_vaclav_zemlicka_1756"],
+              note="Manželka Václava Žemličky (č. 324), matka Františka (č. 162, pokřtěn X/1744 „matris Ursulae“, 4125 sn. 97). "
+                   "Sňatek 13. 2. 1735 v Chrášťanech (4125 sn. 257, pag. 913): „honesta Ancilla Ursula Wenceslai Würgler (?) pastoris "
+                   "ex Daubrava legitima filia“ – příjmení čteno nejistě. Při úmrtí manžela 1756 ještě žila („Ursulae adhuc superstitis“). "
+                   "Stav `prob` jako u manžela – vazba na naši linii stojí na ztotožnění Václava. Nalezla pomocná session (kola 212–213). "
+                   "Dál: její křest asi 1710–1717 (4125, otec Václav, pastýř) a úmrtí po 1756."),
     326: dict(n="Václav Hajný", y="† před 1800", st="doc",
-              f=["z Nuzic u Týna nad Vltavou", "† před 14. 6. 1800"],
-              r=["tyn_krest_barbora_zemlickova_1800"],
+              f=["z Nuzic u Týna nad Vltavou", "poddaný panství Bechyně (1765)", "× Anna (1765)", "† před 14. 6. 1800"],
+              r=["tyn_krest_barbora_zemlickova_1800", "bechyne_krest_katerina_hajna_1765"],
               note="Otec Kateřiny Hajné (č. 163); podle křtu vnučky Barbory Žemličkové 14. 6. 1800 v Netěchovicích "
-                   "(„dcera po † Wáclawowi Haynym z Nužic“). Tehdy už nežil. Jeho žena (matka Kateřiny) v zápisu "
-                   "uvedena není. Dál: křty a sňatky v Nuzicích (zjistit faru), úmrtí před 1800."),
+                   "(„dcera po † Wáclawowi Haynym z Nužic“). Tehdy už nežil. Nuzice patřily k faře Bechyně "
+                   "(SOA Třeboň, DigiArchiv: NZ kn. 4 1752–1784, N kn. 7 1784–1802, O kn. 3 1738–1784 a kn. 18 "
+                   "1784–1800, Z kn. 23 1784–1802). Kolo 165: křest dcery Kateřiny 8. 8. 1765 v Bechyni ho jmenuje "
+                   "s manželkou Annou (č. 327) jako poddané panství Bechyně z Nuzic. Hajní žili v Nuzicích i jinde: "
+                   "1766 je kmotrou v Nuzicích Anna Hajná, 1798 v Chrášťanech kmotr Josef Hajný. Dál: jeho úmrtí "
+                   "před 1800 (Bechyně Z kn. 4 / kn. 23), sňatek s Annou před 1765 (Bechyně O kn. 3) a další děti "
+                   "(rejstřík N kn. 4: Hagný Anna pag. 105, Jan 113, František 143 – ověřit rodiče). "
+                   "Kolo 179: v Nuzicích **nezemřel I/1785 – VIII/1799** (Bechyně Z kn. 23, DigiArchiv 2077, adresa "
+                   "sn. 76–82, pag. 187–193, každé jméno přečteno; oddíl Nuzice v té knize končí VIII/1799) ani ve "
+                   "Hvožďanech V/1792 – VII/1800 → zemřel nejspíš před 1785 (Bechyně NZ kn. 4, bez rejstříku "
+                   "zemřelých), mezi IX/1799 a VI/1800 (další kniha), nebo jinde. Sedlácký dům Hajných v Nuzicích "
+                   "byl **čp. 23**: tam zemřeli Jan Hajný 12. 3. 1785 (3 roky ?), Václav, syn sedláka, 26. 10. 1790 "
+                   "(14 let), Rozálie, dcera sedláka, 25. 1. 1792 (1 rok), Jan, syn sedláka, 29. 4. 1794 (několik dní), "
+                   "Anna Hajná, selka, 16. 1. 1798 (38 let, hlavnice) a Josef, syn sedláka, 15. 12. 1798 (18 let, "
+                   "hlavnice). Selka Anna (* asi 1760) je na matku Kateřiny (* 1765) mladá – sedlákem v čp. 23 byl "
+                   "kolem 1790 nejspíš už Václavův syn (Matěj Hajný z Nuzic, svědek 1792 ?), nebo měl Václav druhou "
+                   "ženu. Sňatek Václava s Annou není v Bechyni 1738–1784 (O kn. 3, DigiArchiv 2057, rejstřík H sn. 136): "
+                   "Hajný Václav je tam jen 15. 10. 1742 (sn. 16, pag. 29 – mládenec Václav Hajný × Dorota, dcera "
+                   "† Mikoláše Ševce (?), čtení vsí nejisté) a 5. 2. 1771 (sn. 98, pag. 188 – Václav, syn Jakuba Hajného, "
+                   "z Hodonic (?) × Anna) – druhý je jiný Václav, první snad jiný, nebo náš v prvním manželství. "
+                   "Sňatek s Annou proto hledat ve farnosti nevěsty."
+                   " Kolo 180: ani v další knize zemřelých (Bechyně Z kn. 24, DigiArchiv 2078, 1800–1814, chronologicky za celou faru) **I – 16. VI/1800 není**; rejstřík zemřelých kn. 23 má Hajné jen v oddílu Nuzice (prošlý) a první strany kn. 23 (V–IX/1784, všechny obce) ho nemají → zemřel nejspíš před V/1784 (NZ kn. 4, DigiArchiv 2058), případně X–XII/1784 nebo IX–XII/1799."),
+    327: dict(n="Anna", y="", st="doc",
+              f=["žena Václava Hajného z Nuzic, poddaná panství Bechyně (1765)"],
+              r=["bechyne_krest_katerina_hajna_1765"],
+              note="Matka Kateřiny Hajné (č. 163), žena Václava Hajného (č. 326); podle křtu dcery Kateřiny "
+                   "8. 8. 1765 v Bechyni („uxoris ejus Annae“). Rodné příjmení zápis neuvádí – zjistí se ze sňatku "
+                   "s Václavem (před 1765, Bechyně O kn. 3 1738–1784) nebo z jejího úmrtí. Kolo 179: v rejstříku "
+                   "oddaných Bechyně 1738–1784 sňatek Václava Hajného s Annou není (jen 1742 s Dorotou a 1771 jiný "
+                   "Václav s jinou Annou) – svatba byla nejspíš ve farnosti nevěsty. „Anna Hajná, selka“ † 16. 1. 1798 "
+                   "Nuzice čp. 23 ve věku 38 let je na Kateřininu matku příliš mladá."),
+    164: dict(n="Matouš Marhoun", y="† před 1852", st="doc",
+              f=["z Kočína čp. 21 (fara Bílá Hůrka, panství Hluboká)",
+                 "obecní sluha (?) nebo domkář (?) v Kočíně – čtení nejisté",
+                 "× Kateřina Hrádková (?) z Plané (?)",
+                 "† před 15. 2. 1852 (křest vnučky M. Anny)"],
+              r=["bila_hurka_krest_katerina_marhounova_1846", "bila_hurka_krest_vojtech_marhoun_1852", "bila_hurka_krest_marie_anna_marhounova_1852"],
+              note="Otec Jana Marhouna (č. 82), dědeček Kateřiny Marhounové (č. 41). Jméno podle dvou křtů vnoučat "
+                   "z 1852 v Kočíně (sn. 197): „syn † Ma-touše Marhauna“ (Vojtěch, syn Jana) a „syn † Matauše "
+                   "Marhauna“ (M. Anna, dcera Josefa – Janova bratra). Při křtu vnučky Kateřiny 1846 jsem jméno četl "
+                   "nejistě jako „Matiege“ (Matěj). Povolání je jednou nejspíš „obecní …“ (sluha ?), podruhé „Hauſ…“ "
+                   "(domkář ?). Synové Jan a Josef, nejspíš i Matěj (kmotr 1846 a 1852) žili v Kočíně. "
+                   "Kolo 174: v knize zemřelých Bílé Hůrky (Z kn. 9) jsem jeho úmrtí v Kočíně 1833–1850 nenašel (jen orientačně); "
+                   "rejstřík fary úmrtí po roce 1830 neznačí. Zemřel nejspíš jinde, nebo 1831–1832."),
+    165: dict(n="Kateřina Hrádková (?)", y="", st="doc",
+              f=["z Plané (?) – čtení nejisté", "× Matouš Marhoun z Kočína"],
+              r=["bila_hurka_krest_katerina_marhounova_1846", "bila_hurka_krest_vojtech_marhoun_1852", "bila_hurka_krest_marie_anna_marhounova_1852"],
+              note="Matka Jana Marhouna (č. 82), babička Kateřiny Marhounové (č. 41). Ve dvou křtech vnoučat 1852 "
+                   "„Matky Kateřiny rozené Hrádkowy (?) z Plany (?)“ – první písmeno příjmení vypadá v této ruce "
+                   "stejně jako H ve slově Hluboká; při křtu 1846 „Kateřiny rozený … (?) z Planý (?) No 5 (?)“. "
+                   "V roce 1852 je zapsaná bez křížku – snad ještě žila."),
     166: dict(n="Vavřinec Trnka", y="", st="doc",
               f=["podruh v Malém Záblatí čp. 37 (?) (1846)", "podruh v Dubném (?) čp. 7 (?) (1848)",
-                 "postavení: chudší – podruh", "× Marie Anna … (?) z Malého Záblatí"],
-              r=["bila_hurka_krest_katerina_marhounova_1846"],
+                 "podruh z Kočína (?) čp. 21 (?) (1852)",
+                 "postavení: chudší – podruh", "× Marie Anna … (?) z Malého Záblatí",
+                 "† před 20. 4. 1852 (?) – při křtu vnuka Vojtěcha s křížkem, čtení nejisté"],
+              r=["bila_hurka_krest_katerina_marhounova_1846", "bila_hurka_krest_vojtech_marhoun_1852"],
               note="Otec Marie Trnkové (č. 83); podle křtu vnučky Kateřiny 1846 („dcera Lauricze Trnky, Podruha "
                    "z Malého Záblatj“) a stejně při křtu vnučky Rosiny 1848. Laurenc = Vavřinec."),
     167: dict(n="Marie Anna (rodné příjmení nečtené)", y="", st="doc",
-              f=["z Malého Záblatí", "× Vavřinec Trnka, podruh"],
-              r=["bila_hurka_krest_katerina_marhounova_1846"],
+              f=["z Malého Záblatí", "× Vavřinec Trnka, podruh",
+                 "rozená Čermáková (?) z Chval…ovic (?) – jen podle křtu vnuka Vojtěcha 1852, čtení nejisté",
+                 "† před 20. 4. 1852 (?) – při křtu vnuka Vojtěcha s křížkem, čtení nejisté"],
+              r=["bila_hurka_krest_katerina_marhounova_1846", "bila_hurka_krest_vojtech_marhoun_1852"],
               note="Matka Marie Trnkové (č. 83); podle křtů vnuček Kateřiny 1846 a Rosiny 1848 („Matky M. Anny "
-                   "rozený … z Malého Záblatj“). Rodné příjmení je v obou zápisech psáno drobně a zatím ho nečtu."),
-    168: dict(n="Šimon Kadlec", y="† před 1839", st="doc",
-              f=["obecní sluha v Malešicích", "postavení: chudší – obecní sluha",
-                 "× Alžběta Kovářová (?) z B…šlav (?)", "† před 20. 7. 1839 (křest vnuka Jakuba)"],
-              r=["bila_hurka_krest_jakub_kadlec_1839"],
-              note="Otec Matouše Kadlece (č. 84); podle křtu vnuka Jakuba 1839 („Syn † Šimona Kadlece, Obecnjho "
-                   "Sluhy z Malessic“). První ze tří generací obecních sluhů – po něm Matouš v Malešicích a Jakub "
-                   "ve Zbudově."),
+                   "rozený … z Malého Záblatj“). Rodné příjmení je v obou zápisech psáno drobně a zatím ho nečtu. "
+                   "Kolo 171: při křtu vnuka Vojtěcha 1852 „Matky † (?) M. Anny rozené Čermákowy (?) z Chwal-…owic (?)“ "
+                   "(snad Chvalešovice u Dřítně) – jediné a nejisté čtení, které se s „z Malého Záblatí“ z let 1846 a 1848 "
+                   "neshoduje; proto zatím jen fakt s otazníkem."),
+    168: dict(n="Šimon Kalin (Kadlec)", y="† 1827–1831", st="doc",
+              f=["obecní sluha (1824: „w H…šlaw… (?)“, 1827 a 1831: „z …šlaw (?)“, 1839: „z Malessic“); syn Matouš bydlel 1824 v Malešicích čp. 17", "postavení: chudší – obecní sluha",
+                 "× Alžběta Kovářová (?) z B…šlav (?)", "žil ještě 26. 7. 1827 (křest vnuka Jiřího bez křížku)",
+                 "† mezi 26. 7. 1827 a 5. 5. 1831 – ne v Malešicích (Z kn. 9, VIII/1827 – IV/1831, orientačně)"],
+              r=["bila_hurka_krest_jakub_kadlec_1839", "bila_hurka_krest_marie_anna_kalinova_1831", "bila_hurka_krest_matej_kadlec_1836", "bila_hurka_krest_frantisek_kadlec_1842", "bila_hurka_snatek_matous_kadlec_marie_anna_ouhledova_1824", "bila_hurka_krest_jiri_kadlec_1827"],
+              note="Otec Matouše Kadlece (č. 84); podle křtů vnoučat 1831–1842 („Syn † Šimona Kalin, Obecnjho "
+                   "Slauhy“). Ve všech čtyřech zápisech má příjmení „Kalin“, jeho syn Matouš „Kadlec“ – kolo 188 tím "
+                   "opravilo dřívější čtení „Šimona Kadlece“ (1839). Snad šlo o dvojí jméno rodiny (Kalina / Kadlec). "
+                   "První ze tří generací obecních sluhů – po něm Matouš v Malešicích a Jakub ve Zbudově. Kolo 189: při sňatku syna 1824 "
+                   "„Šimona Kal… (?), obecního sluhy (?) w H…šlaw… (?)“, matka tam „Alžběta rozená Frontlíková (?)“ – čtení nejisté "
+                   "a s pozdějším „Kovářová (?)“ nesouhlasí."),
     169: dict(n="Alžběta Kovářová (?)", y="", st="doc",
               f=["z B…šlav (? – jméno vsi nepřečteno)", "v roce 1839 nejspíš už po smrti (křížek čten nejistě)"],
-              r=["bila_hurka_krest_jakub_kadlec_1839"],
-              note="Matka Matouše Kadlece (č. 84), žena Šimona Kadlece (č. 168); podle křtu vnuka Jakuba 1839. "
+              r=["bila_hurka_krest_jakub_kadlec_1839", "bila_hurka_krest_marie_anna_kalinova_1831", "bila_hurka_snatek_matous_kadlec_marie_anna_ouhledova_1824"],
+              note="Matka Matouše Kadlece (č. 84), žena Šimona Kalina (Kadlece, č. 168); podle křtu vnuka Jakuba 1839 a vnučky M. Anny 1831. "
                    "Rodné příjmení i ves jsou v zápisu špatně čitelné („rozený Kowařowý (?) z B…šlaw (?)“)."),
     170: dict(n="Matěj Ouhleda", y="", st="doc",
-              f=["podruh v Malešicích čp. 10 (1839)", "postavení: chudší – podruh"],
-              r=["bila_hurka_krest_jakub_kadlec_1839"],
+              f=["podruh v Malešicích čp. 10 (1824, 1839)", "postavení: chudší – podruh",
+                 "† mezi 13. 1. 1824 (sňatek dcery, bez křížku) a 26. 7. 1827 (křest vnuka Jiřího, s křížkem)"],
+              r=["bila_hurka_krest_jakub_kadlec_1839", "bila_hurka_snatek_matous_kadlec_marie_anna_ouhledova_1824", "bila_hurka_krest_jiri_kadlec_1827"],
               note="Otec Marie Anny Ouhledové (č. 85); podle křtu vnuka Jakuba Kadlece 1839 („Matiege Auhledy, "
                    "Podruha z Malessic No 10“). Podruh bydlel v cizím domě a živil se prací pro druhé."),
     171: dict(n="Anna Kmílová (?)", y="", st="doc",
               f=["z Malešic"],
-              r=["bila_hurka_krest_jakub_kadlec_1839"],
+              r=["bila_hurka_krest_jakub_kadlec_1839", "bila_hurka_snatek_matous_kadlec_marie_anna_ouhledova_1824"],
               note="Matka Marie Anny Ouhledové (č. 85), žena Matěje Ouhledy (č. 170); podle křtu vnuka Jakuba "
                    "Kadlece 1839. Rodné příjmení je špatně čitelné („Kmílowý“ ?)."),
     91: dict(n="Johanna Ježková", y="asi 1820–1876", st="doc",
@@ -1398,6 +1681,27 @@ P = {
                    "(„Marianny sedlské dcery N. Lambušky z Hněwkowic“ – příjmení čteno nejistě, otec bez jména). "
                    "Při sňatku dcery 6. 11. 1838 už nežila („a + N.“). "
                    "Ve křtu vnuka Vojtěcha 1839 je zapsána jako „Marie“ s příjmením špatně čitelným (Pau-/Laušků ?)."),
+    648: dict(n="Matěj Žemlička", y="† 1732", st="prob",
+              f=["z Velké Doubravy, fara Chrášťany, panství Koloděje", "šenkýř (caupo) v Doubravě (1732)",
+                 "† II/1732 Velká Doubrava, pohřben v Chrášťanech u sv. Bartoloměje (den ve hřbetu knihy, věk neuveden)"],
+              r=["chrastany_snatek_vaclav_zemlicka_vorsila_1735", "chrastany_umrti_matej_zemlicka_1732", "tyn_krest_vaclav_zemlicka_1708"],
+              note="Otec Václava Žemličky (č. 324): při sňatku 13. 2. 1735 je ženich „Wenceslaus defuncti Mathiae Zemlička ex Daubrava "
+                   "legitimus filius“ (Chrášťany 4125 sn. 257, pag. 913). Svědkem byl mj. Pavel Žemlička – snad příbuzný. Stav `prob` "
+                   "jako u syna. Kolo 214: úmrtí nalezeno – II/1732 „Mathias Zemlička Caupo ex Daubrava“ (4125 sn. 332, pag. 1303); "
+                   "zemřelí IV/1731 – IV/1735 prošlí s dokladem, jiný dospělý Matěj Žemlička tam není. Kolo 217: Václavův křest "
+                   "6. 9. 1708 „Z Welké Daubrawy … Parens Matiej Ziemlička, Mater Anna“ (Týn 8097 sn. 298) → manželka Anna (č. 649). "
+                   "V Doubravě žil i Pavel Žemlička s ženou Annou (syn Jan * 26. 5. 1712, 8097 sn. 344) – snad Matějův bratr. "
+                   "Dál: Matějův sňatek s Annou (asi 1695–1708, Týn 8097 oddaní od sn. ~475) a další děti (křty Týn 8097)."),
+    649: dict(n="Anna", y="", st="prob",
+              f=["manželka Matěje Žemličky z Velké Doubravy (1708)"],
+              r=["tyn_krest_vaclav_zemlicka_1708"],
+              note="Matka Václava Žemličky (č. 324): při jeho křtu 6. 9. 1708 „Parens Matiej Ziemlička, Mater Anna“ (Týn 8097 sn. 298). "
+                   "Rodné příjmení zatím neznámé – najde se v zápisu sňatku s Matějem (Týn 8097 oddaní, asi 1695–1708)."),
+    650: dict(n="Václav Würgler (?)", y="", st="prob",
+              f=["pastýř ve Velké Doubravě (1735)"],
+              r=["chrastany_snatek_vaclav_zemlicka_vorsila_1735"],
+              note="Otec Voršily (č. 325): při jejím sňatku 13. 2. 1735 „Wenceslai Würgler (?) pastoris ex Daubrava“ (Chrášťany 4125 "
+                   "sn. 257, pag. 913). Příjmení čteno nejistě; pastýři se často stěhovali, takže v Doubravě nemusel žít dlouho."),
     368: dict(n="Jakub Kadlec", y="1740 – 1814", st="doc",
               f=["* 2? (mezi 22. a 26.) 7. 1740 Bohunice u Týna nad Vltavou – křest „Jacobus, syn Tomáše "
                  "Buchtela (= Kadlece), sedláka z Bohunic, a Ludmily“ (při úmrtí 1814 uvedeno 80 let → asi 1734)",
@@ -1968,8 +2272,8 @@ P = {
                    "nejistě). Druhý sňatek v Draheničkách 1802–1816 také není."),
     101: dict(n="Anna Kudějová (?)", y="asi 1775 – 1802", st="doc",
               f=["* asi 1775 (27 let při úmrtí)",
-                 "„vlastní dcera Bartoloměje Kašpara (?) z Dožic (?)“ (křest syna Jana 1795); u Josefa 1796 příjmení otce nepřečteno",
-                 "z Dožic (?) (1852)", "„rozená …zová (?) z Po…žic (?)“ (křest syna Martina 1799)",
+                 "„vlastní dcera Bartoloměje, pastýře (?) z Dožic“ (křty synů Jana 1795 a Josefa 1796, čteno ve zvětšení – kolo 220)",
+                 "z Dožic (?) (1852)", "„rozená Marauzová (?) z Po…žic (= Dožic ?)“ (křest syna Martina 1799) – nejspíš dcera Bartoloměje Marauše, obecního pastýře v Dožicích († 1810)",
                  "× asi 1794, Vojtěch Hevera, chalupník v Draheničkách čp. 1, od 1796 čp. 4",
                  "děti: Jan Nepomuk (* 1795), Josef (* 1796), Martin (* 1799)",
                  "† 2. (?) 5. 1802 Draheničky čp. 4, 27 let, snad při porodu"],
@@ -1982,7 +2286,12 @@ P = {
                    "(u Mladého Smolivce, asi 20 km západně) se tak opakuje ve čtyřech zápisech, příjmení otce čteme "
                    "jednou „Kašpar“ (?), jindy vůbec. Kudějové přitom v Draheničkách žili (čp. 9 v roce 1834, kmotra "
                    "Magdalena Kudějová 1805). Zemřela mladá: v květnu 1802 v čp. 4, 27 let, snad při porodu (Z kn. 3, "
-                   "sn. 79) – Martinovi byly dva a půl roku."),
+                   "sn. 79) – Martinovi byly dva a půl roku. Kolo 162 (Porta fontium, fara Čížkov, kam Dožice patří): "
+                   "sňatek s Vojtěchem v Dožicích 1789–1798 není a její křest ve faře 1770–1778 nenalezen. Stopa: "
+                   "v Dožicích žil Bartoloměj Marauš, obecní pastýř (děti 1773, 1775, 1777; † 1810 v 78 letech) – "
+                   "„Kašpar (?)“ z roku 1795 může být „pastýře“ a „…zová“ z roku 1799 „Maraušová“; ověřit čtením "
+                   "zápisů 1795–1799 v plném rozlišení (deník ř. 162)."
+                   " Kolo 220 (zvětšené snímky eBadatelny): 1795 i 1796 stojí „Bartoloměje Pa(s)týře (?) z Dožic“ (žádný Kašpar, 1796 zřetelně „z Do-žic“), 1799 „rozena ?arowa-zowa“ – nejspíš Marauzová/Maraušová. Otcem tedy velmi pravděpodobně byl Bartoloměj Marauš, pastýř v Dožicích (× 1771 Marie Anna, † 1810 v 78 letech); Anna se mu ale v Čížkově 1772 – VIII/1781 nenarodila – snad dcera z dřívějšího manželství nebo narozená jinde, kde pásl. Příjmení „Kudějová“ z roku 1852 bude omyl."),
     102: dict(n="Jan Štěpán", y="asi 1782 – 1852", st="doc",
               f=["* asi 1782 (při úmrtí 1852 70 let)", "domkář ve Svučicích čp. 44 (1811, 1837)", "postavení: chudší – domkář ve Svučicích čp. 44",
                  "manželka Josefka Kubátová (?) (křest dcery Marie 1811; sňatek zatím nenalezen)",
@@ -2213,19 +2522,296 @@ P = {
                    "z Blatné“ – pocházela tedy z mlynářské rodiny. Pozdější zápisy píší „z Blatné“, „z … mlýna“ "
                    "a „z Čermáku (?)“ – snad jméno mlýna. Za kmotru šla vnoučatům Marii (1844) a Františku Xaverovi "
                    "(1845); kmotrou v roce 1857 byla „Kateřina Šimsová, selka ze Střížovic“ – nejspíš ona sama."),
-    256: dict(n="Jan Peterka", y="", st="prob",
-              f=["ze vsi Přestavlky, poddaný panství Mitrovice (?) (1765)", "manželka Alžběta",
-                 "děti v Přestavlkách: Marie Magdalena (* 1760), Anna (* 1763), Jakub (* 1765), Martin (* 1768)"],
-              r=["prcice_krest_jakub_peterka_1765", "prcice_krest_marie_magdalena_peterkova_1760"],
+    256: dict(n="Jan Peterka", y="1727 – 1772", st="prob",
+              f=["* 4. 9. 1727 Přestavlky (pokřtěn Jan Matouš), syn Jakuba Petrky a Kateřiny",
+                 "syn Jakuba Peterky („Petrka“), hospodáře v Přestavlkách († 1752)",
+                 "× 22. 11. 1750 Prčice, Alžběta, dcera Jana Dvořáka; oba poddaní panství Mitrovice",
+                 "ze vsi Přestavlky, poddaný panství Mitrovice (1750–1765)", "manželka Alžběta",
+                 "děti v Přestavlkách: Dorota (* 12/1751), Dorota (* 1/1755), Tomáš (* 29. 11. 1757), "
+                 "Marie Magdalena (* 1760), Anna (* 1763), Jakub (* 1765), Martin (* 1768)",
+                 "sedlák (rusticus) v Přestavlkách čp. 8",
+                 "† 12. 3. 1772 Přestavlky čp. 8 (hladomor), zapsán 40 let; týž den pohřbena manželka Alžběta"],
+              r=["prcice_krest_jakub_peterka_1765", "prcice_krest_marie_magdalena_peterkova_1760",
+                 "prcice_snatek_jan_peterka_alzbeta_dvorakova_1750", "prcice_umrti_jakub_peterka_1752",
+                 "prcice_krest_dorota_peterkova_1751", "prcice_krest_dorota_peterkova_1755",
+                 "prcice_krest_tomas_peterka_1757", "prcice_umrti_martin_peterka_1761", "prcice_umrti_katerina_peterkova_1766", "prcice_umrti_katerina_peterkova_1770",
+                 "prcice_krest_jan_matous_petrka_1727", "prcice_umrti_jakub_petrka_1726", "prcice_krest_matous_petrka_1730", "prcice_umrti_jan_peterka_alzbeta_1772", "prcice_umrti_peterkove_1772"],
               note="Otec Jakuba Peterky (č. 128), pokud je Jakubův křest 20. 7. 1765 (Prčice N kn. 5, sn. 53) ten "
-                   "správný – proto jen pravděpodobný. Nejstarší známé dítě je Marie Magdalena, pokřtěná 10. 6. 1760 "
-                   "(sn. 30; poddaní hraběnky Vratislavové). V Přestavlkách tehdy žila ještě rodina Matěje Peterky "
-                   "a Anny (děti Jan 1760, Magdalena 1765, snad další Magdalena 1766, Vojtěch 1768) – asi příbuzní."),
-    257: dict(n="Alžběta", y="", st="prob",
-              f=["manželka Jana Peterky z Přestavlk (1765)"],
-              r=["prcice_krest_jakub_peterka_1765", "prcice_krest_marie_magdalena_peterkova_1760"],
-              note="Matka Jakuba Peterky (č. 128) podle pravděpodobného křtu 1765; rodné příjmení zápis neuvádí. "
-                   "Roku 1761 šla za kmotru „Elisabetha Peterková ex Přestawlk“ – nejspíš ona."),
+                   "správný – proto jen pravděpodobný. **Narodil se nejspíš 4. 9. 1727 v Přestavlkách**: toho dne byl "
+                   "v Prčici pokřtěn „Jan Matouš z otce Jakuba Petrky, Kateřiny manželky jeho, poddaných k statku "
+                   "Mitrovickému“ (Prčice N kn. 3, sn. 16) – věk sedí na 23 let při sňatku 1750. Sourozenci z téže "
+                   "knihy: Jakub (* asi 1724, † 12. 7. 1726, sn. 67) a Matouš (* 27. 8. 1730, matka zapsána "
+                   "„Mariana“, sn. 34 – omyl, Jakubova žena Mariana zemřela 1723; nejspíš pozdější Matěj) a mladší bratr **Jakub Daniel * 20. 7. 1738, † 26. 8. 1738** a sestra Ludmila † 17. 10. 1733 v 7 týdnech (Prčice N kn. 4, sn. 27; Z sn. 73, 78; "
+                   "kolo 186). Další Jakubovy děti doložené sňatky (kolo 196): **Martin × 1743** Kateřina Sladká (nejspíš "
+                   "nevlastní bratr * 1713), **Magdalena × 1744** Jan Bořík (?) vel Richter a **Mariana** (svědkyně "
+                   "1743) – matky neznámé. Nevlastní "
+                   "sourozenci z otcových dřívějších manželství zemřeli malí: Anna 1717, Václav/„Jan“ 1719 (kolo 182; Pavel † 1709 byl syn Jakuba Šišky, kolo 185); z 2. manželství dále Marie * 31. 8. 1712 a syn * 7. 7. 1713 (jméno nezapsáno, kolo 185), z 3. Anna * VI/1720 a Jiřík * III/1723 – jejich osud neznámý (kolo 184). "
+                   "**Oženil se 22. 11. 1750 v Prčici** jako „Joannes fil. leg. "
+                   "Jacobi Petrka“ s Alžbětou, dcerou Jana Dvořáka (sn. 78); v zápisech 1749–1758 se příjmení píše "
+                   "„Petrka“. Otec Jakub, hospodář v Přestavlkách, zemřel v dubnu 1752 ve věku 65 let (sn. 107). "
+                   "Děti v Přestavlkách: Dorota (27. 12. 1751, sn. 10), druhá Dorota (6. 1. 1755, sn. 17), Tomáš "
+                   "(29. 11. 1757, sn. 24), Marie Magdalena (10. 6. 1760, sn. 30; poddaní hraběnky Vratislavové), "
+                   "Anna (1763), Jakub (1765) a Martin (1768). U dětí 1751–1760 jsou vždy tíž kmotři: Marie Magdalena "
+                   "Charvátová, pekařka z Prčice, barvíř Jakub Just nebo jeho žena Kateřina a krejčí Václav Křepelka "
+                   "z Přestavlk. Křty 1749–1770 jsou prošlé celé a jiný Jakub, syn Jana a Alžběty, v nich není – "
+                   "Jakub (č. 128), kterému podle věku při sňatku a úmrtí vychází narození asi 1761–1762, se tedy "
+                   "v Prčici nekřtil, pokud není ten z roku 1765. V Přestavlkách žily ještě rodiny Matěje Peterky "
+                   "(podruh, syn Vojtěch † 1749; asi XI/1755 se oženil jako „honestus Mathias fil. leg. superstes "
+                   "def. Jacobi Peterka“ – bez „viduus“, takže buď šlo o dva Matěje, nebo farář vdovectví nezapsal – "
+                   "s Annou, dcerou Václava Šobíška (?), ševce – sn. 83; děti Dorota 1757, Jan 1760, Magdalena 1765, "
+                   "Vojtěch 1768) a Pavla Petrky s Marií Magdalenou (děti Adam 1749, Dorota 1752, Vít 1754 † 1754, "
+                   "Václav 1755, Alžběta 1758) – nejspíš Janovi bratři. Jan žil ještě v květnu 1769: 4. 5. 1769 zemřela "
+                   "náhle „in domo Joannis Peterka“ v Přestavlkách žebračka Anna, 22 let (sn. 131) – hospodář „Jan“ "
+                   "bez příjmení † 20. 4. 1764 v Přestavlkách (40 let, sn. 120) tedy není on. Zemřelí 1759–1770 dále: "
+                   "Martin Peterka, podruh, † 11. 12. 1761 v Prčici, 50 let, v domě švagra (sn. 114; vdova Kateřina "
+                   "† 29. 5. 1770 Přestavlky, 50, sn. 133) – snad další bratr; Kateřina Peterková, hospodyně, "
+                   "† 6. 2. 1766 Přestavlky, 70 let (sn. 123) – snad matka; Anna Petrková, hospodyně, † 21. 4. 1768 "
+                   "Přestavlky, 45 let, „in praedio Kejval (?)“ (sn. 130) – nejasné čí. Matěj je 1769 „casarius“ "
+                   "(chalupník); jeho děti Mariana († 1765), František († 1765) a Vojtěch († 1769), Pavlovi Adam "
+                   "a Václav († 1763). **Kolo 207 (Prčice 06, 13061):** **Jan zemřel 12. 3. 1772 v hladomoru** jako sedlák "
+                   "v Přestavlkách čp. 8 („Peterka Joannes rusticus“, 40 let – ve skutečnosti 44), týž den i manželka "
+                   "Alžběta (40); z domu zemřeli i Tomáš (17, 15. 2.), Anna (6 ?, 26. 2.) a Dorota (18, 22. 4.). Jakub "
+                   "(č. 128) přežil jako asi sedmiletý sirotek. V hladomoru zemřeli i Janovi bratři Matěj (30. 3., čp. 10, "
+                   "42 let) a snad Pavel (29. 2., čp. 14, 80 ? let) s manželkou Marií Magdalenou (10. 1.)."),
+    257: dict(n="Alžběta Dvořáková", y="", st="prob",
+              f=["dcera Jana Dvořáka, poddaná panství Mitrovice",
+                 "× 22. 11. 1750 Prčice, Jan Peterka z Přestavlk",
+                 "manželka Jana Peterky z Přestavlk (1750–1772)",
+                 "† 12. 3. 1772 Přestavlky čp. 8 (hladomor), 40 let, týž den jako manžel"],
+              r=["prcice_krest_jakub_peterka_1765", "prcice_krest_marie_magdalena_peterkova_1760",
+                 "prcice_snatek_jan_peterka_alzbeta_dvorakova_1750", "prcice_krest_dorota_peterkova_1751",
+                 "prcice_krest_dorota_peterkova_1755", "prcice_krest_tomas_peterka_1757", "prcice_umrti_jan_peterka_alzbeta_1772"],
+              note="Matka Jakuba Peterky (č. 128) podle pravděpodobného křtu 1765. Rodné příjmení je ze sňatku "
+                   "22. 11. 1750 v Prčici („Elisabetha fil. leg. Joannis Dworžak honesta puella“, sn. 78): oba "
+                   "snoubenci byli farníci prčičtí a poddaní Mitrovic; odkud Dvořákovi byli, zápis neuvádí. "
+                   "Roku 1754 je v Rohově svědkyní „Elisabetha Petrková“ a 1761 kmotrou „Elisabetha Peterková ex "
+                   "Přestawlk“ – nejspíš ona."),
+    512: dict(n="Jakub Peterka", y="asi 1687 – 1752", st="prob",
+              f=["* asi 1687 (při úmrtí 65 let), syn Jakuba Peterky st. z Přestavlk († 12. 5. 1704); v křtech Prčice 1688–1689 není (kolo 223) → narozen nejspíš před 1688; ani sourozenci v křtech III/1688 – IV/1705 (kola 224, 228, 229, 230, 231); v Přestavlkách tehdy jen Jiřík Peterka × Alžběta (děti 1688, 1693) – podle kola 234 nejspíš Jiřík Kramlíček (?), který si 2. 2. 1684 vzal Alžbětu, vdovu po † Václavu Peterkovi (kandidát na děda); v Prčice 01 (13056) křty X/1685 – IV/1688 Jakub není, ale je tam mezera 28. 6. – 15. 9. 1687; 22. 6. 1677 pohřben v Přestavlkách Matěj starý Peterka (kolo 235); **otec Jakub st. se oženil 15. 8. 1677 v Přestavlkách s Annou, dcerou Petra Lonky (?)** (kolo 237) – Anna je nejspíš Jakubova matka (neověřeno); v křtech IX/1677 – IV/1688 žádné dítě Jakuba st. a Anny, Jakubův křest snad v mezeře VII–IX/1687 (kola 238–241); strýcové (?) Vít Peterka, kovář (× 1679 Lidmila, dcera Anna 1684) a Jiřík Peterka (× Mariana, děti 1681, 1684)",
+                 "× 3. 8. 1707 Prčice, Kateřina, dcera Martina Duška (?) († asi 1708–1711?; děti nenalezeny)",
+                 "× nejpozději 1711 (ne v Prčici) Anna, selka, † 25. 7. 1716, 25 let; děti Marie * 31. 8. 1712, syn (jméno nezapsáno) * 7. 7. 1713, Anna * 1. 4. 1715 († 20. 1. 1717)",
+                 "× IX/1717 Prčice (jako vdovec), Mariana, dcera † Jakuba … z Dvorců (?), † 7. 4. 1723, 35 let; děti Václav * 23. 9. 1718 († 1719 jako „Jan“?), Anna * VI/1720, Jiřík * III/1723",
+                 "× asi 1723–1724, Kateřina (č. 513) – matka Jana (č. 256), Ludmily (* asi VIII/1733, † 17. 10. 1733) "
+                 "a Jakuba Daniela (* 20. 7. 1738, † 26. 8. 1738)",
+                 "další děti doložené sňatky: Martin (× 1743), Magdalena (× 1744 Jan Bořík), Mariana (svědkyně 1743)",
+                 "sestra Alžběta (× 4. 10. 1722 Prčice), bratr nejspíš Martin († 1724, × Eva, dcera Marie * 10. 7. 1710)",
+                 "hospodář (oeconomus) v Přestavlkách, fara Prčice, panství Mitrovice",
+                 "† 4/1752 Přestavlky (den asi 21.), 65 let, zaopatřen svátostmi"],
+              r=["prcice_umrti_jakub_peterka_1752", "prcice_snatek_jan_peterka_alzbeta_dvorakova_1750", "prcice_umrti_katerina_peterkova_1766", "prcice_umrti_martin_peterka_1761",
+                 "prcice_krest_jan_matous_petrka_1727", "prcice_umrti_jakub_petrka_1726", "prcice_krest_matous_petrka_1730",
+                 "prcice_umrti_martin_peterka_1724", "prcice_snatek_matej_petrak_1731", "prcice_krest_barbora_petrkova_1731",
+                 "prcice_snatek_jakub_peterka_katerina_1707", "prcice_snatek_jakub_peterka_mariana_1717", "prcice_umrti_jakub_peterka_st_1704", "prcice_krest_marie_peterkova_1712", "prcice_krest_syn_petrka_1713", "prcice_umrti_anna_peterkova_1716", "prcice_krest_anna_peterkova_1715", "prcice_umrti_anna_peterkova_1717", "prcice_krest_vaclav_peterka_1718", "prcice_umrti_jan_peterka_1719", "prcice_krest_anna_peterkova_1720", "prcice_krest_jirik_petrka_1723", "prcice_krest_katerina_petrkova_1716", "prcice_umrti_anna_peterkova_1721", "prcice_snatek_alzbeta_petrkova_1722", "prcice_umrti_mariana_petrkova_1723", "prcice_krest_marie_peterkova_1710",
+                 "prcice_krest_jakub_daniel_petrka_1738", "prcice_snatek_vaclav_karasek_dorota_1736",
+                 "prcice_snatek_jakub_sroyda_alzbeta_1740", "prcice_snatek_martin_peterka_katerina_1743",
+                 "prcice_snatek_magdalena_petrkova_1744", "prcice_snatek_vaclav_petrka_anna_1742", "prcice_snatek_pavel_peterka_1744",
+                 "prcice_umrti_ludmila_peterkova_1733", "prcice_umrti_jakub_daniel_peterka_1738", "prcice_umrti_anna_borikova_1744",
+                 "prcice_umrti_katerina_rosalie_petrkova_1745", "prcice_umrti_veronika_peterkova_1747", "prcice_umrti_magdalena_petrikova_1742",
+                 "prcice_krest_marie_magdalena_peterkova_1736", "prcice_krest_lucie_otilie_petrkova_1737", "prcice_krest_justina_petrkova_1744", "prcice_krest_katerina_petrkova_1744", "prcice_krest_katerina_rosalie_petrkova_1745", "prcice_krest_veronika_petrkova_1746", "prcice_krest_adam_eva_petrkovi_1747", "prcice_krest_marie_magdalena_petrkova_1748", "prcice_krest_jan_petrka_1748", "prcice_snatek_matej_peterka_anna_sobiskova_1755", "prcice_krest_jan_nepomuk_peterka_1760", "prcice_krest_frantisek_peterka_1762", "prcice_umrti_peterkove_1772"],
+              note="Otec Jana Peterky (č. 256) podle jeho sňatku 22. 11. 1750 („Joannes fil. leg. Jacobi Petrka“, "
+                   "Prčice N kn. 5, sn. 78) – pravděpodobný jako celá tato větev (č. 128 → 256). Zemřel v dubnu 1752 "
+                   "jako „Jacobus Petrka oeconomus“, 65 let (sn. 107), * tedy asi 1687 – nejstarší známý Peterka. "
+                   "Nejspíš i otec Matěje, který se asi XI/1755 ženil jako „syn zemřelého Jakuba Peterky“ (sn. 83), "
+                   "a snad i Pavla Petrky z Přestavlk. Manželka zatím neznámá; jeho sňatek a křty dětí jsou před "
+                   "rokem 1749 – v knihách fary Prčice před N kn. 5 (eBadatelna, starší svazky zatím neprošlé). "
+                   "Manželkou mohla být Kateřina Peterková, hospodyně v Přestavlkách, † 6. 2. 1766 ve věku 70 let "
+                   "(* asi 1696, sn. 123) – manžela zápis neuvádí. Synem snad i Martin Peterka (* asi 1711, † 1761 "
+                   "v Prčici, sn. 114). **Kniha 1724–1732 (Prčice N kn. 3, kolo 174):** manželka Kateřina je potvrzena "
+                   "křtem syna Jana Matouše 4. 9. 1727 (sn. 16, → č. 256, 513); syn Jakub (* asi 1724) zemřel 12. 7. 1726 "
+                   "(sn. 67); u syna Matouše 27. 8. 1730 (sn. 34, tíž kmotři) je matka zapsána „Mariana“ – Jakub se "
+                   "v Prčici 1724–1732 neženil a Kateřina tu nezemřela, takže spíš omyl (Mariana se jmenovala žena "
+                   "Pavla Petrky). Ve vsi žili i: Martin Peterka † 29. 11. 1724, 39 let (* asi 1685, sn. 64 – nejspíš "
+                   "bratr), Pavel Petrka s Marianou (dcera Barbora * 29. 11. 1731, sn. 41) a Matěj, „syn po neb. "
+                   "Matějovi Petrákovi z Přestavlk“, který se 30. 10. 1731 oženil s vdovou Kateřinou (sn. 60; syn "
+                   "Tomáš 1732, dcera Anna † 1732). **Kniha 1688–1723 (Prčice N kn. 2, kolo 178):** Jakub se poprvé "
+                   "oženil 3. 8. 1707 jako „poctivý mládenec Jakub Peterka“ s Kateřinou, dcerou Martina Dušeho (Duška?) "
+                   "(sn. 114), a podruhé v září 1717 jako „viduus Jacobus Peterka, filius defuncti Jacobi Peterka ex "
+                   "pago Přestawlk“ s pannou Marianou, dcerou zemřelého Jakuba … z Dvorců (?) (sn. 122). **Jeho otcem "
+                   "tedy byl Jakub Peterka st., zemřelý před zářím 1717** (ne Matěj Petrák – ten patří k jiné větvi). "
+                   "Martin Peterka († 1724, * asi 1685) byl nejspíš Jakubův bratr. **Zemřelí 1689–1723 a oddaní "
+                   "1719–1723 (Prčice N kn. 2, kolo 182):** otec **Jakub Petrka st. pohřben 12. 5. 1704** z Přestavlk "
+                   "(sn. 180, věk na ořezaném okraji „4…“); matkou snad **Anna Peterková, „senex rustica“, † 17. 10. "
+                   "1721, asi 68 let** (sn. 193); **sestra Alžběta**, „dcera po neb. Jakubovi Petrkovi z Přestavlk“, "
+                   "se vdala 4. 10. 1722 (sn. 171, ženich nečitelný). Jakubovy ženy a děti: 1) Kateřina (× 1707) – "
+                   "děti nenalezeny (Pavel † 5. 3. 1709, sn. 181, byl podle kola 185 syn Jakuba **Šišky**); její úmrtí "
+                   "nenalezeno (pohřby 1708 a 1710–1711 místy vybledlé); "
+                   "2) **Anna Peterková, selka, † 25. 7. 1716 ve 25 letech** (náhlé blouznění, sn. 187) – potvrzeno "
+                   "křtem **1. 4. 1715 dcery Anny „otce Jakuba Peterky, matky Anny“** (sn. 145, kolo 184) – "
+                   "dcera **Anna, 2 roky, † 20. 1. 1717** „progenita a Jacobo Peterka rustico Přestavlensi“ (sn. 188); "
+                   "sňatek s ní v Prčici 1707–1719 zapsán není (nejpozději 1711 – dcera **Marie * 31. 8. 1712**, sn. 136, a syn "
+                   "bez zapsaného jména * 7. 7. 1713, sn. 139, kolo 185); 3) Mariana (× IX/1717) – syn **Jan, 1 rok, † 2. 10. "
+                   "1719** (sn. 191); **Mariana † 7. 4. 1723, 35 let** („Marjána manželka Jakuba Petrky z Přestawlk“, "
+                   "sn. 171); 4) **Kateřina (č. 513)** – matka Jakuba (* asi 1724), Jana (1727) a Matouše (1730, kde "
+                   "je „Mariana“ omylem). Čtvrtý sňatek (IV/1723 – asi 1724) v Prčici zapsán není (kniha 2 končí "
+                   "1723, kniha 3 začíná IX/1724) – nejspíš v nevěstině faře. Jiný Peterka v Přestavlkách 1689–1703 "
+                   "nezemřel; rod tam tedy asi přišel až s Jakubem st. kolem 1700, nebo dřív nezanechal stopu. "
+                   "**Křty I/1714 – IV/1723 (sn. 140–169, kolo 184):** Anna * 1. 4. 1715 (matka Anna); s Marianou "
+                   "**Václav * 23. 9. 1718** (sn. 156 – roční dítě pohřbené 2. 10. 1719 jako „Jan“ je nejspíš on, křest "
+                   "Jana tu není), **Anna * VI/1720** (sn. 160) a **Jiřík * III/1723** (sn. 169) – Mariana zemřela 7. 4. "
+                   "1723 asi po tomto porodu; Anna 1720 a Jiřík v zemřelých do IV/1723 nejsou. Křty IV–VI/1722 v knize "
+                   "chybí (sn. 164). V Přestavlkách žil i **Matěj Petrka, chalupník, × Eva** – dcera Kateřina IX/1716 "
+                   "(sn. 151); nejspíš Matěj Petrák st., otec Matěje (× 1731), snad Jakubův bratr. "
+                   "**Křty XII/1707 – XII/1713 (sn. 91–95, 127–139, kolo 185):** s Kateřinou žádné dítě (III–VII/1708 "
+                   "v knize chybí, 1711 je vybledlý, sn. 131–132 zčásti opakují rok 1710) – zemřela asi 1708–1711, "
+                   "pokud nešlo o tutéž ženu pod dvojím jménem; s Annou **Marie * 31. 8. 1712** (sn. 136) a **syn "
+                   "* 7. 7. 1713**, jehož jméno písař nevyplnil (sn. 139) – mohl to být Martin, podruh, † 1761 „50 let“. "
+                   "Bratr **Martin Peterka × Eva** – dcera **Marie * 10. 7. 1710** (sn. 129); „Matěj Petrka × Eva“ 1716 "
+                   "je možná tentýž Martin. V Přestavlkách žil i **Jakub Šiška × Anna** (Pavel * 12. 1. 1709, † 5. 3. "
+                   "1709; dcera 11. 2. 1710; dítě 19. 3. 1712) – pozor na záměnu, „ſiſſky“ se snadno přečte jako "
+                   "„Petrky“. Nejisté: 19. 8. 1709 Bartoloměj „z otce Vojtěcha Petr…(?), z matky Kateřiny“ (sn. 94). "
+                   "**Prčice N kn. 4 (13059), křty XI/1732 – V/1741 a oddaní 1733 – VII/1739 (kolo 186):** s Kateřinou "
+                   "syn **Jakub Daniel * 20. 7. 1738** (sn. 27); jiné Jakubovo dítě v těch letech není. Asi v srpnu 1736 "
+                   "byl Jakub svědkem na svatbě Václava Karáska v Přestavlkách (sn. 58). Ve vsi dále Pavel Peterka × "
+                   "Marie Magdalena (dcera Marie Magdalena * 28. 8. 1736, sn. 18) a Matěj Petrka „na Dušovém“ × Kateřina "
+                   "(dcera Lucie Otilie * XII/1737, sn. 24) – „na Dušovém“ = grunt po Duškových, odkud byla Jakubova "
+                   "1. žena. Přestavlky patřily k panství Mitrovice (hrabě Josef Vratislav z Mitrovic); 1734 je v Prčici "
+                   "kmotrem hraběcí štolmistr „Joannes Peterka (?)“ (sn. 9–10) – čtení nejisté. "
+                   "**Oddaní Prčice O kn. 4 VIII/1739 – XI/1748 (sn. 61–71, kolo 196):** syn **Martin × 19. 11. 1743** "
+                   "Kateřina, dcera Jakuba Sladkého (sn. 67; svědkyně **Mariana, dcera Jakuba Peterky**) – nejspíš syn "
+                   "* 7. 7. 1713 bez jména, pozdější podruh † 1761; dcera **Magdalena** svědkyní 13. 11. 1740 (sn. 63) a "
+                   "**× 7. 7. 1744** vdovec Jan Bořík (?) vel Richter (sn. 68). Jakub byl 1743 naživu (bez křížku). "
+                   "V Přestavlkách žil i **Jan Petrka** – jeho syn **Václav × 15. 7. 1742** Anna Filipová z Rohova "
+                   "(sn. 64; svědek Martin Petrka) – snad Jakubův bratr. **Pavel Peterka** se 28. 1. 1744 ženil "
+                   "podruhé jako vdovec (sn. 67). "
+                   "**Zemřelí Prčice Z kn. 4, I/1733 – XI/1748 (sn. 72–89, kolo 197):** dcera **Ludmila † 17. 10. 1733** "
+                   "v 7 týdnech (sn. 73; křest nenalezen) a syn **Jakub Daniel † 26. 8. 1738** ve 4 týdnech (sn. 78). "
+                   "Magdalenin muž Jan Bořík ovdověl v V/1744 (Anna, 28 let, sn. 85); šafář Jan Bořík † V/1742 (sn. 83) "
+                   "byl nejspíš jeho otec. Martinova dcera **Kateřina Rosalie † koncem VIII/1745** jako novorozeně (sn. 86) a Pavlova dcera "
+                   "**Veronika † 17. 8. 1747** (1 r. 3 m., otec „inquilinus“ = podruh, sn. 88). Asi III/1742 zemřela "
+                   "**Magdalena Petriková, 57 let** (* asi 1685, sn. 82) – čí žena, neuvedeno (Jana Petrky?). "
+                   "**Křty Prčice N kn. 4, VI/1741 – XI/1748 (sn. 37–51, 90–99, kolo 198):** Martinovy dcery "
+                   "**Justina * 14. 5. 1744** (sn. 46), **Kateřina Rosalie * 19. 8. 1745** (sn. 51, † za několik dní) a "
+                   "**Marie Magdalena * 21. 1. 1748** (sn. 96) – kmotři mlynáři Kašičkovi z Nahlíku (?) a ovčačka Ludmila "
+                   "Richterová. Pavlovy děti z 2. manželství (matka „Mariana“, 1746 a 1749–1758 „Marie Magdalena“): **Kateřina * 14. 11. "
+                   "1744** (sn. 49), **Veronika * 26. 5. 1746** (sn. 92, † 1747) a **Jan * 13. 5. (?) 1748** (sn. 97). "
+                   "Václav, syn Jana Petrky, žil v Rohově – dvojčata **Adam a Eva * 23. 3. 1747** (sn. 94). Jakubovy vlastní "
+                   "děti po 1738 ani děti Magdaleny a Jana Boříka 1744–1748 nenalezeny (Jan Bořík × Anna měl ještě "
+                   "Františka Josefa * 2. 5. 1744, sn. 46; Jan Bořík × Mariana – Matěj 1746 Přestavlky, Mariana 1748, "
+                   "asi sládek – je spíš jiný). V Prčici-městě žil ponocný Martin Petrák × Johana (Matěj 30. 12. 1744, "
+                   "Marie Magdalena 1747) – jiná rodina, stejně jako notář Martin Petrák (Dorota 1743). **Kolo 205:** 18. 11. 1755 se v Prčici oženil **Matěj (Mathias ?), "
+                   "pozůstalý syn † Jakuba Peterky**, s Annou, dcerou ševce Václava Sobíška (?); oba mitroviční poddaní, "
+                   "na okraji Přestavlky (13060 sn. 83) – nejspíš Jakubův syn Matouš * 1730 (Mathias/Matthaeus se "
+                   "zaměňují). **Kolo 206:** nové děti synů: **Jan Nepomuk * 15. 5. 1760 v Rohově**, syn "
+                   "Martina Peterky, pastýře (?), a Kateřiny (13060 sn. 30 – Martin tedy žil před smrtí 1761 v Rohově), a **František "
+                   "* 14. 8. 1762** Přestavlky, syn Matěje a Anny (sn. 39). Alžběta Peterková (žena Jana, č. 256) byla 21. 10. 1761 "
+                   "kmotrou v Rohově (sn. 36). **Kolo 207:** v hladomoru 1772 zemřeli synové **Jan (12. 3., čp. 8, i se ženou)** "
+                   "a **Matěj, chalupník, 30. 3., čp. 10, 42 let** (→ * asi 1730, tedy opravdu Matouš * 27. 8. 1730), "
+                   "jeho dcera Veronika (6. 5., 1 rok) a Pavel Peterka, chalupník, čp. 14, 80 (?) let (29. 2.) s ženou "
+                   "Marií Magdalenou (10. 1., 40 let) – Pavel spíš Jakubův bratr než syn."),
+    513: dict(n="Kateřina", y="", st="prob",
+              f=["čtvrtá manželka Jakuba Petrky z Přestavlk (č. 512), sňatek asi 1723–1724 (ne v Prčici)",
+                 "matka Jakuba (* asi 1724, † 1726), Jana Matouše (* 1727, č. 256), Matouše (* 1730), nejspíš Ludmily "
+                 "(* asi VIII/1733, † 17. 10. 1733) a Jakuba Daniela (* 20. 7. 1738, † 26. 8. 1738)",
+                 "nejspíš † 6. 2. 1766 Přestavlky jako Kateřina Peterková, hospodyně, 70 let (* asi 1696)"],
+              r=["prcice_krest_jan_matous_petrka_1727", "prcice_umrti_katerina_peterkova_1766",
+                 "prcice_snatek_jakub_peterka_mariana_1717", "prcice_umrti_mariana_petrkova_1723",
+                 "prcice_krest_jakub_daniel_petrka_1738", "prcice_umrti_jakub_daniel_peterka_1738",
+                 "prcice_umrti_ludmila_peterkova_1733"],
+              note="Matka Jana Peterky (č. 256) podle jeho pravděpodobného křtu 4. 9. 1727 v Prčici („z otce Jakuba "
+                   "Petrky, Kateřiny manželky jeho“, Prčice N kn. 3, sn. 16); rodné příjmení zápis neuvádí. Nejspíš "
+                   "táž Kateřina Peterková, hospodyně ve vlastní chalupě v Přestavlkách, † 6. 2. 1766 ve věku 70 let "
+                   "(sn. 123 v N kn. 5) – manžela ten zápis neuvádí. **Rozhodnuto v kole 182:** Jakubova předchozí "
+                   "žena Mariana (× IX/1717) zemřela 7. 4. 1723 ve 35 letech („Marjána manželka Jakuba Petrky "
+                   "z Přestawlk“, Prčice N kn. 2, sn. 171), takže „Kateřina“ u Janova křtu 1727 je správně a "
+                   "„Mariana“ u Matouše 1730 je omyl. Kateřina byla Jakubova čtvrtá žena (1. Kateřina × 1707, "
+                   "2. nejspíš Anna † 1716, 3. Mariana † 1723). Sňatek s ní (IV/1723 – asi 1724) v Prčici není – "
+                   "kniha 2 končí 1723 bez něj a kniha 3 začíná IX/1724; byl nejspíš v nevěstině faře, odkud zjistit "
+                   "i rodné příjmení. První Jakubova žena Kateřina (× 1707, dcera Martina Duška?) to není – "
+                   "zemřela asi 1708–1711 (kolo 185). **Kolo 186:** v křtech Prčice N kn. 4 (XI/1732 – V/1741) má "
+                   "s Jakubem jen syna Jakuba Daniela * 20. 7. 1738 (sn. 27) – bylo jí asi 42 let. **Kolo 197:** "
+                   "Jakub Daniel zemřel 26. 8. 1738 (sn. 78); 17. 10. 1733 pohřbena Jakubova dcera Ludmila, 7 týdnů "
+                   "(sn. 73) – její křest v knize není, matkou byla nejspíš Kateřina. **Kolo 204:** ani ve faře Sedlec "
+                   "(Sedlec-BN 04, oddaní II/1723 – I/1725) sňatek není."),
+    514: dict(n="Jan Dvořák", y="", st="prob",
+              f=["otec Alžběty, provdané 1750 za Jana Peterku z Přestavlk"],
+              r=["prcice_snatek_jan_peterka_alzbeta_dvorakova_1750"],
+              note="Otec Alžběty Dvořákové (č. 257) podle jejího sňatku 22. 11. 1750 v Prčici (sn. 78). Bydliště "
+                   "ani zaměstnání zápis neuvádí, jen že nevěsta byla farnice prčická a poddaná Mitrovic. "
+                   "V Mrákoticích zemřel 15. 9. 1750 podruh Jakub Dvořák (53 let) – snad příbuzný. Kandidát z knihy "
+                   "1724–1732 (Prčice N kn. 3): Jan Dvořák, soused prčický, se 27. 1. 1728 oženil s Johanou, dcerou "
+                   "Jana Burýška (?) z Prčice (sn. 55–56); děti Václav (VIII/1729, sn. 28) a Kateřina (27. 9. 1732, "
+                   "sn. 46) – Alžběta mezi nimi není, takže by byla z let po 1732 (Prčice 04). Byli ale poddaní statku "
+                   "Prčického, kdežto Alžběta 1750 Mitrovic. Ještě dřív měl v Prčici děti „Jan Dvořák“ (syn Jakub "
+                   "† 13. 12. 1724, sn. 64); 4. 4. 1730 zemřel Václav Dvořák, bývalý šafář (?) prčický, asi 75 let (sn. 72)."),
+    258: dict(n="František Pobišek (?)", y="", st="prob",
+              f=["ze vsi Rohov, poddaný panství Mitrovice (1763)", "manželka Marie Anna (Mariana)",
+                 "děti v Rohově: Magdalena (* 13. 8. 1763), Josef (* 1767)"],
+              r=["prcice_krest_magdalena_pobiskova_1763", "prcice_krest_jakub_sobisek_1771"],
+              note="Otec Magdaleny Pobiškové (č. 129), pokud je její křest 14. 8. 1763 (Prčice N kn. 5, sn. 43) ten "
+                   "správný – proto jen pravděpodobný. Příjmení se v obou zápisech (1763, 1767) dá číst Pobišek i Sobíšek. "
+                   "Sňatek s Marií Annou v Prčici IX/1758 – II/1763 není (kolo 203). V Prčici svědčili **Petr Sobíšek z městečka "
+                   "Sedlce** (29. 6. 1760) a **František Wonišek (?) ze Sedlce** (25. 5. 1762) – rodina snad ze Sedlce, kde byla "
+                   "Magdalena 1763 pokřtěna. **Kolo 204:** v Sedlci (Sedlec-BN 04) oddaní X/1755 – I/1763 sňatek také není; Petr "
+                   "Sobíšek byl sedlecký kostelník (aedituus), proto svědčil – stopa Sobíškové slábne. Sedlecká kniha "
+                   "Magdalenin křest neobsahuje (Rohov patřil k Prčici). **Kolo 205:** ani v Prčici XI/1751 – VI/1758 sňatek není; "
+                   "18. 11. 1755 se tam ale vdala Anna, dcera ševce Václava Sobíška (?), mitrovického poddaného, za Matěje "
+                   "Peterku z Přestavlk – Sobíškové tedy žili i v okolí Přestavlk a Rohova, což čtení Sobíšek podporuje. **Kolo 206:** v Rohově II/1760 – VII/1763 "
+                   "Pobiškovi děti nemají (Magdalena nejspíš první); jediný nejasný zápis 18. 5. 1762 (křest v Sedlci, jména přepsaná, "
+                   "matka snad Mariana, 13060 sn. 38). V Prčici byla Kateřina Sobíčková ženou kostelníka a žil tam Matěj Sobíšek "
+                   "× Anna (dcera Anna 1762, sn. 37) – Sobíškové jako rodina kostelníků (Prčice, Sedlec). **Kola 207–208:** v Rohově 1771 – IX/1779 "
+                   "nezemřel ani on, ani Marie Anna (Prčice 06, 13061). **Sobíškové byli ševci v Přestavlkách:** Jiří Sobíšek, švec, "
+                   "čp. 11 (žena Veronika † 6. 6. 1772, 50 let; dcera Marie Magdalena † 4. 8. 1779, sn. 86), a Václav, švec (dcera Anna "
+                   "× 1755 Matěj Peterka) – František mohl být jejich příbuzný, což by vysvětlilo i sňatek Magdaleny do Přestavlk. **26. 4. 1771 Rohov čp. 2: křest Jakuba, syna "
+                   "„Sobíšek Franciscus Sartor (?)“ a Magdaleny** (13061 sn. 4) – v Rohově tedy žil František **Sobíšek**; příjmení "
+                   "„Pobišek“ je nejspíš špatné čtení. Matka Magdalena místo Marie Anny – druhá žena, nebo omyl."
+                   " Kolo 215: druhý sňatek Františka v Prčici (VIII/1767 – XI/1770) ani v Sedlci (VII/1767 – X/1770) není a Mariana v Prčici "
+                   "nezemřela (IV/1767 – X/1784) → „Magdalena“ 1771 je nejspíš omyl písaře. Jiné dítě v Rohově I/1771 – V/1784 nemají ani tam "
+                   "nezemřeli – rodina se nejspíš po 1771 odstěhovala (Magdalena se 1792 vdávala z Rohova – snad sloužila)."),
+    259: dict(n="Marie Anna", y="", st="prob",
+              f=["manželka Františka Pobiška (?) z Rohova (1763, 1767)"],
+              r=["prcice_krest_magdalena_pobiskova_1763"],
+              note="Matka Magdaleny Pobiškové (č. 129) podle pravděpodobného křtu 1763; rodné příjmení zápis neuvádí."),
+    262: dict(n="Tomáš Nevařil", y="", st="doc",
+              f=["sedlák v Durdicích čp. 5 u Heřmaniček (fara Arnoštovice; 1764 a 1771 panství Smilkov, 1776 Prčice)",
+                 "× před 1754, Anna (č. 263, † 1797)",
+                 "děti v Arnoštovicích: Dorota (č. 131, * 1/1755), Jan (* 16. 5. 1757, † 1758), Matěj (* 11. 2. 1759, † 1759 ?), Václav (* 17. 8. 1760), Kateřina (* 24. 11. 1761, † 1764), František (?) (* 25. 5. 1764), Magdalena (1766), Anna (* 28. 6. 1769), Kateřina (* 22. 10. 1771)",
+                 "postavení: sedlák"],
+              r=["arnostovice_snatek_jakub_wistrkovsky_dorota_nevarilova_1776", "prcice_krest_frantisek_janouch_1801", "prcice_krest_dorota_wistrkovska_1794", "arnostovice_umrti_petr_nevaril_1756", "arnostovice_umrti_katerina_nevarilova_1764", "arnostovice_umrti_anna_nevarilova_1797", "arnostovice_krest_frantisek_nevaril_1764", "arnostovice_krest_katerina_nevarilova_1771", "arnostovice_krest_matej_nevaril_1759", "arnostovice_krest_vaclav_nevaril_1760", "arnostovice_krest_katerina_nevarilova_1761", "arnostovice_krest_jan_nevaril_1757", "arnostovice_krest_dorota_nevarilova_1755"],
+              note="Otec Doroty Nevařilové (č. 131) podle jejího sňatku 16. 7. 1776 (Arnoštovice O kn. 10, sn. 8): "
+                   "„Dorothea filia Nevařil Thomae rustici ex Durditz“, oba snoubenci poddaní panství Prčice, Durdice "
+                   "čp. 5. Křest vnuka Františka Janoucha 8. 4. 1801 ale píše „Dorothea, dcera "
+                   "Jana Newařila, sedláka z …“) – Jan byl snad Tomášův syn a nástupce na gruntu, nebo farář jméno "
+                   "spletl. Křest vnučky Doroty 1794 má u matky „z Dürdig“, v prčické matrice 1763 „Durdiz“ – vše jsou "
+                   "Durdice (dnes část Heřmaniček, okr. Benešov). Roku 1809 šel v Mrákoticích čp. 8 za kmotra "
+                   "František Nevařil (?), sedlák z Di…/Du… – snad z Durdic, Dorotin bratr nebo synovec. V Durdicích "
+                   "zemřel 30. 12. 1756 hospodář Petr Nevařil, 63 let (* asi 1693), a 24. 7. 1764 jeho vdova Kateřina, "
+                   "60 let (* asi 1704) – pravděpodobně Tomášovi rodiče, přímý doklad ale chybí. V křestní knize "
+                   "Arnoštovic 1719 – I/1745 (N kn. 3, id 3728, prošlá celá) Tomášův křest není a v Durdicích tam "
+                   "nekřtí žádný Nevařil; rodina se objevuje až jako kmotři – 22. 4. 1737 „Kateřina Nawařilka "
+                   "z Durdic“ (sn. 164) a 5. 7. 1740 „Petr Newařil z Durdic“ (sn. 186). Do Durdic tedy přišli "
+                   "nejpozději 1737 a Tomáš se narodil jinde. Rejstřík zemřelých "
+                   "Durdic 1753–1784 má i děti Nevařilovy Jana († 1758, 1 rok), Martina († 1759, 1 rok) a Kateřinu "
+                   "(† 1764, 2 roky) – jsou to Tomášovi synové Jan (* 16. 5. 1757) a Matěj (* 11. 2. 1759; v rejstříku "
+                   "čteno „Martin“) a dcera Kateřina (* 24. 11. 1761). Sám Tomáš do V/1784 v Arnoštovicích nezemřel a nezemřel "
+                   "v Durdicích ani 1784–1833 (Z kn. 16, pag. 29–31 prošlé). Manželka **Anna** (č. 263) je doložena "
+                   "křty dětí v N kn. 4 (1745–1762): Dorota 13. 1. 1755 (sn. 80), Jan 1757 (sn. 93), Matěj 1759 "
+                   "(sn. 98), Václav 17. 8. 1760 (sn. 103) a Kateřina 1761 (sn. 111) – kmotry byli Spalenkovi "
+                   "z Durdic; od 1760 se uvádí vrchnost hrabě Jan Jindřich z Bissingenu. Sňatek byl tedy před dubnem "
+                   "1754, v oddací knize Arnoštovic (O kn. 9, XI/1749 – XI/1758) ale není – snad ve farnosti nevěsty. "
+                   "Další křty v N kn. 5 (rejstřík sn. 118): syn František (?) 25. 5. 1764, Magdalena "
+                   "1766, Anna 28. 6. 1769 a Kateřina 22. 10. 1771 („Thomas Nevařil rusticus ex Durditz, Anna uxor "
+                   "nata Bastiana (?)“, čp. 5, poddaní panství Smilkov). Anna zemřela 27. 3. 1797 v čp. 5 jako selka, "
+                   "62 let. Grunt pak držel další sedlák Nevařil, otec malých dětí † 1789–1806 (1799 snad „Pavel“) "
+                   "– asi Tomášův syn. Tomáš mohl dožít jinde (na výměnku u dětí), nebo je „Jan“ z křtu 1801 opravdu "
+                   "jiný člověk."),
+    263: dict(n="Anna Baštová (?)", y="asi 1735 – 1797", st="doc",
+              f=["* asi 1735",
+                 "× před 1754, Tomáš Nevařil, sedlák v Durdicích čp. 5 (fara Arnoštovice, panství Smilkov)",
+                 "děti v Arnoštovicích: Dorota (č. 131, * 1/1755), Jan (1757, † 1758), Matěj (1759), Václav (1760), Kateřina (1761, † 1764), František (?) (* 25. 5. 1764), Magdalena (1766), Anna (28. 6. 1769), Kateřina (22. 10. 1771)",
+                 "† 27. 3. 1797 Durdice čp. 5, selka, 62 let, příčina: souchotiny"],
+              r=["arnostovice_krest_frantisek_nevaril_1764", "arnostovice_krest_katerina_nevarilova_1771", "arnostovice_umrti_anna_nevarilova_1797", "arnostovice_krest_matej_nevaril_1759", "arnostovice_krest_vaclav_nevaril_1760", "arnostovice_krest_katerina_nevarilova_1761", "arnostovice_krest_jan_nevaril_1757", "arnostovice_krest_dorota_nevarilova_1755"],
+              note="Manželka Tomáše Nevařila (č. 262): křest syna 25. 5. 1764 píše „Thomae Newařil et uxoris ejus "
+                   "Annae, parentum ex Pago Durditz“, křest dcery Kateřiny 22. 10. 1771 „Anna uxor nata Bas-tiana (?)“ "
+                   "– latinská podoba rodného příjmení, snad Baštová (čtení nejisté). Zemřela 27. 3. 1797 v Durdicích "
+                   "čp. 5 jako selka, 62 let (Arnoštovice Z kn. 16). **Je matkou Doroty** (č. 131) – Dorotin křest "
+                   "13. 1. 1755 (Arnoštovice N kn. 4, sn. 80) uvádí „otec Tomáš Newařil, m[atka] Anna, podd[aní] "
+                   "smilkovští“; Anně bylo asi 20 let. Další děti v N kn. 4: Jan 16. 5. 1757 († 1758), Matěj "
+                   "11. 2. 1759, Václav 17. 8. 1760 a Kateřina 24. 11. 1761 († 1764). Sňatek proto před dubnem 1754; "
+                   "v oddací knize Arnoštovic (O kn. 9) za XI/1749 – XI/1758 není – nejspíš se brali ve farnosti "
+                   "nevěsty. Rodné příjmení „Bastiana (?)“ zatím jen z jednoho zápisu (1771). Možná stopa: "
+                   "v Durdicích byla 1737–1744 opakovaně kmotrou (u Hrubých, 1740 spolu s Petrem Nevařilem) "
+                   "„Anna Bartová / Bartička z Heřmanic“ (N kn. 3, id 3728, sn. 164, 186, 199, 215). Zápis 1771 ale "
+                   "na konci řádku má zřetelně dlouhé „ſ“ („Baſ-tiana“), čtení „Bartiana“ je proto málo "
+                   "pravděpodobné – Bartovi z Heřmanic zůstávají jen slabou stopou."),
     510: dict(n="Jan Antoní", y="", st="doc",
               f=["mlynář v Blatné (1827)"],
               r=["blatna_krest_marie_simsova_1827"],
@@ -2651,6 +3237,12 @@ SIDE = [
            "Budějovicích (církev československá) oženil s Kateřinou Kantorovou z Borku a v roce 1924 bydlel "
            "v Nemanicích čp. 50; sestře Anně šel za svědka na svatbu.",
          r=["budejovice_snatek_jan_viktora_katerina_kantorova_1922", "budejovice_snatek_josef_peterka_anna_viktorova_1924"]),
+    dict(k=21, n="Josef Kadlec (1878–1879)",
+         t="Starší bratr Marie – narozen 22. 3. 1878 v Dívčicích čp. 10 u matčiných rodičů, necelý měsíc po svatbě rodičů, "
+           "pokřtěn druhý den v Nákří; kmotři Šimon (?) Dvořák (?), zedník z Malého Záblatí, a jeho žena Marie. Zemřel "
+           "19. 8. 1879 ve Zbudově čp. 29 ve věku asi půldruhého roku na psotník (křeče malých dětí), čtyři měsíce před "
+           "Mariiným narozením.",
+         r=["nakri_krest_josef_kadlec_1878", "nakri_umrti_josef_kadlec_1879"]),
     dict(k=21, n="Jakub Kadlec (* 1881)",
          t="Mladší bratr Marie – narozen a pokřtěn 1. 6. 1881 ve Zbudově čp. 29, syn obecního sluhy Jakuba Kadlece "
            "a Marie Souchové. Další osud zatím neznáme.",
@@ -3027,9 +3619,10 @@ SIDE = [
            "…mana, domkáře ze Svučic, a Barbory roz. Řížkové (?) z Malkova) a Martin * podzim 1830 (fol. 120, "
            "snímek 124). Zemřel 19. 1. 1856 jako „bývalý domkář ze Svučic č. 38“, 56 let, na dušnost (Pohoří Z kn. 13, "
            "pag. 154, snímek 79 vpravo) – čtyři měsíce před bratrem Josefem.", r=[]),
-    dict(k=20, n="Vojtěch Bouda (* 1876)",
-         t="Starší bratr Josefa Boudy – podle rejstříku fary Křtěnov narozen 10. 4. 1876 v Kníně čp. 23, otec "
-           "Tomáš Bouda (zápis zatím nečten).", r=[]),
+    dict(k=20, n="Vojtěch Bouda (1876)",
+         t="Starší bratr Josefa Boudy – narozen 15. 4. 1876 v Kníně čp. 23, pokřtěn 16. 4. (v rejstříku fary "
+           "Křtěnov chybně 10. 4.); kmotry byli Vojtěch Řezanka, rolník z Kočína, a jeho žena Kateřina. Zemřel "
+           "12. 6. 1876, necelé dva měsíce starý.", r=["krtenov_krest_vojtech_bouda_1876"]),
     dict(k=40, n="Kateřina Boudová (* 1831)",
          t="Starší sestra Tomáše Boudy – narozena a pokřtěna 10. 10. 1831 v Kníně čp. 24 jako dcera Václava Boudy "
            "a Rozálie rozené Žemličkové; nejstarší známé dítě rodičů. Kmotři stejní jako u Tomáše 1838.",
@@ -3042,6 +3635,51 @@ SIDE = [
          t="Starší sestra Rozálie Žemličkové – narozena a pokřtěna 14. 6. 1800 v Netěchovicích čp. 20, dcera "
            "Františka Žemličky, chalupníka, a Kateřiny, dcery † Václava Hajného z Nuzic.",
          r=["tyn_krest_barbora_zemlickova_1800"]),
+    dict(k=162, n="Kateřina Vrchotická (?)",
+         t="Nejspíš první manželka Františka Žemličky – dcera † Tomáše Vrchotického (?), sedláka z Doubravy; oddáni "
+           "29. 1. 1774 ve faře Chrášťany. 25. 4. 1793 se Františkovi a Kateřině „Vrbštické“ (?) ve Velké Doubravě "
+           "narodila dcera Alžběta. Zemřela nejspíš 1793–1795 (úmrtí nehledáno). Rozáliina matka to není – tou byla "
+           "Františkova druhá žena Kateřina Hajná.",
+         r=["chrastany_snatek_frantisek_zemlicka_katerina_vrchoticka_1774"]),
+    dict(k=162, n="Bartoloměj Žemlička",
+         t="Nejspíš bratr Františka Žemličky – také syn † Václava Žemličky z Doubravy. 22. 10. 1782 se ve faře "
+           "Chrášťany oženil s Veronikou, dcerou † Jana Pro…hatky (?) z Milkovic (?), oba poddaní panství Koloděje "
+           "(O kn. 12, DigiArchiv 4136 sn. 24, pag. 45). Děti se mu narodily ve Velké Doubravě (1788–1794).",
+         r=[]),
+    dict(k=41, n="Vojtěch Marhoun (* 1852)",
+         t="Mladší bratr Kateřiny Marhounové – narozen 20. 4. 1852 v Kočíně čp. 20, kmotrem byl Matěj Marhoun, "
+           "domkář (?) z Kočína (N Bílá Hůrka kn. 5, sn. 197).",
+         r=["bila_hurka_krest_vojtech_marhoun_1852"]),
+    dict(k=82, n="Josef Marhoun",
+         t="Bratr Jana Marhouna – při křtu dcery M. Anny 15. 2. 1852 v Kočíně čp. 25 zapsán jako syn † Matouše "
+           "Marhouna a Kateřiny Hrádkové (?), nádeník (?); manželka M. Anna, dcera Ignáce (?) Kujaly (?), podruha "
+           "z Malešic. Později obecní sluha ve Velici (fara Nákří): 6. 4. 1863 mu v Dívčicích čp. 16 zemřel syn Josef "
+           "(podle rejstříku) a 2. 3. 1899 zemřela ve Velici čp. 10 jeho žena „Maria, rozená Cypal (?) z Malešic č. 6, "
+           "manželka Josefa Marhouna, obecního sluhy na výminku ve Velici č. 10“ (Z Nákří kn. 9, sn. 126) – rodné "
+           "příjmení zřejmě totéž jako „Kujala (?)“ z roku 1852, čtení obou nejisté. Josef tehdy ještě žil.",
+         r=["bila_hurka_krest_marie_anna_marhounova_1852"]),
+    dict(k=42, n="František Kadlec (1842–1847)",
+         t="Mladší bratr Jakuba Kadlece – narozen 20. 11. 1842 v Malešicích čp. 17, kde otec Matouš sloužil jako obecní "
+           "sluha; kmotři Jiří … (?), sedlák z Malešic, a Eva … (?) (N Bílá Hůrka kn. 4, sn. 282). Zemřel 3. 5. 1847 ve "
+           "čtyřech letech a byl pohřben na Bílé Hůrce (Z kn. 9, sn. 230); otec je tam zapsán jako „Matouš Kalin (?)“, obecní sluha.",
+         r=["bila_hurka_krest_frantisek_kadlec_1842", "bila_hurka_umrti_frantisek_kadlec_1847"]),
+    dict(k=42, n="Marie Anna Kalinová (Kadlecová) (1831)",
+         t="Starší sestra Jakuba Kadlece, nejstarší známé dítě Matouše a Marie Anny – narozena 5. 5. 1831 v Malešicích "
+           "čp. 17 a pokřtěna druhý den; zapsána jako „M. Anna Kalinowá“ (N Bílá Hůrka kn. 4, sn. 274). Kmotři Jiří … (?), "
+           "sedlák z Malešic, a Eva … (?).",
+         r=["bila_hurka_krest_marie_anna_kalinova_1831"]),
+    dict(k=42, n="Matěj Kadlec (1836–1914)",
+         t="Starší bratr Jakuba Kadlece – narozen a pokřtěn 10. 2. 1836 v Malešicích čp. 17 (N Bílá Hůrka kn. 4, sn. 279); "
+           "u jména je pozdější poznámka „† 1914. 29/11.“, zemřel tedy nejspíš 29. 11. 1914 (místo neuvedeno).",
+         r=["bila_hurka_krest_matej_kadlec_1836"]),
+    dict(k=42, n="Bartoloměj Kadlec (1826)",
+         t="Nejstarší známý sourozenec Jakuba Kadlece – zemřel 30. 5. 1826 v Malešicích čp. 16, asi měsíc starý, zapsán jako "
+           "„Bartolomaj, Syn Matauše Kalün (?), Pastýře“ (Z Bílá Hůrka kn. 9, sn. 225). Křest v Malešicích 1826 není.",
+         r=["bila_hurka_umrti_bartolomej_kadlec_1826"]),
+    dict(k=42, n="Jiří Kadlec (1827)",
+         t="Starší bratr Jakuba Kadlece – narozen a pokřtěn 26. 7. 1827 v Malešicích čp. 17, otec Matouš už obecní sluha; "
+           "kmotr Jiří … (?), sedlák z Malešic, porodní bába Anna Ouhledová (snad babička) (N Bílá Hůrka kn. 4, sn. 271).",
+         r=["bila_hurka_krest_jiri_kadlec_1827"]),
     dict(k=40, n="Jakub Bouda (1837)",
          t="Starší bratr Tomáše Boudy – podle rejstříku fary Křtěnov narozen 17. 7. 1837 v Kníně čp. 24, otec "
            "Václav Bouda (křest zatím nečten). Zemřel už 2. 8. 1837 na psotník (křeče kojenců), asi dva týdny starý.",
@@ -3401,12 +4039,30 @@ SIDE = [
     dict(k=13, n="Josef Matěj Krákora (* 1885)",
          t="Nejspíš starší bratr prababičky Anny Krákorové – podle rejstříku fary Mirovice narozen 19. 2. 1885 "
            "v Dolních Nerestcích čp. 24 (zápis křtu zatím nečten).", r=[]),
+    dict(k=65, n="Jan Nepomuk Janouch (* 1797)", t="Bratr Františky. Narozen 16. 5. 1797 v Mrákoticích čp. 8.",
+         r=["prcice_krest_jan_nepomuk_janouch_1797"]),
+    dict(k=65, n="František Janouch (* 1801)", t="Bratr Františky. Narozen 8. 4. 1801 v Mrákoticích čp. 8.",
+         r=["prcice_krest_frantisek_janouch_1801"]),
+    dict(k=65, n="Marie Wistrkovská", sourozenec="matka", t="Nevlastní sestra Františky – dcera Doroty a jejího "
+         "prvního muže Jakuba Wistrkovského. Roku 1809 už vdaná za Josefa K… (?), sedláka v Mrákoticích čp. 8.", r=[]),
+    dict(k=65, n="Jan Wistrkovský (1792–1794)", sourozenec="matka", t="Nevlastní bratr Františky; narozen 6. 1792 "
+         "v Mrákoticích čp. 8, zemřel 22. 12. 1794 ve 2½ letech.", r=["prcice_umrti_jakub_wistrkovsky_1795"]),
+    dict(k=65, n="Dorota Wistrkovská (* 1794)", sourozenec="matka", t="Nevlastní sestra Františky; narozena "
+         "26. 12. 1794 v Mrákoticích čp. 8, týden před smrtí otce Jakuba.", r=["prcice_krest_dorota_wistrkovska_1794"]),
+    dict(k=131, n="Jakub Wistrkovský († 1795)", sourozenec="ne", t="První manžel Doroty, sedlák v Mrákoticích čp. 8; "
+         "zemřel 3. 1. 1795 ve 42 letech.", r=["prcice_umrti_jakub_wistrkovsky_1795"]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte
 # „Vyřešeno: …“ (na webu se skryje), „Hypotéza: …“ nebo „Otevřené: …“. Jde na web – nic citlivého.
 # ("Kdy se narodil Jan Novák?", "Otevřené: rodina říká 1850, v Holicích 1848–1852 nenalezen.")
 ISSUES = [
+    ("Jmenovali se Kadlecovi z Malešic také Kalinovi?",
+     "Hypotéza: dědeček Šimon (č. 168) je ve všech čtyřech křtech vnoučat 1831–1842 zapsán jako „Šimon Kalin“, "
+     "jeho syn Matouš (č. 84) jako „Kadlec“, ale při úmrtí syna Františka 1847 jako „Kalin (?)“ a dcera 1831 jako "
+     "„Kalinová“. Rodina obecních sluhů zřejmě užívala dvě jména – Kalina (snad rodné) a Kadlec. Při sňatku 1824 "
+     "je Matouš zapsán jen křestním jménem jako „syn Šimona Kal… (?)“ a 1826 jako „Matauš Kalün (?), pastýř“. "
+     "Rozhodl by Matoušův křest (asi 1802–1803, mimo farnost Bílá Hůrka – ves „…šlav“ zatím neurčena)."),
     ("Kdo byli rodiče Jana Peška z Malé Chyšky (č. 66)?",
      "Vyřešeno: Václav Pešek, šafář kvašťovského panského dvora (č. 132), a Dorota Kolumbová (?) (č. 133) – "
      "jmenuje je křest Barbory 1832 i sňatek Janova bratra Martina 14. 2. 1831 (Chyšky O kn. 14, str. 10 = sn. 9). "
@@ -3638,6 +4294,19 @@ ISSUES = [
      "Kuděj z čp. 9 × 1834, kmotra Magdalena Kudějová 1805; kmotr 1799 „Josef Pudig“ bude Kudieg). Sňatek Vojtěcha "
      "s Annou (asi 1794) v Draheničkách 1789–1834 není a Annino úmrtí 1802 (27 let) příjmení neuvádí. Rozhodne "
      "nejspíš křest Anny asi 1775 nebo sňatek asi 1794 ve faře, kam patřily Dožice u Mladého Smolivce (SOA Plzeň)."),
+    ("Je Františka Janouchová (č. 65) opravdu dcera Václava Janoucha a Doroty, nebo jejich vnučka?",
+     "Otevřené. Sňatek 1821 („Františka, dcera Wáclawa Janoucha a Doroty z Mrákotic, 18 let“), křty synů 1830 a 1832 "
+     "i sňatek syna 1856 ji shodně jmenují dcerou Václava Janoucha. Její křest ale v Mrákoticích 1790–1812 (N kn. 7) "
+     "ani v Divišovicích 1801–1804 není. V Mrákoticích čp. 8 je naopak 5. 2. 1806 pokřtěna Františka, dcera sedláka "
+     "Josefa Kreuzigera (?) a Marie, dcery Jakuba Wistrkovského – tedy Dorotina vnučka z prvního manželství (kmotr "
+     "František Nevařil). Ta by ale roku 1821 měla jen 15 let, ne 18, a rodiče by v zápisech byli jiní. Zatím platí "
+     "zápisy (dcera Václava a Doroty); rozhodlo by úmrtí Františky (Přestavlky, věk) nebo křest jinde. V Přestavlkách "
+     "1858 – IX/1865 (Z kn. 15, sn. 150–154 a 160–162) zemřelá není. Pro vnučku nově mluví i Dorotin věk: podle křtu "
+     "13. 1. 1755 (Arnoštovice N kn. 4, sn. 80) jí v roce 1803 bylo 48 let (syny rodila 1797 ve 42 a 1801 ve 46). Rejstřík zemřelých fary 1838–1951 (Prčice 16, sn. 75–77, "
+     "písmeno P) má po roce 1865 dvě Františky Peterkové: † 4. 7. 1879 (Tom X, s. 71, sl. „Nro“ 1 = snad Prčice) a "
+     "† 4. 10. 1880 (Tom X, s. 391, „Nro“ 5 = snad Mrákotice, kde se 1871–1882 rodí Peterkovi); třetí † 25. 3. 1875 "
+     "(s. 386) je batole * 1. 1. 1875. Kniha Z „Tom X“ (od 1866) v eBadatelně není (Prčice končí sv. 16), takže věk "
+     "zatím ověřit nejde."),
     ("Narodil se Jakub Kadlec (č. 42) roku 1838, nebo 1839?",
      "Platí matrika: 1839. Oddací zápis z Nákří 25. 2. 1878 uvádí „nar. 20/7 1838“ a věk 39 let, nejspíš podle křestního "
      "listu. V knize narozených Bílé Hůrky (N kn. 4, sn. 280) je ale jeho křest 20. 7. zapsán až pod nadpisem „Anno "

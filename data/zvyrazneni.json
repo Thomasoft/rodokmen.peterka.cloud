@@ -364,5 +364,197 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "prcice_krest_dorota_wistrkovska_1794": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_umrti_jakub_wistrkovsky_1795": {
+  "boxes": [
+   [
+    0.01,
+    0.4,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_umrti_dorota_janouchova_1831": {
+  "boxes": [
+   [
+    0.04,
+    0.6,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_umrti_vaclav_janouch_1843": {
+  "boxes": [
+   [
+    0.04,
+    0.6,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "prcice_krest_magdalena_pobiskova_1763": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_snatek_jakub_wistrkovsky_dorota_nevarilova_1776": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_umrti_petr_nevaril_1756": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_umrti_katerina_nevarilova_1764": {
+  "boxes": [
+   [
+    0.01,
+    0.1,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_umrti_anna_nevarilova_1797": {
+  "boxes": [
+   [
+    0.0,
+    0.44,
+    1.0,
+    0.87
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_krest_frantisek_nevaril_1764": {
+  "boxes": [
+   [
+    0.13,
+    0.02,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_krest_katerina_nevarilova_1771": {
+  "boxes": [
+   [
+    0.0,
+    0.02,
+    0.94,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_krest_matej_nevaril_1759": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    1.0,
+    0.78
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_krest_vaclav_nevaril_1760": {
+  "boxes": [
+   [
+    0.0,
+    0.08,
+    1.0,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_krest_katerina_nevarilova_1761": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    0.95,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_krest_jan_nevaril_1757": {
+  "boxes": [
+   [
+    0.0,
+    0.06,
+    0.97,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "arnostovice_krest_dorota_nevarilova_1755": {
+  "boxes": [
+   [
+    0.02,
+    0.15,
+    0.995,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
